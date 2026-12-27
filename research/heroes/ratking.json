@@ -1,0 +1,1089 @@
+{
+ "code": "ratking",
+ "real_name": {
+  "en": "Louis",
+  "zh": "路易斯",
+  "ev": [
+   "V:patron_female_ally_ratking_start_01_announcer",
+   "V:patron_male_ally_ratking_start_03_announcer"
+  ]
+ },
+ "identity_zh": "要把长岛改成老鼠王国的老鼠之王",
+ "life": [
+  {
+   "zh": "本名 Louis，统治纽约地下的老鼠聚居地沃伦斯（New York Warrens），块头、力气和野心都远超手下的老鼠。",
+   "ev": [
+    "L:ratking::The cryptid ruler of the New York Warrens",
+    "V:patron_female_ally_ratking_start_01_announcer"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "老鼠世世代代被人类灭杀。街上的灭鼠车在老鼠嘴里叫“人类灭害小队”。",
+   "ev": [
+    "L:ratking::human death squads",
+    "C:ratking|viscous|02#02",
+    "V:patron_female_ally_ratking_start_03_announcer"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "纽约人想用魔法解决鼠患，结果老鼠反而更强了。",
+   "ev": [
+    "V:newscaster_headline_49_newscaster"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "丹尼替一种叫 Vermicide 的灭鼠药站台，鼠王有31只老鼠因此惨叫着死掉。",
+   "ev": [
+    "C:deadpack|ratking|01#03",
+    "C:deadpack|ratking|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他自称背后有三百万只老鼠，觉得自己要对几百万条命负责。",
+   "ev": [
+    "C:ratking|gigawatt|01#04",
+    "V:ratking_select_07_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他不想再躲在地下，定了三步：拿下长岛，宣布长岛是主权国家拉塔尼亚，处死不肯走的人类。",
+   "ev": [
+    "L:ratking::No longer content with hiding underground",
+    "L:ratking::Declare Long Island as the new sovereign nation of Ratannia",
+    "L:ratking::Execute every human that refuses to leave this new rat utopia"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他觉得计划已经万无一失，召唤守护神只是多上一道保险。",
+   "ev": [
+    "L:ratking::help hedge his bets"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他带着一百只最亲近的老鼠进了异度涡旋，开打时一只一只点名。",
+   "ev": [
+    "V:ratking_upgrade_power1_03_hero_3d",
+    "V:ratking_select_10_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "给手下的老鼠都起了名字。光放鼠群的台词里就点到120来只，还有十几个家族和帮派。",
+   "ev": [
+    "V:ratking_use_power1_64_ability_3d",
+    "V:ratking_use_power1_100_ability_3d",
+    "V:ratking_use_power1_113_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "警告过亚伯兰不许再进下水道，亚伯兰又来了，他这次放一马。",
+   "ev": [
+    "C:ratking|atlas|03#01",
+    "C:ratking|atlas|03#03",
+    "C:ratking|atlas|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "和柒谈成一笔交易。柒谢他帮忙，他只要柒兑现承诺。交易内容没有说。",
+   "ev": [
+    "C:ratking|gigawatt|03#01",
+    "C:ratking|gigawatt|03#02",
+    "C:ratking|gigawatt|03#03",
+    "C:ratking|gigawatt|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "想让莫克双雄认他当王、给他干活，两人没答应。",
+   "ev": [
+    "V:ratking_kill_krill_02_hero_3d",
+    "V:ratking_kill_krill_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "去灵魅的赌场，被赶了出来。",
+   "ev": [
+    "V:ratking_kill_wraith_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "被蝰邪偷过东西，也被某个悖论偷过，他说不管是哪个，全都得死。",
+   "ev": [
+    "V:ratking_kill_viper_01_hero_3d",
+    "V:ratking_kill_chrono_05_hero_3d",
+    "V:ratking_kill_chrono_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "答应比利，拿下长岛后保住他认识的那几个人。",
+   "ev": [
+    "C:ratking|punkgoat|02#03",
+    "C:ratking|punkgoat|02#04",
+    "C:ratking|punkgoat|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "向阿紫订了一幅挂在王座厅的肖像，报酬是保她不死。",
+   "ev": [
+    "C:artist|ratking|02#05",
+    "C:artist|ratking|02#06",
+    "C:artist|ratking|02#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "为了以后能应付外国贵宾，答应跟所罗门学下棋。",
+   "ev": [
+    "C:chessmaster|ratking|01#03",
+    "C:chessmaster|ratking|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "替看上维克多的老鼠 Valerie 牵线，提前交代维克多要体面地拒绝她。",
+   "ev": [
+    "C:ratking|frank|03#03",
+    "C:ratking|frank|03#05",
+    "C:ratking|frank|03#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "放话要让手下去占耶洗别台球厅，还要啃光巴隆妮斯酒店的羽绒被。",
+   "ev": [
+    "V:ratking_kill_inferno_03_hero_3d",
+    "V:ratking_kill_doorman_02_hero_3d",
+    "V:ratking_kill_doorman_03_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "让老鼠不用再躲灭鼠车，能大大方方走在地面上。他要拿下长岛建国拉塔尼亚，杀掉不肯走的人。召唤守护神是给这个计划上保险。",
+  "ev": [
+   "L:ratking::walk the surface without fear of the pest control vans",
+   "L:ratking::help hedge his bets",
+   "V:ratking_select_02_hero_3d",
+   "V:ratking_select_09_hero_3d"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "暴躁记仇，张口就骂 crumbum。嘴上嫌手下是白痴，其实很护着它们。",
+  "ev": [
+   "V:ratking_select_02_hero_3d",
+   "C:ratking|gigawatt|02#03",
+   "V:ratking_unselect_10_hero_3d"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "ratannia",
+   "role_zh": "国王，建国计划的主人",
+   "status": "founder",
+   "ev": [
+    "L:ratking::Declare Long Island as the new sovereign nation of Ratannia"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "deadpack",
+   "score": -3,
+   "weight": 4,
+   "zh": "丹尼推销的灭鼠药害死他31只老鼠。他说总有一天要让丹尼遭罪，事成之后要带弟兄们啃掉他的脸。丹尼想卖军火给他，他一口回绝。",
+   "ev": [
+    "C:deadpack|ratking|01#03",
+    "C:deadpack|ratking|01#05",
+    "C:deadpack|ratking|02#01",
+    "C:deadpack|ratking|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -1,
+   "weight": 4,
+   "zh": "做过交易，但信不过他。催他兑现承诺，还警告他放雷暴前先打招呼，伤到老鼠这笔账会记着。",
+   "ev": [
+    "C:ratking|gigawatt|03#02",
+    "C:ratking|gigawatt|03#04",
+    "C:ratking|gigawatt|02#01",
+    "C:ratking|gigawatt|02#03",
+    "V:ratking_kill_gigawatt_02_hero_3d",
+    "V:ratking_kill_gigawatt_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": -2,
+   "weight": 4,
+   "zh": "给过他们归顺的机会，他们不认这个王。在他看来翻脸是迟早的事。",
+   "ev": [
+    "V:ratking_kill_krill_01_hero_3d",
+    "V:ratking_kill_krill_02_hero_3d",
+    "V:ratking_kill_krill_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": -1,
+   "weight": 4,
+   "zh": "早就不许他再进下水道。这回放他一马，但会一直盯着。骂他是蓝皮大个子，叫他少管闲事。",
+   "ev": [
+    "C:ratking|atlas|03#01",
+    "C:ratking|atlas|03#05",
+    "V:ratking_kill_atlas_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -2,
+   "weight": 4,
+   "zh": "她偷过老鼠们的东西。他说这才是她苦日子的开头，还说她待在牢里反倒安全。",
+   "ev": [
+    "V:ratking_kill_viper_01_hero_3d",
+    "V:ratking_kill_viper_03_hero_3d",
+    "V:ratking_kill_viper_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -2,
+   "weight": 4,
+   "zh": "被她赶出过赌场，一直记着。嘴硬说本来就不想玩她的破牌局，也不认什么“地下世界女王”。",
+   "ev": [
+    "V:ratking_kill_wraith_01_hero_3d",
+    "V:ratking_kill_wraith_02_hero_3d",
+    "V:ratking_kill_wraith_03_hero_3d",
+    "V:ratking_kill_wraith_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -2,
+   "weight": 4,
+   "zh": "悖论里有人偷了他的东西。他懒得分辨是哪一个，打算全杀了。",
+   "ev": [
+    "V:ratking_kill_chrono_02_hero_3d",
+    "V:ratking_kill_chrono_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": -3,
+   "weight": 3,
+   "zh": "把菲尔法克斯的账算在她头上，要她下地狱，要整个公司烧光。",
+   "ev": [
+    "V:ratking_kill_forge_01_hero_3d",
+    "V:ratking_kill_forge_02_hero_3d",
+    "V:ratking_kill_forge_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 2,
+   "weight": 3,
+   "zh": "救过很多人类也不计较，说她是长翅膀的老鼠，算自己人。以为她住在阿若悠家是卧底，提醒她门多萨没死，要小心背后。",
+   "ev": [
+    "C:ratking|tengu|01#01",
+    "C:ratking|tengu|02#03",
+    "C:ratking|tengu|02#05",
+    "C:ratking|tengu|03#03"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "viscous",
+   "score": 2,
+   "weight": 3,
+   "zh": "觉得魔液像自己的臣民，让他跟紧点，自己会尽量护着他。顺便教他人类没一个好东西。",
+   "ev": [
+    "C:ratking|viscous|03#05",
+    "C:ratking|viscous|03#07",
+    "C:ratking|viscous|02#02",
+    "C:ratking|viscous|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": 1,
+   "weight": 3,
+   "zh": "十分之九是人，住长岛不行，来做客可以。答应保住比利在长岛认识的人。",
+   "ev": [
+    "C:ratking|punkgoat|01#02",
+    "C:ratking|punkgoat|01#04",
+    "C:ratking|punkgoat|02#04",
+    "C:ratking|punkgoat|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 1,
+   "weight": 3,
+   "zh": "一开始骂他是尸块大杂烩，后来当起媒人，要给他介绍老鼠 Valerie，还叮嘱他拒绝时要有风度。",
+   "ev": [
+    "C:ratking|frank|01#03",
+    "C:ratking|frank|03#03",
+    "C:ratking|frank|03#05",
+    "C:ratking|frank|03#07",
+    "C:ratking|frank|03#09"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chessmaster",
+   "score": 1,
+   "weight": 3,
+   "zh": "本来不在乎下棋，听说这是国王的游戏就想学。看他这么客气，怀疑他另有打算。",
+   "ev": [
+    "C:chessmaster|ratking|01#02",
+    "C:chessmaster|ratking|01#04",
+    "C:chessmaster|ratking|03#02",
+    "C:chessmaster|ratking|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": 0,
+   "weight": 3,
+   "zh": "嫌她拿画笔打仗，又找她订王座厅的肖像。听说她小时候养过老鼠，当场骂她是奴隶主。",
+   "ev": [
+    "C:artist|ratking|01#01",
+    "C:artist|ratking|02#05",
+    "C:artist|ratking|02#07",
+    "C:artist|ratking|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": -2,
+   "weight": 3,
+   "zh": "管她叫联邦探员里的 crumbum，让她趁现在还有管辖权赶紧享受。",
+   "ev": [
+    "V:ratking_kill_haze_01_hero_3d",
+    "V:ratking_kill_haze_02_hero_3d",
+    "V:ratking_kill_haze_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -2,
+   "weight": 3,
+   "zh": "本来觉得他人还行，直到他开始对老鼠下手。现在警告他别来长岛。",
+   "ev": [
+    "V:ratking_kill_drifter_01_hero_3d",
+    "V:ratking_kill_drifter_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -2,
+   "weight": 3,
+   "zh": "纽约轮不到第七月。真要有人来欺压纽约，也得是他自己。",
+   "ev": [
+    "V:ratking_kill_yamato_02_hero_3d",
+    "V:ratking_kill_yamato_03_hero_3d",
+    "V:ratking_kill_yamato_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "baba",
+   "score": 1,
+   "weight": 2,
+   "zh": "看得出她很强，也看得出她在装老太太，不喜欢被当傻子。好歹她是纽约人，比别的人类顺眼。",
+   "ev": [
+    "C:baba|ratking|01#01",
+    "C:baba|ratking|01#03",
+    "C:baba|ratking|02#01",
+    "V:ratking_kill_baba_01_hero_3d",
+    "V:ratking_kill_baba_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": -2,
+   "weight": 2,
+   "zh": "怀疑他打着研究文化的旗号来占便宜。想了想该不该喜欢一个死人，结论是讨厌他。",
+   "ev": [
+    "C:ratking|kelvin|02#04",
+    "C:ratking|kelvin|03#02",
+    "C:ratking|kelvin|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nurse",
+   "score": -1,
+   "weight": 2,
+   "zh": "闻得出她身上有幽冥的味道，嫌她不干净，不想要地面人帮忙。狂犬罗尼 被她看见冒白沫，他还替罗尼说好话。",
+   "ev": [
+    "C:nurse|ratking|01#01",
+    "C:nurse|ratking|01#03",
+    "C:nurse|ratking|02#01",
+    "C:nurse|ratking|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 1,
+   "weight": 2,
+   "zh": "雷姆吵着要跟狂犬罗尼 玩，最后喊了一声“好耶”，看来他松口了。真打起来他不让着小孩。",
+   "ev": [
+    "C:ratking|familiar|01#01",
+    "C:ratking|familiar|01#03",
+    "C:ratking|familiar|01#05",
+    "V:ratking_kill_familiar_02_hero_3d",
+    "V:ratking_kill_familiar_05_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "unicorn",
+   "score": -2,
+   "weight": 2,
+   "zh": "骂她是叛徒：她混在人群里能装成普通人，没资格跟他谈当怪胎的滋味。",
+   "ev": [
+    "V:ratking_kill_unicorn_01_hero_3d",
+    "V:ratking_kill_unicorn_02_hero_3d",
+    "V:ratking_kill_unicorn_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -2,
+   "weight": 2,
+   "zh": "比人类更讨厌的，是养猫的人类。说要把她的猫杀了吃掉。",
+   "ev": [
+    "V:ratking_kill_nano_01_hero_3d",
+    "V:ratking_kill_nano_02_hero_3d",
+    "V:ratking_kill_nano_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": -2,
+   "weight": 2,
+   "zh": "叫 TA 鼹鼠佬养的人类宠物，说早看出 TA 是叛徒，和别的地面人一个样。",
+   "ev": [
+    "V:ratking_kill_synth_01_hero_3d",
+    "V:ratking_kill_synth_02_hero_3d",
+    "V:ratking_kill_synth_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 0,
+   "weight": 2,
+   "zh": "承认他比人类能打，不理解一个机器人为什么要站在人类那边。",
+   "ev": [
+    "V:ratking_kill_bebop_04_hero_3d",
+    "V:ratking_kill_bebop_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -2,
+   "weight": 2,
+   "zh": "长岛不收血族。说她永远混不进血族，她就是只老鼠，全世界只有她自己不知道。",
+   "ev": [
+    "V:ratking_kill_vampirebat_02_hero_3d",
+    "V:ratking_kill_vampirebat_03_hero_3d",
+    "V:ratking_kill_vampirebat_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": -1,
+   "weight": 2,
+   "zh": "气她站在人类那边，说她该换一批朋友，把身上人的那部分丢掉才好。",
+   "ev": [
+    "V:ratking_kill_werewolf_01_hero_3d",
+    "V:ratking_kill_werewolf_02_hero_3d",
+    "V:ratking_kill_werewolf_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 1,
+   "weight": 2,
+   "zh": "本来盼着能和她一起恨人类。",
+   "ev": [
+    "V:ratking_kill_hornet_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": 1,
+   "weight": 2,
+   "zh": "难得有个他说喜欢的人，杀了还觉得可惜，顺手抢走熊坑冠军的名头。",
+   "ev": [
+    "V:ratking_kill_lash_02_hero_3d",
+    "V:ratking_kill_lash_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -2,
+   "weight": 2,
+   "zh": "长岛是他的，叫阿波罗识相点别来汉普顿，家里的钱和老爹都不管用。",
+   "ev": [
+    "V:ratking_kill_fencer_02_hero_3d",
+    "V:ratking_kill_fencer_03_hero_3d",
+    "V:ratking_kill_fencer_04_hero_3d",
+    "V:ratking_kill_fencer_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": -1,
+   "weight": 2,
+   "zh": "怪镇尼架子大，不肯跟老鼠见面。",
+   "ev": [
+    "V:ratking_kill_mirage_01_hero_3d",
+    "V:ratking_kill_mirage_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 0,
+   "weight": 2,
+   "zh": "以人类来说她不算最差的，就是跟老鼠家的小孩一样傻。叫她别管他的事。",
+   "ev": [
+    "V:ratking_kill_necro_01_hero_3d",
+    "V:ratking_kill_necro_03_hero_3d",
+    "V:ratking_kill_necro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": -1,
+   "weight": 2,
+   "zh": "把她当人类警察，老鼠不归人类的法律管。",
+   "ev": [
+    "V:ratking_kill_astro_01_hero_3d",
+    "V:ratking_kill_astro_03_hero_3d",
+    "V:ratking_kill_astro_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": -1,
+   "weight": 2,
+   "zh": "说他站错了队，要让手下去占耶洗别，就为出这口气。",
+   "ev": [
+    "V:ratking_kill_inferno_02_hero_3d",
+    "V:ratking_kill_inferno_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": -1,
+   "weight": 2,
+   "zh": "觉得他仗着在酒店上班看不起人，要让老鼠把巴隆妮斯闹个底朝天。",
+   "ev": [
+    "V:ratking_kill_doorman_01_hero_3d",
+    "V:ratking_kill_doorman_02_hero_3d",
+    "V:ratking_kill_doorman_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -1,
+   "weight": 2,
+   "zh": "骂她势利眼，搞不懂她凭什么觉得自己了不起。",
+   "ev": [
+    "V:ratking_kill_ghost_02_hero_3d",
+    "V:ratking_kill_ghost_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": -1,
+   "weight": 2,
+   "zh": "听到“人类的守护者”这个名头就来气，叫他滚远点。",
+   "ev": [
+    "V:ratking_kill_warden_02_hero_3d",
+    "V:ratking_kill_warden_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": -1,
+   "weight": 1,
+   "zh": "觉得教授把他当傻子。看上了教授的外套，穿着显聪明。",
+   "ev": [
+    "V:ratking_kill_dynamo_01_hero_3d",
+    "V:ratking_kill_dynamo_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": -1,
+   "weight": 1,
+   "zh": "烦她读书多，说图书馆烂透了，她也没比老鼠强。",
+   "ev": [
+    "V:ratking_kill_bookworm_03_hero_3d",
+    "V:ratking_kill_bookworm_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 0,
+   "weight": 1,
+   "zh": "劝他早该继续退休，说死在国王手里也算光荣。",
+   "ev": [
+    "V:ratking_kill_orion_01_hero_3d",
+    "V:ratking_kill_orion_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": 0,
+   "weight": 1,
+   "zh": "嫌魔术师老用兔子，老鼠又可爱又聪明，该用老鼠。",
+   "ev": [
+    "V:ratking_kill_magician_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -1,
+   "weight": 1,
+   "zh": "觉得他自以为圣洁，一个神父拿国王没办法。",
+   "ev": [
+    "V:ratking_kill_priest_01_hero_3d",
+    "V:ratking_kill_priest_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": -1,
+   "weight": 1,
+   "zh": "不许他来猎自己，捅国王的人都别想跑。",
+   "ev": [
+    "V:ratking_kill_shiv_01_hero_3d",
+    "V:ratking_kill_shiv_03_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "ratking",
+   "b": "deadpack",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "丹尼推销的灭鼠药 Vermicide 害死31只老鼠。鼠王发誓要他偿还，丹尼说自己只负责介绍产品。",
+   "ev": [
+    "C:deadpack|ratking|01#03",
+    "C:deadpack|ratking|01#04",
+    "C:deadpack|ratking|01#05",
+    "C:deadpack|ratking|02#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "org:fairfax",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "恨透了菲尔法克斯，要让公司烧光、把那帮人一个个收拾掉，还认定环保局是他们的空壳公司。",
+   "ev": [
+    "V:ratking_kill_forge_01_hero_3d",
+    "V:ratking_kill_forge_02_hero_3d",
+    "V:ratking_kill_deadpack_05_hero_3d",
+    "C:ratking|viscous|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "gigawatt",
+   "type": "pact",
+   "dir": "both",
+   "weight": 4,
+   "zh": "两人有交易：鼠王出力，柒答应了回报，说自己说话算话。柒杀掉鼠王时则说这份安排到此为止。",
+   "ev": [
+    "C:ratking|gigawatt|03#01",
+    "C:ratking|gigawatt|03#02",
+    "C:ratking|gigawatt|03#03",
+    "V:gigawatt_kill_ratking_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "krill",
+   "type": "rival",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "同在地下混。鼠王要莫克双雄认他当王、给他干活，两人没买账。",
+   "ev": [
+    "V:ratking_kill_krill_02_hero_3d",
+    "V:ratking_kill_krill_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "atlas",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "亚伯兰以前进过下水道，被鼠王下令不许再来。这次又见面，鼠王放他一马。",
+   "ev": [
+    "C:ratking|atlas|03#01",
+    "C:ratking|atlas|03#03",
+    "C:ratking|atlas|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "viper",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "蝰邪偷过老鼠们的东西，鼠王要她拿命还。",
+   "ev": [
+    "V:ratking_kill_viper_01_hero_3d",
+    "V:ratking_kill_viper_04_hero_3d",
+    "V:ratking_kill_viper_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "org:paradox_org",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "有个悖论偷了鼠王的东西。他分不清是哪个，干脆把所有悖论都记上。",
+   "ev": [
+    "V:ratking_kill_chrono_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "wraith",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "鼠王去过灵魅的赌场，被赶了出来，一直怀恨在心。",
+   "ev": [
+    "V:ratking_kill_wraith_02_hero_3d",
+    "V:ratking_kill_wraith_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "punkgoat",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "比利帮他拿长岛，他答应保住比利在长岛认识的人，准比利来做客，不准买房。",
+   "ev": [
+    "C:ratking|punkgoat|01#04",
+    "C:ratking|punkgoat|01#05",
+    "C:ratking|punkgoat|02#03",
+    "C:ratking|punkgoat|02#04",
+    "C:ratking|punkgoat|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "artist",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "阿紫给他画王座厅的肖像，他保阿紫不死。",
+   "ev": [
+    "C:artist|ratking|02#05",
+    "C:artist|ratking|02#06",
+    "C:artist|ratking|02#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "frank",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "说好仪式后把老鼠 Valerie 介绍给维克多，维克多答应体面地拒绝她。",
+   "ev": [
+    "C:ratking|frank|03#03",
+    "C:ratking|frank|03#05",
+    "C:ratking|frank|03#07",
+    "C:ratking|frank|03#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chessmaster",
+   "b": "ratking",
+   "type": "mentor",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "所罗门说当了长岛的王总得会下棋接待贵宾，鼠王当场要他教。",
+   "ev": [
+    "C:chessmaster|ratking|01#03",
+    "C:chessmaster|ratking|01#04",
+    "C:chessmaster|ratking|01#05",
+    "C:chessmaster|ratking|01#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "viscous",
+   "type": "ally",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "鼠王觉得魔液像自己的臣民，让他跟紧，会尽量护着他。",
+   "ev": [
+    "C:ratking|viscous|03#05",
+    "C:ratking|viscous|03#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "npc:ronnie",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "手下最出名的一只。得了狂犬病，鼠王嫌他丢人，又替他说好话。",
+   "ev": [
+    "C:nurse|ratking|03#04",
+    "V:ratking_use_power1_49_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "npc:new_valerie",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "鼠王的臣民。她看上了维克多，鼠王亲自出面替她安排。",
+   "ev": [
+    "C:ratking|frank|03#03",
+    "C:ratking|frank|03#05",
+    "C:ratking|frank|03#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_valerie",
+   "b": "frank",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "老鼠 Valerie 看上了维克多。鼠王知道没戏，请维克多到时候好好拒绝。",
+   "ev": [
+    "C:ratking|frank|03#03",
+    "C:ratking|frank|03#05",
+    "C:ratking|frank|03#07"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "ronnie",
+   "en": "Rabies Ronnie",
+   "zh": "狂犬罗尼",
+   "who_zh": "得了狂犬病的老鼠，嘴边冒白沫，爱从鼠王披风底下探头。雷姆点名要跟他玩。",
+   "ev": [
+    "V:ratking_use_power1_49_ability_3d",
+    "C:nurse|ratking|03#03",
+    "C:nurse|ratking|03#04",
+    "C:ratking|familiar|01#03"
+   ]
+  },
+  {
+   "id": "new_valerie",
+   "en": "Valerie",
+   "zh": "Valerie",
+   "who_zh": "鼠群里的一只，心思野，随她妈。看上了维克多。",
+   "ev": [
+    "C:ratking|frank|03#05",
+    "V:ratking_use_power1_97_ability_3d"
+   ]
+  },
+  {
+   "id": "mendoza",
+   "en": "Mendoza",
+   "zh": "门多萨",
+   "who_zh": "鼠王提醒青藤：没杀掉门多萨，他就还在外面等机会。",
+   "ev": [
+    "C:ratking|tengu|03#01",
+    "C:ratking|tengu|03#03"
+   ]
+  },
+  {
+   "id": "dealer",
+   "en": "Curiosity Dealer",
+   "zh": "奇物商人",
+   "who_zh": "卖装备给鼠王的人类，去过长岛，觉得归他管反而更好，还请他记得是谁帮的忙。",
+   "ev": [
+    "V:shopkeeper_hotdog_t4_ratking_03_shopkeeper",
+    "V:shopkeeper_hotdog_t4_ratking_04_shopkeeper"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:ratking_select_02_hero_3d",
+   "zh": "我跟你说，这帮家伙是白痴，可他们是我的白痴，我要给他们一个配得上的家。"
+  },
+  {
+   "ev": "V:ratking_select_07_hero_3d",
+   "zh": "这帮蠢货哪懂肩上扛着几百万条命是什么滋味，我懂。想让我的人过好日子，只要抹掉他们一些人就行。"
+  },
+  {
+   "ev": "V:ratking_select_06_hero_3d",
+   "zh": "当老鼠的王可不轻松……有事要办。要紧事。老鼠的事。"
+  },
+  {
+   "ev": "C:deadpack|ratking|01#03",
+   "zh": "我有31个子民惨叫着死掉，全拜你所赐。"
+  },
+  {
+   "ev": "V:ratking_select_09_hero_3d",
+   "zh": "不，你全搞错了。我不是要杀光曼哈顿的人。我是要杀光长岛的人。"
+  },
+  {
+   "ev": "V:ratking_kill_wraith_05_hero_3d",
+   "zh": "四条胳膊？切，我身上带着402条腿呢。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "悬停时从名牌底边和披风下钻出一只只小老鼠，每只头顶挂手写名字，名单直接用 rats.json，每次随机换一批。",
+   "ev": [
+    "V:ratking_upgrade_power1_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "狂犬罗尼 单独从披风角探头，嘴边冒白沫。停留久了，披风一甩把他盖回去。",
+   "ev": [
+    "C:nurse|ratking|03#04"
+   ]
+  },
+  {
+   "zh": "带 K 的 Kathy 和带 C 的 Cathy 总是一前一后出现，名签上把首字母圈起来。带 I 的 Abbi 和带 Y 的 Abby 也这样。",
+   "ev": [
+    "V:ratking_use_power1_64_ability_3d",
+    "V:ratking_use_power1_26_ability_3d",
+    "V:ratking_use_power1_81_ability_3d"
+   ]
+  },
+  {
+   "zh": "角落一个数腿的计数器：400条老鼠腿加他自己2条，老鼠全出来时停在402。",
+   "ev": [
+    "V:ratking_kill_wraith_05_hero_3d"
+   ]
+  },
+  {
+   "zh": "一张皱巴巴的三步计划清单：控制长岛、宣布建国、处死不走的人。悬停时爪子逐条打勾，第三条旁边有啃过的缺口。",
+   "ev": [
+    "L:ratking::Step 1: Take control of Long Island"
+   ]
+  },
+  {
+   "zh": "拉塔尼亚的破旗插在名牌上，悬停时旗杆往下一砸，井盖弹开，老鼠涌出来。",
+   "ev": [
+    "V:ratking_use_power4_12_ult_3d"
+   ]
+  },
+  {
+   "zh": "王冠用生锈的破铜烂铁拼成，旁边散着弹片。他专挑最锈的铁，说炸不死也能让人得破伤风。",
+   "ev": [
+    "V:ratking_upgrade_power2_07_hero_3d",
+    "V:ratking_upgrade_power2_09_hero_3d"
+   ]
+  },
+  {
+   "zh": "Enzo 披萨店（8th 那家，不是 3rd 那家）后面的垃圾箱，几只幼鼠排队吃披萨边。和所罗门的关系线高亮时出现。",
+   "ev": [
+    "C:chessmaster|ratking|02#03",
+    "C:chessmaster|ratking|02#05"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 说他点名了122只老鼠，这个数把没有名字的“new guy”算进去了。逐句核对，有名字的个体是121只，另有13个家族或帮派。见 rats.json。",
+  "wiki 猜和柒的交易是让柒躲在下水道。官方台词没说交易内容，只有“Get outta my sewers!”和“You shoulda paid tribute, Seven”能沾边。",
+  "wiki 把 Vermicide 列为菲尔法克斯的产品。官方台词里丹尼只说自己负责介绍，没说是哪家研制的，从丹尼的身份看多半是菲尔法克斯。",
+  "wiki 引用的出场动画台词（“I'm a king, but soon I'll be an emperor.”等）在官方语音文本里找不到，没有采用。"
+ ],
+ "open_questions": [
+  "“108只老鼠”这个说法在官方资料里找不到。他自己说的是一百只，台词里能数出121只有名字的。",
+  "和柒的交易到底是什么，柒答应的回报是什么。",
+  "蝰邪和悖论各偷了什么。",
+  "Fat Face 是一只老鼠，还是鼠王在说自己：魔液击杀鼠王时喊“Bye Fat Face!”（V:viscous_kill_ratking_05_hero_3d）。",
+  "和亚伯兰、青藤的对话缺对方的台词，和岚梦、雷姆的对话缺他自己的台词。青藤是否真被当成卧底、雷姆是否获准跟罗尼玩，都按现有半边推断。",
+  "他怎么当上王的没有交代，灵瓮问过是世袭还是打下来的，没有回答（V:spirit_jar_holder_stalls_ratking_02_idol）。",
+  "三百万和一百只的关系：三百万是全体臣民，一百只是带进异度涡旋的，两个数都是他自己说的。"
+ ]
+}

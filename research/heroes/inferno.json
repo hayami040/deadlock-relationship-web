@@ -1,0 +1,1169 @@
+{
+ "code": "inferno",
+ "real_name": null,
+ "identity_zh": "耶洗别台球厅的酒保，金盆洗手的黑帮纵火犯",
+ "life": [
+  {
+   "zh": "父母是从伊克斯亚来纽约的移民，在他面前只说英语，所以他不会伊克斯亚语。",
+   "ev": [
+    "C:fencer|inferno|04#03",
+    "C:fencer|inferno|04#04",
+    "C:fencer|inferno|04#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他在纽约出生长大，从没去过伊克斯亚，认定纽约才是家。",
+   "ev": [
+    "C:atlas|inferno|02#01",
+    "C:atlas|inferno|02#02",
+    "C:atlas|inferno|02#04",
+    "C:kelvin|inferno|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "少年时狂妄叛逆，靠控火的本事放火、杀人、销毁证据。",
+   "ev": [
+    "L:inferno::his youth was filled with no small amount of arson, murder, and evidence disposal"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "年轻时在门多萨手下干活，退出以后位子由蝰邪顶上。",
+   "ev": [
+    "C:lash|inferno|02#01",
+    "C:lash|inferno|02#02",
+    "C:lash|inferno|02#03",
+    "C:lash|inferno|02#04",
+    "V:inferno_kill_viper_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "那几年也和灵魅搭过伙，灵魅至今想拉他回去。",
+   "ev": [
+    "V:wraith_ally_inferno_burns_down_objective_01_hero_3d",
+    "C:inferno|krill|01#02",
+    "C:inferno|krill|01#03",
+    "C:inferno|krill|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "在和格瑞墓差不多大的年纪，有人拉了他一把，从此改了命。他没点名，但他另外说过汉克救过他的命，应该就是汉克。",
+   "ev": [
+    "C:necro|inferno|03#05",
+    "C:frank|inferno|02#04"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "后来在汉克开的耶洗别台球厅当酒保。有他站吧台，店里连保安都省了，闹事的他自己收拾。",
+   "ev": [
+    "L:inferno::He's happy working at a bar with good live music",
+    "C:inferno|viscous|02#05",
+    "V:inferno_select_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "酒吧生意变差，又被炼金局揪住一堆问题，面临关门。他瞒着汉克来参加仪式。",
+   "ev": [
+    "C:ghost|inferno|02#02",
+    "C:unicorn|inferno|03#02",
+    "C:unicorn|inferno|03#03",
+    "C:unicorn|inferno|03#04"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "31号码头出过事，跟他有关。格瑞墓能和死人说话，她说在那儿干活的人对他没一句好话。",
+   "ev": [
+    "V:necro_kill_inferno_04_hero_3d",
+    "V:necro_kill_inferno_03_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "米娜16岁生日那天拿着写有 Rosita Lopez 的假证来喝酒，被他查出来赶走。她还想塞钱，他没收。",
+   "ev": [
+    "C:vampirebat|inferno|01#01",
+    "C:vampirebat|inferno|01#03",
+    "C:necro|inferno|01#01",
+    "C:necro|inferno|01#02",
+    "C:necro|inferno|01#03",
+    "C:necro|inferno|01#04",
+    "V:vampirebat_kill_inferno_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "把蝰邪列进了耶洗别的黑名单。",
+   "ev": [
+    "V:inferno_kill_viper_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "炼金局的检查员只给酒吧两周整改，他当场接过罚单，跟汉克说能解决。（出自他自己那本还没正式上线的视觉小说）",
+   "ev": [
+    "N:infernus::You have two weeks to fix this.",
+    "N:infernus::We can fix this. Now let me see that list while I work out a plan."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "私下找岚梦打听她在炼金局有没有熟人，想给仪式失败留条后路，被顶了回来。",
+   "ev": [
+    "C:haze|inferno|03#01",
+    "C:haze|inferno|03#07",
+    "C:haze|inferno|03#08",
+    "C:haze|inferno|03#09"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "跟格瑞墓说，遇到扛不住的事可以来找他，因为当年也有人这样帮过他。",
+   "ev": [
+    "C:necro|inferno|03#03",
+    "C:necro|inferno|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "劝初来纽约的魔液，灵魅约打牌千万别去。",
+   "ev": [
+    "C:inferno|viscous|03#05",
+    "C:inferno|viscous|03#07"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "保住汉克的酒吧耶洗别。汉克救过他的命，他觉得至少该救下汉克的生意。他自己怕的不是打输，是打着打着又喜欢上那种感觉。",
+  "ev": [
+   "C:frank|inferno|02#02",
+   "C:frank|inferno|02#04",
+   "C:inferno|shiv|03#02",
+   "C:werewolf|inferno|02#02",
+   "C:werewolf|inferno|02#04",
+   "V:inferno_ping_pre_game_06_ping_2d"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "随和讲义气，爱打扮，劝人向善但不说教，惹急了旧脾气会冒出来。",
+  "ev": [
+   "C:viper|inferno|01#04",
+   "C:viper|inferno|01#06",
+   "C:inferno|viscous|01#02",
+   "C:inferno|shiv|01#03"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "jezebels",
+   "role_zh": "酒保，兼看场子",
+   "status": "employee",
+   "ev": [
+    "V:inferno_select_05_hero_3d",
+    "C:inferno|viscous|02#03",
+    "C:inferno|viscous|02#05"
+   ]
+  },
+  {
+   "org": "mendoza_syndicate",
+   "role_zh": "早年给门多萨卖命，后来退出",
+   "status": "former",
+   "ev": [
+    "C:lash|inferno|02#01",
+    "C:lash|inferno|02#02",
+    "V:inferno_kill_viper_03_hero_3d"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "atlas",
+   "score": 2,
+   "weight": 4,
+   "zh": "老主顾，喊他兄弟。看他被案子熬得不成样，会问一句还好吗。对上了也说最不想打自己的熟客。",
+   "ev": [
+    "C:atlas|inferno|03#01",
+    "C:atlas|inferno|03#03",
+    "C:atlas|inferno|01#01",
+    "C:atlas|inferno|01#02",
+    "V:inferno_kill_atlas_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 3,
+   "zh": "嫌他把“我是伊克斯亚人”当成全部人格，也不买贵族头衔的账。不过承认这孩子有潜力，只是还嫩。",
+   "ev": [
+    "C:fencer|inferno|01#02",
+    "C:fencer|inferno|01#04",
+    "C:fencer|inferno|01#06",
+    "C:fencer|inferno|02#02",
+    "C:fencer|inferno|02#04",
+    "V:inferno_kill_fencer_01_hero_3d",
+    "V:inferno_kill_fencer_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 1,
+   "weight": 3,
+   "zh": "叫他铁皮人，合作得来。真正在意的是他家那位老太太，明明不认识，却支支吾吾地问她身体怎么样，杀了比波普还要他带句对不起。",
+   "ev": [
+    "C:bebop|inferno|01#01",
+    "C:bebop|inferno|01#03",
+    "C:bebop|inferno|01#05",
+    "C:bebop|inferno|01#07",
+    "C:bebop|inferno|02#01",
+    "V:inferno_kill_bebop_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 2,
+   "zh": "烦他烦到觉得让他闭嘴是种享受，说他还没长大，跟他一比劳什都让人怀念。",
+   "ev": [
+    "V:inferno_kill_punkgoat_02_hero_3d",
+    "V:inferno_kill_punkgoat_03_hero_3d",
+    "V:inferno_kill_punkgoat_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -1,
+   "weight": 3,
+   "zh": "看不惯她丢掉好好的日子去收钱杀人，当面说自己看重忠诚。更多是可怜她，像看一个铁了心要喝死的客人。",
+   "ev": [
+    "C:nano|inferno|01#02",
+    "C:nano|inferno|02#01",
+    "C:nano|inferno|02#03",
+    "C:nano|inferno|03#01",
+    "C:nano|inferno|03#03",
+    "C:nano|inferno|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 2,
+   "weight": 4,
+   "zh": "老朋友，也认识她在康尼岛的那帮家人。知道莱尼欠了债，说要一起拉他一把，她还约他下周末去杂耍班看看大伙。",
+   "ev": [
+    "C:unicorn|inferno|01#01",
+    "C:unicorn|inferno|01#03",
+    "C:unicorn|inferno|01#05",
+    "C:unicorn|inferno|02#01",
+    "C:unicorn|inferno|02#02",
+    "C:unicorn|inferno|02#03",
+    "V:inferno_kill_unicorn_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -1,
+   "weight": 2,
+   "zh": "防着他，直接问他是不是游吟杀手。嘴上说不怕，也看出来他怕火。",
+   "ev": [
+    "C:drifter|inferno|02#01",
+    "C:drifter|inferno|02#03",
+    "C:drifter|inferno|03#01",
+    "C:drifter|inferno|03#03",
+    "V:inferno_kill_drifter_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 2,
+   "weight": 3,
+   "zh": "喊他教授，很喜欢这个人。奇能想拿一个人情换他陪着买帽子，他说这种事用不着欠人情，陪你去就是。",
+   "ev": [
+    "C:dynamo|inferno|02#02",
+    "C:dynamo|inferno|02#03",
+    "C:dynamo|inferno|02#04",
+    "C:dynamo|inferno|01#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 1,
+   "weight": 3,
+   "zh": "把她当成走偏的小孩，想起当年的自己，主动说扛不住了可以来找他。觉得她小小年纪不好好放火，倒去召死人。",
+   "ev": [
+    "C:necro|inferno|03#01",
+    "C:necro|inferno|03#03",
+    "C:necro|inferno|03#05",
+    "V:inferno_kill_necro_02_hero_3d",
+    "V:inferno_kill_necro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 1,
+   "weight": 2,
+   "zh": "知道人类之友的人是他杀的，也听说了他孙辈的事，替他难过。理解他为什么打，但该拦还得拦。",
+   "ev": [
+    "C:inferno|orion|02#01",
+    "C:inferno|orion|02#03",
+    "V:inferno_kill_orion_01_hero_3d",
+    "V:inferno_kill_orion_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 0,
+   "weight": 3,
+   "zh": "想托她在炼金局找个熟人帮忙，话没说完就作罢。欣赏她的身手，又怕惹上 OSIC，更怕汉克骂他得罪联邦的人。",
+   "ev": [
+    "C:haze|inferno|03#01",
+    "C:haze|inferno|03#07",
+    "C:haze|inferno|03#09",
+    "V:inferno_ally_haze_big_ult_01_hero_3d",
+    "V:inferno_kill_haze_01_hero_3d",
+    "V:inferno_kill_haze_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 2,
+   "weight": 3,
+   "zh": "对她有意思，约她事后来酒吧聊聊，自己先把这叫约会。真要动手杀了她，会说希望两人的故事有个好点的结局。",
+   "ev": [
+    "C:astro|inferno|02#04",
+    "C:astro|inferno|02#06",
+    "V:inferno_kill_astro_04_hero_3d",
+    "V:inferno_kill_astro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 1,
+   "weight": 4,
+   "zh": "以前就认识，跟她保证过自己变了。她说信不过他，他说这是自己应得的。还支持卡洛斯选市长。",
+   "ev": [
+    "C:tengu|inferno|02#01",
+    "C:tengu|inferno|02#02",
+    "C:tengu|inferno|02#04",
+    "C:tengu|inferno|03#01",
+    "C:tengu|inferno|03#02",
+    "C:tengu|inferno|03#04",
+    "V:inferno_kill_tengu_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 1,
+   "weight": 2,
+   "zh": "酒吧的老客人，处得不错。只是被他当成伊克斯亚人慰问时有点不快，说自己的家就在纽约。",
+   "ev": [
+    "C:kelvin|inferno|01#01",
+    "C:kelvin|inferno|01#02",
+    "C:kelvin|inferno|03#02",
+    "C:kelvin|inferno|03#04",
+    "C:kelvin|inferno|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": 1,
+   "weight": 4,
+   "zh": "常客，和她聊汉克、聊约翰都很自在，也谢她出手帮忙。但心里清楚这女人很危险，站在对面时会骂她是怪物。",
+   "ev": [
+    "C:ghost|inferno|02#02",
+    "C:ghost|inferno|02#04",
+    "C:ghost|inferno|03#01",
+    "C:ghost|inferno|03#03",
+    "V:inferno_kill_ghost_04_hero_3d",
+    "V:inferno_enemy_ghost_kill_fat_ghost_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": 0,
+   "weight": 3,
+   "zh": "敬他敢对门多萨说不，烦他用第三人称说自己。提醒他别死在结账之前，酒吧里还挂着他的账。",
+   "ev": [
+    "C:lash|inferno|01#01",
+    "C:lash|inferno|01#03",
+    "V:inferno_ally_lash_pass_on_zipline_01_hero_3d",
+    "V:inferno_kill_lash_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 1,
+   "weight": 3,
+   "zh": "约她事后来酒吧庆功，她嫌那儿太高档，听说汉克请客才答应。觉得菲尔法克斯给她的工资开高了。",
+   "ev": [
+    "C:inferno|forge|01#01",
+    "C:inferno|forge|01#02",
+    "C:inferno|forge|01#03",
+    "C:inferno|forge|01#04",
+    "V:inferno_ally_forge_clutch_heal_02_hero_3d",
+    "V:inferno_kill_forge_06_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 4,
+   "zh": "拿她那张假证笑话她，说是这辈子见过最烂的。觉得她被爸妈惯坏了，劝她对人好点，盼她长大能收敛。",
+   "ev": [
+    "C:vampirebat|inferno|01#01",
+    "C:vampirebat|inferno|01#03",
+    "C:vampirebat|inferno|02#02",
+    "C:vampirebat|inferno|02#04",
+    "V:inferno_kill_vampirebat_02_hero_3d",
+    "V:inferno_kill_vampirebat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 1,
+   "weight": 2,
+   "zh": "客气，叫他兄弟。听说那沙拉想见识纽约的夜生活，说不带她来耶洗别就是看不起他。",
+   "ev": [
+    "C:inferno|mirage|01#01",
+    "C:inferno|mirage|01#02",
+    "C:inferno|mirage|01#04",
+    "V:inferno_kill_mirage_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 2,
+   "weight": 4,
+   "zh": "老交情，他们喊他阿焱。跟他们说得出真心话，承认自己怕被灵魅劝动。对上了也说以后会补偿。",
+   "ev": [
+    "C:inferno|krill|01#02",
+    "C:inferno|krill|01#04",
+    "C:inferno|krill|03#04",
+    "C:inferno|krill|03#06",
+    "V:inferno_kill_krill_04_hero_3d",
+    "V:inferno_kill_krill_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 1,
+   "weight": 3,
+   "zh": "认识她爸妈，也知道她弟弟的事。说她是个好人，可惜光是好人今天活不下来。",
+   "ev": [
+    "V:inferno_kill_bookworm_01_hero_3d",
+    "V:inferno_kill_bookworm_02_hero_3d",
+    "V:inferno_kill_bookworm_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": 0,
+   "weight": 1,
+   "zh": "看不懂她头上那个鱼缸，问她到底是来抢东西还是来演戏的。",
+   "ev": [
+    "C:inferno|chrono|02#01",
+    "C:inferno|chrono|02#05",
+    "C:inferno|chrono|02#07",
+    "C:inferno|chrono|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 1,
+   "weight": 2,
+   "zh": "当小孩看，觉得口袋不该来这种地方，催着回家去。",
+   "ev": [
+    "V:inferno_kill_synth_02_hero_3d",
+    "V:inferno_kill_synth_04_hero_3d",
+    "V:inferno_ally_synth_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 1,
+   "weight": 1,
+   "zh": "被小家伙认作帽子兄弟，哭笑不得地应了。杀了他会内疚好一阵。",
+   "ev": [
+    "C:familiar|inferno|02#02",
+    "C:familiar|inferno|02#04",
+    "C:familiar|inferno|02#06",
+    "V:inferno_kill_familiar_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -2,
+   "weight": 3,
+   "zh": "觉得他瘆人。柒说他当酒保是浪费，他说换个活法是自己这辈子做得最对的事，还呛他不是谁都喜欢杀人。",
+   "ev": [
+    "C:gigawatt|inferno|01#01",
+    "C:gigawatt|inferno|01#02",
+    "C:gigawatt|inferno|02#03",
+    "C:gigawatt|inferno|02#04",
+    "V:inferno_kill_gigawatt_01_hero_3d",
+    "V:inferno_kill_gigawatt_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 1,
+   "weight": 3,
+   "zh": "不拿过去说事。他说自己以前也干过坏事，你说你改好了，我就当你改好了。",
+   "ev": [
+    "C:inferno|shiv|01#01",
+    "C:inferno|shiv|01#03",
+    "C:inferno|shiv|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": 2,
+   "weight": 3,
+   "zh": "熟人，她懂他为什么来。他对她坦白，自己不怕别的，就怕会喜欢上动手的感觉。",
+   "ev": [
+    "C:werewolf|inferno|01#02",
+    "C:werewolf|inferno|01#04",
+    "C:werewolf|inferno|02#02",
+    "C:werewolf|inferno|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": 0,
+   "weight": 1,
+   "zh": "觉得这一对搭档问题不小，关系得好好修修。",
+   "ev": [
+    "V:inferno_kill_magician_04_hero_3d",
+    "V:inferno_kill_magician_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": 1,
+   "weight": 2,
+   "zh": "当他是服务业同行，以为彼此处得还行，真打起来有点失望。",
+   "ev": [
+    "V:inferno_kill_doorman_01_hero_3d",
+    "V:inferno_kill_doorman_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": 0,
+   "weight": 3,
+   "zh": "开口损他是带枪的疯牧师，可被他一眼看穿心结后，承认以为自己早把那部分埋了，还向他讨主意。敌对时放话不许猎杀他的朋友。",
+   "ev": [
+    "C:priest|inferno|02#02",
+    "C:priest|inferno|03#04",
+    "C:priest|inferno|03#06",
+    "V:inferno_kill_priest_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 1,
+   "weight": 3,
+   "zh": "劝他别老苦着脸，盯着过去过不好以后的日子。知道他在找身体各部分的来历，听到一半赶紧打岔。",
+   "ev": [
+    "C:frank|inferno|01#01",
+    "C:frank|inferno|01#03",
+    "C:frank|inferno|03#01",
+    "C:frank|inferno|03#03",
+    "C:frank|inferno|03#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 1,
+   "weight": 2,
+   "zh": "想说自己也曾满肚子火，被她一句“你还活着”堵了回去。人类之友的人死在她手上，他说自己不会为此睡不着。",
+   "ev": [
+    "C:inferno|hornet|02#01",
+    "C:inferno|hornet|02#02",
+    "C:inferno|hornet|02#03",
+    "C:inferno|hornet|03#01",
+    "C:inferno|hornet|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 1,
+   "weight": 3,
+   "zh": "照顾新来的，教他打扮，请他来酒吧看人，还提醒他别上灵魅的牌桌。",
+   "ev": [
+    "C:inferno|viscous|02#03",
+    "C:inferno|viscous|02#05",
+    "C:inferno|viscous|03#05",
+    "C:inferno|viscous|03#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -2,
+   "weight": 4,
+   "zh": "接了他在门多萨那边位子的人，他想不通怎么会换成这种货色。不许她进耶洗别，听她说要绑阿若悠一家，立刻叫她打住。",
+   "ev": [
+    "V:inferno_kill_viper_02_hero_3d",
+    "V:inferno_kill_viper_03_hero_3d",
+    "C:viper|inferno|03#01",
+    "C:viper|inferno|03#07",
+    "C:viper|inferno|03#09",
+    "C:viper|inferno|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": -1,
+   "weight": 1,
+   "zh": "没有交情，说他有胆量，但蠢得要命。",
+   "ev": [
+    "V:inferno_kill_warden_03_hero_3d",
+    "V:inferno_kill_warden_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": 0,
+   "weight": 4,
+   "zh": "旧日的搭档，刻意躲着她。嘴上说不想她，私下承认怕自己真被她说动。对上了会说你管不着我。",
+   "ev": [
+    "C:inferno|krill|01#02",
+    "C:inferno|krill|01#04",
+    "C:inferno|wraith|03#03",
+    "C:inferno|wraith|03#04",
+    "C:inferno|wraith|03#05",
+    "V:inferno_kill_wraith_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -1,
+   "weight": 2,
+   "zh": "被她当成一个酒保看不上，叹口气说今天有的熬。放话第七月永远管不了纽约。",
+   "ev": [
+    "C:yamato|inferno|01#03",
+    "C:yamato|inferno|01#04",
+    "C:yamato|inferno|02#02",
+    "C:yamato|inferno|02#03",
+    "V:inferno_kill_yamato_02_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "npc:hank",
+   "b": "inferno",
+   "type": "friend",
+   "dir": "both",
+   "weight": 5,
+   "zh": "汉克是耶洗别的老板，也是救过他命的朋友。他瞒着汉克来参加仪式，就是为了保住这家酒吧。",
+   "ev": [
+    "C:frank|inferno|02#02",
+    "C:frank|inferno|02#04",
+    "C:unicorn|inferno|03#02",
+    "C:unicorn|inferno|03#03",
+    "C:unicorn|inferno|03#04",
+    "C:werewolf|inferno|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:mendoza",
+   "b": "inferno",
+   "type": "work",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "早年的老板。他后来脱身，说门多萨没拦，是因为门多萨知道拦他没好处。",
+   "ev": [
+    "C:lash|inferno|02#01",
+    "C:lash|inferno|02#02",
+    "C:lash|inferno|02#03",
+    "C:lash|inferno|02#04",
+    "V:inferno_kill_viper_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "viper",
+   "type": "mentor",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "门多萨手下的前任和继任者，没有师徒情分。蝰邪嫌他变软了，他嫌蝰邪丢人，还禁止她进酒吧。",
+   "ev": [
+    "V:inferno_kill_viper_03_hero_3d",
+    "V:inferno_kill_viper_02_hero_3d",
+    "V:viper_kill_inferno_02_hero_3d",
+    "C:viper|inferno|03#10"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "wraith",
+   "type": "work",
+   "dir": "both",
+   "weight": 4,
+   "zh": "以前一起干过活。灵魅一直想拉他回来，他怕自己会答应，所以躲着她。",
+   "ev": [
+    "V:wraith_ally_inferno_burns_down_objective_01_hero_3d",
+    "V:wraith_kill_inferno_01_hero_3d",
+    "C:inferno|krill|01#02",
+    "C:inferno|krill|01#03",
+    "C:inferno|krill|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:new_alchemy_bureau",
+   "b": "npc:hank",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "炼金局揪着耶洗别的一堆违规，想让它关门。这就是炽焱来参加仪式的直接起因。",
+   "ev": [
+    "C:ghost|inferno|02#02",
+    "N:oath::Alchemy Bureau wants to shut us down.",
+    "N:infernus::No, I assure you I am shutting you down."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "atlas",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "酒保和常客，彼此叫阿焱和兄弟。亚伯兰说今天救他几次命，回头倒酒时要记得。",
+   "ev": [
+    "C:atlas|inferno|01#01",
+    "C:atlas|inferno|01#02",
+    "C:atlas|inferno|03#01",
+    "V:inferno_kill_atlas_05_hero_3d",
+    "V:atlas_kill_inferno_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "krill",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "耶洗别的常客，也是老牌友。莫克双雄说他是最喜欢的酒保，主动问酒吧能帮什么忙。",
+   "ev": [
+    "C:inferno|krill|01#01",
+    "C:inferno|krill|03#03",
+    "C:inferno|krill|03#04",
+    "C:inferno|krill|03#05",
+    "C:inferno|krill|03#06",
+    "V:krill_ally_inferno_killed_in_lane_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "unicorn",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "两家朋友互相惦记：她问汉克怎么样，他问莱尼怎么样。两人来仪式都是为了帮身边的人。",
+   "ev": [
+    "C:unicorn|inferno|01#01",
+    "C:unicorn|inferno|01#05",
+    "C:unicorn|inferno|03#01",
+    "C:unicorn|inferno|03#02",
+    "V:inferno_kill_unicorn_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "inferno",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "她是耶洗别的老主顾，有固定包厢，叫他“我的酒保”。汉克遇上麻烦，她问能帮什么。",
+   "ev": [
+    "N:oath::Always a pleasure to see you, Lady Geist. Usual booth?",
+    "C:ghost|inferno|02#01",
+    "C:ghost|inferno|02#03",
+    "C:ghost|inferno|02#04",
+    "V:ghost_ally_inferno_killed_in_lane_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "vampirebat",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "米娜16岁生日那天用假证混进来，被他查出来赶走，塞钱也没用。她记仇到现在，咒他的酒吧关门。",
+   "ev": [
+    "C:necro|inferno|01#01",
+    "C:necro|inferno|01#02",
+    "C:necro|inferno|01#03",
+    "C:necro|inferno|01#04",
+    "C:vampirebat|inferno|01#01",
+    "C:vampirebat|inferno|01#03",
+    "V:vampirebat_kill_inferno_02_hero_3d",
+    "V:vampirebat_kill_inferno_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "tengu",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "旧识。他早前向她保证过不再干那些事，她想信他，又还信不过。",
+   "ev": [
+    "C:tengu|inferno|02#01",
+    "C:tengu|inferno|02#02",
+    "C:tengu|inferno|03#01",
+    "C:tengu|inferno|03#02",
+    "C:tengu|inferno|03#03",
+    "C:tengu|inferno|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "werewolf",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她是酒吧的客人，两人约好一起召唤神明救酒吧。",
+   "ev": [
+    "C:werewolf|inferno|01#01",
+    "C:werewolf|inferno|01#02",
+    "C:werewolf|inferno|01#03",
+    "C:werewolf|inferno|01#04",
+    "V:werewolf_kill_inferno_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "dynamo",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "约好仪式结束后一起去帽子店挑帽子。",
+   "ev": [
+    "C:dynamo|inferno|02#01",
+    "C:dynamo|inferno|02#02",
+    "C:dynamo|inferno|02#03",
+    "C:dynamo|inferno|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "astro",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "他约她事后到酒吧聊聊，说这像约会。她只答应了见面。",
+   "ev": [
+    "C:astro|inferno|02#04",
+    "C:astro|inferno|02#05",
+    "C:astro|inferno|02#06",
+    "V:inferno_kill_astro_05_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "inferno",
+   "b": "lash",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "劳什在耶洗别挂着账。他敬劳什拒绝过门多萨。",
+   "ev": [
+    "V:inferno_ally_lash_pass_on_zipline_01_hero_3d",
+    "C:lash|inferno|01#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "bookworm",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "他认识佩吉的父母，也知道她弟弟布莱斯出了事。怎么认识的没说。",
+   "ev": [
+    "V:inferno_kill_bookworm_01_hero_3d",
+    "V:inferno_kill_bookworm_02_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "inferno",
+   "b": "npc:shelly",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "他说自己不认识雪莉小姐，却特意打听她的身体，还托比波普说声对不起。听着像心里有愧，原因没有交代。",
+   "ev": [
+    "C:bebop|inferno|01#03",
+    "C:bebop|inferno|01#05",
+    "C:bebop|inferno|01#07",
+    "V:inferno_kill_bebop_02_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "inferno",
+   "b": "npc:cadence",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "她的歌迷。催大家快点召唤完，好赶上她演出的尾巴。",
+   "ev": [
+    "V:inferno_ping_pre_game_05_ping_2d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "npc:dealer",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "奇物商人也是耶洗别的客人，约他晚点酒吧见，说汉克该好好谢他。",
+   "ev": [
+    "V:shopkeeper_hotdog_t4_inferno_01_shopkeeper",
+    "V:shopkeeper_hotdog_t4_inferno_02_shopkeeper"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "hank",
+   "en": "Hank",
+   "zh": "汉克",
+   "who_zh": "耶洗别台球厅的老板，救过炽焱的命，也是他参加仪式的全部理由。汉克不知道他来了。盖斯特夫人、赛凌、西尔芙、莫克双雄、婆婆、所罗门都认识汉克。",
+   "ev": [
+    "C:frank|inferno|02#04",
+    "C:unicorn|inferno|03#01",
+    "C:unicorn|inferno|03#04",
+    "C:ghost|inferno|02#01",
+    "C:inferno|krill|03#03",
+    "C:werewolf|inferno|01#01",
+    "V:baba_kill_inferno_02_hero_3d",
+    "V:chessmaster_kill_inferno_03_hero_3d"
+   ]
+  },
+  {
+   "id": "mendoza",
+   "en": "Mendoza",
+   "zh": "门多萨",
+   "who_zh": "他年轻时的黑帮老板。门多萨的生意后来被青藤搅黄，他听了挺高兴。",
+   "ev": [
+    "C:lash|inferno|02#01",
+    "C:lash|inferno|02#02",
+    "C:viper|inferno|03#02",
+    "C:viper|inferno|03#03",
+    "C:viper|inferno|03#05"
+   ]
+  },
+  {
+   "id": "shelly",
+   "en": "Miss Shelly / Shelly Fisher",
+   "zh": "雪莉小姐（雪莉·费舍尔）",
+   "who_zh": "比波普的母亲。炽焱说和她不认识，却一直惦记她的病，原因成谜。",
+   "ev": [
+    "C:bebop|inferno|01#03",
+    "C:bebop|inferno|01#05",
+    "V:inferno_kill_bebop_02_hero_3d"
+   ]
+  },
+  {
+   "id": "cadence",
+   "en": "Cadence",
+   "zh": "卡登丝",
+   "who_zh": "他喜欢的歌手，仪式当晚有演出。",
+   "ev": [
+    "V:inferno_ping_pre_game_05_ping_2d"
+   ]
+  },
+  {
+   "id": "lenny",
+   "en": "Blockhead Lenny",
+   "zh": "木头人莱尼",
+   "who_zh": "赛凌的同事，欠了债。炽焱也认识他，管他叫“咱们的兄弟”。",
+   "ev": [
+    "C:unicorn|inferno|01#01",
+    "C:unicorn|inferno|01#03",
+    "C:unicorn|inferno|01#05"
+   ]
+  },
+  {
+   "id": "johann_jr",
+   "en": "Dr. Johann Geist (Jr.)",
+   "zh": "约翰·盖斯特医生",
+   "who_zh": "盖斯特夫人的孙子，炽焱认识他，说他是好孩子。",
+   "ev": [
+    "C:ghost|inferno|03#01",
+    "C:ghost|inferno|03#03"
+   ]
+  },
+  {
+   "id": "new_alchemy_inspector",
+   "en": "Alchemy Bureau Inspector",
+   "zh": "炼金局检查员",
+   "who_zh": "上门查封耶洗别的女检查员，列出长到拖地的违规清单，只给两周。出自尚未正式上线的视觉小说。",
+   "ev": [
+    "N:infernus::You have two weeks to fix this. We'll be in touch.",
+    "N:infernus::Are you licensed for gambling with souls?"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:inferno_select_04_hero_3d",
+   "zh": "不是伺候这种 patron，就是伺候那种 patron。（patron 既指酒客，也指守护神）"
+  },
+  {
+   "ev": "V:inferno_select_09_hero_3d",
+   "zh": "当年那些反社会的事没白干，真让人欣慰。"
+  },
+  {
+   "ev": "V:inferno_kill_anyhero_05_hero_3d",
+   "zh": "我站吧台的时候，店里不用请保安，是有原因的。"
+  },
+  {
+   "ev": "C:fencer|inferno|03#04",
+   "zh": "这辈子选错的次数多了，一旦开始选对，那感觉是真好。"
+  },
+  {
+   "ev": "C:frank|inferno|02#04",
+   "zh": "汉克救过我的命……我起码得救下他的生意。"
+  },
+  {
+   "ev": "V:inferno_upgrade_power1_03_hero_3d",
+   "zh": "燃烧瓶？那是外行才用的。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "名牌做成吧台杯垫，中间一杯边车鸡尾酒。悬停时他伸指头一点，酒面腾起一圈火。",
+   "ev": [
+    "C:fencer|inferno|03#02",
+    "V:inferno_use_power1_01_ability_3d"
+   ]
+  },
+  {
+   "zh": "红色软呢帽。悬停时帽檐往下一压，帽子底下的头发烧起来。奇能、雷姆都惦记他这顶帽子。",
+   "ev": [
+    "C:dynamo|inferno|02#03",
+    "C:familiar|inferno|02#01",
+    "C:familiar|inferno|02#03"
+   ]
+  },
+  {
+   "zh": "嘴里叼的那根火柴。悬停时划着，火苗沿关系线往汉克那头烧过去。",
+   "ev": [
+    "V:artist_portrait_inferno_04_ability_3d",
+    "V:lash_kill_inferno_06_hero_3d"
+   ]
+  },
+  {
+   "zh": "一张假证从名牌后面滑出来，姓名栏写着 Rosita Lopez，照片是米娜。",
+   "ev": [
+    "C:vampirebat|inferno|01#01",
+    "C:vampirebat|inferno|01#03"
+   ]
+  },
+  {
+   "zh": "一卷长长的炼金局违规清单，点开时哗啦展开，一直拖到名牌外面，烧着一个角。",
+   "ev": [
+    "N:infernus::The paper extends to the floor."
+   ]
+  },
+  {
+   "zh": "手臂上发红光的纹路，平时暗，悬停时像炭火一样从手腕亮到肩膀。",
+   "ev": [
+    "V:artist_portrait_inferno_03_ability_3d",
+    "V:familiar_kill_inferno_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "一张写着 LASH 的挂账单，永远没结清。",
+   "ev": [
+    "V:inferno_ally_lash_pass_on_zipline_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "点击后切换两面：正面是系马甲的酒保，背面是火光里的旧日纵火犯剪影，对应蝰邪那句“今天来的是哪个炽焱”。",
+   "ev": [
+    "C:viper|inferno|01#01"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 说汉克在他18岁左右帮他脱身。官方台词只说“在你这个年纪前后”，没有岁数，也没点名是汉克，只能推断。",
+  "wiki 说他固定参加灵魅每周的牌局。台词一边说“周五牌局见”（inferno_kill_wraith_02），一边说很久没去、想和灵魅保持距离（C:inferno|krill|01），两边对不上。",
+  "wiki 收了岚梦的旧击杀台词“我们不是说好了吗”“这就是你报答我手下留情的方式”，并推测她放过炽焱一马。这些台词已从游戏移除，未采用。",
+  "wiki 说他是第二代移民，依据是开发者在 Discord 的话。游戏台词也能推出父母从伊克斯亚搬来，档案只引台词。",
+  "他自己的视觉小说只有第一章，标着未上线，内容可能会改。引用它的条目只有两周期限、违规清单和检查员。"
+ ],
+ "open_questions": [
+  "他为什么对雪莉小姐有愧？官方只给了结结巴巴的一问和一句对不起，没说原因。",
+  "31号码头到底发生了什么，死了多少人，没有细节。",
+  "酒吧为什么叫耶洗别，他只对魔液说来话长。",
+  "他和青藤当年是怎么认识的，她为什么信不过他，没有明说。青藤一直对付门多萨，他又给门多萨干过活，多半与此有关，但没有台词坐实。",
+  "他为什么怀疑孤猎是游吟杀手，只能看出他担心同行酒保，没有更多说明。",
+  "门侍和他的三段对话、大和的第三段对话里，他的几句台词在解包文本里缺失，只能看到对方的话。"
+ ]
+}

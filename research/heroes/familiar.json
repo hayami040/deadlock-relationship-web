@@ -1,0 +1,983 @@
+{
+  "code": "familiar",
+  "real_name": null,
+  "identity_zh": "从梦境世界误闯纽约、找不到回家路的小家伙",
+  "life": [
+    {
+      "zh": "他来自梦境世界，意外偷渡到纽约，困在了这座不夜城里。",
+      "ev": [
+        "L:familiar::An accidental stowaway from the world of dreams, Rem has found himself stranded in the city that never sleeps"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "灰爪问他是从谁的梦里来的，他说大概不能讲，因为灰爪是陌生人。听起来他知道是谁。",
+      "ev": [
+        "C:familiar|orion|01#01",
+        "C:familiar|orion|01#02",
+        "C:familiar|orion|01#04"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "zh": "他和岚梦在仪式之前就认识。他睡着时能看见她，喜欢她的梦，认她当妈。他还为自己惹过的麻烦向她道歉。",
+      "ev": [
+        "V:familiar_kill_haze_02_hero_3d",
+        "V:familiar_kill_haze_01_hero_3d",
+        "C:familiar|haze|02#02",
+        "C:familiar|haze|03#01",
+        "C:familiar|haze|03#02"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "zh": "婆婆在公园里见过岚梦带着一个孩子，岚梦说自己没有孩子。那个孩子很可能就是雷姆。",
+      "ev": [
+        "C:baba|haze|02#01",
+        "C:baba|haze|02#02"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "zh": "他带着一群小帮手在纽约五个区里转悠，到处找回家的路。",
+      "ev": [
+        "L:familiar::Rem and his helpful friends have been seen wandering across the five boroughs in search of a way back home"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "deeds": [
+    {
+      "zh": "他会钻进别人的梦。听说阿紫要参加仪式，他提前溜进她的梦，看见一群扭扭棒小人拿着扭扭棒刀追她，觉得很好玩。",
+      "ev": [
+        "C:artist|familiar|03#03",
+        "C:artist|familiar|03#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "他连猫的梦也看得见，还被艾娃的梦逗笑了。",
+      "ev": [
+        "C:familiar|nano|02#03",
+        "C:familiar|nano|02#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "在蓝线地铁上打瞌睡的下班族，说不定就是碰上了他。",
+      "ev": [
+        "L:familiar::maybe you've just had an encounter with one of the Cursed Apple's newest denizens"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "zh": "他总能说出别人没告诉他的事：大和本名叫香织、还有个哥哥，哈雷黛的姐妹死了，盖斯特夫人想念丈夫。这些多半是从梦里看来的。",
+      "ev": [
+        "V:familiar_sleepy_use_power_yamato_ability_3d",
+        "V:familiar_kill_yamato_05_hero_3d",
+        "V:familiar_kill_astro_03_hero_3d",
+        "V:familiar_kill_ghost_04_hero_3d"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "zh": "他听说有熊坑，特地跑去看熊，结果只有两个人在圈里互相打拳。他气得说这该叫“人圈”。",
+      "ev": [
+        "C:familiar|bebop|03#03",
+        "C:familiar|bebop|03#05"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "motive": {
+    "zh": "他想召唤守护神，好回到家里，然后睡一觉。岚梦也答应送他回家，但他觉得她的“算是爸爸”会生气，所以来参加仪式。",
+    "ev": [
+      "V:familiar_leave_base_05_hero_3d",
+      "V:familiar_select_10_hero_3d",
+      "V:familiar_select_04_hero_3d",
+      "C:familiar|haze|02#01",
+      "C:familiar|kelvin|03#03"
+    ],
+    "certainty": "stated"
+  },
+  "personality": {
+    "zh": "爱睡觉的小孩，句子短，专问怪问题，见谁都想交朋友；说话直，爱评论别人身上的气味。",
+    "ev": [
+      "V:familiar_select_08_hero_3d",
+      "C:familiar|necro|02#05",
+      "V:familiar_use_power2_07_ability_3d",
+      "C:chessmaster|familiar|01#04",
+      "V:familiar_kill_dynamo_02_hero_3d"
+    ]
+  },
+  "affiliations": [],
+  "stances": [
+    {
+      "to": "haze",
+      "score": 3,
+      "weight": 5,
+      "zh": "他说岚梦是他妈，至少算是。他信任她、爱她，也怕自己惹的麻烦让她生气。他还说过一句“她就是我”。",
+      "ev": [
+        "C:familiar|haze|02#02",
+        "C:familiar|haze|02#04",
+        "C:familiar|haze|03#01",
+        "C:familiar|haze|03#03",
+        "V:familiar_sleepy_use_power_haze_ability_3d",
+        "V:familiar_kill_haze_03_hero_3d",
+        "V:familiar_kill_haze_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "atlas",
+      "score": 1,
+      "weight": 3,
+      "zh": "他看亚伯兰个子大，就问能不能保护自己，对方答应试试，还说要想办法送他回家。他听亚伯兰说做梦都想甩掉那本书，嫌这种梦太无聊，也不想再听他念书上的东西。",
+      "ev": [
+        "C:familiar|atlas|01#05",
+        "C:familiar|atlas|01#06",
+        "C:familiar|atlas|02#03",
+        "C:familiar|atlas|03#03",
+        "V:familiar_kill_atlas_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "fencer",
+      "score": 1,
+      "weight": 2,
+      "zh": "他单方面认阿波罗当“会捅人的大哥”，还想要一件一样的外套。阿波罗拿他没办法。他也嫌阿波罗对人不够和气。",
+      "ev": [
+        "C:familiar|fencer|02#04",
+        "C:familiar|fencer|02#06",
+        "C:familiar|fencer|03#01",
+        "V:familiar_kill_fencer_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "baba",
+      "score": 2,
+      "weight": 2,
+      "zh": "他想要婆婆这样的奶奶，猜她口袋里有零食，还想坐一坐她的长椅。婆婆答应尽量不让他送命。",
+      "ev": [
+        "V:familiar_kill_baba_05_hero_3d",
+        "V:familiar_kill_baba_02_hero_3d",
+        "V:familiar_kill_baba_04_hero_3d",
+        "C:baba|familiar|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "bebop",
+      "score": 2,
+      "weight": 2,
+      "zh": "他喜欢这个好心的机器人，问他魔像做不做梦，还想见见雪莉小姐。",
+      "ev": [
+        "C:familiar|bebop|01#01",
+        "C:familiar|bebop|02#03",
+        "V:familiar_kill_bebop_03_hero_3d",
+        "V:familiar_kill_bebop_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "nano",
+      "score": -1,
+      "weight": 3,
+      "zh": "他想吃卡厉可的猫，又怕被猫吃掉。知道她拿钱杀人后，他说不该跟她说话。卡厉可发现他看得见艾娃的梦，要他仪式后全讲出来。",
+      "ev": [
+        "C:familiar|nano|01#01",
+        "C:familiar|nano|03#05",
+        "C:familiar|nano|02#03",
+        "C:familiar|nano|02#06",
+        "V:familiar_kill_nano_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "unicorn",
+      "score": 2,
+      "weight": 3,
+      "zh": "他喜欢马戏团、亮粉和她的头发，听她悄悄承认自己是独角兽时高兴坏了。赛凌说找不到家可以先住她那儿，他认真道了谢。",
+      "ev": [
+        "C:familiar|unicorn|02#06",
+        "C:familiar|unicorn|02#07",
+        "C:familiar|unicorn|03#01",
+        "C:familiar|unicorn|03#04",
+        "V:familiar_kill_unicorn_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "drifter",
+      "score": -2,
+      "weight": 2,
+      "zh": "他闻得出孤猎身上的血味，也怕他的口哨声。同队时他问过能不能跟着走，做对手时他说不想和这个人做帽子兄弟。",
+      "ev": [
+        "C:familiar|drifter|02#01",
+        "C:familiar|drifter|03#01",
+        "V:familiar_kill_drifter_02_hero_3d",
+        "V:familiar_kill_drifter_04_hero_3d",
+        "V:familiar_kill_drifter_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "dynamo",
+      "score": 2,
+      "weight": 2,
+      "zh": "奇能把他一串傻问题全答对了，他问：你是神吗？他想当教授的班宠，还说教授闻起来像香蕉面包。",
+      "ev": [
+        "C:familiar|dynamo|01#08",
+        "C:familiar|dynamo|02#01",
+        "V:familiar_kill_dynamo_02_hero_3d",
+        "V:familiar_kill_dynamo_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "necro",
+      "score": 0,
+      "weight": 2,
+      "zh": "他问格瑞墓死人做不做梦、为什么不跟他说话，两人聊得挺来。但他怕死掉的东西，也讨厌她那只手。",
+      "ev": [
+        "C:familiar|necro|02#01",
+        "C:familiar|necro|02#03",
+        "V:familiar_kill_necro_02_hero_3d",
+        "V:familiar_kill_necro_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "orion",
+      "score": 2,
+      "weight": 2,
+      "zh": "他叫灰爪爷爷，两人都爱午睡，他宣布他们是午睡搭档。但他不肯告诉灰爪自己从谁的梦里来。",
+      "ev": [
+        "C:familiar|orion|02#03",
+        "C:familiar|orion|01#02",
+        "V:familiar_kill_orion_03_hero_3d",
+        "V:familiar_kill_orion_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "astro",
+      "score": 1,
+      "weight": 3,
+      "zh": "他迷路了向警长求助，哈雷黛让他去找当地警察，他说我就是在跟你说。哈雷黛答应护着他，仪式后再谈。他知道她死了姐妹。",
+      "ev": [
+        "C:familiar|astro|02#03",
+        "C:familiar|astro|03#05",
+        "C:familiar|astro|03#06",
+        "V:familiar_kill_astro_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "inferno",
+      "score": 2,
+      "weight": 2,
+      "zh": "他说两人都戴帽子，所以是一辈子的帽子兄弟。他觉得炽焱酷，死了也酷。",
+      "ev": [
+        "C:familiar|inferno|02#03",
+        "C:familiar|inferno|02#05",
+        "V:familiar_kill_inferno_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "kelvin",
+      "score": 1,
+      "weight": 3,
+      "zh": "他嫌开尔文讲话绕，但愿意跟他说家里的事：想让算是妈妈的人帮忙，又怕她那边算是爸爸的人生气。",
+      "ev": [
+        "C:familiar|kelvin|02#09",
+        "C:familiar|kelvin|03#03",
+        "V:familiar_kill_kelvin_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "mirage",
+      "score": 1,
+      "weight": 2,
+      "zh": "他以为瓶子里的那沙拉是蜃景关起来的犯人，后来又当成宠物，还教育他奴役别人是不对的。他觉得那沙拉漂亮，也想以后一起去打保龄球。",
+      "ev": [
+        "C:familiar|mirage|01#01",
+        "C:familiar|mirage|01#03",
+        "C:familiar|mirage|03#03",
+        "C:familiar|mirage|03#05",
+        "V:familiar_kill_mirage_02_hero_3d",
+        "V:familiar_kill_mirage_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "ratking",
+      "score": 1,
+      "weight": 2,
+      "zh": "他吵着要跟狂犬罗尼玩。他猜鼠王不杀人的时候其实人很好，还说自己有时候也怕人类。",
+      "ev": [
+        "C:ratking|familiar|01#01",
+        "C:ratking|familiar|01#03",
+        "V:familiar_kill_ratking_02_hero_3d",
+        "V:familiar_kill_ratking_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "gigawatt",
+      "score": -1,
+      "weight": 3,
+      "zh": "他当面说柒吓人、不喜欢他，也觉得柒知道很多事。柒警告他，仪式要是失败，离提到OSIC的人远一点，他们不会送你回家。",
+      "ev": [
+        "C:familiar|gigawatt|01#01",
+        "C:familiar|gigawatt|01#03",
+        "C:familiar|gigawatt|03#03",
+        "C:familiar|gigawatt|03#05",
+        "V:familiar_kill_gigawatt_04_hero_3d",
+        "V:familiar_sleepy_use_power_gigawatt_ability_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "werewolf",
+      "score": 0,
+      "weight": 2,
+      "zh": "他拿一个抱抱当报酬请西尔芙帮忙，被拒绝就哭，把她哭到答应。他也觉得她吓人，好像想吃掉自己。",
+      "ev": [
+        "C:familiar|werewolf|02#03",
+        "C:familiar|werewolf|02#05",
+        "C:familiar|werewolf|02#06",
+        "V:familiar_kill_werewolf_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "chessmaster",
+      "score": 1,
+      "weight": 3,
+      "zh": "他很抱歉地通知所罗门：没有人觉得国际象棋好玩。但他想听所罗门讲故事。所罗门看出他难过，答应帮他想办法。",
+      "ev": [
+        "C:chessmaster|familiar|01#04",
+        "C:chessmaster|familiar|03#01",
+        "C:chessmaster|familiar|03#07",
+        "V:familiar_kill_chessmaster_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "priest",
+      "score": 1,
+      "weight": 3,
+      "zh": "诛邪者说会领他回家、会保护他。他怀疑这人到底是不是神父，哪有神父开枪杀人的，但还是决定跟着走。",
+      "ev": [
+        "C:familiar|priest|01#03",
+        "C:familiar|priest|02#03",
+        "C:familiar|priest|02#05",
+        "C:familiar|priest|02#08",
+        "C:familiar|priest|03#01",
+        "V:familiar_kill_priest_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "artist",
+      "score": 2,
+      "weight": 3,
+      "zh": "他溜进过阿紫的梦，她请他别再这样，他冲她吐舌头。他想让自己的妈妈也收养她，只是不喜欢她那些吓人的画。",
+      "ev": [
+        "C:artist|familiar|03#05",
+        "C:artist|familiar|03#06",
+        "C:artist|familiar|03#07",
+        "V:familiar_kill_artist_02_hero_3d",
+        "V:familiar_kill_artist_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "viper",
+      "score": 2,
+      "weight": 2,
+      "zh": "他想认蝰邪当酷阿姨，说以后有钱了就让她来抢。但她拿两根烟换枕头，他不肯。",
+      "ev": [
+        "V:familiar_kill_viper_01_hero_3d",
+        "V:familiar_kill_viper_03_hero_3d",
+        "V:familiar_kill_viper_05_hero_3d",
+        "C:familiar|viper|03#01",
+        "C:familiar|viper|03#02"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "wraith",
+      "score": 1,
+      "weight": 3,
+      "zh": "他数出灵魅有四只手，又看上她的帽子。两人说定：他保她不死，帽子就归他。",
+      "ev": [
+        "C:familiar|wraith|01#01",
+        "C:familiar|wraith|02#02",
+        "C:familiar|wraith|02#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "bookworm",
+      "score": 2,
+      "weight": 2,
+      "zh": "他不识字，想让佩吉每天给他念睡前故事，还希望有她这么酷的姐姐。",
+      "ev": [
+        "V:familiar_kill_bookworm_03_hero_3d",
+        "V:familiar_kill_bookworm_01_hero_3d",
+        "V:familiar_kill_bookworm_02_hero_3d",
+        "V:familiar_kill_bookworm_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "doorman",
+      "score": 2,
+      "weight": 2,
+      "zh": "他很喜欢门侍，觉得这人懂他，还说巴隆妮斯见。门侍想把他留在酒店，说外面迟早有人把他送上政府的解剖台。",
+      "ev": [
+        "V:familiar_kill_doorman_03_hero_3d",
+        "V:familiar_kill_doorman_04_hero_3d",
+        "V:familiar_kill_doorman_05_hero_3d",
+        "V:doorman_power4_on_familiar_ability_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "tengu",
+      "score": 2,
+      "weight": 2,
+      "zh": "他觉得青藤酷，想骑在她背上飞，还问自己能不能也当阿若悠家的人。",
+      "ev": [
+        "V:familiar_kill_tengu_03_hero_3d",
+        "V:familiar_kill_tengu_04_hero_3d",
+        "V:familiar_kill_tengu_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "punkgoat",
+      "score": 0,
+      "weight": 2,
+      "zh": "他分不清比利是好玩的大孩子还是坏心眼的大孩子，决定长大一点再跟他混。",
+      "ev": [
+        "V:familiar_kill_punkgoat_04_hero_3d",
+        "V:familiar_kill_punkgoat_03_hero_3d",
+        "V:familiar_kill_punkgoat_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "forge",
+      "score": 1,
+      "weight": 2,
+      "zh": "他喜欢玩具，她会造玩具，所以他们可以做朋友。就是她的名字太难念。",
+      "ev": [
+        "V:familiar_kill_forge_05_hero_3d",
+        "V:familiar_kill_forge_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "synth",
+      "score": 2,
+      "weight": 2,
+      "zh": "他觉得口袋需要一个抱抱，说你妈妈要是不好，可以来跟我妈妈玩。他还想躲进TA的手提箱。",
+      "ev": [
+        "V:familiar_kill_synth_05_hero_3d",
+        "V:familiar_kill_synth_04_hero_3d",
+        "V:familiar_kill_synth_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "ghost",
+      "score": 0,
+      "weight": 2,
+      "zh": "他说盖斯特夫人是个老灵魂，知道她想念丈夫。他搞不懂她，反倒觉得守誓者挺好玩。",
+      "ev": [
+        "V:familiar_kill_ghost_03_hero_3d",
+        "V:familiar_kill_ghost_04_hero_3d",
+        "V:familiar_kill_ghost_05_hero_3d",
+        "V:familiar_sleepy_use_power_ghost_ability_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "yamato",
+      "score": -1,
+      "weight": 2,
+      "zh": "他觉得大和太凶，别老捅人会更讨人喜欢。他知道她不是真的“大和”，说她身上有哥哥的味道，还说自己也喜欢她哥哥。",
+      "ev": [
+        "V:familiar_kill_yamato_01_hero_3d",
+        "V:familiar_kill_yamato_02_hero_3d",
+        "V:familiar_kill_yamato_04_hero_3d",
+        "V:familiar_kill_yamato_05_hero_3d",
+        "V:familiar_sleepy_use_power_yamato_ability_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "frank",
+      "score": 0,
+      "weight": 2,
+      "zh": "他说维克多像个毛绒玩具，只是里面塞的是死东西。他好奇维克多身上不同的部分会不会做不同的梦。",
+      "ev": [
+        "V:familiar_kill_frank_04_hero_3d",
+        "V:familiar_kill_frank_05_hero_3d",
+        "V:familiar_kill_frank_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "hornet",
+      "score": 1,
+      "weight": 2,
+      "zh": "他很认同薇妲不穿鞋，说鞋子最蠢了。他想像她那样飞，只是不喜欢她的鸟。",
+      "ev": [
+        "V:familiar_kill_hornet_02_hero_3d",
+        "V:familiar_kill_hornet_04_hero_3d",
+        "V:familiar_kill_hornet_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "krill",
+      "score": 2,
+      "weight": 2,
+      "zh": "他喜欢这两个家伙，说莫是好鼹鼠，克瑞尔是“好的非鼹鼠”，打完要抱一抱。",
+      "ev": [
+        "V:familiar_kill_krill_03_hero_3d",
+        "V:familiar_kill_krill_04_hero_3d",
+        "V:familiar_kill_krill_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "nurse",
+      "score": -1,
+      "weight": 2,
+      "zh": "他说亥芮护士的梦不对劲，闻起来像放久了的棒棒糖，也看出她不想交朋友。",
+      "ev": [
+        "V:familiar_kill_nurse_05_hero_3d",
+        "V:familiar_kill_nurse_01_hero_3d",
+        "V:familiar_kill_nurse_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "vampirebat",
+      "score": -1,
+      "weight": 2,
+      "zh": "他想玩米娜的伞，但不喜欢蝙蝠，也不喜欢尖牙的人。他建议她改做睡衣。",
+      "ev": [
+        "V:familiar_kill_vampirebat_01_hero_3d",
+        "V:familiar_kill_vampirebat_03_hero_3d",
+        "V:familiar_kill_vampirebat_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "viscous",
+      "score": 1,
+      "weight": 2,
+      "zh": "他觉得黏液很好玩，看见魔方会跟着喊“魔——方”。",
+      "ev": [
+        "V:familiar_kill_viscous_01_hero_3d",
+        "V:familiar_kill_viscous_04_hero_3d",
+        "V:familiar_kill_viscous_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "shiv",
+      "score": 0,
+      "weight": 2,
+      "zh": "他劝希弗别玩刀、别捅朋友，说他闻起来像后悔。睡梦中他又安慰希弗：你不是一个人。",
+      "ev": [
+        "V:familiar_kill_shiv_02_hero_3d",
+        "V:familiar_kill_shiv_03_hero_3d",
+        "V:familiar_kill_shiv_05_hero_3d",
+        "V:familiar_sleepy_use_power_shiv_ability_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "lash",
+      "score": 1,
+      "weight": 1,
+      "zh": "他觉得劳什傻乎乎的，想要他的胡子，也想试试在天上飞。",
+      "ev": [
+        "V:familiar_kill_lash_01_hero_3d",
+        "V:familiar_kill_lash_02_hero_3d",
+        "V:familiar_kill_lash_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "magician",
+      "score": 0,
+      "weight": 1,
+      "zh": "他想跟兔子玩，但不信魔术师，因为有个朋友说他们靠骗人赚钱。他还担心这两位过不下去。",
+      "ev": [
+        "V:familiar_sleepy_use_power_magician_ability_3d",
+        "V:familiar_kill_magician_02_hero_3d",
+        "V:familiar_kill_magician_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "deadpack",
+      "score": 1,
+      "weight": 1,
+      "zh": "他想找一份能玩菲尔法克斯玩具的工作，弄坏丹尼的装备会道歉，说回头再玩。",
+      "ev": [
+        "V:familiar_kill_deadpack_04_hero_3d",
+        "V:familiar_kill_deadpack_02_hero_3d",
+        "V:familiar_kill_deadpack_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "chrono",
+      "score": 0,
+      "weight": 1,
+      "zh": "他记得悖论偷东西、脸上是个沙漏、说话怪怪的，外套倒是不错。",
+      "ev": [
+        "V:familiar_kill_chrono_01_hero_3d",
+        "V:familiar_kill_chrono_02_hero_3d",
+        "V:familiar_kill_chrono_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "warden",
+      "score": 0,
+      "weight": 1,
+      "zh": "他说沃督太严肃了，睡个午觉会开心点。",
+      "ev": [
+        "V:familiar_kill_warden_03_hero_3d",
+        "V:familiar_kill_warden_05_hero_3d"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "ties": [
+    {
+      "a": "haze",
+      "b": "familiar",
+      "type": "family",
+      "dir": "both",
+      "weight": 5,
+      "zh": "雷姆把岚梦当妈妈，她嘴上不认，但承认两人是朋友，说见到他很高兴，要亲自送他回家。做对手时，她打倒他后说过请他原谅，也说过自己只是按规程办事。",
+      "ev": [
+        "C:familiar|haze|02#01",
+        "C:familiar|haze|02#02",
+        "C:familiar|haze|02#03",
+        "C:familiar|haze|02#04",
+        "C:familiar|haze|03#02",
+        "C:familiar|haze|03#04",
+        "V:haze_kill_familiar_01_hero_3d",
+        "V:haze_kill_familiar_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "npc:new_lil_helpers",
+      "b": "familiar",
+      "type": "friend",
+      "dir": "both",
+      "weight": 4,
+      "zh": "一群跟着他到处走的小家伙，他叫他们朋友。他懒得干的活都由他们干。",
+      "ev": [
+        "L:familiar::Rem and his helpful friends",
+        "V:familiar_upgrade_power3_08_hero_3d",
+        "V:familiar_upgrade_power3_06_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "npc:new_rem_family",
+      "b": "familiar",
+      "type": "family",
+      "dir": "both",
+      "weight": 4,
+      "zh": "两边使者都说他的家人在想他，召唤守护神就能再见面。他自己被问到有没有父母时只说“算有吧，挺复杂的”。",
+      "ev": [
+        "V:patron_male_ally_familiar_start_05_announcer",
+        "V:patron_female_ally_familiar_start_05_announcer",
+        "C:familiar|mirage|02#04"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "artist",
+      "b": "familiar",
+      "type": "know",
+      "dir": "both",
+      "weight": 3,
+      "zh": "仪式开始前他就溜进阿紫的梦里看过，阿紫请他别再来，他没答应。",
+      "ev": [
+        "C:artist|familiar|03#05",
+        "C:artist|familiar|03#06",
+        "C:artist|familiar|03#07"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "unicorn",
+      "b": "familiar",
+      "type": "ally",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "赛凌说我们这样的人要抱团，他要是找不到回家的路，可以先跟她住。",
+      "ev": [
+        "C:familiar|unicorn|03#01",
+        "C:familiar|unicorn|03#03",
+        "C:familiar|unicorn|03#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "chessmaster",
+      "b": "familiar",
+      "type": "ally",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "所罗门看出他难过，答应帮他找到解决办法。",
+      "ev": [
+        "C:chessmaster|familiar|03#01",
+        "C:chessmaster|familiar|03#07"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "priest",
+      "b": "familiar",
+      "type": "ally",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "同队时诛邪者答应保护他、领他回家。站到对面时，诛邪者说自己不会被可爱的外表骗倒。",
+      "ev": [
+        "C:familiar|priest|01#03",
+        "C:familiar|priest|02#08",
+        "V:priest_kill_familiar_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "atlas",
+      "b": "familiar",
+      "type": "ally",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "亚伯兰看出他走丢了，说想办法送他回家，也答应保护他。",
+      "ev": [
+        "C:familiar|atlas|01#06",
+        "C:familiar|atlas|02#01",
+        "C:familiar|atlas|02#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "astro",
+      "b": "familiar",
+      "type": "ally",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "哈雷黛让他跟紧自己，会尽力保他平安，回家的事仪式后再谈。",
+      "ev": [
+        "C:familiar|astro|02#01",
+        "C:familiar|astro|02#03",
+        "C:familiar|astro|03#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "wraith",
+      "b": "familiar",
+      "type": "pact",
+      "dir": "both",
+      "weight": 3,
+      "zh": "一笔帽子交易：他保灵魅不死，灵魅把帽子送给他。",
+      "ev": [
+        "C:familiar|wraith|02#02",
+        "C:familiar|wraith|02#04",
+        "C:familiar|wraith|02#05"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "new_lil_helpers",
+      "en": "Lil Helpers",
+      "zh": "小小帮手",
+      "who_zh": "跟着雷姆的一群小家伙，他叫他们朋友、小伙伴，说他们能帮忙、会做很多事，还很会玩沙狐球。没有单独的名字，来历没有交代。",
+      "ev": [
+        "L:familiar::Rem and his helpful friends",
+        "V:familiar_use_power3_02_ability_3d",
+        "V:familiar_use_power3_05_ability_3d",
+        "V:familiar_use_power3_06_ability_3d",
+        "V:familiar_use_power3_07_ability_3d"
+      ]
+    },
+    {
+      "id": "new_rem_family",
+      "en": "Rem's family",
+      "zh": "雷姆的家人",
+      "who_zh": "两边使者都拿“家人在想你”劝他完成仪式。是谁、在哪里，没有说明。",
+      "ev": [
+        "V:patron_male_ally_familiar_start_05_announcer",
+        "C:familiar|mirage|02#04"
+      ]
+    },
+    {
+      "id": "marlowe",
+      "en": "Agent Marlowe",
+      "zh": "马洛探员",
+      "who_zh": "岚梦在OSIC的上级。雷姆说“算是妈妈”的人想帮他，她“算是爸爸”的人会生气，很可能指马洛，但台词没有点名。",
+      "ev": [
+        "C:familiar|kelvin|03#03",
+        "V:haze_match_start_bookworm_haze_convo02_02_hero_zipline_3d",
+        "V:baba_ally_haze_big_ult_02_hero_3d"
+      ]
+    },
+    {
+      "id": "ronnie",
+      "en": "Rabies Ronnie",
+      "zh": "狂犬罗尼",
+      "who_zh": "鼠王的手下，雷姆吵着要跟他玩。",
+      "ev": [
+        "C:ratking|familiar|01#01",
+        "C:ratking|familiar|01#03"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "ev": "V:familiar_leave_base_05_hero_3d",
+      "zh": "我要召唤一个神，然后回家，然后睡一觉。"
+    },
+    {
+      "ev": "V:familiar_select_08_hero_3d",
+      "zh": "我要帮忙。然后睡觉。然后再帮一点。大概吧。除非我又想睡了。"
+    },
+    {
+      "ev": "C:familiar|haze|02#02",
+      "zh": "我相信你。你是我妈妈。"
+    },
+    {
+      "ev": "C:chessmaster|familiar|01#04",
+      "zh": "所罗门，很抱歉告诉你这件事。没有人觉得国际象棋好玩。"
+    },
+    {
+      "ev": "V:familiar_upgrade_power1_07_hero_3d",
+      "zh": "我要拿枕头砸他们，因为我就抱着个枕头，别的也没什么可砸的。"
+    },
+    {
+      "ev": "V:familiar_kill_frank_05_hero_3d",
+      "zh": "不知道他身上不同的地方，会不会做不同的梦。"
+    }
+  ],
+  "plate_ideas": [
+    {
+      "zh": "说话方式一（写名牌气泡时照这个来）：句子很短，常把虚词丢掉，比如“They cute”“They help”“I summon Patron. Then I go home”“We friends?”。中文就写成“他们可爱”“我召唤神。然后我回家”这种小孩话。",
+      "ev": [
+        "V:familiar_use_power3_03_ability_3d",
+        "V:familiar_use_power3_05_ability_3d",
+        "V:familiar_select_10_hero_3d",
+        "C:familiar|haze|03#03",
+        "V:familiar_kill_astro_04_hero_3d"
+      ]
+    },
+    {
+      "zh": "说话方式二：满口哄睡觉的幼儿词（Nigh-nigh、Beddy-bye、No more wakey、bestest），听不懂大词就直接问那是什么，“刺客”会念错，麦金妮的名字也念成 McGiniginis。别人买的装备他一律叫玩具，“比波普有玩具”。",
+      "ev": [
+        "V:familiar_use_power4_04_ult_3d",
+        "V:familiar_use_power4_10_ult_3d",
+        "V:familiar_desperation_power4_04_ult_3d",
+        "V:familiar_t4_shop_reminder_01_hero_3d",
+        "C:familiar|nano|03#03",
+        "C:familiar|drifter|03#03",
+        "C:familiar|priest|02#07",
+        "V:familiar_kill_forge_04_hero_3d",
+        "V:familiar_ping_bebop_check_items_ping_2d"
+      ]
+    },
+    {
+      "zh": "梦话：他睡着时对不少英雄各有一句，像是在说对方的梦。悬停某条线就弹那一句，比如灵魅是“我把房贷押在黑色上”，炽焱是“对不起把您点着了，法官大人”，诛邪者是“保险销我拔了，然后呢？”。",
+      "ev": [
+        "V:familiar_sleepy_use_power_wraith_ability_3d",
+        "V:familiar_sleepy_use_power_inferno_ability_3d",
+        "V:familiar_sleepy_use_power_priest_ability_3d"
+      ]
+    },
+    {
+      "zh": "名牌平时在打瞌睡，眼睛半闭，睡帽尖一起一落，冒出 Z。悬停时他慢慢睁眼，嘟囔一句“醒着好难”。",
+      "ev": [
+        "V:familiar_select_01_hero_3d",
+        "V:familiar_use_power2_09_ability_3d"
+      ]
+    },
+    {
+      "zh": "悬停时名牌后面钻出几只小小帮手，沿着他的关系线跑到对方名牌上搬东西、挥手，再跑回来。他自己不动，因为懒。",
+      "ev": [
+        "V:familiar_upgrade_power3_08_hero_3d",
+        "V:familiar_use_power3_08_ability_3d",
+        "V:familiar_use_power3_03_ability_3d"
+      ]
+    },
+    {
+      "zh": "气味标签：选中他时，相关名牌旁边飘出他闻到的味道。奇能是香蕉面包，开尔文是好的烤棉花糖饼干，柒是邪恶的烤棉花糖饼干，诛邪者是火药加熏香，西尔芙是波本酒，格瑞墓是湿泥土，希弗是后悔，亥芮护士是放久的棒棒糖，口袋是下水道。",
+      "ev": [
+        "V:familiar_kill_dynamo_02_hero_3d",
+        "V:familiar_kill_kelvin_03_hero_3d",
+        "V:familiar_kill_gigawatt_03_hero_3d",
+        "V:familiar_kill_priest_05_hero_3d",
+        "V:familiar_kill_werewolf_03_hero_3d",
+        "V:familiar_kill_necro_01_hero_3d",
+        "V:familiar_kill_shiv_05_hero_3d",
+        "V:familiar_kill_nurse_01_hero_3d",
+        "V:familiar_kill_synth_03_hero_3d"
+      ]
+    },
+    {
+      "zh": "点他一下他就扔枕头，枕头飞出去把旁边的名牌撞歪，羽毛落下来，被撞的牌子再慢慢摆正。",
+      "ev": [
+        "V:familiar_upgrade_power1_07_hero_3d",
+        "V:familiar_use_power1_03_ability_3d"
+      ]
+    },
+    {
+      "zh": "和岚梦的关系线做成从她名牌飘来的一缕梦境烟雾，悬停时烟里出现他的影子。",
+      "ev": [
+        "V:familiar_kill_haze_02_hero_3d",
+        "V:familiar_kill_haze_03_hero_3d"
+      ]
+    }
+  ],
+  "wiki_conflicts": [
+    "wiki 说所罗门知道是谁创造了雷姆，并推测“她”指岚梦。官方只有一句没点名的台词 [V:chessmaster_kill_familiar_03_hero_3d]，不能当事实。",
+    "wiki 把 familiar（使魔）、figment（幻象）、night terror（夜惊）都列为他的种族叫法。这些是莫克双雄、亥芮护士、柒、薇妲、麦金妮各自的说法，没有统一定论。",
+    "wiki 说他是从某人的想象里诞生的。官方只说他来自梦境世界，灰爪问过他是从谁的梦里来的。",
+    "wiki 收录了他和莫克双雄的一段对话（只有克瑞尔的半边），官方对话表里没有，没有引用。",
+    "wiki 把他睡着时点名说某个英雄的那批台词（比如“我爱你，岚梦”“我也喜欢你哥哥，香织”）标成未使用。它们在官方语音表里，这里照常引用，但游戏里不一定听得到。",
+    "wiki 说他会钻梦所以知道别人的秘密。官方明说的只有阿紫和艾娃两例，其余是合理推断。"
+  ],
+  "open_questions": [
+    "他从谁的梦里来：他不肯告诉灰爪 [C:familiar|orion|01#02]。可能指向岚梦的线索有三条，他睡着时看见她 [V:familiar_kill_haze_02_hero_3d]，说“她就是我” [V:familiar_kill_haze_03_hero_3d]，还为惹了麻烦向她道歉 [C:familiar|haze|03#01]。是不是跟着岚梦出梦时偷渡来的，没有明说。",
+    "所罗门说的“她的想象力真了不起”，“她”是谁没有说明 [V:chessmaster_kill_familiar_03_hero_3d]。",
+    "“算是妈妈”从上下文看是岚梦，“她的算是爸爸”很可能是马洛 [C:familiar|kelvin|03#03]，但没有点名。",
+    "OSIC会怎么对他：柒让他躲开OSIC [C:familiar|gigawatt|03#03]，还说死在自己手里都好过落到OSIC手上 [V:gigawatt_kill_familiar_04_hero_3d]，门侍说他会被放上政府的解剖台 [V:doorman_power4_on_familiar_ability_3d]，岚梦杀他时说只是按规程办事 [V:haze_kill_familiar_03_hero_3d]。没有台词说OSIC正在追捕他，所以没写成追捕关系。",
+    "小小帮手是跟他一起从梦里来的，还是在纽约交的朋友，没有说明。他睡梦时的台词里还提到过别的“朋友”，也没交代是谁 [V:familiar_kill_magician_02_hero_3d]。",
+    "他和婆婆、所罗门、鼠王的几段对话里有一方缺字幕，只能看到半边，没有补写缺的内容。",
+    "雷姆跟佩吉没有开局对话，只有击杀和技能台词，两人的关系是他单方面喜欢她。"
+  ]
+}

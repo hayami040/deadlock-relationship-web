@@ -1,0 +1,1168 @@
+{
+  "code": "tengu",
+  "real_name": {
+    "en": "Ivy Arroyo",
+    "zh": "青藤·阿若悠",
+    "ev": [
+      "C:doorman|tengu|01#01",
+      "C:doorman|tengu|01#02",
+      "L:tengu::I'm going to call you Ivy"
+    ]
+  },
+  "identity_zh": "赶跑门多萨的石兽义警，阿若悠家养女",
+  "life": [
+    {
+      "zh": "原本是一尊爬满常青藤的石兽雕像。她不关心是谁造的自己，说遇见阿若悠一家才算人生开始",
+      "ev": [
+        "C:frank|tengu|01#04",
+        "C:frank|tengu|01#06",
+        "L:tengu::being covered in ivy at the time"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "突然活过来时，只看见一大一小两个人类在挨打，于是扑上去把袭击者吓跑",
+      "ev": [
+        "L:tengu::just that a big human and a small human were being hurt",
+        "L:tengu::sending the attackers fleeing in horror"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "被救的小女孩索菲亚见她没有名字，就按她身上的藤蔓叫她“青藤”。她觉得太直白，还是为了孩子收下了",
+      "ev": [
+        "L:tengu::I'm going to call you Ivy",
+        "L:tengu::The little one, Sophia",
+        "L:tengu::thought it was a bit obvious"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "当晚跟着阿若悠一家回家，第一次听说磨丰果，也得知袭击者是门多萨集团的人，从此留在这个家",
+      "ev": [
+        "L:tengu::Ivy walked with them",
+        "L:tengu::Mofongo is what they called a plate of deliciousness",
+        "C:tengu|ghost|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "之后18年一心要拆掉门多萨集团，把东哈勒姆区从他们手里解放出来",
+      "ev": [
+        "L:tengu::18 years have passed since the day the Arroyo's took Ivy home",
+        "L:tengu::dismantle the Mendoza Syndicate and free Spanish Harlem from its grasp"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "门多萨集团垮台，门多萨被赶走，全城叫她“东哈勒姆区的救星”。她讨厌这个外号，说只是想让街坊安全",
+      "ev": [
+        "C:tengu|krill|01#01",
+        "C:tengu|krill|01#02",
+        "C:tengu|hornet|03#03",
+        "C:atlas|tengu|01#02",
+        "C:atlas|tengu|01#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "目标达成后不知道该干什么。她生平第一次走出东哈勒姆区，开始找工作",
+      "ev": [
+        "L:tengu::you don't really know what to do once you achieve it",
+        "L:tengu::Ivy is prepared to venture outside of Spanish Harlem",
+        "C:dynamo|tengu|03#02"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "当过法院文书送达员，不能揍罪犯让她很别扭；又去餐馆端盘子，把一个没礼貌的客人扔出窗户后被开除",
+      "ev": [
+        "C:werewolf|tengu|03#04"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "deeds": [
+    {
+      "zh": "没有把人杀光就清理了东哈勒姆区。鼠王和薇妲都提醒她，门多萨还活着，事情没完",
+      "ev": [
+        "C:tengu|hornet|03#01",
+        "C:tengu|hornet|03#04",
+        "C:ratking|tengu|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "阻止过替门多萨杀人的蝰邪，后者被定罪13起",
+      "ev": [
+        "V:tengu_kill_viper_02_hero_3d",
+        "C:viper|tengu|02#03",
+        "C:viper|tengu|02#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "抓住了杀害罗梅罗夫妇的门多萨手下。她不信两人会感谢自己，格瑞墓替死者带话说不怪她",
+      "ev": [
+        "C:necro|tengu|03#03",
+        "C:necro|tengu|03#04",
+        "C:necro|tengu|03#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "替卡洛斯竞选纽约市长到处出力：找盖斯特夫人要捐款，问门侍能不能在巴隆妮斯酒店办筹款会",
+      "ev": [
+        "C:tengu|ghost|03#01",
+        "C:doorman|tengu|02#03",
+        "C:doorman|tengu|02#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "到处问人招不招工：OSIC、耶洗别台球厅、巴隆妮斯酒店都婉拒了她，理由都是她心太善或者会忍不住动手",
+      "ev": [
+        "C:haze|tengu|02#01",
+        "C:haze|tengu|02#02",
+        "C:haze|tengu|02#06",
+        "C:tengu|inferno|01#01",
+        "C:tengu|inferno|01#02",
+        "C:doorman|tengu|03#01",
+        "C:doorman|tengu|03#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "主动想要她的人也有：开尔文请她加入探险队，她舍不得离开阿若悠一家太久，谢绝了；奇能愿意给她写推荐信",
+      "ev": [
+        "C:tengu|kelvin|01#01",
+        "C:tengu|kelvin|01#02",
+        "C:dynamo|tengu|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "为当义警做过的事向诛邪者告解，因为积得太多，时间拖得有点长",
+      "ev": [
+        "C:priest|tengu|02#01"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "视觉小说的一条分支里，她和劳什一起打跑门多萨派来的打手，发现门多萨没有像承诺的那样离开纽约，要劳什带她去找人",
+      "ev": [
+        "N:ivy::He said he was going to leave New York!",
+        "N:ivy::Can you take me to him?",
+        "N:ivy::After we take out these guys, no problem."
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "motive": {
+    "zh": "她告诉炽焱：阿若悠一家都好，这次是为她自己。门多萨倒台后她没了方向，想重新找到活着要做的事。使者则拿一家人的安全来打动她。",
+    "ev": [
+      "C:tengu|inferno|02#03",
+      "V:tengu_select_09_hero_3d",
+      "V:patron_female_ally_tengu_start_01_announcer",
+      "V:patron_male_ally_tengu_start_04_announcer"
+    ],
+    "certainty": "stated"
+  },
+  "personality": {
+    "zh": "热心、话多、藏不住心思，见不得人受欺负。难过了想要个抱抱，气急了会把人扔出窗户。",
+    "ev": [
+      "V:tengu_sad_03_hero_3d",
+      "V:tengu_angry_07_hero_3d",
+      "C:werewolf|tengu|03#04"
+    ]
+  },
+  "affiliations": [
+    {
+      "org": "arroyos",
+      "role_zh": "被收养的女儿，索菲亚的姐妹",
+      "status": "member",
+      "ev": [
+        "L:tengu::the Arroyo's took Ivy home",
+        "C:tengu|ghost|03#03",
+        "C:dynamo|tengu|02#01",
+        "C:dynamo|tengu|02#02"
+      ]
+    }
+  ],
+  "stances": [
+    {
+      "to": "atlas",
+      "score": 1,
+      "weight": 2,
+      "zh": "听说私家侦探是收钱帮人，觉得有点丧气，一直以为他是好人。真打起来会说“我还以为你是好人那边的”",
+      "ev": [
+        "C:atlas|tengu|03#01",
+        "C:atlas|tengu|03#03",
+        "V:tengu_kill_atlas_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "fencer",
+      "score": -1,
+      "weight": 3,
+      "zh": "觉得他是妹妹说的那种布莱克莫势利眼。他说东哈勒姆区的人该自己救自己，她当场反驳",
+      "ev": [
+        "C:fencer|tengu|01#01",
+        "C:fencer|tengu|01#03",
+        "C:fencer|tengu|03#02",
+        "V:tengu_kill_fencer_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "bebop",
+      "score": 2,
+      "weight": 3,
+      "zh": "很喜欢他，邀请他和雪莉小姐来阿若悠家吃饭，还想带他飞一圈。不太理解他为什么为钱打架",
+      "ev": [
+        "C:bebop|tengu|03#01",
+        "C:bebop|tengu|01#01",
+        "C:bebop|tengu|02#01",
+        "V:tengu_kill_bebop_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "punkgoat",
+      "score": -1,
+      "weight": 3,
+      "zh": "比利说卡洛斯在利用她，她不信。她觉得比利不该把自己的问题怪到全世界头上",
+      "ev": [
+        "C:punkgoat|tengu|01#02",
+        "C:punkgoat|tengu|01#04",
+        "C:punkgoat|tengu|02#01",
+        "V:tengu_kill_punkgoat_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "nano",
+      "score": 0,
+      "weight": 3,
+      "zh": "惋惜她从前是英雄，指出大家气的不是她不干了，而是她选择去杀人。倒是非常喜欢她的猫",
+      "ev": [
+        "C:nano|tengu|02#01",
+        "C:nano|tengu|02#05",
+        "C:nano|tengu|03#03",
+        "V:tengu_kill_nano_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "drifter",
+      "score": -2,
+      "weight": 3,
+      "zh": "初次见面就被泼冷水，还能礼貌回一句“也很高兴认识你”。交手时视他为来纽约猎人的祸害，要他趁早离开",
+      "ev": [
+        "C:drifter|tengu|02#02",
+        "C:drifter|tengu|02#03",
+        "V:tengu_kill_drifter_01_hero_3d",
+        "V:tengu_kill_drifter_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "dynamo",
+      "score": 2,
+      "weight": 4,
+      "zh": "索菲亚的教授，听妹妹一直夸他。从他口中才知道索菲亚在打工、上课睡着。打了他还担心连累妹妹的成绩",
+      "ev": [
+        "C:dynamo|tengu|01#01",
+        "C:dynamo|tengu|02#04",
+        "C:dynamo|tengu|02#05",
+        "V:tengu_ally_dynamo_clutch_heal_02_hero_3d",
+        "V:tengu_kill_dynamo_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "necro",
+      "score": 1,
+      "weight": 3,
+      "zh": "觉得她替死者传话是好事，夸她父母一定骄傲。对那只巫妖的手很不放心",
+      "ev": [
+        "C:necro|tengu|02#03",
+        "C:necro|tengu|01#03",
+        "V:tengu_kill_necro_04_hero_3d",
+        "V:tengu_kill_necro_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "orion",
+      "score": 1,
+      "weight": 2,
+      "zh": "从小说故事里认识拜克斯特协会，把他当英雄，见他情绪不对还会主动问候",
+      "ev": [
+        "C:tengu|orion|03#01",
+        "C:tengu|orion|03#03",
+        "C:tengu|orion|02#01"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "haze",
+      "score": 1,
+      "weight": 3,
+      "zh": "佩服她的本事，问自己适不适合进OSIC，被一口回绝。也知道和OSIC动手会让卡洛斯不高兴",
+      "ev": [
+        "C:haze|tengu|02#01",
+        "C:haze|tengu|02#02",
+        "V:tengu_ally_haze_big_ult_01_hero_3d",
+        "V:tengu_kill_haze_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "astro",
+      "score": 1,
+      "weight": 2,
+      "zh": "想拉她一起逛纽约，交一个家人以外的朋友。提到姐妹时说错了话，立刻闭嘴",
+      "ev": [
+        "C:astro|tengu|03#03",
+        "C:astro|tengu|01#04",
+        "C:astro|tengu|01#05",
+        "V:tengu_kill_astro_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "inferno",
+      "score": 0,
+      "weight": 4,
+      "zh": "知道他的过去，当面说不信任他，又说自己很想信。在仪式上见到他，质问他不是说过不再干这种事",
+      "ev": [
+        "C:tengu|inferno|03#01",
+        "C:tengu|inferno|03#03",
+        "C:tengu|inferno|02#01",
+        "C:tengu|inferno|03#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "kelvin",
+      "score": 2,
+      "weight": 3,
+      "zh": "谢绝了他的探险邀请，但请他仪式后陪自己的弟弟聊聊，因为弟弟是他冒险故事的书迷",
+      "ev": [
+        "C:tengu|kelvin|01#02",
+        "C:tengu|kelvin|02#03",
+        "C:tengu|kelvin|02#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "ghost",
+      "score": -1,
+      "weight": 3,
+      "zh": "友方时敢向她开口给卡洛斯拉捐款。敌对时称她是怪物，说这种人让世界变得更糟",
+      "ev": [
+        "C:tengu|ghost|03#01",
+        "C:tengu|ghost|03#06",
+        "V:tengu_kill_ghost_03_hero_3d",
+        "V:tengu_kill_ghost_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "lash",
+      "score": 0,
+      "weight": 3,
+      "zh": "大家都说他会对自己很坏，结果他因为门多萨对她很客气，她有点意外。打完还是承认他确实是个混蛋",
+      "ev": [
+        "C:tengu|lash|01#03",
+        "C:tengu|lash|01#05",
+        "V:tengu_kill_lash_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "forge",
+      "score": -1,
+      "weight": 2,
+      "zh": "问她怎么能在菲尔法克斯实业上班，被回敬说她只是想找道德优越感，她只好承认",
+      "ev": [
+        "C:tengu|forge|01#01",
+        "C:tengu|forge|02#01",
+        "C:tengu|forge|02#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "krill",
+      "score": -1,
+      "weight": 3,
+      "zh": "觉得这两位人挺好，不明白他们为什么帮坏人做事。门多萨就是他们口中的好客户",
+      "ev": [
+        "C:tengu|krill|01#04",
+        "C:tengu|krill|02#01",
+        "C:tengu|krill|02#03",
+        "V:tengu_kill_krill_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "chrono",
+      "score": -1,
+      "weight": 2,
+      "zh": "不喜欢和罪犯共事，认为她那套“盗贼公会只是尊称”的说法就是在狡辩",
+      "ev": [
+        "C:tengu|chrono|02#01",
+        "C:tengu|chrono|02#05",
+        "V:tengu_kill_chrono_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "ratking",
+      "score": 0,
+      "weight": 1,
+      "zh": "鼠王单方面认她做带翅膀的老鼠。她在这几段对话里的回答，官方文本没有收录，看不出态度",
+      "ev": [
+        "C:ratking|tengu|01#01",
+        "C:ratking|tengu|02#07"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "to": "gigawatt",
+      "score": -2,
+      "weight": 3,
+      "zh": "和他同队是为了盯住他。交手时直说不能让这个怪物召唤守护神",
+      "ev": [
+        "C:gigawatt|tengu|03#02",
+        "C:gigawatt|tengu|02#02",
+        "V:tengu_kill_gigawatt_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "werewolf",
+      "score": 0,
+      "weight": 2,
+      "zh": "好奇她是人变狼还是狼变人，聊起自己丢工作的事也很自在。希望她对人客气一点",
+      "ev": [
+        "C:werewolf|tengu|02#01",
+        "C:werewolf|tengu|03#04",
+        "V:tengu_kill_werewolf_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "doorman",
+      "score": 1,
+      "weight": 3,
+      "zh": "客客气气请他帮忙，问过筹款会，也问过招不招人。交手后才觉得他不像普通门童",
+      "ev": [
+        "C:doorman|tengu|02#03",
+        "C:doorman|tengu|03#01",
+        "V:tengu_kill_doorman_02_hero_3d",
+        "V:tengu_kill_doorman_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "priest",
+      "score": 1,
+      "weight": 3,
+      "zh": "找他做过告解，也好奇怎样才能当上诛邪者。打了神父以后不敢让阿若悠一家知道",
+      "ev": [
+        "C:priest|tengu|02#01",
+        "C:priest|tengu|03#01",
+        "V:tengu_kill_priest_01_hero_3d",
+        "V:tengu_kill_priest_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "frank",
+      "score": 1,
+      "weight": 3,
+      "zh": "看他浑身疼很担心，约他仪式后吃饭。就算是对手，也答应仪式后帮他",
+      "ev": [
+        "C:frank|tengu|02#01",
+        "C:frank|tengu|03#03",
+        "V:tengu_kill_frank_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "hornet",
+      "score": 0,
+      "weight": 3,
+      "zh": "兴冲冲要和她一起称霸天空，被一口回绝。她坚持不滥杀也能清理街区，薇妲说这是天真",
+      "ev": [
+        "C:tengu|hornet|01#01",
+        "C:tengu|hornet|01#02",
+        "C:tengu|hornet|03#01",
+        "V:tengu_kill_hornet_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "viper",
+      "score": -2,
+      "weight": 4,
+      "zh": "老对头。蝰邪替门多萨杀过人，被她拦下来过，她现在见面还想把蝰邪送回牢里",
+      "ev": [
+        "C:viper|tengu|02#03",
+        "C:viper|tengu|02#07",
+        "V:tengu_kill_viper_01_hero_3d",
+        "V:tengu_kill_viper_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "wraith",
+      "score": -2,
+      "weight": 4,
+      "zh": "撞见过她在东哈勒姆区打转，警告她别趁门多萨走了就来占地盘。不喜欢和罪犯共事",
+      "ev": [
+        "C:tengu|wraith|02#01",
+        "C:tengu|wraith|02#03",
+        "C:tengu|wraith|02#05",
+        "V:tengu_kill_wraith_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "yamato",
+      "score": -2,
+      "weight": 3,
+      "zh": "警告第七月别打东哈勒姆区的主意，也直说自己和她不同，是真想帮人。心里其实挺怕她",
+      "ev": [
+        "C:yamato|tengu|03#01",
+        "C:yamato|tengu|02#04",
+        "V:tengu_kill_yamato_03_hero_3d",
+        "V:tengu_kill_yamato_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "bookworm",
+      "score": 2,
+      "weight": 3,
+      "zh": "带弟弟曼尼去听过她讲故事，觉得她人很好，还想和她办读书会",
+      "ev": [
+        "V:tengu_kill_bookworm_01_hero_3d",
+        "V:tengu_kill_bookworm_03_hero_3d",
+        "V:tengu_kill_bookworm_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "familiar",
+      "score": 2,
+      "weight": 2,
+      "zh": "打了他非常过意不去，保证之后会帮他",
+      "ev": [
+        "V:tengu_kill_familiar_01_hero_3d",
+        "V:tengu_kill_familiar_02_hero_3d",
+        "V:tengu_kill_familiar_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "unicorn",
+      "score": 2,
+      "weight": 2,
+      "zh": "觉得她特别酷，希望打完还能做朋友，可惜没能站在同一边",
+      "ev": [
+        "V:tengu_kill_unicorn_03_hero_3d",
+        "V:tengu_kill_unicorn_04_hero_3d",
+        "V:tengu_kill_unicorn_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "vampirebat",
+      "score": -1,
+      "weight": 2,
+      "zh": "嫌她对谁都刻薄，还担心索菲亚以后变成她那样",
+      "ev": [
+        "V:tengu_kill_vampirebat_03_hero_3d",
+        "V:tengu_kill_vampirebat_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "synth",
+      "score": 1,
+      "weight": 2,
+      "zh": "觉得TA只是需要一个拥抱，喜欢TA的围巾，好奇箱子里装着什么",
+      "ev": [
+        "V:tengu_kill_synth_02_hero_3d",
+        "V:tengu_kill_synth_04_hero_3d",
+        "V:tengu_kill_synth_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "shiv",
+      "score": -1,
+      "weight": 2,
+      "zh": "敌对时要他滚出自己的城市。同队时又看呆了，说他像带刀的洗发水广告",
+      "ev": [
+        "V:tengu_kill_shiv_04_hero_3d",
+        "V:tengu_ally_shiv_unkillable_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "viscous",
+      "score": 1,
+      "weight": 1,
+      "zh": "说他像弟弟的科学作业活了过来，还挺喜欢待在他的方块里",
+      "ev": [
+        "V:tengu_kill_viscous_04_hero_3d",
+        "V:tengu_ally_viscous_clutch_cube_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "mirage",
+      "score": 0,
+      "weight": 1,
+      "zh": "对镇尼没有意见，只是不能让他赢",
+      "ev": [
+        "V:tengu_kill_mirage_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "warden",
+      "score": 0,
+      "weight": 1,
+      "zh": "觉得他绷得太紧，该放松点",
+      "ev": [
+        "V:tengu_kill_warden_01_hero_3d",
+        "V:tengu_kill_warden_02_hero_3d"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "ties": [
+    {
+      "a": "tengu",
+      "b": "npc:sophia",
+      "type": "family",
+      "dir": "both",
+      "weight": 5,
+      "zh": "索菲亚小时候被她救下，给她起了名字，两人以姐妹相称。青藤一直惦记着妹妹过得好不好",
+      "ev": [
+        "L:tengu::The little one, Sophia",
+        "L:tengu::I'm going to call you Ivy",
+        "C:dynamo|tengu|02#01",
+        "C:dynamo|tengu|02#02",
+        "V:tengu_unselect_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "tengu",
+      "b": "npc:carlos",
+      "type": "family",
+      "dir": "both",
+      "weight": 5,
+      "zh": "卡洛斯一家收留了她。她把他的话挂在嘴边，拿不定主意时先想卡洛斯会怎么做，还替他竞选市长奔走",
+      "ev": [
+        "C:tengu|ghost|03#03",
+        "C:punkgoat|tengu|01#02",
+        "V:tengu_upgrade_power2_07_hero_3d",
+        "V:tengu_concerned_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "tengu",
+      "b": "npc:new_manny",
+      "type": "family",
+      "dir": "both",
+      "weight": 4,
+      "zh": "阿若悠家的小弟。青藤带他去听故事，替他约开尔文见面",
+      "ev": [
+        "V:tengu_kill_bookworm_01_hero_3d",
+        "C:tengu|kelvin|02#03",
+        "V:tengu_killstreak_mid_03_hero_announcer"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "tengu",
+      "b": "npc:new_maria",
+      "type": "family",
+      "dir": "both",
+      "weight": 4,
+      "zh": "和卡洛斯是一对。青藤会替两人操心约会地点，也怕她知道自己打了神父",
+      "ev": [
+        "V:tengu_kill_doorman_04_hero_3d",
+        "V:tengu_kill_priest_02_hero_3d"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "tengu",
+      "b": "npc:mendoza",
+      "type": "enemy",
+      "dir": "both",
+      "weight": 5,
+      "zh": "她花18年拆掉他的帮派，把他赶走，但没有杀他。门多萨恨她也怕她，鼠王提醒她，这人还在暗处等机会",
+      "ev": [
+        "L:tengu::dismantle the Mendoza Syndicate",
+        "C:tengu|krill|01#01",
+        "C:tengu|lash|01#03",
+        "C:yamato|tengu|01#01",
+        "C:ratking|tengu|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "tengu",
+      "b": "org:mendoza_syndicate",
+      "type": "enemy",
+      "dir": "both",
+      "weight": 5,
+      "zh": "集团的人殴打阿若悠家的人时，她活了过来。18年后这个帮派被她赶出东哈勒姆区",
+      "ev": [
+        "L:tengu::the people attacking them were called",
+        "L:tengu::18 years have passed",
+        "V:newscaster_headline_60_newscaster"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viper",
+      "b": "tengu",
+      "type": "enemy",
+      "dir": "both",
+      "weight": 4,
+      "zh": "蝰邪替门多萨杀人时被青藤拦下过。蝰邪跟炽焱说，有点想拿许愿的机会捅死她，还提过绑架阿若悠一家",
+      "ev": [
+        "V:tengu_kill_viper_02_hero_3d",
+        "C:viper|tengu|02#03",
+        "C:viper|inferno|03#06",
+        "C:viper|inferno|03#08"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "npc:mendoza",
+      "b": "viper",
+      "type": "work",
+      "dir": "a>b",
+      "weight": 4,
+      "zh": "蝰邪替门多萨杀过人，被定罪13起。她现在否认还在替他做事",
+      "ev": [
+        "C:viper|tengu|02#02",
+        "C:viper|tengu|02#03",
+        "C:viper|tengu|02#05",
+        "V:viper_kill_tengu_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "tengu",
+      "b": "wraith",
+      "type": "enemy",
+      "dir": "both",
+      "weight": 4,
+      "zh": "青藤警告灵魅别进东哈勒姆区，灵魅放话说再惹她就去那里开张。青藤还不知道妹妹正在灵魅手下打工",
+      "ev": [
+        "C:tengu|wraith|02#01",
+        "C:tengu|wraith|02#03",
+        "V:wraith_kill_tengu_03_hero_3d",
+        "C:viper|tengu|03#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "wraith",
+      "b": "npc:sophia",
+      "type": "work",
+      "dir": "a>b",
+      "weight": 4,
+      "zh": "索菲亚在灵魅手下打工，视觉小说里说是帮忙管账、挣学费。蝰邪把这事捅给了青藤，青藤当时完全不知情",
+      "ev": [
+        "C:viper|tengu|03#05",
+        "C:viper|tengu|03#06",
+        "N:ivy::she's just helping with my books",
+        "N:ivy::financing a smart girl's dreams of higher education"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "dynamo",
+      "b": "npc:sophia",
+      "type": "mentor",
+      "dir": "a>b",
+      "weight": 4,
+      "zh": "索菲亚是奇能的学生。奇能夸她出色，也发现她打工太累，上课总睡着",
+      "ev": [
+        "C:dynamo|tengu|02#01",
+        "C:dynamo|tengu|02#03",
+        "C:dynamo|tengu|01#01"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "dynamo",
+      "b": "tengu",
+      "type": "ally",
+      "dir": "both",
+      "weight": 4,
+      "zh": "奇能托她找索菲亚谈谈，她答应了。奇能也愿意给她的求职当推荐人",
+      "ev": [
+        "C:dynamo|tengu|02#05",
+        "C:dynamo|tengu|02#06",
+        "C:dynamo|tengu|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "tengu",
+      "b": "inferno",
+      "type": "know",
+      "dir": "both",
+      "weight": 4,
+      "zh": "炽焱以前替门多萨做过事，后来对青藤说自己已经改了。青藤想信他，但还做不到",
+      "ev": [
+        "C:lash|inferno|02#01",
+        "C:lash|inferno|02#02",
+        "C:tengu|inferno|02#01",
+        "C:tengu|inferno|02#02",
+        "C:tengu|inferno|03#01"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "tengu",
+      "b": "lash",
+      "type": "ally",
+      "dir": "both",
+      "weight": 3,
+      "zh": "两人都是门多萨的眼中钉，劳什因此对她另眼相看。视觉小说的一条分支里，他们联手打退门多萨的人",
+      "ev": [
+        "C:tengu|lash|01#03",
+        "N:ivy::Did he say Mendoza?",
+        "N:ivy::you earned yourself an actual name"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "tengu",
+      "b": "kelvin",
+      "type": "pact",
+      "dir": "both",
+      "weight": 3,
+      "zh": "开尔文答应仪式后去见见她的弟弟，那孩子是他的书迷。他还想拉青藤加入探险队",
+      "ev": [
+        "C:tengu|kelvin|02#03",
+        "C:tengu|kelvin|02#04",
+        "C:tengu|kelvin|01#01"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "tengu",
+      "b": "ghost",
+      "type": "pact",
+      "dir": "both",
+      "weight": 3,
+      "zh": "青藤请她给卡洛斯的竞选捐款。盖斯特夫人被她对家人的感情打动，答应活下来就开支票",
+      "ev": [
+        "C:tengu|ghost|03#01",
+        "C:tengu|ghost|03#04",
+        "C:tengu|ghost|03#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "tengu",
+      "b": "bebop",
+      "type": "friend",
+      "dir": "both",
+      "weight": 3,
+      "zh": "青藤请比波普和雪莉小姐到阿若悠家吃晚饭，比波普很乐意",
+      "ev": [
+        "C:bebop|tengu|03#01",
+        "C:bebop|tengu|03#02"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "tengu",
+      "b": "necro",
+      "type": "know",
+      "dir": "both",
+      "weight": 3,
+      "zh": "格瑞墓替罗梅罗夫妇的亡魂带话：他们不怪青藤，感谢她抓到凶手",
+      "ev": [
+        "C:necro|tengu|03#03",
+        "C:necro|tengu|03#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "priest",
+      "b": "tengu",
+      "type": "know",
+      "dir": "both",
+      "weight": 3,
+      "zh": "诛邪者听过青藤的告解",
+      "ev": [
+        "C:priest|tengu|02#01",
+        "C:priest|tengu|02#02"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "tengu",
+      "b": "bookworm",
+      "type": "know",
+      "dir": "both",
+      "weight": 3,
+      "zh": "青藤带曼尼去过佩吉的故事会，两人在仪式之前就见过",
+      "ev": [
+        "V:tengu_kill_bookworm_01_hero_3d",
+        "V:tengu_kill_bookworm_02_alt_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "tengu",
+      "b": "yamato",
+      "type": "enemy",
+      "dir": "both",
+      "weight": 3,
+      "zh": "青藤警告第七月别碰东哈勒姆区，大和先用日语回话，听她说语气不对，只答“知道了”",
+      "ev": [
+        "C:yamato|tengu|03#01",
+        "C:yamato|tengu|03#04",
+        "V:tengu_kill_yamato_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "drifter",
+      "b": "tengu",
+      "type": "enemy",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "孤猎拿阿若悠一家威胁她，要她出来面对自己",
+      "ev": [
+        "V:drifter_bespoke_ability_line_13_hero_3d",
+        "V:tengu_kill_drifter_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "doorman",
+      "b": "tengu",
+      "type": "know",
+      "dir": "both",
+      "weight": 3,
+      "zh": "两人谈过在酒店办筹款会。把她关进酒店时，门侍预言五年内阿若悠家会死一个人，谁也拦不住",
+      "ev": [
+        "C:doorman|tengu|02#04",
+        "V:doorman_power4_on_tengu_ability_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "npc:cadence",
+      "b": "tengu",
+      "type": "work",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "视觉小说的一条分支里，青藤被请去给歌手卡登丝当保镖。这一段缺了很多台词",
+      "ev": [
+        "N:ivy::I'm pretty sure the bodyguard you hired just made things worse.",
+        "N:ivy::Cadence. Look, Ivy, you seem nice"
+      ],
+      "certainty": "implied"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "carlos",
+      "en": "Carlos Arroyo",
+      "zh": "卡洛斯·阿若悠",
+      "who_zh": "收留青藤的一家之主，教一年级，正在竞选纽约市长。青藤遇事先想他会怎么做",
+      "ev": [
+        "C:tengu|hornet|02#02",
+        "C:tengu|hornet|02#04",
+        "C:doorman|tengu|02#04",
+        "V:tengu_concerned_01_hero_3d"
+      ]
+    },
+    {
+      "id": "sophia",
+      "en": "Sophia Arroyo",
+      "zh": "索菲亚·阿若悠",
+      "who_zh": "青藤救下的小女孩，给她起了名字，现在是奇能的学生，在灵魅手下打工，青藤起初不知道",
+      "ev": [
+        "L:tengu::The little one, Sophia",
+        "C:dynamo|tengu|02#03",
+        "C:viper|tengu|03#05"
+      ]
+    },
+    {
+      "id": "new_manny",
+      "en": "Manny",
+      "zh": "曼尼",
+      "who_zh": "青藤的弟弟，爱听故事，是开尔文的书迷",
+      "ev": [
+        "V:tengu_kill_bookworm_01_hero_3d",
+        "C:tengu|kelvin|02#03"
+      ]
+    },
+    {
+      "id": "new_maria",
+      "en": "Maria",
+      "zh": "玛丽亚",
+      "who_zh": "和卡洛斯约好去巴隆妮斯酒店过二人之夜的人，应是他的妻子",
+      "ev": [
+        "V:tengu_kill_doorman_04_hero_3d",
+        "V:tengu_kill_priest_02_hero_3d"
+      ]
+    },
+    {
+      "id": "mendoza",
+      "en": "Mendoza",
+      "zh": "门多萨",
+      "who_zh": "门多萨集团头目，曾经控制东哈勒姆区，被青藤赶走，但还活着",
+      "ev": [
+        "C:tengu|krill|01#01",
+        "C:ratking|tengu|03#03",
+        "C:viper|inferno|03#02"
+      ]
+    },
+    {
+      "id": "new_romero",
+      "en": "Mr. and Mrs. Romero",
+      "zh": "罗梅罗夫妇",
+      "who_zh": "被门多萨手下杀害的夫妇。青藤抓到了凶手，但不信他们会感谢自己",
+      "ev": [
+        "C:necro|tengu|03#03",
+        "C:necro|tengu|03#04"
+      ]
+    },
+    {
+      "id": "cadence",
+      "en": "Cadence",
+      "zh": "卡登丝",
+      "who_zh": "索菲亚爱听的乐队的歌手，视觉小说一条分支里青藤给她当保镖",
+      "ev": [
+        "N:ivy::they're a band, right? I think Sophie listens to them.",
+        "N:ivy::Cadence. Look, Ivy, you seem nice"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "ev": "C:frank|tengu|01#06",
+      "zh": "管他呢？我以前就是块石头。遇见阿若悠一家，我的人生才算开始，之前的事对我真的不重要。"
+    },
+    {
+      "ev": "C:tengu|inferno|02#03",
+      "zh": "阿若悠一家都挺好的……这次，呃，这次是为我自己。"
+    },
+    {
+      "ev": "C:tengu|ghost|03#03",
+      "zh": "要不是阿若悠一家，我现在还在街上晃荡。他们收留了我，把我当家人。纽约要是只有一个人我敢信他会做对的事，那就是卡洛斯。"
+    },
+    {
+      "ev": "C:werewolf|tengu|03#04",
+      "zh": "呃，我算是在换工作吧。我试过送法院传票，可是不能揍罪犯，怪怪的。又去餐馆干，结果把一个没礼貌的客人扔出窗户，就被开了。原来不能那么干啊。"
+    },
+    {
+      "ev": "V:tengu_ping_pre_game_04_ping_2d",
+      "zh": "咱们得快点，今晚家里吃磨丰果……"
+    },
+    {
+      "ev": "V:tengu_unselect_08_hero_3d",
+      "zh": "那至少抱我一下行不行？"
+    }
+  ],
+  "plate_ideas": [
+    {
+      "zh": "名牌底板是灰白花岗岩，悬停时常青藤从四角往里爬，叶子一片片展开，最后盖住边框。移开后藤蔓缩回去",
+      "ev": [
+        "L:tengu::being covered in ivy at the time",
+        "V:artist_portrait_tengu_01_ability_3d",
+        "V:artist_portrait_tengu_02_ability_3d"
+      ]
+    },
+    {
+      "zh": "点一下，整块名牌从彩色变成石头，往下一沉震出一圈灰，再点变回来，对应她变石像的招数",
+      "ev": [
+        "V:tengu_upgrade_power3_03_hero_3d"
+      ]
+    },
+    {
+      "zh": "一盘法式吐司，上面用糖浆画着笑脸。这是她在餐馆给一个看着很闷的客人画的，老板为此发火。悬停时笑脸眨一下眼",
+      "ev": [
+        "N:ivy::You look like someone who could use a smiley face on his French toast!",
+        "N:ivy::my boss got mad at me for putting a smiley face on some French toast"
+      ]
+    },
+    {
+      "zh": "名牌一角是餐馆的玻璃窗，偶尔有个小人影被扔出去，玻璃裂开又复原",
+      "ev": [
+        "C:werewolf|tengu|03#04"
+      ]
+    },
+    {
+      "zh": "一盘冒热气的磨丰果配小便签“今晚吃磨丰果”，热气慢慢往上飘",
+      "ev": [
+        "V:tengu_ping_pre_game_04_ping_2d",
+        "L:tengu::Mofongo is what they called a plate of deliciousness"
+      ]
+    },
+    {
+      "zh": "一叠求职申请，每张盖着红章：餐馆“开除”、OSIC“不合适”、耶洗别“抱歉”。悬停时一张张翻过去",
+      "ev": [
+        "C:werewolf|tengu|03#04",
+        "C:haze|tengu|02#02",
+        "C:tengu|inferno|01#04"
+      ]
+    },
+    {
+      "zh": "她拎着旁边的名牌飞起来绕一小圈再放回原位，对应带队友飞的大招。阿若悠一家也最爱被她带着飞",
+      "ev": [
+        "V:tengu_upgrade_power5_04_hero_3d",
+        "V:tengu_upgrade_power5_01_hero_3d"
+      ]
+    },
+    {
+      "zh": "背后贴一张卡洛斯竞选市长的海报，比利说她是会说话的竞选广告牌",
+      "ev": [
+        "C:punkgoat|tengu|01#01"
+      ]
+    }
+  ],
+  "wiki_conflicts": [
+    "wiki 说她活了20年。官方背景写的是被收留后过了18年，视觉小说里她自己说“过去20年”，两处口径不一致，这里以背景故事的18年为准",
+    "wiki 简介说她参加仪式是为了保护养父母一家。她在对局里亲口说一家人没事，这次是为自己；保护家人主要是两边使者拿来打动她的话",
+    "wiki 说卡洛斯是竞选市长的社区组织者，出处是一条新闻播报，本地台词数据里没有这条。竞选市长本身有门侍、比利等多处台词支持，“社区努力”见门侍的话",
+    "wiki 提到她想买音乐剧《南太平洋》的票，本地台词数据里查不到，没有采用",
+    "wiki 附的大和日语台词译文说她考虑收下东哈勒姆区，官方文本只写了 Speaks Japanese，没有当证据用"
+  ],
+  "open_questions": [
+    "是谁造了这尊石像、她为什么会突然活过来，官方没有交代",
+    "当年和索菲亚一起挨打的那个大人是谁，背景里没点名",
+    "索菲亚打工的事有两种发现方式：对局里由蝰邪说漏嘴，视觉小说里她去送传票时撞见。视觉小说尚未正式上线，各分支互相排斥，哪条算正史没有定论",
+    "视觉小说里拉票那条线，有人劝她为卡洛斯参加仪式，她先说那是作弊，后来动摇。对方是谁、说了什么，缺台词",
+    "门侍说五年内阿若悠家会死一个人，是真预言还是吓她，没有定论",
+    "鼠王三段对话里她的回答、卡厉可的回答，官方文本都没有收录",
+    "索菲亚是姐姐还是妹妹，英文只说 sister，这里按习惯写成妹妹",
+    "灵魅说去东哈勒姆区只是看朋友，是不是去找索菲亚，没有说明",
+    "门多萨现在人在哪、势力还剩多少，只有劳什、鼠王和蝰邪的零散说法"
+  ]
+}

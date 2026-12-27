@@ -1,0 +1,28 @@
+// 亚伯兰侦探事务所：整块地是他办公室那扇拉着百叶的窗，黄光从叶片缝里切出来，左边被人撬开几片。右边挂着他的蓝大衣，窗台上是威士忌。都取自官方视觉小说里的办公室。
+import { roughPts } from '../plates/kit/draw.js';
+const INK = '#0b1118', CR = '#D9CBAA', NAVY = '#1b2c3f', BLUE = '#36536c', PALE = '#7393a6', AMB = '#e6a545';
+const shp = (g, K, p, fill, edge = 4, ec = INK, sh = [7, 10]) => { if (sh) { g.save(); g.translate(...sh); K.path(g, p); g.fillStyle = 'rgba(0,0,0,.55)'; g.fill(); g.restore(); } K.path(g, p); if (edge) { g.lineWidth = edge * 2; g.strokeStyle = ec; g.stroke(); } g.fillStyle = fill; g.fill(); };
+const dot = (g, x, y, r, c) => { g.fillStyle = c; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); };
+export default {
+  edge: 5, photo: false, base: '#c98a35',
+  shape(b) { const { x0, x1, y1 } = b, T = b.label.y - 38, L = x0 + 9, R = x1 - 3; return roughPts([[L - 7, T - 34], [R + 7, T - 36], [R + 7, T - 6], [R, T - 5], [R, y1 - 24], [R + 9, y1 - 23], [R + 9, y1 - 3], [L - 6, y1 - 4], [L - 6, y1 - 23], [L, y1 - 24], [L, T - 5], [L - 7, T - 5]], 4, 1.6, 40); },
+  fill(g, b, K) {
+    const { x0, x1, y0, y1, w, h } = b, T = b.label.y - 38, bend = b.plates[0].y - 8; g.fillStyle = '#d9983f'; g.fillRect(x0, y0, w, h); K.halftone(g, x0, y0, w, h, (x, y) => K.clamp((y - y0) / h * .75 - .05, 0, .7), { step: 8, color: '#8a4f22', angle: .4 });
+    // 窗外对面楼的剪影，只从缝里露一点
+    g.fillStyle = '#6a3f22'; for (const [x, W, H] of [[x0, 60, 260], [x0 + 74, 50, 330], [x1 - 58, 60, 300]]) g.fillRect(x, y1 - H, W, H);
+    // 百叶
+    const n = Math.floor((y1 - 30 - T) / 23), lx = x0 + 9; for (let i = 0; i < n; i++) { const y = T + 4 + i * 23, k = Math.exp(-(((y - bend) / 34) ** 2)), up = y < bend ? -1 : 1, d = k * 17 * up, H = 14; const q = [[lx - 8, y], [lx + 16, y + d * .8], [lx + 34, y + d], [lx + 62, y + d * .35], [lx + 92, y], [x1 + 4, y], [x1 + 4, y + H], [lx + 92, y + H], [lx + 62, y + H + d * .35], [lx + 34, y + H + d - (k > .5 ? up * 3 : 0)], [lx + 16, y + H + d * .8], [lx - 8, y + H]]; g.save(); g.translate(0, 5); K.path(g, q); g.fillStyle = 'rgba(11,17,24,.62)'; g.fill(); g.restore(); K.path(g, q); g.fillStyle = i % 5 === 3 ? '#42637d' : BLUE; g.fill(); g.save(); K.path(g, q); g.clip(); g.fillStyle = PALE; g.beginPath(); q.slice(0, 6).forEach((p, j) => j ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); q.slice(0, 6).reverse().forEach(p => g.lineTo(p[0], p[1] + 3.6)); g.fill(); g.restore(); }
+    for (const x of [x0 + 42, x1 - 38]) { g.fillStyle = INK; g.fillRect(x - 4.5, T, 9, h); g.fillStyle = CR; g.fillRect(x - 2, T, 4, h); }
+    // 帘头和窗台
+    g.fillStyle = INK; g.fillRect(x0 - 20, y0 - 10, w + 40, T - y0 + 14); g.fillStyle = NAVY; g.fillRect(x0 - 20, y0 - 10, w + 40, T - y0 + 9); g.fillStyle = BLUE; g.fillRect(x0 - 20, y0 + 10, w + 40, 6); K.halftone(g, x0, y0, w, 30, (x) => K.clamp((x - x0) / w * .7 - .1, 0, .6), { step: 7, color: BLUE }); g.fillStyle = INK; g.fillRect(x0 - 20, y1 - 29, w + 40, 40); g.fillStyle = PALE; g.fillRect(x0 - 20, y1 - 25, w + 40, 5); g.fillStyle = NAVY; g.fillRect(x0 - 20, y1 - 19, w + 40, 30);
+  },
+  over(g, b, K) {
+    const { x0, x1, y1 } = b, T = b.label.y - 38, m = b.plates[0], hy = m.y - m.h / 2, sill = y1 - 22;
+    // 拉绳
+    g.lineCap = 'round'; for (const [w, c] of [[8, INK], [3.4, CR]]) { g.beginPath(); g.moveTo(x0 + 24, T + 60); g.quadraticCurveTo(x0 + 30, hy + 40, x0 + 22, hy + 78); g.lineWidth = w; g.strokeStyle = c; g.stroke(); } shp(g, K, [[x0 + 17, hy + 76], [x0 + 27, hy + 76], [x0 + 33, hy + 98], [x0 + 11, hy + 98]], AMB, 3.4, INK, [4, 6]);
+    // 蓝大衣
+    const X = x1 - 12, Y = hy + 4; for (const [w, c] of [[14, INK], [7, '#b98a4a']]) { g.lineWidth = w; g.strokeStyle = c; g.beginPath(); g.moveTo(X + 2, Y - 8); g.lineTo(X + 2, Y + 8); g.stroke(); } const coat = roughPts([[X - 12, Y + 6], [X + 14, Y + 6], [X + 34, Y + 24], [X + 42, Y + 78], [X + 40, Y + 136], [X + 26, Y + 140], [X + 32, Y + 226], [X + 4, Y + 236], [X - 38, Y + 228], [X - 34, Y + 70], [X - 34, Y + 24]], 12, 2, 26); shp(g, K, coat, '#2f5f8f', 4, CR, [8, 12]); g.save(); K.path(g, coat); g.clip(); g.fillStyle = '#1d3f63'; g.beginPath(); g.moveTo(X - 60, Y); g.lineTo(X - 4, Y + 20); g.lineTo(X - 10, Y + 120); g.lineTo(X - 2, Y + 250); g.lineTo(X - 60, Y + 250); g.fill(); K.halftone(g, X - 40, Y + 90, 90, 150, (x, y) => K.clamp((y - Y - 90) / 210, 0, .6), { step: 6.5, color: '#16304d' }); g.restore(); shp(g, K, [[X - 10, Y + 4], [X + 13, Y + 4], [X + 29, Y + 26], [X + 12, Y + 62], [X + 3, Y + 26]], '#4d86b8', 2.6, INK, null); shp(g, K, [[X - 12, Y + 4], [X + 1, Y + 26], [X - 6, Y + 62], [X - 30, Y + 26]], '#4d86b8', 2.6, INK, null); g.lineWidth = 3; g.strokeStyle = INK; g.beginPath(); g.moveTo(X + 27, Y + 48); g.lineTo(X + 25, Y + 140); g.moveTo(X - 2, Y + 62); g.lineTo(X + 2, Y + 232); g.stroke(); shp(g, K, [[X - 34, Y + 116], [X + 26, Y + 116], [X + 26, Y + 128], [X - 34, Y + 128]], '#1d3f63', 2.6, INK, null); for (const d of [84, 104, 150]) dot(g, X + 11, Y + d, 4, CR);
+    // 威士忌和杯子
+    const bx = x1 - 6, by = sill - 7; const bot = [[bx - 21, by], [bx - 22, by - 58], [bx - 9, by - 76], [bx - 8, by - 100], [bx + 8, by - 100], [bx + 9, by - 76], [bx + 22, by - 58], [bx + 21, by]]; shp(g, K, bot, '#b8641f', 4, INK, [7, 10]); g.fillStyle = '#7d3d14'; g.beginPath(); g.moveTo(bx - 21, by); g.lineTo(bx - 22, by - 58); g.lineTo(bx - 12, by - 70); g.lineTo(bx - 11, by); g.fill(); g.fillStyle = INK; g.fillRect(bx - 11, by - 104, 22, 13); g.fillStyle = CR; g.fillRect(bx - 17, by - 46, 34, 28); g.fillStyle = '#8c2f22'; g.fillRect(bx - 13, by - 40, 26, 6); g.fillStyle = INK; g.fillRect(bx - 13, by - 30, 26, 3.4); g.fillRect(bx - 13, by - 24, 16, 3.4); g.fillStyle = '#ffd38a'; g.fillRect(bx + 13, by - 60, 4.5, 11);
+  },
+};

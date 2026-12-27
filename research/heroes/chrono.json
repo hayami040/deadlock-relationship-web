@@ -1,0 +1,1176 @@
+{
+ "code": "chrono",
+ "real_name": null,
+ "identity_zh": "苏格兰女人，盗贼组织“悖论”的蒙面成员",
+ "life": [
+  {
+   "zh": "她是苏格兰人。组织里的人被她说成“一群闲得发慌的有钱人”，她也把自己算在里面。",
+   "ev": [
+    "C:haze|chrono|02#02",
+    "C:ghost|chrono|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "入伙之前就是没被抓过的贼。她说能被悖论看上的人，本来就不会在偷东西时落网，面具和行头是想引人注意时才穿的。",
+   "ev": [
+    "C:artist|chrono|01#06"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "加入时放弃了自己的名字，和其他成员一样戴上面具，共用“悖论”这个名字。她说再选一次还会这么选。",
+   "ev": [
+    "L:chrono::each member of Paradox dons a mask and takes on the organization's name",
+    "V:chrono_select_06_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "不出活的时候不戴头盔，在苏格兰的城堡里歇着，抱抱高地牛。",
+   "ev": [
+    "C:baba|chrono|02#02",
+    "C:baba|chrono|03#01",
+    "C:baba|chrono|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "组织一年聚几次，成员互相吹嘘自己偷了什么。",
+   "ev": [
+    "C:ghost|chrono|03#02",
+    "C:ghost|chrono|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "来到纽约参加仪式，说这场仪式就是她们正在干的那一票。",
+   "ev": [
+    "C:krill|chrono|03#01",
+    "C:krill|chrono|03#02"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "组织专挑最碰不得的人和机构下手，把偷来的古物、国家机密和名人亲子鉴定摆进快闪博物馆，给全世界看。",
+   "ev": [
+    "L:chrono::target the most untouchable of individuals and institutions",
+    "L:chrono::Put it on display at pop-up museums"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "组织偷过盖斯特夫人亡夫的画。盖斯特当面讨要，她先装不知道，接着承认“我们已经偷过你了”，让对方自己去找。",
+   "ev": [
+    "C:ghost|chrono|01#01",
+    "C:ghost|chrono|01#02",
+    "C:ghost|chrono|01#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "一直在偷麦金妮的东西，还打她实验室的主意。麦金妮叫她住手，她回答“不”。",
+   "ev": [
+    "C:forge|chrono|01#01",
+    "C:forge|chrono|01#02",
+    "V:forge_kill_chrono_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "组织偷了诛邪者那边的东西，诛邪者要求归还，她拒绝。偷的是什么没有说。",
+   "ev": [
+    "C:priest|chrono|01#03",
+    "C:priest|chrono|01#04",
+    "C:priest|chrono|01#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "用莫克双雄给的图纸弄到一颗伊克斯亚人木乃伊头骨，东西很快转手，她估计已经到布拉格了。",
+   "ev": [
+    "C:krill|chrono|02#01",
+    "C:krill|chrono|02#03",
+    "C:krill|chrono|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "岚梦追问布斯的德林杰手枪是谁偷的，她承认是组织干的，但说自己一个苏格兰人对美国古董没兴趣。",
+   "ev": [
+    "C:haze|chrono|02#01",
+    "C:haze|chrono|02#02",
+    "C:haze|chrono|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "手上有维里利安吊坠盒和《阿努比斯之书》。下一场展览的清单里还有菲尔法克斯的黑料和根特祭坛画。",
+   "ev": [
+    "C:fencer|chrono|03#03",
+    "C:fencer|chrono|03#05",
+    "C:chrono|wraith|03#02",
+    "C:chrono|wraith|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "拿柒的安全屋位置敲诈他，限他仪式结束前给答复。",
+   "ev": [
+    "C:gigawatt|chrono|02#01",
+    "C:gigawatt|chrono|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "组织计划趁仪式期间洗劫开尔文的家，她说同事可能已经进去过了。",
+   "ev": [
+    "C:kelvin|chrono|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "警告亚伯兰别再打听悖论的事，同时自己盯着他手里的宝书。",
+   "ev": [
+    "C:atlas|chrono|02#05",
+    "C:atlas|chrono|01#01",
+    "V:chrono_kill_atlas_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "答应赛凌，万一仪式失败，就试着帮她把别人的灵魂偷回来。她从没干过这种活，图的是新鲜。",
+   "ev": [
+    "C:unicorn|chrono|01#01",
+    "C:unicorn|chrono|01#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "有别的成员绑架过灵瓮，惹恼了市政女巫团。",
+   "ev": [
+    "V:spirit_jar_holder_stalls_chrono_03_idol"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "想完成最大的一票，让同伴心服口服。两边使者都拿同行的认可和组织里的地位诱惑她，她赛后惦记的是向议会报喜、给博物馆添展品。具体许什么愿没有明说。",
+  "ev": [
+   "V:patron_female_ally_chrono_start_04_announcer",
+   "V:patron_male_ally_chrono_start_01_announcer",
+   "V:patron_male_ally_chrono_start_02_announcer",
+   "V:chrono_ping_post_game_01_ping_2d",
+   "V:chrono_ping_post_game_02_ping_2d",
+   "C:krill|chrono|03#02"
+  ],
+  "certainty": "implied"
+ },
+ "personality": {
+  "zh": "爱开玩笑，好奇心重，干活讲究排场，见到好东西就想偷。有人看不起悖论时会当场翻脸。",
+  "ev": [
+   "C:inferno|chrono|02#04",
+   "C:nurse|chrono|01#03",
+   "C:astro|chrono|04#02",
+   "V:chrono_upgrade_power1_02_hero_3d"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "paradox_org",
+   "role_zh": "成员，和其他人共用“悖论”这个名字",
+   "status": "member",
+   "ev": [
+    "V:chrono_select_06_hero_3d",
+    "V:chrono_select_10_hero_3d",
+    "C:priest|chrono|02#02"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "atlas",
+   "score": -1,
+   "weight": 4,
+   "zh": "组织一直在关注他的调查。她警告他别再打听悖论，又盯上了他的宝书，不过说仪式当前，暂时不会找他麻烦。",
+   "ev": [
+    "C:atlas|chrono|02#01",
+    "C:atlas|chrono|02#05",
+    "C:atlas|chrono|03#03",
+    "V:chrono_kill_atlas_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 3,
+   "zh": "爱拿他的王室身份取乐，想借他接近他父亲和家族庄园，背地里叫他“布莱克莫的混球”。",
+   "ev": [
+    "C:fencer|chrono|02#01",
+    "C:fencer|chrono|02#03",
+    "V:chrono_kill_fencer_01_hero_3d",
+    "V:chrono_kill_fencer_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "baba",
+   "score": 0,
+   "weight": 2,
+   "zh": "聊得来，把城堡和高地牛的事都告诉了她。对“敢偷我就弄死你”的警告表示收到，赢了照样惦记她的长椅。",
+   "ev": [
+    "C:baba|chrono|01#06",
+    "C:baba|chrono|03#02",
+    "V:chrono_kill_baba_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 1,
+   "weight": 2,
+   "zh": "佩服他的做工，说他是精美的手艺活，还鼓励他想办法学乐器。",
+   "ev": [
+    "C:bebop|chrono|01#01",
+    "C:bebop|chrono|03#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 2,
+   "weight": 3,
+   "zh": "看过她的演出，觉得迷人，认为她是当飞贼的料。答应万一出事就帮她偷回一个灵魂。",
+   "ev": [
+    "C:unicorn|chrono|02#03",
+    "C:unicorn|chrono|03#07",
+    "C:unicorn|chrono|01#06",
+    "V:chrono_kill_unicorn_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "deadpack",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌他是见过最无聊的骷髅，反感一个向各国政府卖武器的人在她面前讲道德。想要他的喷气背包，甚至想把他整个偷走。",
+   "ev": [
+    "C:deadpack|chrono|01#03",
+    "C:deadpack|chrono|02#03",
+    "C:deadpack|chrono|03#11",
+    "V:chrono_kill_deadpack_01_hero_3d",
+    "V:chrono_kill_deadpack_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -2,
+   "weight": 3,
+   "zh": "并肩时还能客气配合，但听出他想拿她的同伴下手。杀他时直说他是怪物，早该除掉。",
+   "ev": [
+    "C:drifter|chrono|02#05",
+    "C:drifter|chrono|02#06",
+    "V:chrono_kill_drifter_02_hero_3d",
+    "V:chrono_kill_drifter_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 3,
+   "zh": "喜欢这位懂行的观众，答应下次展览保证让他进场。他问时间操控的原理时，她不肯白送。",
+   "ev": [
+    "C:dynamo|chrono|02#02",
+    "C:dynamo|chrono|02#04",
+    "C:dynamo|chrono|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 0,
+   "weight": 3,
+   "zh": "好心提前通知她，悖论会有人来取那只巫妖之手，自己也很想要。拉她合伙挖死人的秘密被拒，嫌她无聊。",
+   "ev": [
+    "C:necro|chrono|02#01",
+    "C:necro|chrono|03#01",
+    "C:necro|chrono|03#03",
+    "V:chrono_kill_necro_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 0,
+   "weight": 3,
+   "zh": "知道他是传奇，见面后嫌他没意思。想让他带自己进拜克斯特协会的庄园，被拒后也没死心。",
+   "ev": [
+    "C:orion|chrono|02#03",
+    "C:orion|chrono|02#05",
+    "C:orion|chrono|01#05",
+    "V:chrono_kill_orion_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": -1,
+   "weight": 3,
+   "zh": "请她在 OSIC 的馆藏部门替自己美言，被一口回绝。看不起 OSIC，但承认岚梦不信任她是聪明的。",
+   "ev": [
+    "C:haze|chrono|01#01",
+    "C:haze|chrono|03#03",
+    "V:chrono_kill_haze_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 0,
+   "weight": 3,
+   "zh": "提醒她别信 OSIC，说双方目标不一致。被嘲笑打扮时不高兴，还想要她那把有来历的左轮。",
+   "ev": [
+    "C:astro|chrono|02#03",
+    "C:astro|chrono|04#02",
+    "V:chrono_kill_astro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 1,
+   "weight": 2,
+   "zh": "不信他只是个酒保，对他以前干过的事很感兴趣。嫌他的打法太直白，也觉得他久不出手，退步了。",
+   "ev": [
+    "C:inferno|chrono|01#03",
+    "C:inferno|chrono|01#05",
+    "C:inferno|chrono|03#03",
+    "V:chrono_kill_inferno_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": -1,
+   "weight": 3,
+   "zh": "叫她“那个好姐妹”，知道她住在阿若悠家。被骂是罪犯时，辩称自己只是把公众该看的东西挪个地方，叫她别烦自己。",
+   "ev": [
+    "C:tengu|chrono|03#01",
+    "C:tengu|chrono|03#03",
+    "C:tengu|chrono|02#06",
+    "V:chrono_kill_tengu_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 0,
+   "weight": 4,
+   "zh": "说悖论很敬重他，因为探险家就是专偷死人的贼，敬重的方式是计划去他家偷东西。被他说教后，把他当成新的捉弄对象。",
+   "ev": [
+    "C:kelvin|chrono|01#03",
+    "C:kelvin|chrono|03#01",
+    "C:kelvin|chrono|03#03",
+    "V:chrono_kill_kelvin_03_hero_3d",
+    "V:chrono_kill_kelvin_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -1,
+   "weight": 4,
+   "zh": "偷过她家的画还拿这事逗她，说被悖论偷过的人正适合捉弄。被批评展览老套做作时很不服气。",
+   "ev": [
+    "C:ghost|chrono|01#06",
+    "C:ghost|chrono|02#04",
+    "V:chrono_kill_ghost_03_hero_3d",
+    "V:chrono_kill_ghost_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": -1,
+   "weight": 4,
+   "zh": "偷了她的东西毫无歉意，还想要她的研究成果和她替菲尔法克斯守着的秘密。",
+   "ev": [
+    "C:forge|chrono|01#02",
+    "C:forge|chrono|02#03",
+    "V:chrono_kill_forge_01_hero_3d",
+    "V:chrono_kill_forge_02_hero_3d",
+    "V:chrono_kill_forge_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 1,
+   "weight": 4,
+   "zh": "合作过的同行，用过他们的图纸，也喜欢这两位。但听说他们想偷悖论博物馆，认真警告他们别动手。",
+   "ev": [
+    "C:krill|chrono|02#01",
+    "C:krill|chrono|01#01",
+    "C:krill|chrono|01#05",
+    "V:chrono_kill_krill_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nurse",
+   "score": -1,
+   "weight": 3,
+   "zh": "越不让看越想偷她那只包。她想要悖论收藏的“拉撒路蘑菇”去救人，悖论说这事自己做不了主。",
+   "ev": [
+    "C:nurse|chrono|01#05",
+    "C:nurse|chrono|03#02",
+    "C:nurse|chrono|03#06",
+    "V:chrono_kill_nurse_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -1,
+   "weight": 4,
+   "zh": "承认他名不虚传，也觉得他疯了。敢拿他的安全屋位置敲诈他，又对他想私下委托的事感到好奇。",
+   "ev": [
+    "C:gigawatt|chrono|02#01",
+    "C:gigawatt|chrono|02#05",
+    "C:gigawatt|chrono|03#04",
+    "V:chrono_kill_gigawatt_03_hero_3d",
+    "V:chrono_kill_gigawatt_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": -1,
+   "weight": 3,
+   "zh": "瞧不起她，说她身上没有值得偷的东西。同时警告她别打自己那笔悬赏的主意。",
+   "ev": [
+    "C:werewolf|chrono|01#02",
+    "C:werewolf|chrono|02#02",
+    "C:werewolf|chrono|03#05",
+    "V:chrono_kill_werewolf_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chessmaster",
+   "score": 0,
+   "weight": 3,
+   "zh": "约他仪式后下棋，还想加点赌注。嫌他问题太多，怀疑他身上带着窃听器。",
+   "ev": [
+    "C:chessmaster|chrono|03#01",
+    "C:chessmaster|chrono|03#03",
+    "C:chessmaster|chrono|02#04",
+    "V:chrono_kill_chessmaster_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -2,
+   "weight": 4,
+   "zh": "当面叫他罗克神父，拒绝归还偷走的东西。早料到会有人派他来追自己。她说悖论像一家人，被他骂成贼窝，反过来觉得他可悲。",
+   "ev": [
+    "C:priest|chrono|01#02",
+    "C:priest|chrono|01#06",
+    "C:priest|chrono|02#04",
+    "V:chrono_kill_priest_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": 1,
+   "weight": 3,
+   "zh": "对这位粉丝很好，答应仪式后让她先看下一场快闪展。觉得她再磨练一阵，也许会变成值得偷的画家。",
+   "ev": [
+    "C:artist|chrono|02#04",
+    "C:artist|chrono|02#06",
+    "V:chrono_kill_artist_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": 1,
+   "weight": 3,
+   "zh": "互相欣赏，都觉得赢要赢得漂亮。翻脸时强调悖论不欠她什么，也不归她管。",
+   "ev": [
+    "C:chrono|wraith|02#01",
+    "C:chrono|wraith|02#02",
+    "V:chrono_kill_wraith_02_hero_3d",
+    "V:chrono_kill_wraith_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -1,
+   "weight": 3,
+   "zh": "认为她丢了贼这一行的脸，说她坐牢的时间比在外面还长，想入伙先得变成有意思的人。但也承认喜欢她能惹事。",
+   "ev": [
+    "C:chrono|viper|03#02",
+    "C:chrono|viper|01#04",
+    "C:chrono|viper|02#03",
+    "V:chrono_kill_viper_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": -1,
+   "weight": 4,
+   "zh": "想把装着那沙拉的瓶子摆进悖论博物馆，提出交出镇尼就放他走。嫌他太严肃。",
+   "ev": [
+    "V:chrono_kill_mirage_01_hero_3d",
+    "V:chrono_kill_mirage_02_hero_3d",
+    "V:chrono_kill_mirage_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": -1,
+   "weight": 4,
+   "zh": "认出口袋就是菲尔法克斯的继承人艾伦，当面叫破真名，还想要那只手提箱。",
+   "ev": [
+    "V:chrono_kill_synth_02_hero_3d",
+    "V:chrono_kill_synth_03_hero_3d",
+    "V:chrono_kill_synth_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": 0,
+   "weight": 3,
+   "zh": "一直想进巴隆妮斯酒店挖秘密，被他挡在外面。承认他很聪明。",
+   "ev": [
+    "V:chrono_kill_doorman_02_hero_3d",
+    "V:chrono_kill_doorman_03_hero_3d",
+    "V:chrono_kill_doorman_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ratking",
+   "score": -1,
+   "weight": 3,
+   "zh": "不许他抢在自己前面偷走一整座岛，还想把他的王冠送进博物馆，嫌他的老鼠脏。",
+   "ev": [
+    "V:chrono_kill_ratking_01_hero_3d",
+    "V:chrono_kill_ratking_03_hero_3d",
+    "V:chrono_kill_ratking_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -2,
+   "weight": 3,
+   "zh": "表明悖论绝不会向第七月低头，也不承认第七月能管纽约。想偷她的剑。",
+   "ev": [
+    "V:chrono_kill_yamato_01_hero_3d",
+    "V:chrono_kill_yamato_02_hero_3d",
+    "V:chrono_kill_yamato_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得她挺迷人，杀了有点可惜，但不当她是对手。",
+   "ev": [
+    "V:chrono_kill_nano_02_hero_3d",
+    "V:chrono_kill_nano_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌他话多，叫他别光嚷嚷自己的问题，动手去解决。",
+   "ev": [
+    "V:chrono_kill_punkgoat_01_hero_3d",
+    "V:chrono_kill_punkgoat_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -1,
+   "weight": 2,
+   "zh": "叫他自大狂，说他没搞懂这场架是按谁的规矩打。",
+   "ev": [
+    "V:chrono_kill_lash_03_hero_3d",
+    "V:chrono_kill_lash_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 2,
+   "zh": "当她是被宠坏的小鬼，讽刺她是爸妈花钱找人变成的血族。",
+   "ev": [
+    "V:chrono_kill_vampirebat_03_hero_3d",
+    "V:chrono_kill_vampirebat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 0,
+   "weight": 2,
+   "zh": "猜她手里有值得偷的珍本，说她讲故事，悖论揭真相。",
+   "ev": [
+    "V:chrono_kill_bookworm_01_hero_3d",
+    "V:chrono_kill_bookworm_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 0,
+   "weight": 2,
+   "zh": "觉得他是迷人的小生物，盘算着仪式搞砸就把他绑去博物馆。",
+   "ev": [
+    "V:chrono_kill_familiar_02_hero_3d",
+    "V:chrono_kill_familiar_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": -1,
+   "weight": 2,
+   "zh": "把他看成拜克斯特协会的跑腿。",
+   "ev": [
+    "V:chrono_kill_shiv_02_hero_3d",
+    "V:chrono_kill_shiv_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌他们是廉价魔术师，表演很烂，不该来这种地方。",
+   "ev": [
+    "V:chrono_kill_magician_01_hero_3d",
+    "V:chrono_kill_magician_02_hero_3d",
+    "V:chrono_kill_magician_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 0,
+   "weight": 2,
+   "zh": "劝他多笑笑，说他一个人永远找不到答案。",
+   "ev": [
+    "V:chrono_kill_frank_03_hero_3d",
+    "V:chrono_kill_frank_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": -1,
+   "weight": 1,
+   "zh": "不觉得她有威胁，说她挑错了目标。",
+   "ev": [
+    "V:chrono_kill_hornet_02_hero_3d",
+    "V:chrono_kill_hornet_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得他可爱，想在自己的安全屋里也放一个他的方块。",
+   "ev": [
+    "V:chrono_kill_viscous_03_hero_3d",
+    "V:chrono_ally_viscous_clutch_cube_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": 0,
+   "weight": 2,
+   "zh": "欣赏他的信念，同时提醒他别只盯着守护神，该防的是自己。",
+   "ev": [
+    "V:chrono_kill_warden_04_hero_3d",
+    "V:chrono_kill_warden_05_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "ghost",
+   "b": "chrono",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "悖论偷走了盖斯特亡夫的画，盖斯特要不回来，说为了报复悖论已经等了 50 年。",
+   "ev": [
+    "C:ghost|chrono|01#01",
+    "C:ghost|chrono|01#06",
+    "V:ghost_kill_chrono_01_hero_3d",
+    "V:ghost_kill_chrono_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chrono",
+   "b": "mirage",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "悖论想把装着那沙拉的瓶子收进博物馆，蜃景放话说镇尼不拆掉悖论不罢休。",
+   "ev": [
+    "V:chrono_kill_mirage_01_hero_3d",
+    "V:chrono_kill_mirage_02_hero_3d",
+    "V:mirage_kill_chrono_01_hero_3d",
+    "V:mirage_kill_chrono_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "chrono",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "悖论偷了诛邪者一方的东西，拒不归还。她早就料到会有人派诛邪者来追自己。",
+   "ev": [
+    "C:priest|chrono|01#03",
+    "C:priest|chrono|01#04",
+    "V:chrono_kill_priest_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "forge",
+   "b": "chrono",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "悖论反复偷麦金妮的东西，还想闯她的实验室，麦金妮让她离远点。",
+   "ev": [
+    "C:forge|chrono|01#01",
+    "C:forge|chrono|01#02",
+    "V:forge_kill_chrono_02_hero_3d",
+    "V:chrono_kill_forge_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "gigawatt",
+   "b": "chrono",
+   "type": "pact",
+   "dir": "both",
+   "weight": 4,
+   "zh": "两笔没谈完的买卖：她用安全屋的位置敲诈柒，期限到仪式结束；柒则想私下委托她办一件事，约好之后再谈。",
+   "ev": [
+    "C:gigawatt|chrono|02#01",
+    "C:gigawatt|chrono|02#05",
+    "C:gigawatt|chrono|03#03",
+    "C:gigawatt|chrono|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "chrono",
+   "type": "pact",
+   "dir": "both",
+   "weight": 4,
+   "zh": "莫克双雄给过她图纸，她据此弄到一颗伊克斯亚人木乃伊头骨。",
+   "ev": [
+    "C:krill|chrono|02#01",
+    "C:krill|chrono|02#02",
+    "C:krill|chrono|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "atlas",
+   "b": "chrono",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "亚伯兰在打听悖论，悖论也一直在关注他。她要求他停手，他只说会记住。",
+   "ev": [
+    "C:atlas|chrono|02#01",
+    "C:atlas|chrono|02#05",
+    "C:atlas|chrono|02#06",
+    "C:atlas|chrono|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chrono",
+   "b": "synth",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "她知道口袋就是艾伦·菲尔法克斯。口袋以前是悖论的粉丝，现在觉得她只是又一个有钱的混蛋。",
+   "ev": [
+    "V:chrono_kill_synth_05_hero_3d",
+    "V:chrono_kill_synth_02_hero_3d",
+    "V:synth_kill_chrono_03_hero_3d",
+    "V:synth_kill_chrono_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:paradox_org",
+   "b": "org:fairfax",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "悖论把菲尔法克斯的黑料列进下一场展览，菲尔法克斯的人警告她别再搞商业间谍。",
+   "ev": [
+    "C:chrono|wraith|03#04",
+    "V:deadpack_kill_chrono_03_hero_3d",
+    "V:deadpack_kill_chrono_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:paradox_org",
+   "b": "org:baxter",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "曾有悖论成员去拜克斯特协会行窃，结局不好。她知道那人的下场，仍想混进庄园。",
+   "ev": [
+    "C:orion|chrono|02#01",
+    "C:orion|chrono|02#03"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "unicorn",
+   "b": "chrono",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "说好了，如果仪式失败，她就试着帮赛凌偷回一个人的灵魂。",
+   "ev": [
+    "C:unicorn|chrono|01#01",
+    "C:unicorn|chrono|01#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "dynamo",
+   "b": "chrono",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "奇能带玛拉看过上一场快闪展，对悖论很着迷。她答应下次保证让他进场。",
+   "ev": [
+    "C:dynamo|chrono|02#01",
+    "C:dynamo|chrono|02#03",
+    "C:dynamo|chrono|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "artist",
+   "b": "chrono",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "阿紫看过三次悖论博物馆，是铁杆粉丝。她答应仪式后让阿紫抢先看下一场。",
+   "ev": [
+    "C:artist|chrono|02#01",
+    "C:artist|chrono|02#04",
+    "C:artist|chrono|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "wraith",
+   "b": "chrono",
+   "type": "admire",
+   "dir": "both",
+   "weight": 3,
+   "zh": "两人都讲究赢得漂亮，互相欣赏，灵魅还追着问下一场展览什么时候开。",
+   "ev": [
+    "C:chrono|wraith|02#01",
+    "C:chrono|wraith|02#02",
+    "C:chrono|wraith|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chrono",
+   "b": "viper",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "蝰邪想入伙，她嫌人家不够有意思，丢同行的脸。蝰邪还被悖论博物馆赶出去过。",
+   "ev": [
+    "C:chrono|viper|01#01",
+    "C:chrono|viper|01#04",
+    "V:chrono_kill_viper_02_hero_3d",
+    "V:viper_kill_chrono_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chrono",
+   "b": "doorman",
+   "type": "rival",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她想闯进巴隆妮斯酒店挖秘密，门侍连一个杯垫都不许她带走。",
+   "ev": [
+    "V:chrono_kill_doorman_02_hero_3d",
+    "V:chrono_kill_doorman_03_hero_3d",
+    "V:doorman_kill_chrono_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "chrono",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "她头上有一笔悬赏，西尔芙是赏金猎人。她警告西尔芙别打这个主意，西尔芙说真想抓她，她也拦不住。",
+   "ev": [
+    "C:werewolf|chrono|02#02",
+    "C:werewolf|chrono|02#03",
+    "V:chrono_kill_werewolf_02_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "chrono",
+   "b": "chessmaster",
+   "type": "rival",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她约所罗门在仪式后下一盘带赌注的棋，说好之后再谈。所罗门那半边的台词缺失。",
+   "ev": [
+    "C:chessmaster|chrono|03#01",
+    "C:chessmaster|chrono|03#03",
+    "C:chessmaster|chrono|03#06"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "ratking",
+   "b": "org:paradox_org",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "有悖论成员偷过鼠王的东西。他分不清是哪一个，说你们都得死。",
+   "ev": [
+    "V:ratking_kill_chrono_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:paradox_org",
+   "b": "org:seventh_moon",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她声明悖论不会向第七月低头，第七月也管不了纽约。",
+   "ev": [
+    "V:chrono_kill_yamato_01_hero_3d",
+    "V:chrono_kill_yamato_02_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "chrono",
+   "b": "npc:new_paradox_art",
+   "type": "work",
+   "dir": "both",
+   "weight": 3,
+   "zh": "另一位也叫“悖论”的成员，专偷艺术品。她说这人是混蛋，但论偷画他最强。",
+   "ev": [
+    "C:artist|chrono|03#02",
+    "C:artist|chrono|03#04"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "new_paradox_art",
+   "en": "Paradox (the art thief)",
+   "zh": "悖论（偷画的那位）",
+   "who_zh": "组织里的另一名成员，男性，专攻艺术品盗窃。说明“悖论”是大家共用的名字。",
+   "ev": [
+    "C:artist|chrono|03#02",
+    "C:artist|chrono|03#04"
+   ]
+  },
+  {
+   "id": "new_paradox_council",
+   "en": "The Paradox Council",
+   "zh": "悖论议会",
+   "who_zh": "组织里的管理层。她赢了就想向他们报喜，门侍也拿他们来吓唬她。",
+   "ev": [
+    "V:chrono_ping_post_game_01_ping_2d",
+    "V:doorman_power4_on_chrono_short_ability_3d"
+   ]
+  },
+  {
+   "id": "johann",
+   "en": "Johann Geist",
+   "zh": "约翰·盖斯特",
+   "who_zh": "盖斯特夫人的亡夫，画家。他的一幅画在悖论手里。",
+   "ev": [
+    "C:ghost|chrono|01#01",
+    "V:newscaster_headline_69_newscaster"
+   ]
+  },
+  {
+   "id": "dion",
+   "en": "Nashala Dion",
+   "zh": "那沙拉·迪昂",
+   "who_zh": "住在瓶子里的镇尼大使，悖论想把她连瓶子一起展出。",
+   "ev": [
+    "V:chrono_kill_mirage_01_hero_3d",
+    "V:mirage_kill_chrono_01_hero_3d"
+   ]
+  },
+  {
+   "id": "urn",
+   "en": "Soul Urn",
+   "zh": "灵瓮",
+   "who_zh": "她的一个同伙绑架过它，它因此对她很警惕，后来又觉得在博物馆里养老也不错。",
+   "ev": [
+    "V:spirit_jar_holder_stalls_chrono_03_idol",
+    "V:spirit_jar_holder_stalls_chrono_05_idol"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:chrono_select_01_hero_3d",
+   "zh": "时候到了，人人都得死……枪只是让它快一点。"
+  },
+  {
+   "ev": "V:chrono_select_06_hero_3d",
+   "zh": "为了加入悖论，我放弃了自己的名字。再选一次，我还是乐意。"
+  },
+  {
+   "ev": "V:chrono_select_04_hero_3d",
+   "zh": "时间旅行这种事不存在……暂时。"
+  },
+  {
+   "ev": "C:baba|chrono|02#04",
+   "zh": "其实偷东西是我花时间最少的一项。干一票，五成是调查，四成是采购和准备，8% 是度假，真正动手偷只占 2%。"
+  },
+  {
+   "ev": "C:ghost|chrono|03#04",
+   "zh": "我们就是一群闲得发慌的有钱人，偷了东西当然要拿出来吹。"
+  },
+  {
+   "ev": "V:chrono_ping_post_game_03_ping_2d",
+   "zh": "我怎么说的来着，悖论势在必得。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "鱼缸头盔：名牌中央是椭圆头盔，里面的液体是沙漏形状。悬停时整个头盔倒转，沙子重新往下流。",
+   "ev": [
+    "C:astro|chrono|03#03",
+    "V:familiar_kill_chrono_02_hero_3d",
+    "V:artist_portrait_chrono_04_ability_3d"
+   ]
+  },
+  {
+   "zh": "蓝花：衣襟上别一朵蓝花，悬停时掉一片花瓣，花瓣落到一半停住，再倒着飞回原位。",
+   "ev": [
+    "V:punkgoat_kill_chrono_03_hero_3d",
+    "V:artist_portrait_chrono_03_ability_3d"
+   ]
+  },
+  {
+   "zh": "快闪博物馆展签：悬停时弹出一排小展柜，依次是荷马半身像、《阿努比斯之书》、根特祭坛画、维里利安吊坠盒，其中一个柜子空着，标签写着“即将到馆：那沙拉的瓶子”。",
+   "ev": [
+    "C:ghost|chrono|02#06",
+    "C:chrono|wraith|03#04",
+    "C:fencer|chrono|03#03",
+    "V:chrono_kill_mirage_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "换位：点击时她的名牌和旁边一块名牌瞬间互换位置，停一秒再换回来。",
+   "ev": [
+    "V:chrono_upgrade_power4_08_hero_3d",
+    "V:chrono_upgrade_power4_09_hero_3d"
+   ]
+  },
+  {
+   "zh": "顺手牵羊：线连到谁，就从谁的名牌上飞来一件小东西，比如宝书、左轮、手提箱、王冠。",
+   "ev": [
+    "V:chrono_kill_atlas_05_hero_3d",
+    "V:chrono_kill_astro_05_hero_3d",
+    "V:chrono_kill_synth_03_hero_3d",
+    "V:chrono_kill_ratking_04_hero_3d"
+   ]
+  },
+  {
+   "zh": "高地牛彩蛋：连续悬停几次后，名牌角落探出一头长毛高地牛。",
+   "ev": [
+    "C:baba|chrono|03#02"
+   ]
+  },
+  {
+   "zh": "一票的时间分配：背面放一只怀表样的圆盘，按 50%、40%、8%、2% 分成调查、准备、度假、动手四格。",
+   "ev": [
+    "C:baba|chrono|02#04"
+   ]
+  },
+  {
+   "zh": "本名栏：写着名字的地方被涂黑，悬停时只显示“悖论”。",
+   "ev": [
+    "V:chrono_select_06_hero_3d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 把根特祭坛画、菲尔法克斯黑料都算成已经偷到手。原话是在说“还在弄几件藏品”之后报出的清单，只有《阿努比斯之书》她在和阿波罗的对话里明说已经有了。",
+  "wiki 说约翰·盖斯特的画是 50 年前被偷的。官方只有盖斯特“我等了 50 年”和“你有我丈夫的画”两句，没有直接说画是哪年丢的。",
+  "wiki 说悖论一直在反复尝试偷那沙拉。官方台词只有想要和放话，“悖论什么时候才长记性”算暗示，没有具体的行窃经过。",
+  "wiki 说她害怕在议会面前丢脸。这只来自门侍的一句嘲讽，她自己没有说过。",
+  "wiki 说她答应帮赛凌偷莱尼的灵魂。对话里只说“某个人的灵魂”，没有点名。",
+  "wiki 说柒的安全屋在地道里。她和柒的对话没有提到安全屋在哪。",
+  "wiki 收录了一版被删的背景（净资产超过多数发达国家的 GDP）和《Neon Prime》里她是首领的设定，现行官方背景里都没有，未采用。",
+  "官方简中把 An artifact of time 译成“时间开了个小差造成的故障”，和英文意思有出入。"
+ ],
+ "open_questions": [
+  "她到底想许什么愿，没有台词明说。隐王使者也只说“期待看你要什么”。",
+  "悖论是共用的名字，所以对方说“悖论偷了我”时，多数情况分不清是不是她本人干的。最明确由她本人经手的是用莫克双雄图纸偷头骨那件。",
+  "诛邪者被偷走的是什么、鼠王被偷走的是什么，都没有说。",
+  "谁对她发了悬赏，没有说。",
+  "她叫青藤“那个好姐妹”，另一个不好的姐妹指谁，对话里没有点名。",
+  "她和空骨丹尼、所罗门的对话只有她这一半，对方的台词在官方文本里缺失。她和蜃景没有开局对话，关系全部来自击杀台词。",
+  "击杀诛邪者的“早就在想他们什么时候派你来追我”没说“他们”是谁。"
+ ]
+}

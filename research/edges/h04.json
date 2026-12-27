@@ -1,0 +1,1153 @@
+[
+ {
+  "id": "familiar|haze",
+  "a": "familiar",
+  "b": "haze",
+  "tier": 1,
+  "type": "family",
+  "dir": "both",
+  "implied": false,
+  "also": "friend",
+  "branch": null,
+  "title_zh": "不认账的妈妈",
+  "tag_ab": "算是妈妈",
+  "tag_ba": "要送回家的娃",
+  "story_zh": "雷姆从梦境世界流落到纽约，管岚梦叫妈妈。岚梦回他“我不是”，却答应送他回家，也承认两人是朋友。他为自己惹过的麻烦道歉，她说没事，见到他挺高兴。",
+  "view_ab": {
+   "score": 3,
+   "zh": "说她就算不是也差不多是他妈，信她，睡着了还说爱她，只怕她生气"
+  },
+  "view_ba": {
+   "score": 3,
+   "zh": "不认“妈妈”这个叫法，但要亲自送他回家。对他下手时求他原谅，自责没护住他"
+  },
+  "quotes": [
+   {
+    "ev": "C:familiar|haze|02#01",
+    "zh": "我会送你回家。"
+   },
+   {
+    "ev": "C:familiar|haze|02#02",
+    "zh": "我信你，你是我妈妈。"
+   },
+   {
+    "ev": "C:familiar|haze|03#04",
+    "zh": "我们当然是朋友。"
+   }
+  ],
+  "note": "两边档案一个写 implied 一个写 stated。我按“当家人看”定 family，叫妈妈、答应送回家、承认是朋友都是原话，写 false。没写进正文的推断：他是从岚梦的梦里来的（只有“She's me”等暗示）、婆婆在公园看见的孩子就是他、kinda-dad 是马洛。没有台词说 OSIC 在抓他。"
+ },
+ {
+  "id": "gigawatt|haze",
+  "a": "gigawatt",
+  "b": "haze",
+  "tier": 1,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": false,
+  "also": "pact",
+  "branch": null,
+  "title_zh": "十六小时停火",
+  "tag_ab": "盯梢的睡魔",
+  "tag_ba": "盯很久的逃犯",
+  "story_zh": "柒从永寂黑渊越狱后躲在纽约，岚梦盯了他很久。这回同队，两人先谈好价：召唤完守护神，隔多久再翻脸？柒知道48小时是做梦，还价16小时，岚梦说可以。",
+  "view_ab": {
+   "score": -1,
+   "zh": "爱拿她跟逃犯并肩这事逗她，夸她有本事，也断定OSIC永远拦不住自己"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "早就梦想着亲手解决他，同队也只肯给16小时停火"
+  },
+  "quotes": [
+   {
+    "ev": "C:gigawatt|haze|03#01",
+    "zh": "召唤完守护神，你想隔多久我们再翻脸？"
+   },
+   {
+    "ev": "C:gigawatt|haze|03#04",
+    "zh": "16小时？"
+   },
+   {
+    "ev": "V:haze_kill_gigawatt_03_hero_3d",
+    "zh": "告诉你个秘密，柒……我做梦都在等这一刻。"
+   }
+  ],
+  "note": "算“当面说好要动手”的。wiki 说她奉命刺杀柒，官方台词没有这道命令，所以只写盯了很久。柒躲着联邦探员出自他的官方背景。"
+ },
+ {
+  "id": "astro|haze",
+  "a": "astro",
+  "b": "haze",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": "rival",
+  "branch": null,
+  "title_zh": "说好的搭档",
+  "tag_ab": "不讨厌的探员",
+  "tag_ba": "有档案的警长",
+  "story_zh": "岚梦看过哈雷黛的档案，觉得她能胜任，代表OSIC来谈合作。哈雷黛说只要不挡路，跟谁都行，还排好了打法：你催眠，我套人，你开枪。真成了对手，岚梦就要她把游吟杀手留给OSIC。",
+  "view_ab": {
+   "score": 1,
+   "zh": "对OSIC有戒心，听说自己有档案更不自在，但承认岚梦虽是联邦的人，人还不错"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "觉得她能胜任，愿意搭档；成了对手就说她比不上她祖父，让专业人士来接手"
+  },
+  "quotes": [
+   {
+    "ev": "C:haze|astro|03#02",
+    "zh": "你把他们弄睡，我把他们套住。然后你开枪？"
+   },
+   {
+    "ev": "V:astro_ally_haze_interrupt_with_finesse_01_hero_3d",
+    "zh": "你虽然是联邦的人，不过还行，岚梦……"
+   },
+   {
+    "ev": "V:haze_kill_astro_04_hero_3d",
+    "zh": "游吟杀手就交给OSIC吧。"
+   }
+  ],
+  "note": "岚梦档案给了权重 4，我降到 tier 2：正式语音里只有当场的合作和对案子归谁的争执。视觉小说 OSIC 线有“擅闯她的梦、拦住她没让她越线”，未上线且 W: 引用过不了校验，没写进正文，branch 留 null。"
+ },
+ {
+  "id": "haze|yamato",
+  "a": "haze",
+  "b": "yamato",
+  "tier": 2,
+  "type": "hunt",
+  "dir": "a>b",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "盯着第七月",
+  "tag_ab": "暂不动的帮主",
+  "tag_ba": "钻脑子的探员",
+  "story_zh": "岚梦当面告诉大和：我们在盯着你。眼下第七月太小，OSIC懒得花人手；等它从帮派长成大集团，上级就会考虑派她趁大和睡着时动手。大和说不在乎，还说岚梦迟早要听第七月的。",
+  "view_ab": {
+   "score": -2,
+   "zh": "有言在先：别越界。第七月还小就先盯着，做大了再说"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "叫她别钻进自己脑子，被警告也不当回事"
+  },
+  "quotes": [
+   {
+    "ev": "C:yamato|haze|03#04",
+    "zh": "等它做得够大，就不叫帮派，叫犯罪集团了。一般到那时候，上级就会开始考虑让我趁你睡着把你杀了。"
+   },
+   {
+    "ev": "C:yamato|haze|01#01",
+    "zh": "别进我的脑子，梦行者。"
+   },
+   {
+    "ev": "C:yamato|haze|02#02",
+    "zh": "我不在乎。"
+   }
+  ],
+  "note": "只是盯着，杀人是有条件的将来时，所以 tier 2、hunt，不写成追杀。大和档案给了权重 4 和 enemy，我把 enemy 放到 also。大和的日语台词官方文本只写 Speaks Japanese，没有采用。"
+ },
+ {
+  "id": "haze|kelvin",
+  "a": "haze",
+  "b": "kelvin",
+  "tier": 2,
+  "type": "pact",
+  "dir": "a>b",
+  "implied": false,
+  "also": "hunt",
+  "branch": null,
+  "title_zh": "写报告的空档",
+  "tag_ab": "要问话的死人",
+  "tag_ba": "网开一面的人",
+  "story_zh": "OSIC想问清楚开尔文的身体是怎么回事，岚梦来传话。他问自己仪式后是不是该“不方便见人”，岚梦说：我写报告那段时间，你干什么是你的事。开尔文听懂了，道了谢。",
+  "view_ab": {
+   "score": 1,
+   "zh": "公事照办，人情照给；动手时也说敬他，夸他扛得住"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "感谢她放自己一马，佩服她的本事，也清楚这女人有多危险"
+  },
+  "quotes": [
+   {
+    "ev": "C:haze|kelvin|02#04",
+    "zh": "这么说，仪式结束后我最好……让人找不着？"
+   },
+   {
+    "ev": "C:haze|kelvin|02#05",
+    "zh": "我写报告的时候，你的时间怎么用，全看你自己。"
+   },
+   {
+    "ev": "C:haze|kelvin|02#06",
+    "zh": "谢谢你。"
+   }
+  ],
+  "note": "档案写 ally，14 种里没有，按“人情”定 pact，岚梦是给人情的一方。放他走是暗示，但开尔文当场接话道谢，意思清楚，写 false。没有过去，定 tier 2。"
+ },
+ {
+  "id": "haze|viscous",
+  "a": "haze",
+  "b": "viscous",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "一起防着深海",
+  "tag_ab": "深海知情人",
+  "tag_ba": "肯认真听的人",
+  "story_zh": "岚梦要魔液在仪式后讲讲深海里那个恶魔。魔液说到时候恶魔就没了，她说可能还有别的，OSIC得有准备。魔液谢她肯把深海秘境的麻烦当回事，她说那迟早也会变成陆地上的麻烦。",
+  "view_ab": {
+   "score": 1,
+   "zh": "把他说的深海威胁当正事，还老实告诉他自己平时拉大提琴"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "感谢她认真对待深海的事；成了对手，又松口气说少了个吓人的政府杀手"
+  },
+  "quotes": [
+   {
+    "ev": "C:haze|viscous|03#01",
+    "zh": "谢谢你帮忙，岚梦，不是谁都把深海秘境的问题当真的。"
+   },
+   {
+    "ev": "C:haze|viscous|03#02",
+    "zh": "我们又不是活在真空里。深海秘境出了问题，迟早会变成陆地上的问题。"
+   }
+  ],
+  "note": "魔液档案给权重 4，降为 tier 2：只有当场的约定，而且魔液没有明确答应去汇报。魔液看岚梦从 +2 调到 +1，他打倒她时说过政府杀手很吓人。"
+ },
+ {
+  "id": "haze|mirage",
+  "a": "haze",
+  "b": "mirage",
+  "tier": 2,
+  "type": "admire",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "都守纪律的人",
+  "tag_ab": "想买地的保镖",
+  "tag_ba": "有纪律的同行",
+  "story_zh": "两人都欣赏对方有纪律。蜃景盼着这是镇尼和美国合作的开头，岚梦说她不是搞政治的，帮不上买怀俄明的忙。成了对手，她怪镇尼绕开官方渠道，但还是说敬重他。",
+  "view_ab": {
+   "score": 1,
+   "zh": "难得碰上有纪律的搭档，敬重他，但不认可镇尼靠仪式拿地"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "同样欣赏她；真对上了就要OSIC别挡路，还怀疑她是不是奉命行事"
+  },
+  "quotes": [
+   {
+    "ev": "C:haze|mirage|02#01",
+    "zh": "能跟另一个有纪律的人共事，挺好。"
+   },
+   {
+    "ev": "C:haze|mirage|02#02",
+    "zh": "彼此彼此。"
+   },
+   {
+    "ev": "V:haze_kill_mirage_01_hero_3d",
+    "zh": "镇尼竟敢绕开官方渠道！"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "haze|warden",
+  "a": "haze",
+  "b": "warden",
+  "tier": 2,
+  "type": "rival",
+  "dir": "both",
+  "implied": false,
+  "also": "admire",
+  "branch": null,
+  "title_zh": "谁来守纽约",
+  "tag_ab": "自封的义警",
+  "tag_ba": "值得学的睡魔",
+  "story_zh": "两人都佩服对方训练有素。站到对面就谁也不认谁：岚梦说义警不过是自我膨胀的罪犯，纽约有她在，用不着沃督；沃督说这局面OSIC应付不来，也不吃她吓唬人那套。",
+  "view_ab": {
+   "score": 0,
+   "zh": "佩服他有信念，也笑他除了开枪该有个别的爱好；为敌时当他是罪犯"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "看她出手觉得能学到东西，但认为OSIC没本事管这事"
+  },
+  "quotes": [
+   {
+    "ev": "V:haze_kill_warden_02_hero_3d",
+    "zh": "纽约不需要你，沃督。有我在。"
+   },
+   {
+    "ev": "V:warden_kill_haze_02_hero_3d",
+    "zh": "OSIC根本应付不来。"
+   },
+   {
+    "ev": "V:warden_ally_haze_big_ult_03_hero_3d",
+    "zh": "看她出手，我都能学几招……"
+   }
+  ],
+  "note": "三段对话都只有岚梦的半边，沃督问了什么不知道，没有补猜，也没写进正文。正文全部来自两边的单句台词，所以 implied 写 false。"
+ },
+ {
+  "id": "haze|nurse",
+  "a": "haze",
+  "b": "nurse",
+  "tier": 2,
+  "type": "admire",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "同是专业人士",
+  "tag_ab": "同道的护士",
+  "tag_ba": "难得的行家",
+  "story_zh": "亥芮护士庆幸和专业人士分在一队，岚梦说彼此彼此。亥芮觉得救人很满足，可惜手段常不受人待见，岚梦说自己也一样。成了对手，亥芮就放话：病房一切合规，OSIC随便查。",
+  "view_ab": {
+   "score": 1,
+   "zh": "当她是同类：都在救人，手段都不讨喜。觉得纽约的家庭比守护神更需要她"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "夸她是行家、是艺术家，答应尽力保她；但不许她碰自己的病人"
+  },
+  "quotes": [
+   {
+    "ev": "C:nurse|haze|01#01",
+    "zh": "能和专业人士搭档，我松了口气。"
+   },
+   {
+    "ev": "C:nurse|haze|03#02",
+    "zh": "救人让我非常满足，虽然我的手段常常不被理解。"
+   },
+   {
+    "ev": "C:nurse|haze|03#03",
+    "zh": "我也有同感。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "haze|necro",
+  "a": "haze",
+  "b": "necro",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": "hunt",
+  "branch": null,
+  "title_zh": "OSIC的邀请",
+  "tag_ab": "有潜力的灵媒",
+  "tag_ba": "招人的睡魔",
+  "story_zh": "岚梦要格瑞墓仪式后去见一位典藏师，格瑞墓只说“一切都好”。岚梦又劝她考虑进OSIC，不当睡魔，去当灵媒，她松口说好像也不赖。至于那只巫妖之手，岚梦说她没威胁到国家安全，就不归自己管。",
+  "view_ab": {
+   "score": 1,
+   "zh": "觉得她有潜力，想给她留条进OSIC的路；为敌时叫她巫妖的卒子"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "嫌OSIC管得宽，见岚梦动手只觉得吓人，但当灵媒的提议她听进去了"
+  },
+  "quotes": [
+   {
+    "ev": "C:necro|haze|02#05",
+    "zh": "我也没想让你当睡魔。不过我们部门多得很……我看你可能会喜欢当灵媒。"
+   },
+   {
+    "ev": "C:necro|haze|02#06",
+    "zh": "那好像也不赖。"
+   },
+   {
+    "ev": "V:necro_kill_haze_01_hero_3d",
+    "zh": "我要OSIC少管我的闲事。"
+   }
+  ],
+  "note": "招揽在 14 种里没有对应，只能用 know；also 的 hunt 指 OSIC 要她去见典藏师这件事，岚梦自己明说格瑞墓暂时不归她管，不是追捕。岚梦档案说见典藏师多半为了巫妖之手，原文没有明说，没写。"
+ },
+ {
+  "id": "bookworm|haze",
+  "a": "bookworm",
+  "b": "haze",
+  "tier": 2,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "家人被盯上了",
+  "tag_ab": "吓人的联邦人",
+  "tag_ba": "受关注的家属",
+  "story_zh": "岚梦告诉佩吉，她的家人是OSIC关注的对象，又安慰说OSIC担心的不是她。成了对手，岚梦劝她放下弟弟，会过得更快乐。佩吉打倒岚梦后直发慌，怕OSIC派典藏师去父亲的书店。",
+  "view_ab": {
+   "score": -1,
+   "zh": "怕她哪天回来趁自己睡觉下手，更怕自己惹上了联邦政府"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "认可她讲故事这份工作，觉得她本可以当个好典藏师，劝她趁早回家"
+  },
+  "quotes": [
+   {
+    "ev": "C:bookworm|haze|01#03",
+    "zh": "你的家人是我们关注的对象。"
+   },
+   {
+    "ev": "V:haze_kill_bookworm_04_hero_3d",
+    "zh": "放你弟弟走吧，佩吉……你会过得更快乐。"
+   },
+   {
+    "ev": "V:bookworm_kill_haze_01_hero_3d",
+    "zh": "天哪，万一OSIC派典藏师去我爸的店里怎么办……"
+   }
+  ],
+  "note": "对话只有岚梦的半边。佩吉档案写 know，我改成 hunt（调查），方向是 OSIC 盯佩吉一家，岚梦明说担心的不是佩吉本人。OSIC 具体关注家里的谁没有说，不能写成在查布莱斯。"
+ },
+ {
+  "id": "gigawatt|warden",
+  "a": "gigawatt",
+  "b": "warden",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "血债要还",
+  "tag_ab": "白练一辈子",
+  "tag_ba": "该偿命的怪物",
+  "story_zh": "沃督认定柒是怪物，要他为杀过的每一个人偿命，不留情面。柒佩服他胆子大，却觉得一个人为这一刻练了一辈子实在可悲，说他夸下的海口都没兑现，仪式也拦不住。",
+  "view_ab": {
+   "score": -1,
+   "zh": "承认他无所畏惧，但没把他当回事，说他从来没有胜算"
+  },
+  "view_ba": {
+   "score": -3,
+   "zh": "柒就是怪物，罪孽必须清算，不配得到怜悯"
+  },
+  "quotes": [
+   {
+    "ev": "V:warden_kill_gigawatt_05_hero_3d",
+    "zh": "你夺走的每一条命，都得付出代价……"
+   },
+   {
+    "ev": "V:gigawatt_kill_warden_01_hero_3d",
+    "zh": "你为这一刻练了一辈子，沃督……真可悲。"
+   }
+  ],
+  "note": "两人没有对话，也没有旧账，恨意来自沃督单方面，所以 tier 2、单向。"
+ },
+ {
+  "id": "astro|gigawatt",
+  "a": "astro",
+  "b": "gigawatt",
+  "tier": 1,
+  "type": "hunt",
+  "dir": "a>b",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "先联手后算账",
+  "tag_ab": "要交出的逃犯",
+  "tag_ba": "来送命的警长",
+  "story_zh": "哈雷黛知道柒是从永寂黑渊逃出来的，为了报仇还是跟他站在一边，只是不想跟他说话。她讲明仪式结束就得把他交出去，柒答得客气：你要是铁了心送命，我乐意收下。",
+  "view_ab": {
+   "score": -2,
+   "zh": "当他是怪物，信不过，仪式一完就要交他归案"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "笑她被复仇冲昏了头，说她无权管自己，还拿她祖父刺激她"
+  },
+  "quotes": [
+   {
+    "ev": "C:gigawatt|astro|03#01",
+    "zh": "这事一完，我就得把你交出去。"
+   },
+   {
+    "ev": "C:gigawatt|astro|03#02",
+    "zh": "这事一完，你要是铁了心不要命，我很乐意收下。"
+   }
+  ],
+  "note": "哈雷黛档案写 hunt，柒的档案写 enemy，取 hunt 当主类型。视觉小说艾莉线里两人的合作和“你怎么认识艾莉”未上线，没写进正文。"
+ },
+ {
+  "id": "astro|yamato",
+  "a": "astro",
+  "b": "yamato",
+  "tier": 1,
+  "type": "use",
+  "dir": "b>a",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "拿墨菲要挟",
+  "tag_ab": "威胁墨菲的人",
+  "tag_ba": "该配合的警长",
+  "story_zh": "大和当面提起墨菲，哈雷黛一听就急了。大和告诉她：演好你的角色，他就能活。哈雷黛也听说大和在跟别的家族开战，提醒她不会有好下场，大和只说走着瞧。",
+  "view_ab": {
+   "score": -2,
+   "zh": "拿墨菲的命逼自己的黑帮头子，她倒下就少一个要对付的"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "没把这个听不懂日语的警长放在眼里，只要她乖乖配合"
+  },
+  "quotes": [
+   {
+    "ev": "C:yamato|astro|02#02",
+    "zh": "你刚才说墨菲什么？"
+   },
+   {
+    "ev": "C:yamato|astro|02#03",
+    "zh": "别担心，警长。演好你的角色，他就能活。"
+   },
+   {
+    "ev": "V:astro_kill_yamato_01_hero_3d",
+    "zh": "要对付的黑帮头子又少一个……"
+   }
+  ],
+  "note": "哈雷黛档案写 enemy，大和档案写 use，用 use。大和提墨菲那句是日语，官方文本没有译文，wiki 听写的“墨菲的女人”没有采用。“角色”具体指什么没说，墨菲是否已被控制也没说，只写成威胁。"
+ },
+ {
+  "id": "astro|werewolf",
+  "a": "astro",
+  "b": "werewolf",
+  "tier": 1,
+  "type": "rival",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "抢游吟杀手",
+  "tag_ab": "争赏金的狼人",
+  "tag_ba": "挡财路的警长",
+  "story_zh": "西尔芙盯着游吟杀手的悬赏，哈雷黛要亲手拦下他。哈雷黛保证不碰她的单子，办完就回家，西尔芙为敌时还是要她别挡道。西尔芙说一团糟的人该抱团，被她骂了回去。",
+  "view_ab": {
+   "score": 0,
+   "zh": "嫌她爱套近乎，不认自己是一团糟；心里却觉得换个日子能做朋友"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "当她是同类，想拉近乎；但游吟杀手那笔赏金绝不让"
+  },
+  "quotes": [
+   {
+    "ev": "C:werewolf|astro|02#04",
+    "zh": "我不碰你的悬赏，西尔芙。拦下游吟杀手我就回家。"
+   },
+   {
+    "ev": "V:werewolf_kill_astro_02_hero_3d",
+    "zh": "游吟杀手那笔赏金，你别想拦着我拿。"
+   },
+   {
+    "ev": "V:astro_kill_werewolf_02_hero_3d",
+    "zh": "换一辈子，我们说不定能做朋友。"
+   }
+  ],
+  "note": "没有共同的过去，但抢的是哈雷黛这趟来的目标，属于正在进行的事，定 tier 1。"
+ },
+ {
+  "id": "astro|wraith",
+  "a": "astro",
+  "b": "wraith",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "警长与庄家",
+  "tag_ab": "该关张的庄家",
+  "tag_ba": "乡下来的笑话",
+  "story_zh": "哈雷黛本来只为游吟杀手而来，不管赌场。灵魅笑她是刚用上自来水的乡下警察，她当场改口：也许我会为你的赌场多留几天。她劝灵魅自己收摊，不然墨菲会来替她收，灵魅说走着瞧。",
+  "view_ab": {
+   "score": -2,
+   "zh": "讨厌她这个人，要她关掉赌场；做队友倒是挺喜欢"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "当她是笑话，叫她滚回玉米地去"
+  },
+  "quotes": [
+   {
+    "ev": "C:astro|wraith|01#05",
+    "zh": "你猜怎么着，说不定我会为你的赌场多待一阵。"
+   },
+   {
+    "ev": "C:astro|wraith|03#06",
+    "zh": "不，我觉得你就是个笑话。"
+   },
+   {
+    "ev": "V:astro_ally_wraith_kill_in_lift_02_hero_3d",
+    "zh": "灵魅，我讨厌你这个人，但爱死你这个队友了。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "astro|priest",
+  "a": "astro",
+  "b": "priest",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "一起祷告过",
+  "tag_ab": "陪祷告的神父",
+  "tag_ba": "放不下的警长",
+  "story_zh": "开战前诛邪者陪哈雷黛祷告过。她说没能平静下来，但谢谢他的心意。诛邪者说马库姆的事不怪她，自己也失败过，怒火要看住，别让它把人烧毁。成了对手，他却说马库姆的人配得上更好的警长。",
+  "view_ab": {
+   "score": 1,
+   "zh": "领他祷告的情，但马库姆的事他不在场，她没法不在乎"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "心疼她揽下全部责任，教她管住怒火；翻脸后专挑痛处说"
+  },
+  "quotes": [
+   {
+    "ev": "C:priest|astro|03#03",
+    "zh": "没有。不过谢谢你有这份心。"
+   },
+   {
+    "ev": "C:priest|astro|01#01",
+    "zh": "马库姆的事不是你的错，孩子。"
+   },
+   {
+    "ev": "V:priest_kill_astro_05_hero_3d",
+    "zh": "马库姆的人配得上比她更好的警长。"
+   }
+  ],
+  "note": "哈雷黛看诛邪者从 +2 调到 +1：她道谢，但也说祷告没用。他打倒她时还说过“游吟杀手交给我”，单句，没进正文。"
+ },
+ {
+  "id": "astro|familiar",
+  "a": "astro",
+  "b": "familiar",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "迷路找警察",
+  "tag_ab": "迷路的小东西",
+  "tag_ba": "肯帮忙的警长",
+  "story_zh": "雷姆迷路了，找哈雷黛帮忙。她让他去找本地警察，他说：我就在跟你说呀。哈雷黛拗不过，叫他跟紧自己，回家的事仪式后再谈，她会尽量护住他。",
+  "view_ab": {
+   "score": 2,
+   "zh": "不知道他是什么东西，但愿意护着他，打倒他后还想抱抱他"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "认准了她这个警察，信她能护住自己；也知道她难过，因为姐妹死了"
+  },
+  "quotes": [
+   {
+    "ev": "C:familiar|astro|03#05",
+    "zh": "我都在跟你说了，干吗还去找他们。"
+   },
+   {
+    "ev": "C:familiar|astro|03#06",
+    "zh": "因为他们……算了，你跟紧我，仪式结束后再说。"
+   },
+   {
+    "ev": "V:familiar_kill_astro_03_hero_3d",
+    "zh": "难过的警长，姐妹死掉了。"
+   }
+  ],
+  "note": "档案写 ally 单向，按“说好帮忙”归 friend。"
+ },
+ {
+  "id": "astro|doorman",
+  "a": "astro",
+  "b": "doorman",
+  "tier": 2,
+  "type": "pact",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "酒店的好意",
+  "tag_ab": "太客气的门侍",
+  "tag_ba": "免房费的客人",
+  "story_zh": "门侍听说哈雷黛住在地狱厨房最便宜的旅馆，坚持请她免费住巴隆妮斯，她答应了。可他夸她在马库姆挺了过来，说一般人早垮了，她当场顶回去：你根本不知道那是什么滋味。他道了歉。",
+  "view_ab": {
+   "score": 0,
+   "zh": "收下他的好意，却觉得没人会客气成这样"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "佩服她经历那种事还没垮；成了对手就拿游吟杀手往她伤口上撒盐"
+  },
+  "quotes": [
+   {
+    "ev": "C:doorman|astro|01#05",
+    "zh": "住宿全免，请务必赏光。"
+   },
+   {
+    "ev": "C:doorman|astro|03#04",
+    "zh": "“据你的经验”？伙计，你根本不知道那是什么滋味。"
+   },
+   {
+    "ev": "V:astro_kill_doorman_05_hero_3d",
+    "zh": "没人会客气成这样。"
+   }
+  ],
+  "note": "档案写 know，按“人情”改 pact，门侍是给的一方。没有台词说她已经搬进去了；她打倒他时说“幸好我没住巴隆妮斯”。"
+ },
+ {
+  "id": "viper|werewolf",
+  "a": "viper",
+  "b": "werewolf",
+  "tier": 1,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "抓了又逃",
+  "tag_ab": "甩不掉的猎人",
+  "tag_ba": "会走路的房租",
+  "story_zh": "蝰邪一次次从瑞克斯岛越狱，西尔芙一次次把她抓回去换赏金交房租。这次同队，西尔芙说见到她很高兴，因为仪式一完就能拿她领钱。蝰邪说坐牢时就怕她先喝死，轮不到自己捅。",
+  "view_ab": {
+   "score": -2,
+   "zh": "烦透了这个追着她不放的人，扬言要亲手捅死她"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "老主顾，逃一次抓一次；说她没骨气，每次都只会跑"
+  },
+  "quotes": [
+   {
+    "ev": "V:werewolf_kill_viper_02_hero_3d",
+    "zh": "你尽管从瑞克斯岛越狱，我会一直把你送回去。"
+   },
+   {
+    "ev": "C:werewolf|viper|02#03",
+    "zh": "不，是真的高兴。这说明仪式结束后，我能拿你去换一笔外快。"
+   },
+   {
+    "ev": "V:viper_kill_werewolf_03_hero_3d",
+    "zh": "你永远抓不住我，西尔芙，认了吧。"
+   }
+  ],
+  "note": "“捅死她”是蝰邪放的狠话，没有发生过。"
+ },
+ {
+  "id": "krill|werewolf",
+  "a": "krill",
+  "b": "werewolf",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": "work",
+  "branch": null,
+  "title_zh": "吐了一地的交情",
+  "tag_ab": "吐一地的朋友",
+  "tag_ba": "肯收留的哥俩",
+  "story_zh": "前几天西尔芙喝醉了，在莫克双雄的窝里过夜，吐了一地，到现在也没全洗掉。他们说没事，以后再还。双方合作一向不错，都说宁可并肩也不想对打。他们还谢过门侍不让她再去喝早午餐。",
+  "view_ab": {
+   "score": 2,
+   "zh": "最喜欢的刺头，惹了麻烦也不怪她；为敌时遗憾没能早点帮她一把"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "谢他们收留，叫他们“小伙子们”，也想跟他们站一边"
+  },
+  "quotes": [
+   {
+    "ev": "C:werewolf|krill|03#01",
+    "zh": "谢谢你们前几天晚上让我在你们那破窝里凑合一宿。"
+   },
+   {
+    "ev": "C:werewolf|krill|03#06",
+    "zh": "没事，以后再还我们。"
+   },
+   {
+    "ev": "V:krill_kill_werewolf_05_hero_3d",
+    "zh": "我没想到西尔芙已经走投无路成这样……真希望当时能帮帮她。"
+   }
+  ],
+  "note": "官方只说呕吐物“大部分”弄干净了；沙发和地毯出自他们谢门侍的那段对话（C:doorman|krill|01#03）。also 选 work，依据是“工作关系一直不错”。"
+ },
+ {
+  "id": "doorman|werewolf",
+  "a": "doorman",
+  "b": "werewolf",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "早午餐禁令",
+  "tag_ab": "喝疯的狼人",
+  "tag_ba": "赶人的门侍",
+  "story_zh": "巴隆妮斯的早午餐含羞草鸡尾酒不限量，西尔芙喝得太凶，门侍只好禁止她再来。她一直记仇，打倒他时说这是还他赶人的账。如今她又厚着脸皮要套房，门侍说看她今天表现。",
+  "view_ab": {
+   "score": -1,
+   "zh": "见面先夸她难得清醒；动起手来骂她可怜，说她早晚输给心魔"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "被赶过一次就记到现在，还怕他来搅自己的脑子"
+  },
+  "quotes": [
+   {
+    "ev": "C:werewolf|doorman|01#01",
+    "zh": "难得见你清醒，真好。"
+   },
+   {
+    "ev": "C:werewolf|doorman|01#02",
+    "zh": "早午餐被赶出去一次，人人都觉得很了解你。"
+   },
+   {
+    "ev": "V:werewolf_kill_doorman_02_hero_3d",
+    "zh": "这是还你把我赶出早午餐的。"
+   }
+  ],
+  "note": "门侍档案写 scorn，14 种里没有；仇不深，用 know。有双方和莫克双雄三处互证的旧事，所以 tier 1；嫌线太多可降为 2。"
+ },
+ {
+  "id": "kelvin|werewolf",
+  "a": "kelvin",
+  "b": "werewolf",
+  "tier": 2,
+  "type": "work",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "向导价没谈拢",
+  "tag_ab": "想请的向导",
+  "tag_ba": "抠门的死人",
+  "story_zh": "开尔文打算去阿巴拉契亚走一趟，想请西尔芙当向导。她说自己不便宜，又嫌他明明有盖斯特基金会的钱，最后工钱留到以后再谈。他还劝她当英雄，她说你都死了，我可不想落得跟你一样。",
+  "view_ab": {
+   "score": 1,
+   "zh": "相信她还来得及当英雄，也看出她有心魔"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "不想学他当英雄，但活儿可以接，只要钱给够"
+  },
+  "quotes": [
+   {
+    "ev": "C:werewolf|kelvin|03#03",
+    "zh": "我在计划一次远征。说远征有点大，就叫短途旅行吧。你有兴趣给我当向导吗？"
+   },
+   {
+    "ev": "C:werewolf|kelvin|03#06",
+    "zh": "得了吧，你可有盖斯特基金会的钱！"
+   },
+   {
+    "ev": "C:werewolf|kelvin|01#04",
+    "zh": "开尔文，你都死了。我最不想的就是落得跟你一样。"
+   }
+  ],
+  "note": "还没雇成，只是在谈。开尔文档案写 pact，西尔芙档案写 work，用 work。"
+ },
+ {
+  "id": "chrono|werewolf",
+  "a": "chrono",
+  "b": "werewolf",
+  "tier": 2,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "别打赏金主意",
+  "tag_ab": "想领赏的狼人",
+  "tag_ba": "有赏金的神偷",
+  "story_zh": "悖论身上挂着赏金，先警告西尔芙别打主意。西尔芙说真想把她拖去法院，她也拦不住，叫她客气点，别逼自己动这个心思。悖论还叹气，说守护神怎么偏挑了她这么个狼人。",
+  "view_ab": {
+   "score": -1,
+   "zh": "笑她哪来的本事抓自己，还说她身上没有值得偷的东西"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "暂时懒得抓她，但受不了她那副得意样"
+  },
+  "quotes": [
+   {
+    "ev": "C:werewolf|chrono|02#02",
+    "zh": "想都别想拿我去领赏。"
+   },
+   {
+    "ev": "C:werewolf|chrono|02#03",
+    "zh": "女士，我要是真想把你拖去法院，你也没什么办法。所以你最好客气点，别给我出新主意。"
+   }
+  ],
+  "note": "两边档案都写 hunt，但西尔芙并没有真的在追她，只是有能力也有理由，所以定 tier 2。"
+ },
+ {
+  "id": "gigawatt|werewolf",
+  "a": "gigawatt",
+  "b": "werewolf",
+  "tier": 2,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "暂不领的赏金",
+  "tag_ab": "糟蹋天赋的狼",
+  "tag_ba": "值大钱的逃犯",
+  "story_zh": "柒问西尔芙是不是在盯着他。她说自己干活为的是交房租，不为正义，今天赢了连房租都不用愁，合作没问题。可真打倒他时，她先夸这赏金可真大，再说要送他回永寂黑渊。",
+  "view_ab": {
+   "score": -1,
+   "zh": "嫌她糟蹋天赋，拿酗酒当戏演，讽刺她该向守护神求个新肝"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "能赢就肯合作，但清楚他值一大笔钱，听他说教就烦"
+  },
+  "quotes": [
+   {
+    "ev": "C:werewolf|gigawatt|01#02",
+    "zh": "柒，我干这行不是为了正义，是为了交房租……今天要是赢了，连这个都不用愁了。所以信我，只要能赢，跟你合作没问题。"
+   },
+   {
+    "ev": "V:werewolf_kill_gigawatt_01_hero_3d",
+    "zh": "嚯，这笔赏金可真不小。"
+   },
+   {
+    "ev": "C:werewolf|gigawatt|03#01",
+    "zh": "你还要糟蹋自己的天赋到什么时候？"
+   }
+  ],
+  "note": "同队时她明说不动手，所以 tier 2。柒那句“你不了解你爸”像是还嘴，也可能有内情，没写进正文。"
+ },
+ {
+  "id": "werewolf|wraith",
+  "a": "werewolf",
+  "b": "wraith",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "牌桌熟人",
+  "tag_ab": "没雇她的庄家",
+  "tag_ba": "不着调的牌友",
+  "story_zh": "两人在牌局上碰头，灵魅直接叫她莉拉。西尔芙打倒灵魅时说牌局上见，又说早该雇她。灵魅打倒她时叫她把日子理顺，也提醒她：我可不是你的悬赏目标。",
+  "view_ab": {
+   "score": 1,
+   "zh": "牌局照去，也想挣她的钱，只是不信有谁碰不得"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "恨铁不成钢，叫她振作点；谅她也没本事抓自己"
+  },
+  "quotes": [
+   {
+    "ev": "V:werewolf_kill_wraith_04_hero_3d",
+    "zh": "牌局上见，灵魅。"
+   },
+   {
+    "ev": "V:wraith_kill_werewolf_01_hero_3d",
+    "zh": "莉拉，把你那堆烂事收拾收拾。"
+   },
+   {
+    "ev": "V:wraith_kill_werewolf_05_hero_3d",
+    "zh": "我可不是你的悬赏目标，西尔芙。"
+   }
+  ],
+  "note": "没有对话，全靠击杀台词。台词只说“the poker game”，没说是灵魅开的局，也没说多久一次（wiki 写每周）。"
+ },
+ {
+  "id": "priest|werewolf",
+  "a": "priest",
+  "b": "werewolf",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "没死就去喝酒",
+  "tag_ab": "约了酒的狼人",
+  "tag_ba": "备银弹的酒友",
+  "story_zh": "西尔芙问诛邪者会不会从背后捅她。他说不会：你是狼人，我会用银弹打你。西尔芙说这混蛋对她胃口。两人都想问对方讨威士忌，结果谁也没带，说好仪式后没死就去喝一轮。",
+  "view_ab": {
+   "score": 1,
+   "zh": "嘴上讨厌狼人，说她一团糟，但酒约照应"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "喜欢他说话直，打倒他也说回头酒吧见"
+  },
+  "quotes": [
+   {
+    "ev": "C:werewolf|priest|01#04",
+    "zh": "我压根不会捅你。你是狼人，我会用银弹打你。"
+   },
+   {
+    "ev": "C:werewolf|priest|01#05",
+    "zh": "你这种混蛋对我胃口，神父。"
+   },
+   {
+    "ev": "C:werewolf|priest|03#04",
+    "zh": "行啊。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "unicorn|werewolf",
+  "a": "unicorn",
+  "b": "werewolf",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "仪式后去酒吧",
+  "tag_ab": "没招到的狼人",
+  "tag_ba": "招人的独角兽",
+  "story_zh": "杂耍班的上一任狼人退休了，赛凌想拉西尔芙来顶缺，说总比挨枪子强，西尔芙说那可不一定。活儿没谈成，酒倒约好了：仪式后西尔芙要去酒吧，赛凌问要不要人陪，她没拒绝。",
+  "view_ab": {
+   "score": 1,
+   "zh": "想招她进班子，也想跟她喝酒；为敌时说她真是一团糟"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "看不上杂耍班的活，但有她陪酒挺好，说她像出来抽根烟的童话公主"
+  },
+  "quotes": [
+   {
+    "ev": "C:unicorn|werewolf|01#01",
+    "zh": "对了，我们上一位狼人退休了……正好缺人……"
+   },
+   {
+    "ev": "C:unicorn|werewolf|02#04",
+    "zh": "我不会拒绝。"
+   },
+   {
+    "ev": "C:unicorn|werewolf|03#02",
+    "zh": "我是看着像麻烦。你像出来抽根烟的童话公主。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "punkgoat|werewolf",
+  "a": "punkgoat",
+  "b": "werewolf",
+  "tier": 2,
+  "type": "rival",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "老打不赢的架",
+  "tag_ab": "醉倒街沟的狼",
+  "tag_ba": "总来找打的羊",
+  "story_zh": "听西尔芙的口气，比利不止一次找她打架，每次都输，她想不通他为什么老挑打不赢的架。比利嘴上不服，说她没那么厉害，让她先把自己收拾好，还说她往后照样会醉倒在街沟里。",
+  "view_ab": {
+   "score": -1,
+   "zh": "不怕她这头“大灰狼”，还笑她喝断片"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "嫌他爱惹事，叫他别那么混蛋，去闹他的暴动"
+  },
+  "quotes": [
+   {
+    "ev": "V:werewolf_kill_punkgoat_04_hero_3d",
+    "zh": "得了吧，你知道最后会怎样。干吗老挑打不赢的架？"
+   },
+   {
+    "ev": "V:punkgoat_kill_werewolf_05_hero_3d",
+    "zh": "那可不是她最后一次醉倒在街沟里。"
+   }
+  ],
+  "note": "没有对话。以前打过架是从“老挑”“你知道最后会怎样”推出来的，写 implied。"
+ },
+ {
+  "id": "baba|werewolf",
+  "a": "baba",
+  "b": "werewolf",
+  "tier": 3,
+  "type": "know",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "长椅那笔账",
+  "tag_ab": "占长椅的醉鬼",
+  "tag_ba": "鸽子老太太",
+  "story_zh": "西尔芙有回断片，睡死在婆婆最喜欢的长椅上。婆婆记着这笔账，打倒她时说这是还那张长椅的。只有婆婆这一句击杀台词提到，西尔芙没有回应，不够画一条线。",
+  "view_ab": {
+   "score": -1,
+   "zh": "嫌狼人个个麻烦，也看出她心魔缠身"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:baba_kill_werewolf_02_hero_3d",
+    "zh": "这是还你在我最喜欢的长椅上睡死过去。"
+   },
+   {
+    "ev": "V:baba_kill_werewolf_03_hero_3d",
+    "zh": "我看连守护神都没法把她掰正。"
+   }
+  ],
+  "note": "证据很薄，只有婆婆的击杀台词，“醉倒”也是从 passing out 理解的。按单句玩笑定 tier 3；事情本身好玩，可以放进婆婆或西尔芙的名牌彩蛋。西尔芙没有对婆婆的看法，只叫过她“the Pigeon Lady”（V:werewolf_ally_baba_killed_in_lane_01_hero_3d）。"
+ },
+ {
+  "id": "nano|shiv",
+  "a": "nano",
+  "b": "shiv",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "叛徒和新人",
+  "tag_ab": "融不进的新人",
+  "tag_ba": "协会的叛徒",
+  "story_zh": "希弗见面就骂卡厉可是叛徒，说她败坏了拜克斯特协会的名声。卡厉可说自己走时他还没入会，他再装也成不了自己人。她又说米拉该出点意外了，希弗警告：米拉要是出事，你就死定了。",
+  "view_ab": {
+   "score": -1,
+   "zh": "笑他再努力也成不了协会的人；看过他出手，承认懂了灰爪为什么选他"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "叛徒，丢了协会的脸；她敢动米拉就要她的命"
+  },
+  "quotes": [
+   {
+    "ev": "C:nano|shiv|01#03",
+    "zh": "你玷污了我们的名声。"
+   },
+   {
+    "ev": "C:nano|shiv|01#04",
+    "zh": "“我们的名声”？希弗，随你怎么装，你永远成不了他们的人。"
+   },
+   {
+    "ev": "C:nano|shiv|02#06",
+    "zh": "是啊，她是挺招人烦，但她要是出了什么怪事，你就死定了。"
+   }
+  ],
+  "note": "两人在协会里没有共事过，“叛徒”说的是背叛协会。两边档案都给权重 4，我按“立场冲突、没有共同过去”定 tier 2；如果想突出灰爪这条线（老同事和接班人）可以升 1。恨意主要在希弗一边，所以单向。"
+ }
+]

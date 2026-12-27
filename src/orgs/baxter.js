@@ -1,0 +1,22 @@
+// 拜克斯特协会：一枚打制的箭镞，里面举着一只右手义肢（已知三名成员右臂都是义肢，灰爪用弓）。绳子是一支很长的箭。
+const O = '#14110d', W = '#9c7a45', CR = '#E7DBBE', G = '#57AC92';
+const upto = (p, a, b) => { const o = [], n = p.length - 1; a = Math.max(0, a); b = Math.min(n, b); if (b <= a) return o; const at = i => { const j = Math.min(n - 1, Math.floor(i)), t = i - j; return [p[j][0] + (p[j + 1][0] - p[j][0]) * t, p[j][1] + (p[j + 1][1] - p[j][1]) * t]; }; o.push(at(a)); for (let i = Math.floor(a) + 1; i < b; i++) o.push(p[i]); o.push(at(b)); return o; };
+const st = (g, q, w, c, cap = 'butt') => { if (q.length < 2) return; g.beginPath(); g.moveTo(q[0][0], q[0][1]); for (let i = 1; i < q.length; i++) g.lineTo(q[i][0], q[i][1]); g.lineWidth = w; g.strokeStyle = c; g.lineCap = cap; g.lineJoin = 'round'; g.stroke(); };
+const mark = (g, p, i, fn) => { const q = upto(p, i - .6, i); if (q.length < 2) return; const a = q[0], b = q[q.length - 1]; g.save(); g.translate(b[0], b[1]); g.rotate(Math.atan2(b[1] - a[1], b[0] - a[0])); fn(g); g.restore(); };
+const P = (g, pts, f, s, w = 3) => { g.beginPath(); pts.forEach((q, i) => i ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1])); g.closePath(); if (s) { g.lineWidth = w; g.strokeStyle = s; g.lineJoin = 'round'; g.stroke(); } if (f) { g.fillStyle = f; g.fill(); } };
+const lock = g => { g.rotate(-Math.PI / 2); g.beginPath(); g.arc(0, -8, 8, Math.PI, 0); g.lineWidth = 8; g.strokeStyle = O; g.stroke(); g.lineWidth = 4; g.strokeStyle = CR; g.stroke(); P(g, [[-12, -7], [12, -7], [12, 12], [-12, 12]], '#c9a24a', O, 5); P(g, [[-2, -1], [2, -1], [2, 7], [-2, 7]], O); };
+export default {
+  color: G,
+  emblem: `<path d="M60 3C82 28 104 56 112 92L83 87L90 117L60 107L30 117L37 87L8 92C16 56 38 28 60 3Z" fill="#14110d" stroke="#E7DBBE" stroke-width="5" stroke-linejoin="round"/><path d="M60 16C78 37 95 60 101 83L75 78L81 105L60 98L39 105L45 78L19 83C25 60 42 37 60 16Z" fill="#57AC92"/><path d="M60 16L51 34L56 44L45 78L19 83C25 60 42 37 60 16Z" fill="#57AC92"/><g stroke="#14110d" stroke-width="7" stroke-linejoin="round" fill="#E7DBBE"><path d="M44 74V54H51V44H58V40H65V45H73V69L84 58L89 65L75 84L73 102H47L46 86Z"/></g><path d="M44 50H50.500V73H44ZM51.500 42H58V71H51.500ZM59 37H65.500V71H59ZM66.500 43H73V73H66.500ZM73 72L83 59L89 64L76 84ZM44 75H75L73 92H47Z" fill="#E7DBBE"/><path d="M43 60H74V63.500H43ZM43 49.500H58V52H43ZM59 46.500H74V49H59ZM46 92H74V96.500H46ZM77 66L84 72L82 74.500L75 69Z" fill="#14110d"/><circle cx="60" cy="83" r="5.500" fill="#14110d"/><path d="M48 97H72L71 104H49Z" fill="#E7DBBE"/>`,
+  cord(g, p, s) { const n = p.length - 1, st0 = s.status, old = st0 === 'former', thin = st0 === 'client' || st0 === 'ally', big = st0 === 'leader' || st0 === 'founder', tg = st0 === 'target', e = s.k * n, w = thin ? 5 : big ? 11 : 8, wood = old ? '#6d655a' : W, gap = old ? [n * .52, n * .57] : null;
+    const run = (a, b) => { const q = upto(p, a, Math.min(b, e)); st(g, q, w + 7, O); st(g, q, w, wood); g.save(); g.translate(0, -w * .24); st(g, q, w * .3, old ? '#8b8274' : '#d0ab6a'); g.restore(); };
+    if (gap) { run(0, gap[0]); run(gap[1], n); for (const [i, d] of [[gap[0], 1], [gap[1], -1]]) if (e > i) mark(g, p, i, g => { g.scale(d, 1); P(g, [[-6, -w / 2 - 2], [12, -w / 2 - 5], [2, -1], [17, 2], [1, 3], [9, w / 2 + 5], [-6, w / 2 + 2]], '#b3a184', O, 3); }); } else run(0, n);
+    // 缠线
+    if (!thin) for (let i = 9; i < e - 4; i += big ? 11 : 16) { if (gap && i > gap[0] - 2 && i < gap[1] + 2) continue; st(g, upto(p, i, i + (big ? 1.5 : 1)), w + 5, old ? '#4d483f' : G); if (big) st(g, upto(p, i + .55, i + .9), w + 5, CR); }
+    // 尾羽
+    if (e > 5) mark(g, p, 4.5, g => { const f = old ? '#5b5449' : tg ? '#a3301f' : G; for (const d of [-1, 1]) { P(g, [[-34, d * 3], [-46, d * 17], [-14, d * 17], [2, d * 3]], f, O, 5); P(g, [[-25, d * 6], [-31, d * 14], [-26, d * 14], [-20, d * 6]], O); } });
+    // 箭镞，跟着绳子往前走
+    if (e > 2 && !old) mark(g, p, e, g => { const z = thin ? .7 : big ? 1.25 : 1; g.scale(z, z); P(g, [[4, 0], [-26, -15], [-18, -4], [-18, 4], [-26, 15]], tg ? '#c5331f' : CR, O, 7); P(g, [[4, 0], [-26, -15], [-18, 0]], tg ? '#e8674b' : '#fff6df'); });
+    if (tg && s.k > .97) mark(g, p, n, g => { g.translate(-14, 0); for (const [lw, c] of [[9, O], [4.5, '#e8674b']]) { g.beginPath(); g.arc(0, 0, 24, 0, 7); for (let i = 0; i < 4; i++) { const a = i * Math.PI / 2 + Math.PI / 4; g.moveTo(Math.cos(a) * 18, Math.sin(a) * 18); g.lineTo(Math.cos(a) * 33, Math.sin(a) * 33); } g.lineWidth = lw; g.strokeStyle = c; g.stroke(); } });
+    if (st0 === 'prisoner' && e > n * .6) mark(g, p, n * .6, lock); },
+};

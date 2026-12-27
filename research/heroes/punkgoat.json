@@ -1,0 +1,1115 @@
+{
+ "code": "punkgoat",
+ "real_name": {
+  "en": "William",
+  "zh": "威廉（姓氏不详）",
+  "ev": [
+   "C:punkgoat|ghost|01#05",
+   "V:spirit_jar_holder_stalls_punkgoat_02_idol"
+  ]
+ },
+ "identity_zh": "长着羊头的纽约朋克，见谁骂谁",
+ "life": [
+  {
+   "zh": "地道纽约人，把这座城当成自己的，杀疯了会喊“老子就是纽约”。讨厌泽西，更讨厌长岛。",
+   "ev": [
+    "V:punkgoat_happy_07_hero_3d",
+    "V:punkgoat_killstreak_high_03_hero_announcer",
+    "V:punkgoat_select_10_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "说自己还在娘胎里就有人想弄死他。老妈说过他这颗脑袋一无是处。",
+   "ev": [
+    "V:punkgoat_close_call_04_hero_3d",
+    "V:punkgoat_upgrade_power2_09_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "以前常去朋克演出，在台下转圈冲撞，后来场地管得严，不让他这么玩了。",
+   "ev": [
+    "V:punkgoat_upgrade_power2_06_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "羊头是他自己变的，用的是黑魔法，按他的说法和柒那身邪门力量是一路的。他还得意自己没像柒那样因为搞黑魔法被抓。",
+   "ev": [
+    "V:punkgoat_upgrade_power2_10_hero_3d",
+    "V:punkgoat_kill_gigawatt_03_hero_3d",
+    "V:punkgoat_kill_gigawatt_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "为什么变羊头，他谁也不说。青藤刚开口，他就说敢问就砸烂你的头。他只排除了两种猜测：不是打赌输的，也不是医生干的。",
+   "ev": [
+    "C:punkgoat|tengu|03#02",
+    "C:punkgoat|wraith|02#02",
+    "C:punkgoat|wraith|02#04",
+    "C:nurse|punkgoat|02#03",
+    "L:punkgoat::Don't ask him how he got the goat head"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "盖斯特夫人讥讽他不知道人生哪步走错，他回答自己清楚得很。",
+   "ev": [
+    "C:punkgoat|ghost|02#02",
+    "C:punkgoat|ghost|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "以前和灵瓮打过交道，办事半途而废。灵瓮叫他威廉，讽刺他总爱撂挑子，还想装作没见过他。",
+   "ev": [
+    "V:spirit_jar_holder_stalls_punkgoat_02_idol",
+    "V:spirit_jar_holder_stalls_punkgoat_04_idol",
+    "V:spirit_jar_holder_stalls_punkgoat_05_idol"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "在公园和所罗门赌棋输了钱，至今认定对方扮猪吃老虎坑他。",
+   "ev": [
+    "C:chessmaster|punkgoat|01#03",
+    "C:chessmaster|punkgoat|01#06",
+    "V:punkgoat_kill_chessmaster_05_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "游行必到，带着球棒去跟人类之友的人“打招呼”，上次因此被抓。仪式当天晚些时候还有一场。",
+   "ev": [
+    "C:artist|punkgoat|02#02",
+    "C:artist|punkgoat|02#04",
+    "C:artist|punkgoat|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "上周末揍了一群越过罢工纠察线的工贼。",
+   "ev": [
+    "C:artist|punkgoat|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "闹事、抢东西、放火都干，说这城里只有他能放火，除非尼克队夺冠，那可以大家一起闹。",
+   "ev": [
+    "V:punkgoat_unselect_02_hero_3d",
+    "V:punkgoat_unselect_03_hero_3d",
+    "V:punkgoat_kill_inferno_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "名声传到了警察那里，墨菲警监老把他挂在嘴边。他坚信墨菲在针对他，哈雷黛说真没有。",
+   "ev": [
+    "C:punkgoat|astro|02#01",
+    "C:punkgoat|astro|02#02",
+    "C:punkgoat|astro|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "嘴臭，心没那么坏。把孤猎当成流浪汉，问他要不要帮忙找收容所；放话谁敢动婆婆就敲碎谁的脑袋；替伊克斯亚没被邀请参加奥运会鸣不平。",
+   "ev": [
+    "C:punkgoat|drifter|01#01",
+    "C:baba|punkgoat|01#01",
+    "C:fencer|punkgoat|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "和鼠王谈条件：长岛上有几个他认识的人还不赖，要鼠王保证不伤他们。鼠王答应了。",
+   "ev": [
+    "C:ratking|punkgoat|02#03",
+    "C:ratking|punkgoat|02#04",
+    "C:ratking|punkgoat|02#06"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "愿望没人知道。柒追问目标，他说等着跟别人一起看吧。使者拿砸烂旧世界、建新世界打动他，他自己也说要全拆了，但不信守护神会兑现。",
+  "ev": [
+   "C:punkgoat|gigawatt|03#03",
+   "C:punkgoat|gigawatt|03#04",
+   "V:patron_male_ally_punkgoat_start_04_announcer",
+   "V:punkgoat_upgrade_power3_10_hero_3d",
+   "V:punkgoat_ping_post_game_02_ping_2d"
+  ],
+  "certainty": "implied"
+ },
+ "personality": {
+  "zh": "看什么都来气，最恨别人觉得比他高一等。被讲道理就嘴软，对弱者和朋友挺仗义。",
+  "ev": [
+   "V:punkgoat_select_04_hero_3d",
+   "V:punkgoat_kill_anyhero_03_hero_3d",
+   "C:punkgoat|hornet|01#04",
+   "C:artist|punkgoat|01#05"
+  ]
+ },
+ "affiliations": [],
+ "stances": [
+  {
+   "to": "artist",
+   "score": 3,
+   "weight": 4,
+   "zh": "少有的真朋友，管她叫 Vi。约她仪式后喝酒，强调就是单纯喝酒。不得已打倒她时会道歉。",
+   "ev": [
+    "C:artist|punkgoat|01#01",
+    "C:artist|punkgoat|01#03",
+    "V:punkgoat_kill_artist_01_hero_3d",
+    "V:punkgoat_kill_artist_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": 1,
+   "weight": 4,
+   "zh": "调情的老相好，叫她 V，约好仪式后找条暗巷。背地里照骂：进过监狱就装狠，其实是笨贼，还什么都不信。",
+   "ev": [
+    "C:punkgoat|viper|01#07",
+    "C:punkgoat|viper|03#01",
+    "V:punkgoat_select_07_hero_3d",
+    "V:punkgoat_kill_viper_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "baba",
+   "score": 2,
+   "weight": 3,
+   "zh": "能和中央公园的鸽子夫人并肩打架，他高兴坏了。听说她朝晨跑的市长扔过砖头，更是佩服。",
+   "ev": [
+    "C:baba|punkgoat|02#02",
+    "C:baba|punkgoat|03#03",
+    "C:baba|punkgoat|01#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chessmaster",
+   "score": -2,
+   "weight": 4,
+   "zh": "记恨公园那盘赌棋，说自己被坑了。讨厌他一副老人家劝你想开点的样子。",
+   "ev": [
+    "C:chessmaster|punkgoat|01#03",
+    "C:chessmaster|punkgoat|01#07",
+    "V:punkgoat_kill_chessmaster_03_hero_3d",
+    "V:punkgoat_kill_chessmaster_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -3,
+   "weight": 3,
+   "zh": "恨透了她这种住顶层豪宅的纽约权贵，说她是城市的毒瘤，盼她的象牙塔塌下来把她压死。",
+   "ev": [
+    "C:punkgoat|ghost|02#01",
+    "V:punkgoat_kill_ghost_02_hero_3d",
+    "V:punkgoat_kill_ghost_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": -1,
+   "weight": 3,
+   "zh": "损她的裙子、嫌狙击是怂人打法。可听她说完自己正在猎杀霍桑一脉、瓦解极端组织，他当场语塞。",
+   "ev": [
+    "C:punkgoat|hornet|01#02",
+    "C:punkgoat|hornet|01#04",
+    "C:punkgoat|hornet|02#01",
+    "V:punkgoat_kill_hornet_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "deadpack",
+   "score": -2,
+   "weight": 3,
+   "zh": "骂他卖身给菲尔法克斯实业，是战争机器的走狗。聊到马克西米利安时被他的狂热吓到，懒得再争。",
+   "ev": [
+    "C:deadpack|punkgoat|01#01",
+    "C:deadpack|punkgoat|03#01",
+    "C:deadpack|punkgoat|02#09",
+    "V:punkgoat_kill_deadpack_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": -2,
+   "weight": 3,
+   "zh": "嘲笑她别装工人阶级，是菲尔法克斯亲手挑出来的人。被她救过之后松口：也许没我想的那么坏。",
+   "ev": [
+    "V:punkgoat_kill_forge_01_hero_3d",
+    "V:punkgoat_kill_forge_05_hero_3d",
+    "V:punkgoat_ally_forge_clutch_heal_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": -2,
+   "weight": 3,
+   "zh": "认定天下没有好的菲尔法克斯，说口袋别装自己人。",
+   "ev": [
+    "V:punkgoat_kill_synth_03_hero_3d",
+    "V:punkgoat_kill_synth_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": -1,
+   "weight": 3,
+   "zh": "说她是卡洛斯竞选市长的活广告牌，“东哈勒姆救星”全是炒作。合作拿下目标后承认她没那么糟。",
+   "ev": [
+    "C:punkgoat|tengu|01#01",
+    "C:punkgoat|tengu|01#03",
+    "V:punkgoat_kill_tengu_05_hero_3d",
+    "V:punkgoat_ally_tengu_take_objective_with_teather_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 3,
+   "zh": "说得明明白白：你是个目中无人的有钱混蛋，但你要干掉的那个老吸血鬼更有钱更混蛋，所以我帮你，别想跟我交朋友。",
+   "ev": [
+    "C:punkgoat|vampirebat|01#01",
+    "C:punkgoat|vampirebat|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": -2,
+   "weight": 3,
+   "zh": "觉得他比柒还差劲：柒杀的是挡路的人，他害死的是信任他的人。还瞧不起他装清高却拿盖斯特的钱。",
+   "ev": [
+    "C:punkgoat|kelvin|03#02",
+    "C:punkgoat|kelvin|03#04",
+    "V:punkgoat_kill_kelvin_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": 0,
+   "weight": 3,
+   "zh": "指望柒逃出黑牢后去报复政府，结果柒没兴趣。嘴上互损，但也承认永寂黑渊应该真的很惨。",
+   "ev": [
+    "C:punkgoat|gigawatt|02#03",
+    "V:punkgoat_kill_gigawatt_01_hero_3d",
+    "V:punkgoat_kill_gigawatt_04_hero_3d",
+    "C:punkgoat|kelvin|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": -2,
+   "weight": 3,
+   "zh": "把 OSIC 当成披着徽章的打手，骂她是政府走狗。被她救了一命后，觉得这么骂有点过意不去。",
+   "ev": [
+    "V:punkgoat_kill_haze_01_hero_3d",
+    "V:punkgoat_kill_haze_02_hero_3d",
+    "V:punkgoat_select_02_hero_3d",
+    "V:punkgoat_ally_haze_interrupt_with_finesse_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": -1,
+   "weight": 3,
+   "zh": "一口一个“条子猪”，不想跟她说话。却又提前声明会救她一命，到时候别以为他喜欢她。",
+   "ev": [
+    "C:punkgoat|astro|01#02",
+    "C:punkgoat|astro|03#01",
+    "V:punkgoat_kill_astro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nurse",
+   "score": 0,
+   "weight": 3,
+   "zh": "不信医生。她直说不在乎他，但不会当他没用，他反而吃这一套，答应合作。",
+   "ev": [
+    "C:nurse|punkgoat|02#01",
+    "C:nurse|punkgoat|03#05",
+    "C:nurse|punkgoat|03#06",
+    "V:punkgoat_kill_nurse_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ratking",
+   "score": 0,
+   "weight": 3,
+   "zh": "同队时能一起骂外地人，还想赢了去长岛住。成了对手就翻脸，说鼠王别想动长岛和纽约。",
+   "ev": [
+    "C:ratking|punkgoat|01#01",
+    "C:ratking|punkgoat|03#01",
+    "V:punkgoat_kill_ratking_03_hero_3d",
+    "V:punkgoat_kill_ratking_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": -1,
+   "weight": 3,
+   "zh": "笑他是快进棺材的老头，断定拜克斯特协会从没杀过真怪物，全是宣传。被他的箭救过后收回了弓箭笑话。",
+   "ev": [
+    "C:punkgoat|orion|01#01",
+    "C:punkgoat|orion|02#01",
+    "V:punkgoat_ally_orion_far_shot_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": -1,
+   "weight": 3,
+   "zh": "老去招惹她，说她不算什么狠角色，让她收拾收拾自己，这次也不会是她最后一次醉倒街沟。",
+   "ev": [
+    "V:punkgoat_kill_werewolf_02_hero_3d",
+    "V:punkgoat_kill_werewolf_04_hero_3d",
+    "V:punkgoat_kill_werewolf_05_hero_3d",
+    "V:werewolf_kill_punkgoat_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": 1,
+   "weight": 2,
+   "zh": "平时拿富家少爷取笑他，但佩服他亲自上阵，也支持伊克斯亚参加奥运会。",
+   "ev": [
+    "C:fencer|punkgoat|02#03",
+    "C:fencer|punkgoat|03#01",
+    "V:punkgoat_kill_fencer_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -1,
+   "weight": 2,
+   "zh": "说他三年前红过二十分钟，熊坑冠军八成是黑幕。又忍不住承认人家身材像希腊神，胡子还性感。",
+   "ev": [
+    "V:punkgoat_select_06_hero_3d",
+    "V:punkgoat_kill_lash_02_hero_3d",
+    "V:punkgoat_kill_lash_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 0,
+   "weight": 2,
+   "zh": "叫他铁皮人，嫌他该进废品堆，却觉得住废品站挺酷。提雪莉小姐会立刻被怼回来。",
+   "ev": [
+    "C:punkgoat|bebop|01#01",
+    "C:punkgoat|bebop|02#03",
+    "V:punkgoat_select_06_hero_3d",
+    "V:punkgoat_kill_bebop_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": 0,
+   "weight": 2,
+   "zh": "一眼认定他是便衣警察，盯着他不放。开打后又喜欢他的路子，庆幸这个大块头在自己这边。",
+   "ev": [
+    "C:punkgoat|atlas|01#03",
+    "C:punkgoat|atlas|02#03",
+    "V:punkgoat_ally_atlas_unkillable_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -1,
+   "weight": 2,
+   "zh": "起初以为他是无家可归的人，好心问要不要帮忙，被顶回来就叫他去死。拿他当老掉牙的吸血鬼取笑。",
+   "ev": [
+    "C:punkgoat|drifter|01#01",
+    "C:punkgoat|drifter|01#03",
+    "V:punkgoat_kill_drifter_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": -1,
+   "weight": 2,
+   "zh": "认为上大学是骗局，讨厌他比自己聪明。被治疗后说高等教育总算有点用，还要还他人情，不想欠着。",
+   "ev": [
+    "C:punkgoat|dynamo|01#01",
+    "V:punkgoat_kill_dynamo_04_hero_3d",
+    "V:punkgoat_ally_dynamo_clutch_heal_01_hero_3d",
+    "V:punkgoat_ally_dynamo_clutch_heal_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 0,
+   "weight": 2,
+   "zh": "损她是有信托基金的丁香烟盒，爱写苦情诗。骂布莱克莫学院，她竟然同意，他一下没词了。也劝她清醒点，别成了那只手的傀儡。",
+   "ev": [
+    "C:necro|punkgoat|02#01",
+    "C:necro|punkgoat|03#03",
+    "V:punkgoat_kill_necro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -1,
+   "weight": 2,
+   "zh": "叫她纸糊的黑帮，说她其实想当市长，迟早被第七月吃掉。她来套近乎，他一个字也不信。",
+   "ev": [
+    "C:punkgoat|wraith|01#01",
+    "C:punkgoat|wraith|01#03",
+    "C:punkgoat|wraith|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -1,
+   "weight": 1,
+   "zh": "互骂蠢货和混蛋，说纽约人永远不会拜她。",
+   "ev": [
+    "C:yamato|punkgoat|01#02",
+    "C:yamato|punkgoat|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 0,
+   "weight": 2,
+   "zh": "被她看穿是装凶，急得说我恨你。听说莎士比亚戏剧节上大家会把他当国王，又说也许去看看。",
+   "ev": [
+    "C:punkgoat|bookworm|02#06",
+    "C:punkgoat|bookworm|03#04",
+    "V:punkgoat_kill_bookworm_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": -2,
+   "weight": 2,
+   "zh": "痛恨那家给有钱人开门的酒店，盼它烧光。",
+   "ev": [
+    "V:punkgoat_kill_doorman_02_hero_3d",
+    "V:punkgoat_kill_doorman_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -2,
+   "weight": 2,
+   "zh": "恨的主要是她的猫，丑、蠢、碍眼，诅咒它吃完主人的尸体再被怪物吃掉。",
+   "ev": [
+    "V:punkgoat_kill_nano_01_hero_3d",
+    "V:punkgoat_kill_nano_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌他三句话不离镇尼，像养了条狗就当成有性格的人。认定这种正人君子背后一定有毛病。",
+   "ev": [
+    "V:punkgoat_select_09_hero_3d",
+    "V:punkgoat_kill_mirage_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": -1,
+   "weight": 2,
+   "zh": "看不惯马甲和费多拉帽，说城里放火这事归自己管。一起烧东西的时候倒很开心。",
+   "ev": [
+    "V:punkgoat_kill_inferno_02_hero_3d",
+    "V:punkgoat_kill_inferno_04_hero_3d",
+    "V:punkgoat_ally_inferno_burns_down_objective_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -1,
+   "weight": 2,
+   "zh": "说她不是劫富济贫的平民英雄，只是戴面具的势利眼，还说要把蓝花放在她墓碑上。",
+   "ev": [
+    "V:punkgoat_kill_chrono_03_hero_3d",
+    "V:punkgoat_kill_chrono_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": -1,
+   "weight": 2,
+   "zh": "说康尼岛的演出就是个笑话，独角兽有什么了不起。",
+   "ev": [
+    "V:punkgoat_kill_unicorn_02_hero_3d",
+    "V:punkgoat_kill_unicorn_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": -1,
+   "weight": 2,
+   "zh": "嘲笑他只顾打理头发。拜克斯特协会的人他一概不信。看他真捅起人来，又有点发怵。",
+   "ev": [
+    "V:punkgoat_kill_shiv_02_hero_3d",
+    "V:punkgoat_kill_shiv_05_hero_3d",
+    "V:punkgoat_ally_shiv_multikill_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": -1,
+   "weight": 2,
+   "zh": "笑他只会听爸妈的话，叫他自己动动脑子。",
+   "ev": [
+    "V:punkgoat_kill_warden_01_hero_3d",
+    "V:punkgoat_kill_warden_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": -1,
+   "weight": 2,
+   "zh": "对他的痛苦毫不同情：谁不痛苦，还要给你热水袋和小毯子吗？",
+   "ev": [
+    "V:punkgoat_kill_frank_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 0,
+   "weight": 1,
+   "zh": "把他当成毁掉纽约的游客，不信有什么恶魔。但很喜欢待在魔方里。",
+   "ev": [
+    "V:punkgoat_kill_viscous_01_hero_3d",
+    "V:punkgoat_kill_viscous_02_hero_3d",
+    "V:punkgoat_ally_viscous_clutch_cube_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 0,
+   "weight": 1,
+   "zh": "说鼹鼠人的日子算好过了，有本事当当山羊人。",
+   "ev": [
+    "V:punkgoat_kill_krill_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": -1,
+   "weight": 1,
+   "zh": "觉得变魔术很蠢，说他猜不出自己抽的是梅花三，就是个骗子。",
+   "ev": [
+    "V:punkgoat_kill_magician_01_hero_3d",
+    "V:punkgoat_kill_magician_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 0,
+   "weight": 1,
+   "zh": "打倒小孩时难得没骂人，只说日子就是这么难，接着睡吧。",
+   "ev": [
+    "V:punkgoat_kill_familiar_01_hero_3d",
+    "V:punkgoat_kill_familiar_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -1,
+   "weight": 1,
+   "zh": "嘲笑他回去怎么跟上级交代，说自己输给了长羊头的人。",
+   "ev": [
+    "V:punkgoat_kill_priest_03_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "punkgoat",
+   "b": "artist",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "一起混游行的朋友，互相报备周末干了什么。约好仪式之后去喝酒，她提醒他这次别又被抓。",
+   "ev": [
+    "C:artist|punkgoat|01#01",
+    "C:artist|punkgoat|02#01",
+    "C:artist|punkgoat|02#05",
+    "C:artist|punkgoat|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "punkgoat",
+   "b": "viper",
+   "type": "love",
+   "dir": "both",
+   "weight": 4,
+   "zh": "时好时坏的情人。她怪他没来监狱探望，他约她仪式后再续，她问到时能不能管他叫劳什，他无所谓。",
+   "ev": [
+    "C:punkgoat|viper|01#02",
+    "C:punkgoat|viper|01#06",
+    "C:punkgoat|viper|01#07",
+    "C:punkgoat|viper|01#08",
+    "C:artist|punkgoat|01#02",
+    "V:viper_kill_punkgoat_04_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "punkgoat",
+   "b": "chessmaster",
+   "type": "rival",
+   "dir": "both",
+   "weight": 4,
+   "zh": "在公园赌过棋，比利以为老头好欺负，结果输了钱，见面就提这笔账。",
+   "ev": [
+    "C:chessmaster|punkgoat|01#02",
+    "C:chessmaster|punkgoat|01#03",
+    "C:chessmaster|punkgoat|01#06",
+    "V:punkgoat_kill_chessmaster_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "punkgoat",
+   "b": "org:foh",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "带着球棒去游行，专找人类之友的人动手。",
+   "ev": [
+    "C:artist|punkgoat|02#03",
+    "C:artist|punkgoat|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "punkgoat",
+   "b": "npc:urn",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "早就认识。灵瓮叫他威廉，说他办事总是半途撂挑子，不想跟他扯上关系。",
+   "ev": [
+    "V:spirit_jar_holder_stalls_punkgoat_02_idol",
+    "V:spirit_jar_holder_stalls_punkgoat_04_idol",
+    "V:spirit_jar_holder_stalls_punkgoat_05_idol"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "punkgoat",
+   "b": "npc:murphy",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "墨菲警监常跟人提起这个羊头小子。比利认定他针对自己，哈雷黛说没有。",
+   "ev": [
+    "C:punkgoat|astro|02#01",
+    "C:punkgoat|astro|02#02",
+    "C:punkgoat|astro|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "punkgoat",
+   "b": "org:osic",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "认为 OSIC 打着监管的旗号独占魔法、控制别人。岚梦打倒他时说，你想要 OSIC 关注，现在有了。",
+   "ev": [
+    "V:punkgoat_select_02_hero_3d",
+    "V:punkgoat_kill_haze_02_hero_3d",
+    "V:haze_kill_punkgoat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "punkgoat",
+   "b": "org:fairfax",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "见一次骂一次的公司，说自己的球棒就是用来砸菲尔法克斯实业的。麦金妮回敬：随你骂，我们哪也不去。",
+   "ev": [
+    "V:punkgoat_kill_forge_02_hero_3d",
+    "V:punkgoat_kill_forge_03_hero_3d",
+    "C:deadpack|punkgoat|02#01",
+    "V:forge_kill_punkgoat_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "punkgoat",
+   "b": "deadpack",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "见面就吵公司。比利骂他是战争机器的一部分，丹尼打倒比利时说资本主义又赢一分。",
+   "ev": [
+    "C:deadpack|punkgoat|01#01",
+    "C:deadpack|punkgoat|03#01",
+    "V:deadpack_kill_punkgoat_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "punkgoat",
+   "b": "ghost",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "底层朋克和顶层贵妇互相看不起。她嫌“比利”不像体面男人的名字，坚持叫他威廉。",
+   "ev": [
+    "C:punkgoat|ghost|01#03",
+    "C:punkgoat|ghost|01#05",
+    "C:punkgoat|ghost|02#01",
+    "V:punkgoat_kill_ghost_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "hornet",
+   "b": "punkgoat",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "薇妲说他只会对着世道大喊，什么也不改变，而她真在动手瓦解人类之友。比利接不上话。",
+   "ev": [
+    "C:punkgoat|hornet|01#01",
+    "C:punkgoat|hornet|01#03",
+    "C:punkgoat|hornet|01#04",
+    "V:hornet_kill_punkgoat_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "punkgoat",
+   "b": "baba",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "把婆婆当成纽约的活招牌来崇拜，谁动她就揍谁。婆婆也不愿跟他这个纽约人对打。",
+   "ev": [
+    "C:baba|punkgoat|01#01",
+    "C:baba|punkgoat|02#04",
+    "C:baba|punkgoat|03#03",
+    "V:baba_kill_punkgoat_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "punkgoat",
+   "b": "vampirebat",
+   "type": "ally",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "讨厌米娜，但愿意帮她扳倒更老更有钱的血族长老。",
+   "ev": [
+    "C:punkgoat|vampirebat|01#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "punkgoat",
+   "b": "nurse",
+   "type": "ally",
+   "dir": "both",
+   "weight": 3,
+   "zh": "把话挑明后达成合作：互不关心，但一起活过仪式。",
+   "ev": [
+    "C:nurse|punkgoat|03#05",
+    "C:nurse|punkgoat|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "punkgoat",
+   "b": "ratking",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "比利帮鼠王拿下长岛，鼠王答应放过他在岛上的熟人，也准他来玩，但不许买房。",
+   "ev": [
+    "C:ratking|punkgoat|01#04",
+    "C:ratking|punkgoat|01#05",
+    "C:ratking|punkgoat|02#03",
+    "C:ratking|punkgoat|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "punkgoat",
+   "b": "tengu",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "认定青藤被卡洛斯当成竞选工具。",
+   "ev": [
+    "C:punkgoat|tengu|01#01",
+    "C:punkgoat|tengu|01#03",
+    "V:punkgoat_kill_tengu_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "punkgoat",
+   "b": "npc:carlos",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "指责卡洛斯利用青藤抬高东哈勒姆的房价，现在又靠她选市长。",
+   "ev": [
+    "C:punkgoat|tengu|01#01",
+    "C:punkgoat|tengu|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "punkgoat",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "比利质疑拜克斯特协会造假，灰爪直说守护神不恨你，我恨你。",
+   "ev": [
+    "C:punkgoat|orion|01#04",
+    "C:punkgoat|orion|02#01",
+    "C:punkgoat|orion|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "punkgoat",
+   "b": "werewolf",
+   "type": "rival",
+   "dir": "both",
+   "weight": 3,
+   "zh": "西尔芙埋怨他为什么老挑打不赢的架，像是不止一次交过手。",
+   "ev": [
+    "V:werewolf_kill_punkgoat_03_hero_3d",
+    "V:werewolf_kill_punkgoat_04_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "punkgoat",
+   "b": "kelvin",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "认为带队的人独自活下来还想自保最可耻，说信柒也不信他。",
+   "ev": [
+    "C:punkgoat|kelvin|01#01",
+    "C:punkgoat|kelvin|01#03",
+    "C:punkgoat|kelvin|03#04"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "urn",
+   "en": "Soul Urn",
+   "zh": "灵瓮",
+   "who_zh": "会说话的骨灰瓮，以前就认识比利，叫他威廉，嫌他做事总是半途而废。",
+   "ev": [
+    "V:spirit_jar_holder_stalls_punkgoat_02_idol",
+    "V:spirit_jar_holder_stalls_punkgoat_05_idol"
+   ]
+  },
+  {
+   "id": "murphy",
+   "en": "Captain Murphy",
+   "zh": "墨菲警监",
+   "who_zh": "老提起“那个羊头小子”的警察，比利觉得他在针对自己。",
+   "ev": [
+    "C:punkgoat|astro|02#01"
+   ]
+  },
+  {
+   "id": "carlos",
+   "en": "Carlos Arroyo",
+   "zh": "卡洛斯·阿若悠",
+   "who_zh": "竞选市长的人，比利认为他在利用青藤。",
+   "ev": [
+    "C:punkgoat|tengu|01#03"
+   ]
+  },
+  {
+   "id": "maximilian",
+   "en": "Maximilian Fairfax",
+   "zh": "马克西米利安·菲尔法克斯",
+   "who_zh": "菲尔法克斯实业的当家，比利想骂他，话没说完就被丹尼打断。",
+   "ev": [
+    "C:deadpack|punkgoat|02#07",
+    "V:punkgoat_kill_deadpack_04_hero_3d"
+   ]
+  },
+  {
+   "id": "new_billys_mother",
+   "en": "Billy's mother",
+   "zh": "比利的妈妈",
+   "who_zh": "说过他这颗脑袋一无是处。",
+   "ev": [
+    "V:punkgoat_upgrade_power2_09_hero_3d"
+   ]
+  },
+  {
+   "id": "new_jerry",
+   "en": "Jerry (the Doomsayer on Park)",
+   "zh": "杰里（公园大道的末日预言家）",
+   "who_zh": "和婆婆齐名的纽约街头怪人，比利很想在仪式上见到他。",
+   "ev": [
+    "C:baba|punkgoat|02#04",
+    "C:baba|punkgoat|02#05"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:punkgoat_select_04_hero_3d",
+   "zh": "老有人问我是不是天天都在生气。对啊，老子气炸了，你怎么不气？"
+  },
+  {
+   "ev": "V:punkgoat_kill_anyhero_03_hero_3d",
+   "zh": "你觉得你比我高级是吧？！"
+  },
+  {
+   "ev": "V:punkgoat_upgrade_power2_10_hero_3d",
+   "zh": "我把脑袋变成羊头不是为了这个，不过这好处可真不赖。"
+  },
+  {
+   "ev": "C:punkgoat|kelvin|03#04",
+   "zh": "柒杀的是挡他路的人，你害死的是信你的人。所以比起不知道自己是混蛋的混蛋，我更信知道自己是混蛋的那个。"
+  },
+  {
+   "ev": "V:punkgoat_unselect_10_hero_3d",
+   "zh": "告诉你：不是你取消选我，是我取消选你。滚。"
+  },
+  {
+   "ev": "V:punkgoat_select_02_hero_3d",
+   "zh": "你要觉得 OSIC 是好人，哥们，醒醒吧。“监管”是三块钱的词，意思是“独占”；“独占”是两块钱的词，意思是“控制”；“控制”是一块钱的词，意思是“混蛋”。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "光标离开名牌时，他抢着弹出一句“不是你取消选我，是我取消选你”，名牌自己先熄灯。",
+   "ev": [
+    "V:punkgoat_unselect_10_hero_3d"
+   ]
+  },
+  {
+   "zh": "名牌像一块涂鸦墙：撕了一半的传单、钉子、黄色喷漆的圆圈五角星。悬停时羊头张嘴怒吼，喷出粉橙色尖角对话框，参考官方得意头像。",
+   "ev": [
+    "V:punkgoat_killstreak_start_01_hero_announcer"
+   ]
+  },
+  {
+   "zh": "带钉的球棒斜插在名牌边上。点一下，球棒砸下来，名牌裂开一道缝，再歪着弹回去，每点一次多一道裂纹。",
+   "ev": [
+    "V:punkgoat_use_power1_01_ability_3d",
+    "V:punkgoat_upgrade_power1_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "锁链：高亮他的关系线时，线条换成铁链贴图，被连上的名牌轻轻往他这边拽一下，对应终极技能。",
+   "ev": [
+    "V:punkgoat_upgrade_power4_05_hero_3d",
+    "V:punkgoat_use_power4_01_ult_3d"
+   ]
+  },
+  {
+   "zh": "皮夹克里掏啤酒：反复悬停，名牌下沿一瓶一瓶往外冒，因为“你不知道我这件夹克能塞多少酒”。",
+   "ev": [
+    "V:punkgoat_upgrade_power3_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "鼠标停在羊头上超过两秒，先弹“看什么看”，再停就弹“敢问羊头怎么来的，砸烂你的头”，档案里“羊头来历”一栏被他用黑笔涂掉。",
+   "ev": [
+    "V:punkgoat_select_03_hero_3d",
+    "C:punkgoat|tengu|03#02"
+   ]
+  },
+  {
+   "zh": "名字栏“比利”。从盖斯特夫人、亥芮护士或灵瓮的关系线过来时，名字临时变成工整的“威廉”，他再用喷漆改回去。",
+   "ev": [
+    "C:punkgoat|ghost|01#05",
+    "V:nurse_kill_punkgoat_01_hero_3d",
+    "V:spirit_jar_holder_stalls_punkgoat_01_idol"
+   ]
+  },
+  {
+   "zh": "从佩吉那条线过来，羊头上短暂多一顶仲夏夜之梦的纸王冠。",
+   "ev": [
+    "C:punkgoat|bookworm|03#03",
+    "C:punkgoat|bookworm|03#04"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 根据灵瓮的话推断比利给市政女巫团打过工。灵瓮只说两人以前聊过、他总爱撂挑子，没说他是雇员，所以没写进势力。",
+  "wiki 把羊头力量称为 demonic，依据是更新公告。语音里他只说过黑魔法和 eldritch power。",
+  "官方简中把背景里的 gyro place 译成“陀螺店”，原意是卖希腊烤肉卷饼的店。magic regulations 译成“魔法的规律”，原意是政府对魔法的管制。",
+  "他吐槽阵亡过程的那组台词（bespoke_ability_line）带有游戏外的说法，wiki 说未启用，这里没有当成剧情依据。"
+ ],
+ "open_questions": [
+  "羊头是为了什么变的、代价是什么，官方没有答案。他只透露是自己动的手。",
+  "他许什么愿没有说。",
+  "没有任何台词说他组过乐队，只说混过演出现场。他的朋克身份来自造型和这句台词。",
+  "和蝰邪算正经恋人还是只是玩玩，台词没有定性。他一边约她，一边骂她是人渣和笨贼。",
+  "和西尔芙以前打过多少次、为什么打，只有她单方面的两句埋怨。",
+  "老妈那句“这颗脑袋一无是处”，说的是羊头还是他本来的脑子，可以两解。",
+  "和格瑞墓、米娜的对话里，对方的台词有缺失。格瑞墓另有一句“比利说得对，OSIC 真烂”，像是早就聊过。"
+ ]
+}

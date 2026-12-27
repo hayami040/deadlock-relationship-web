@@ -1,0 +1,33 @@
+// 停尸房：和维克多一样是拼起来的，五块对不上的铁皮用粗线缝成一块。左边抽屉里露出两只不是一对的脚，挂着脚趾标签；顶上两根电极之间拉着电弧。
+import { roughPts, bolt } from '../plates/kit/draw.js';
+const INK = '#0b110f', CR = '#D9CBAA', DK = '#22332c', MID = '#4a665a', PALE = '#a3b99c', ZAP = '#8dff9a';
+const shp = (g, K, p, fill, edge = 4, ec = INK, sh = [7, 10]) => { if (sh) { g.save(); g.translate(...sh); K.path(g, p); g.fillStyle = 'rgba(0,0,0,.55)'; g.fill(); g.restore(); } K.path(g, p); if (edge) { g.lineWidth = edge * 2; g.strokeStyle = ec; g.stroke(); } g.fillStyle = fill; g.fill(); };
+const dot = (g, x, y, r, c) => { g.fillStyle = c; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); };
+const stitch = (g, pts, step = 24, L = 13) => { const Q = []; let acc = step * .5; for (let i = 1; i < pts.length; i++) { const a = pts[i - 1], b = pts[i], d = Math.hypot(b[0] - a[0], b[1] - a[1]), t = Math.atan2(b[1] - a[1], b[0] - a[0]); for (; acc < d; acc += step) Q.push([a[0] + Math.cos(t) * acc, a[1] + Math.sin(t) * acc, t + ((Q.length * 7) % 5 - 2) * .09]); acc -= d; } g.lineCap = 'round'; for (const [w, c, dy] of [[9, 'rgba(0,0,0,.5)', 5], [9.5, INK, 0], [4.6, CR, 0]]) { g.beginPath(); for (const [x, y, t] of Q) { g.moveTo(x - Math.sin(t) * L, y + Math.cos(t) * L + dy); g.lineTo(x + Math.sin(t) * L, y - Math.cos(t) * L + dy); } g.lineWidth = w; g.strokeStyle = c; g.stroke(); } };
+function sole(g, K, x, y, s, f, c, d) { g.save(); g.translate(x, y); g.scale(s * f, s); const P = [[-13, 34], [-16, 18], [-12, 2], [-17, -16], [-13, -28], [8, -32], [16, -22], [15, -6], [10, 8], [14, 24], [8, 36]]; shp(g, K, roughPts(P, 3, .8, 12), c, 3.4, INK, null); for (const [a, b, r] of [[-11, -36, 7.4], [-1, -41, 5.6], [7, -39, 5], [14, -34, 4.4], [19, -27, 4]]) { dot(g, a, b, r + 3, INK); } for (const [a, b, r] of [[-11, -36, 7.4], [-1, -41, 5.6], [7, -39, 5], [14, -34, 4.4], [19, -27, 4]]) dot(g, a, b, r, c); g.fillStyle = d; g.beginPath(); g.ellipse(-1, -17, 11, 8, 0, 0, 7); g.ellipse(-3, 23, 8.5, 8, 0, 0, 7); g.fill(); g.restore(); }
+function coil(g, K, x, y, h) { shp(g, K, [[x - 21, y], [x - 17, y - 12], [x + 17, y - 12], [x + 21, y]], DK, 3.6, CR, [6, 8]); shp(g, K, [[x - 9, y - 12], [x - 7, y - h], [x + 7, y - h], [x + 9, y - 12]], '#8a5a2e', 3.6, INK, null); for (let i = 0; i < Math.floor((h - 16) / 9); i++) { g.fillStyle = INK; g.fillRect(x - 13, y - 22 - i * 9, 26, 6.5); g.fillStyle = '#d99a4e'; g.fillRect(x - 11, y - 20.5 - i * 9, 22, 3.4); } dot(g, x + 4, y - h - 8, 17, 'rgba(0,0,0,.5)'); dot(g, x, y - h - 12, 17, INK); dot(g, x, y - h - 12, 13.5, PALE); dot(g, x - 4, y - h - 16, 4.5, '#f2ffe8'); }
+export default {
+  edge: 5, photo: true, base: MID,
+  shape(b) { const { x0, x1, y1 } = b, T = b.label.y - 38, X = b.label.x, Y = b.plates[0].y; return roughPts([[x0 + 10, T + 12], [X - 24, T + 2], [X - 20, T + 14], [x1 + 2, T + 4], [x1 + 3, Y - 98], [x1 - 8, Y - 94], [x1 - 4, Y + 122], [x1 + 4, Y + 128], [x1 - 3, y1 - 10], [X + 34, y1 - 1], [X + 30, y1 - 12], [x0 + 3, y1 - 3], [x0 - 2, Y + 90], [x0 + 11, Y + 84]], 8, 1.8, 36); },
+  fill(g, b, K) {
+    const { x0, x1, y0, y1, w, h } = b, X = b.label.x, Y = b.plates[0].y, patch = (p, c, a, d) => { g.save(); g.globalAlpha = a; K.path(g, p); g.fillStyle = c; g.fill(); g.restore(); if (d) { g.save(); K.path(g, p); g.clip(); d(); g.restore(); } };
+    const s1 = Y + 86, s2 = Y - 96, s3 = Y + 126;
+    patch([[x0 - 9, y0 - 9], [X - 22, y0 - 9], [X - 14, s1 + 4], [x0 - 9, s1]], '#5f7f70', .85, () => K.halftone(g, x0, y0, w / 2, h * .7, (x, y) => .34 * K.fbm(x * .012, y * .012) + .1, { step: 8, color: DK }));
+    patch([[X - 22, y0 - 9], [x1 + 9, y0 - 9], [x1 + 9, s2], [X - 18, s2]], '#a3b99c', .8, () => { g.fillStyle = 'rgba(34,51,44,.55)'; for (let y = y0; y < s2; y += 22) g.fillRect(X, y, w, 3.4); for (let x = X; x < x1; x += 22) g.fillRect(x, y0, 3.4, h); });
+    patch([[X - 14, s2], [x1 + 9, s2], [x1 + 9, s3 - 6], [X + 32, s3 + 6]], '#3f4f5c', .9, () => K.halftone(g, X, s2, w / 2, 260, (x, y) => K.clamp((y - s2) / 420, 0, .55), { step: 8, color: INK }));
+    patch([[X - 14, s3 + 6], [x1 + 9, s3 - 6], [x1 + 9, y1 + 9], [X + 32, y1 + 9]], '#6d8f74', .8);
+    patch([[x0 - 9, s1], [X - 14, s1 + 4], [X + 32, y1 + 9], [x0 - 9, y1 + 9]], '#8d7a5e', .8, () => { g.fillStyle = 'rgba(11,17,15,.35)'; for (let i = -10; i < 30; i++) g.fillRect(x0 + i * 13, Y, 4.5, h); });
+    g.fillStyle = INK; g.fillRect(x0, s1 - 3, w / 2, 6); g.fillRect(X, s2 - 3, w / 2, 6); g.save(); g.translate(X, s3 + 3); g.rotate(-.05); g.fillRect(0, 0, w / 2 + 10, 6); g.restore();
+  },
+  over(g, b, K) {
+    const { x0, x1, y1 } = b, T = b.label.y - 38, X = b.label.x, m = b.plates[0], Y = m.y, hy = m.y - m.h / 2, lp = b.plates.find(p => p.h < 150);
+    // 缝线：几块之间
+    stitch(g, [[x0 + 4, Y + 86], [X - 96, Y + 87]], 19, 14); stitch(g, [[x1 - 58, Y - 96], [x1 - 3, Y - 96]], 19, 14); stitch(g, [[x1 - 60, Y + 130], [x1 - 6, Y + 126]], 19, 14);
+    // 抽屉和脚
+    const dx = x0 + 33, dy = Y - 36; shp(g, K, [[dx - 37, dy - 58], [dx + 40, dy - 60], [dx + 40, dy + 58], [dx - 36, dy + 57]], PALE, 4, INK, [7, 10]); g.fillStyle = INK; g.fillRect(dx - 29, dy - 51, 66, 101); g.fillStyle = CR; g.fillRect(dx - 29, dy + 36, 66, 14); sole(g, K, dx - 12, dy + 4, .94, -1, '#9db48f', '#738c68'); sole(g, K, dx + 17, dy + 6, .86, 1, '#c09a78', '#94704f'); g.lineWidth = 3; g.strokeStyle = CR; g.beginPath(); g.moveTo(dx - 2, dy - 30); g.quadraticCurveTo(dx - 24, dy + 4, dx - 14, dy + 34); g.stroke(); g.save(); g.translate(dx - 16, dy + 32); g.rotate(.16); shp(g, K, [[-17, 9], [-8, 0], [8, 0], [17, 9], [17, 52], [-17, 52]], '#e6dabd', 3.6, INK, [5, 8]); dot(g, 0, 8, 3.6, INK); g.fillStyle = '#a8332a'; g.fillRect(-11, 17, 22, 5); g.fillStyle = INK; g.fillRect(-11, 28, 22, 4); g.fillRect(-11, 37, 14, 4); g.restore();
+    // 骨锯
+    const sx = x1 - 17, sy = hy + 122; g.save(); g.translate(sx, sy); g.rotate(.05); const bl = [[-17, 0], [-19, 108], [13, 116], [13, 0]]; for (let i = 0; i < 11; i++) bl.push([13, 0]); const T2 = []; for (let i = 0; i <= 11; i++) { T2.push([13, 116 - i * 10.5]); T2.push([20, 111 - i * 10.5]); } shp(g, K, [[-17, 0], [-19, 104], [-8, 116], ...T2.slice(0, 22), [13, 0]], '#c9d3c4', 3.6, INK, [7, 9]); g.fillStyle = PALE; g.fillRect(-14, 6, 9, 94); shp(g, K, [[-20, 4], [-22, -14], [-14, -58], [2, -66], [16, -56], [17, -14], [16, 4]], '#6b4630', 4, INK, [7, 9]); g.fillStyle = INK; g.beginPath(); g.ellipse(-1, -36, 7.5, 14, 0, 0, 7); g.fill(); dot(g, -9, -4, 3.4, CR); dot(g, 8, -4, 3.4, CR); g.restore();
+    // 电极和电弧
+    coil(g, K, x0 + 30, T + 66, 52); coil(g, K, x1 - 28, T + 66, 52); bolt(g, x0 + 44, T - 2, x1 - 42, T - 2, { seed: 11, amp: 20, n: 13, w: 4.4, color: '#2f9a55', core: '#d9ffd6', fork: .28 });
+  },
+};

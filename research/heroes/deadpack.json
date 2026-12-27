@@ -1,0 +1,991 @@
+{
+ "code": "deadpack",
+ "real_name": {
+  "en": "Daniel (surname unknown)",
+  "zh": "丹尼尔，姓氏不详",
+  "ev": [
+   "V:patron_female_ally_deadpack_start_01_announcer"
+  ]
+ },
+ "identity_zh": "背喷气背包的骷髅，菲尔法克斯的试飞员",
+ "life": [
+  {
+   "zh": "他的来历没有交代。现在他是一具会说话的骷髅，把自己归进亡灵那一类。",
+   "ev": [
+    "V:deadpack_kill_kelvin_02_hero_3d",
+    "V:deadpack_parry_02_hero_3d",
+    "C:deadpack|viscous|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他怎么变成这样，公司不让说。维克多问是不是菲尔法克斯造了他，他先说“是马克西米利安成就了今天的我”，被追问字面意思，就搬出连自己的存在都涵盖在内的保密协议。",
+   "ev": [
+    "C:deadpack|frank|02#02",
+    "C:deadpack|frank|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "源祖使者说遗忘“不会再碰到你”，隐王使者说他在阻止别人“遭受和他一样的命运”，像是在说他真的死过一次。",
+   "ev": [
+    "V:patron_female_ally_deadpack_start_05_announcer",
+    "V:patron_male_big_healing_by_deadpack_announcer"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "在菲尔法克斯任职期间，他中过枪、挨过刀、被刺穿、扔出窗外、炸飞、打成原子，还被砍过四次头，为此自创了一个词“quice”。",
+   "ev": [
+    "L:deadpack::I have been shot, stabbed, impaled, defenestrated, blown up, atomized, and decapitated-not once. not twice. not thrice. but quice"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "在军事科技博览会上登台，向观众推介奇美拉1型。他称这是自己职业生涯的巅峰。",
+   "ev": [
+    "L:deadpack::This transcription of Danny's opening remarks at The Military Technology Expo",
+    "L:deadpack::bear witness to the miracle of flight courtesy of Fairfax Industries, and the Chimera Mark 1",
+    "V:deadpack_select_07_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "亲身试验危险产品，摸清东西会怎么出事。岚梦说，要不是他定下涡刃手雷（vorpal grenade）的操作规范，自己很多朋友早就死了。",
+   "ev": [
+    "L:deadpack::it's not enough to THINK about how things go wrong, we need to KNOW how things go wrong",
+    "C:deadpack|haze|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "公开推介过一种杀鼠剂（Vermicide），鼠王有31个子民惨叫着死去。丹尼说药不是他研发的，他只负责介绍。",
+   "ev": [
+    "C:deadpack|ratking|01#03",
+    "C:deadpack|ratking|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "把仪式当成奇美拉1型的实战展示会，杀了人就当产品演示，见谁都想发名片、塞产品目录。",
+   "ev": [
+    "V:deadpack_killstreak_start_01_hero_announcer",
+    "V:deadpack_kill_anyhero_01_hero_3d",
+    "V:deadpack_ping_pre_game_01_ping_2d",
+    "V:deadpack_ping_pre_game_02_ping_2d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "想把奇美拉卖进伊克斯亚战争，也盼着公司旗下的雇佣兵“邪异战术解决方案”（ETS）早日装备上。",
+   "ev": [
+    "V:deadpack_select_08_hero_3d",
+    "V:deadpack_upgrade_power4_08_hero_3d",
+    "V:deadpack_upgrade_power4_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "到处替公司招人：劝岚梦和卡厉可去 ETS，想把奇能介绍给人事部，劝佩吉和阿紫去实习。",
+   "ev": [
+    "C:deadpack|haze|01#01",
+    "V:deadpack_kill_nano_04_hero_3d",
+    "V:deadpack_kill_dynamo_04_hero_3d",
+    "V:deadpack_kill_bookworm_05_hero_3d",
+    "V:deadpack_kill_artist_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "什么都推销：防油画颜料的去渍剂、兼作强酸的唇彩，还打算对医院的附身儿童生意下手。",
+   "ev": [
+    "C:artist|deadpack|02#03",
+    "C:deadpack|nurse|01#03",
+    "V:deadpack_unselect_01_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "来给奇美拉1型做实战演示。他说能展示公司产品就够了，用不着召唤守护神。使者看出他藏着的愿望：让马克西米利安真正看见他、认可他。",
+  "ev": [
+   "V:deadpack_killstreak_start_01_hero_announcer",
+   "V:deadpack_unselect_03_hero_3d",
+   "V:patron_female_ally_deadpack_start_02_announcer",
+   "V:patron_female_ally_deadpack_start_03_announcer",
+   "V:patron_male_ally_deadpack_start_04_announcer"
+  ],
+  "certainty": "implied"
+ },
+ "personality": {
+  "zh": "永远在推销，礼貌、话多、不怕死。对公司和老板忠诚到旁人觉得像入了邪教。",
+  "ev": [
+   "V:deadpack_select_04_hero_3d",
+   "V:deadpack_unselect_05_hero_3d",
+   "V:frank_kill_deadpack_02_hero_3d",
+   "C:deadpack|punkgoat|02#08"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "fairfax",
+   "role_zh": "安全专员、产品测试员兼推销员",
+   "status": "employee",
+   "ev": [
+    "C:deadpack|punkgoat|01#02",
+    "L:deadpack::in my tenure here",
+    "V:deadpack_unselect_05_hero_3d"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "forge",
+   "score": 3,
+   "weight": 4,
+   "zh": "叫她麦吉，说她是一代人里最聪明的，简直完美。背包炸了会骂她一句，下次照样背上。打赢她会道歉，说回办公室再谈。",
+   "ev": [
+    "C:deadpack|kelvin|03#03",
+    "V:deadpack_ally_forge_wall_stun_kill_03_hero_3d",
+    "V:deadpack_kill_forge_01_hero_3d",
+    "V:deadpack_kill_forge_03_hero_3d",
+    "V:deadpack_bespoke_ability_line_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ratking",
+   "score": -1,
+   "weight": 4,
+   "zh": "对31条鼠命没有悔意，说要怪就怪科学。被威胁时还教对方怎么恐吓更准确，顺手递名片推销火炮。",
+   "ev": [
+    "C:deadpack|ratking|01#04",
+    "C:deadpack|ratking|02#04",
+    "C:deadpack|ratking|03#03",
+    "C:deadpack|ratking|03#05",
+    "V:deadpack_kill_ratking_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": -1,
+   "weight": 3,
+   "zh": "知道TA是老板的孩子艾伦。理解TA有情绪，但不许TA毁了自己的工作。杀了TA先发愁怎么跟马克西米利安交代，还想收回“公司财产”。",
+   "ev": [
+    "V:deadpack_kill_synth_03_hero_3d",
+    "V:deadpack_kill_synth_04_hero_3d",
+    "V:deadpack_use_power4_on_synth_01_ult_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chessmaster",
+   "score": -2,
+   "weight": 3,
+   "zh": "直说不喜欢他，把他轰得渣都不剩还是有气。想不通麦吉为什么找他讨主意，说自己的父亲形象只容得下马克西米利安。",
+   "ev": [
+    "V:deadpack_kill_chessmaster_01_hero_3d",
+    "V:deadpack_kill_chessmaster_03_hero_3d",
+    "V:deadpack_kill_chessmaster_04_hero_3d",
+    "V:deadpack_kill_chessmaster_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 1,
+   "weight": 3,
+   "zh": "敬重她，夸她把菲尔法克斯造的双枪用得漂亮，想挖她去 ETS，又想请她给奇美拉写评价。杀了她会担心公司和 OSIC 的合同。",
+   "ev": [
+    "C:deadpack|haze|01#01",
+    "C:deadpack|haze|02#01",
+    "V:deadpack_ally_haze_big_ult_01_hero_3d",
+    "V:deadpack_ally_haze_big_ult_02_hero_3d",
+    "V:deadpack_kill_haze_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 3,
+   "zh": "随便他骂公司、骂自己，都彬彬有礼。一骂到马克西米利安就当场发表长篇赞美。认为他有热情没头脑。",
+   "ev": [
+    "C:deadpack|punkgoat|01#02",
+    "C:deadpack|punkgoat|02#08",
+    "V:deadpack_kill_punkgoat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": 0,
+   "weight": 3,
+   "zh": "跟通缉犯同队也不介意，坏名声也是宣传。不听他说菲尔法克斯会抛弃自己，还反呛：处刑装置要是我们公司造的，你活不到今天。",
+   "ev": [
+    "C:deadpack|gigawatt|01#02",
+    "C:deadpack|gigawatt|02#04",
+    "C:deadpack|gigawatt|03#02",
+    "V:deadpack_kill_gigawatt_01_hero_3d",
+    "V:deadpack_kill_gigawatt_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -1,
+   "weight": 3,
+   "zh": "知道对方打奇美拉的主意，叫对方把手拿开。商业间谍很赚钱，但不许偷到菲尔法克斯头上。",
+   "ev": [
+    "V:deadpack_kill_chrono_01_hero_3d",
+    "V:deadpack_kill_chrono_03_hero_3d",
+    "V:deadpack_kill_chrono_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": -1,
+   "weight": 3,
+   "zh": "记着他们偷麦吉原型机的仇。同队时又恨不得亲那只鼹鼠一口。",
+   "ev": [
+    "V:deadpack_kill_krill_03_hero_3d",
+    "V:deadpack_ally_krill_grab_mid_enemy_ult_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 0,
+   "weight": 2,
+   "zh": "觉得冰系帮手配不上会飞的自己，又想让麦吉研究他和那块石头。遗憾同为亡灵没能站在一起。",
+   "ev": [
+    "C:deadpack|kelvin|01#03",
+    "C:deadpack|kelvin|03#01",
+    "V:deadpack_kill_kelvin_02_hero_3d",
+    "V:deadpack_kill_kelvin_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": 0,
+   "weight": 2,
+   "zh": "看她买得起，当大客户推销喷气背包。杀了才想起她是投资人。觉得她让人发毛，但夸她手臂上的结界漂亮。",
+   "ev": [
+    "C:deadpack|ghost|01#03",
+    "V:deadpack_kill_ghost_01_hero_3d",
+    "V:deadpack_kill_ghost_02_hero_3d",
+    "V:deadpack_kill_ghost_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nurse",
+   "score": 0,
+   "weight": 2,
+   "zh": "想拉她做附身儿童的生意。她说能把他的魂从骨架里驱出来，他立刻客客气气求饶。",
+   "ev": [
+    "C:deadpack|nurse|01#03",
+    "C:deadpack|nurse|03#02",
+    "C:deadpack|nurse|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "baba",
+   "score": 0,
+   "weight": 2,
+   "zh": "看不上魔法，说科学是靠得住的魔法。她骂自己老板，他就立刻纠正。",
+   "ev": [
+    "C:baba|deadpack|02#04",
+    "C:baba|deadpack|03#02",
+    "V:deadpack_kill_baba_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 1,
+   "weight": 2,
+   "zh": "敬他是条硬汉，是真正的战士。怕他来做推销会抢了自己的招牌。",
+   "ev": [
+    "C:deadpack|frank|01#03",
+    "V:deadpack_kill_frank_04_hero_3d",
+    "V:deadpack_kill_frank_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": 0,
+   "weight": 2,
+   "zh": "知道她买不起背包，改推去渍剂，约好事后演示。劝她别打仗，来公司实习。",
+   "ev": [
+    "C:artist|deadpack|02#03",
+    "C:artist|deadpack|02#05",
+    "V:deadpack_kill_artist_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": 0,
+   "weight": 2,
+   "zh": "担心杀了伊克斯亚王子，公司在当地的合同更难谈。",
+   "ev": [
+    "V:deadpack_kill_fencer_01_hero_3d",
+    "V:deadpack_kill_fencer_03_hero_3d",
+    "V:deadpack_kill_fencer_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 2,
+   "zh": "敬重这位同行，奇怪他怎么不站在自己这边，愿意给他引荐人事部。",
+   "ev": [
+    "V:deadpack_kill_dynamo_02_hero_3d",
+    "V:deadpack_kill_dynamo_03_hero_3d",
+    "V:deadpack_kill_dynamo_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 2,
+   "weight": 2,
+   "zh": "自称是她的忠实粉丝，盼着换个愉快的场合见面。",
+   "ev": [
+    "V:deadpack_kill_unicorn_03_hero_3d",
+    "V:deadpack_kill_unicorn_05_hero_3d",
+    "V:deadpack_kill_unicorn_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": 1,
+   "weight": 2,
+   "zh": "同是一心为公司的人，他表示敬意。",
+   "ev": [
+    "V:deadpack_kill_doorman_01_hero_3d",
+    "V:deadpack_kill_doorman_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": 1,
+   "weight": 2,
+   "zh": "夸她聪明、能打、是个好猫妈妈，建议她去 ETS 赚杀人钱。",
+   "ev": [
+    "V:deadpack_kill_nano_04_hero_3d",
+    "V:deadpack_kill_nano_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": -1,
+   "weight": 2,
+   "zh": "不想让死灵法师乱动自己的合同。猜马克西米利安会很想要她那只巫妖手。",
+   "ev": [
+    "V:deadpack_kill_necro_01_hero_3d",
+    "V:deadpack_kill_necro_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 1,
+   "weight": 2,
+   "zh": "夸她是阴暗世界里的一缕阳光，敬她是东哈勒姆的救星。杀了她先头疼公关。",
+   "ev": [
+    "V:deadpack_ally_tengu_take_objective_with_teather_01_hero_3d",
+    "V:deadpack_kill_tengu_01_hero_3d",
+    "V:deadpack_kill_tengu_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 0,
+   "weight": 2,
+   "zh": "嫌她的弹跳垫抢了自己会飞的招牌，要找切斯特说说。杀了她想让公司给马库姆捐笔钱平事。",
+   "ev": [
+    "V:deadpack_ally_astro_bounce_pad_03_hero_3d",
+    "V:deadpack_kill_astro_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": -1,
+   "weight": 2,
+   "zh": "承认他曾经了不起，但拜克斯特协会是过去的老古董，以后交给菲尔法克斯就行。",
+   "ev": [
+    "V:deadpack_kill_orion_01_hero_3d",
+    "V:deadpack_kill_orion_02_hero_3d",
+    "V:deadpack_kill_orion_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -2,
+   "weight": 2,
+   "zh": "少见地不客气：没人喜欢你，骗子，死了我也不可惜。",
+   "ev": [
+    "V:deadpack_kill_viper_02_hero_3d",
+    "V:deadpack_kill_viper_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -1,
+   "weight": 2,
+   "zh": "公司不跟罪犯做生意，等她当上正经女商人再谈。",
+   "ev": [
+    "V:deadpack_kill_wraith_01_hero_3d",
+    "V:deadpack_kill_wraith_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -1,
+   "weight": 2,
+   "zh": "说公司绝不会跟第七月做生意，但也知道别惹她们。",
+   "ev": [
+    "V:deadpack_kill_yamato_04_hero_3d",
+    "V:deadpack_ally_yamato_kills_with_hook_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -1,
+   "weight": 2,
+   "zh": "把他当成又一个想拦住进步的狂热分子。",
+   "ev": [
+    "V:deadpack_kill_priest_03_hero_3d",
+    "V:deadpack_kill_priest_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 1,
+   "weight": 2,
+   "zh": "夸她枪法好，想把她招进公司。同时容不下第二个会飞的死亡商人。",
+   "ev": [
+    "V:deadpack_ally_hornet_far_snipe_02_hero_3d",
+    "V:deadpack_kill_hornet_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 1,
+   "weight": 2,
+   "zh": "欣赏这个热爱自己工作的人，说他一个人顶一支 ETS 突击队。",
+   "ev": [
+    "V:deadpack_ally_shiv_multikill_01_hero_3d",
+    "V:deadpack_ally_shiv_multikill_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 0,
+   "weight": 2,
+   "zh": "叫他过时的废铁魔像。承认雪莉小姐有才华，但比不上麦吉。",
+   "ev": [
+    "V:deadpack_kill_bebop_02_hero_3d",
+    "V:deadpack_kill_bebop_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 0,
+   "weight": 2,
+   "zh": "杀了大使要惹国际纠纷，他倒希望这不是最后一回。",
+   "ev": [
+    "V:deadpack_kill_mirage_04_hero_3d",
+    "V:deadpack_kill_mirage_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 0,
+   "weight": 2,
+   "zh": "麦吉讨厌他的酒吧，丹尼也就跟着讨厌。同队时夸他放火很敬业。",
+   "ev": [
+    "V:deadpack_kill_inferno_03_hero_3d",
+    "V:deadpack_ally_inferno_burns_down_objective_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 1,
+   "weight": 1,
+   "zh": "被方块治好后感动不已，打赢了又骂他是会走路的环保违规。",
+   "ev": [
+    "V:deadpack_ally_viscous_clutch_cube_03_hero_3d",
+    "V:deadpack_kill_viscous_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": 1,
+   "weight": 1,
+   "zh": "欣赏熊坑冠军，也欣赏他的胡子。",
+   "ev": [
+    "V:deadpack_ally_lash_see_massive_stomp_02_hero_3d",
+    "V:deadpack_kill_lash_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": 1,
+   "weight": 1,
+   "zh": "夸他打不死。真打起来又怕他把自己的脊椎抽出来。",
+   "ev": [
+    "V:deadpack_ally_atlas_unkillable_01_hero_3d",
+    "V:deadpack_kill_atlas_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 0,
+   "weight": 1,
+   "zh": "劝她把打仗留给专业人士，想实习可以来找他。",
+   "ev": [
+    "V:deadpack_kill_bookworm_03_hero_3d",
+    "V:deadpack_kill_bookworm_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -1,
+   "weight": 1,
+   "zh": "把他当远古邪物来做产品演示，还笑他：我没有血给你喝。",
+   "ev": [
+    "V:deadpack_kill_drifter_01_hero_3d",
+    "V:deadpack_kill_drifter_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 1,
+   "zh": "嫌她真难缠，说猎杀吸血鬼可能违法，但现在特别方便。",
+   "ev": [
+    "V:deadpack_kill_vampirebat_03_hero_3d",
+    "V:deadpack_kill_vampirebat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": 0,
+   "weight": 1,
+   "zh": "拿她当反狼人弹药的活广告。",
+   "ev": [
+    "V:deadpack_kill_werewolf_02_hero_3d",
+    "V:deadpack_kill_werewolf_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 0,
+   "weight": 1,
+   "zh": "觉得这里不是小孩该来的地方，让他回家，又谢谢他参与演示。",
+   "ev": [
+    "V:deadpack_kill_familiar_01_hero_3d",
+    "V:deadpack_kill_familiar_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": 0,
+   "weight": 1,
+   "zh": "夸他们台风好，说一次干掉两个很划算，还拿婚前协议开玩笑。",
+   "ev": [
+    "V:deadpack_kill_magician_01_hero_3d",
+    "V:deadpack_kill_magician_04_hero_3d",
+    "V:deadpack_kill_magician_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": -1,
+   "weight": 1,
+   "zh": "看一眼就知道是卖不动的客户，不跟狂热分子谈判。",
+   "ev": [
+    "V:deadpack_kill_warden_03_hero_3d",
+    "V:deadpack_kill_warden_04_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "npc:maximilian",
+   "b": "deadpack",
+   "type": "work",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "丹尼只认马克西米利安一个老板，说是他成就了今天的自己。柒警告他早晚会被抛弃，他回答：菲尔法克斯的愿景就是我的愿景。",
+   "ev": [
+    "C:deadpack|frank|02#02",
+    "C:deadpack|gigawatt|02#03",
+    "C:deadpack|gigawatt|02#04",
+    "V:deadpack_unselect_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "deadpack",
+   "b": "npc:maximilian",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "近乎信仰的崇拜。他把马克西米利安当父亲，危急时刻喊“我爱你”，还说上帝造人就是为了等菲尔法克斯家来收尾。",
+   "ev": [
+    "V:deadpack_kill_chessmaster_05_hero_3d",
+    "V:deadpack_desperation_power3_02_ability_3d",
+    "C:deadpack|punkgoat|02#08",
+    "C:baba|deadpack|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:fairfax",
+   "b": "deadpack",
+   "type": "pact",
+   "dir": "both",
+   "weight": 5,
+   "zh": "他和公司签了保密协议，连自己是什么、怎么来的都不能说。他还有一份怕被死灵法师动手脚的合同，看来牵涉到他的亡灵身份。他坚称自己不属于任何人。",
+   "ev": [
+    "C:deadpack|frank|02#04",
+    "C:deadpack|nurse|02#02",
+    "C:deadpack|nurse|02#04",
+    "V:deadpack_kill_necro_01_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "forge",
+   "b": "deadpack",
+   "type": "work",
+   "dir": "both",
+   "weight": 4,
+   "zh": "麦金妮造东西，丹尼拿命去试。奇美拉1型是她的作品，早期还没离地就炸。她试个新点子，他能少一根股骨和半截脊椎。",
+   "ev": [
+    "V:deadpack_select_07_hero_3d",
+    "V:deadpack_select_09_hero_3d",
+    "V:deadpack_upgrade_power4_02_hero_3d",
+    "V:deadpack_unselect_02_hero_3d",
+    "V:deadpack_upgrade_power5_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "deadpack",
+   "b": "forge",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "他叫她麦吉、麦格斯，夸她是一代人里最聪明的。她讨厌的酒吧他也讨厌，别人偷她的原型机他替她记仇。",
+   "ev": [
+    "C:deadpack|kelvin|03#03",
+    "V:deadpack_ally_forge_wall_stun_kill_03_hero_3d",
+    "V:deadpack_kill_inferno_03_hero_3d",
+    "V:deadpack_kill_krill_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "deadpack",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "丹尼推介的杀鼠剂害死了31个鼠民。鼠王说他是帮凶，发誓总有一天让他付出代价，要带着弟兄们啃他的骨头。",
+   "ev": [
+    "C:deadpack|ratking|01#03",
+    "C:deadpack|ratking|01#05",
+    "C:deadpack|ratking|02#05",
+    "V:ratking_kill_deadpack_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chessmaster",
+   "b": "deadpack",
+   "type": "scorn",
+   "dir": "both",
+   "weight": 3,
+   "zh": "互相看不顺眼。所罗门叫他别演了，丹尼反说对方也没资格讲这话，还公开说自己不喜欢他。",
+   "ev": [
+    "C:chessmaster|deadpack|03#01",
+    "C:chessmaster|deadpack|03#02",
+    "C:chessmaster|deadpack|01#04",
+    "V:deadpack_kill_chessmaster_01_hero_3d",
+    "V:chessmaster_kill_deadpack_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "haze",
+   "b": "deadpack",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "很多人当丹尼是笑话，岚梦却专门道谢：他定下的涡刃手雷操作规范救了她很多朋友。",
+   "ev": [
+    "C:deadpack|haze|03#01",
+    "C:deadpack|haze|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chrono",
+   "b": "deadpack",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "悖论想偷的不只是喷气背包，还有丹尼这副骷髅，为此试过收买他，也说过要一口气买20台。",
+   "ev": [
+    "V:chrono_kill_deadpack_01_hero_3d",
+    "V:chrono_kill_deadpack_03_hero_3d",
+    "C:deadpack|chrono|01#01",
+    "C:deadpack|chrono|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "org:fairfax",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "盖斯特夫人是菲尔法克斯实业的投资人，丹尼杀了她才想起来。",
+   "ev": [
+    "V:deadpack_kill_ghost_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:osic",
+   "b": "org:fairfax",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "菲尔法克斯给 OSIC 供货。岚梦的双枪“责与赎”是公司定制的，双方还有合同和默契。",
+   "ev": [
+    "V:deadpack_ally_haze_big_ult_01_hero_3d",
+    "V:deadpack_kill_haze_01_hero_3d",
+    "V:deadpack_kill_haze_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:maximilian",
+   "b": "kelvin",
+   "type": "pact",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "马克西米利安出钱资助过开尔文的上一次探险，开尔文托丹尼转达感谢。丹尼劝他别提醒老板那次失败。",
+   "ev": [
+    "C:deadpack|kelvin|02#01",
+    "C:deadpack|kelvin|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_walter_fairfax",
+   "b": "npc:maximilian",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "父子。马克西米利安接管公司大约十年后，沃尔特去世。",
+   "ev": [
+    "C:baba|deadpack|03#03",
+    "C:baba|deadpack|03#05",
+    "C:baba|deadpack|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "npc:new_walter_fairfax",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "婆婆骂丹尼的老板是坏透的混蛋，说的其实是沃尔特。她连公司换了主人、沃尔特已死都不知道。",
+   "ev": [
+    "C:baba|deadpack|03#01",
+    "C:baba|deadpack|03#03",
+    "C:baba|deadpack|03#05"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "maximilian",
+   "en": "Maximilian Fairfax",
+   "zh": "马克西米利安·菲尔法克斯",
+   "who_zh": "菲尔法克斯实业的老板，丹尼崇拜的偶像和心里的父亲。使者许诺的愿望几乎都围着他转。",
+   "ev": [
+    "V:deadpack_kill_chessmaster_05_hero_3d",
+    "V:patron_male_ally_deadpack_start_04_announcer",
+    "V:patron_male_ally_deadpack_start_02_announcer"
+   ]
+  },
+  {
+   "id": "new_walter_fairfax",
+   "en": "Walter Fairfax",
+   "zh": "沃尔特·菲尔法克斯",
+   "who_zh": "马克西米利安的父亲，公司的前任主人，已去世。",
+   "ev": [
+    "C:baba|deadpack|03#03",
+    "C:baba|deadpack|03#04",
+    "C:baba|deadpack|03#06"
+   ]
+  },
+  {
+   "id": "lili_fairfax",
+   "en": "Lili Fairfax",
+   "zh": "莉莉·菲尔法克斯",
+   "who_zh": "阿紫听说她送给女儿一幅约翰·沃特豪斯的画当生日礼物。丹尼没听过，但觉得很可能是真的。",
+   "ev": [
+    "C:artist|deadpack|03#01",
+    "C:artist|deadpack|03#02"
+   ]
+  },
+  {
+   "id": "new_chester",
+   "en": "Chester",
+   "zh": "切斯特",
+   "who_zh": "丹尼打算找他谈哈雷黛抢自己会飞的招牌一事，多半是公司同事，身份没有明说。",
+   "ev": [
+    "V:deadpack_ally_astro_bounce_pad_03_hero_3d"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:deadpack_select_04_hero_3d",
+   "zh": "有人看着我说，这人是个推销员。不对。推销员的活儿是卖货，而我是先知，有幸也不幸地背着使命，来给你们展示未来。"
+  },
+  {
+   "ev": "V:deadpack_select_02_hero_3d",
+   "zh": "朋友，我看你正缺一具背喷气背包的骷髅。不是随便哪种背包，得是菲尔法克斯实业的奇美拉1型。"
+  },
+  {
+   "ev": "L:deadpack::my head has been cut off enough times that I had to use a made up word to quantify it",
+   "zh": "我的脑袋被砍掉的次数，多到我得现编一个词才数得过来。"
+  },
+  {
+   "ev": "V:deadpack_kill_anyhero_01_hero_3d",
+   "zh": "我杀了一位潜在客户吗？是的。我打动了另外五位吗？那必须的。"
+  },
+  {
+   "ev": "C:deadpack|frank|02#04",
+   "zh": "很抱歉，我的保密协议涵盖面相当广，连有关我这个存在本身的问题也包括在内。"
+  },
+  {
+   "ev": "V:deadpack_upgrade_power6_04_hero_3d",
+   "zh": "您现在可能在想：“丹尼，这不就是会发光的凝固汽油弹吗？”那我要问了……凝固汽油弹有淡雅的檀香味吗？"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "悬停时脑袋“咔”地掉下来弹两下再装回去。旁边计数牌从“一次、两次、三次”翻到“QUICE”。",
+   "ev": [
+    "L:deadpack::decapitated-not once. not twice. not thrice. but quice"
+   ]
+  },
+  {
+   "zh": "名牌背着奇美拉1型悬空抖动，侧面有热量表。光标停久了指针冲进红区，名牌喷着蒸汽摔下去，再若无其事飞回来。",
+   "ev": [
+    "V:deadpack_use_power3_05_ability_3d",
+    "V:deadpack_bespoke_ability_line_05_hero_3d",
+    "V:deadpack_pain_death_01_emote_death_3d"
+   ]
+  },
+  {
+   "zh": "详情里“死因”“生前身份”“合同内容”几栏用黑条涂掉，点一下只弹出“受保密协议保护”。",
+   "ev": [
+    "C:deadpack|frank|02#04",
+    "C:deadpack|nurse|02#02"
+   ]
+  },
+  {
+   "zh": "点击时朝四周撒出一把菲尔法克斯名片，有一张总会飘到鼠王的名牌上。",
+   "ev": [
+    "V:deadpack_ping_pre_game_01_ping_2d",
+    "C:deadpack|ratking|03#05"
+   ]
+  },
+  {
+   "zh": "再点一次跳出老式电视购物的爆炸贴：“等等！还没完！”",
+   "ev": [
+    "V:deadpack_use_echo_shard_03_ability_3d",
+    "V:deadpack_use_power6_03_ability_3d"
+   ]
+  },
+  {
+   "zh": "骨架少一根股骨和两根桡骨，缺的地方挂着便签：“麦吉借走试东西了”。",
+   "ev": [
+    "V:deadpack_unselect_02_hero_3d"
+   ]
+  },
+  {
+   "zh": "喷出的尾焰是发光的灵魂燃料，边上贴一枚小标签：“檀香味”。",
+   "ev": [
+    "V:deadpack_upgrade_power6_02_hero_3d",
+    "V:deadpack_upgrade_power6_04_hero_3d"
+   ]
+  },
+  {
+   "zh": "高亮和马克西米利安的连线时，他摘下飞行帽放在胸口，冒出一句“马克西米利安·菲尔法克斯，我爱你”。",
+   "ev": [
+    "V:deadpack_desperation_power3_02_ability_3d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 说丹尼没有神经却仍会感到疼痛，依据是一句死亡喊叫，这句话不在现行官方台词表里，没有采用。",
+  "wiki 说他的合同涉及死灵术。原话只有“不能让死灵法师乱动我的合同”，这里按推断处理。",
+  "wiki 把沃尔特写成前任 CEO。官方台词只说他儿子接管了公司，没有提头衔。"
+ ],
+ "open_questions": [
+  "丹尼生前是谁、怎么死的、是不是马克西米利安或公司让他复活的，都没有定论。他对维克多的回答故意含糊，不能当作承认。",
+  "合同具体写了什么不清楚，只知道有保密协议，以及他怕死灵法师碰它。",
+  "源祖使者说“不会再有人抢走你的功劳”，谁抢过、抢了什么没有交代。",
+  "隐王使者说马克西米利安身边围着毒蛇，指的是谁没有交代。",
+  "麦金妮没有和丹尼的对话，她怎么看丹尼只能从丹尼嘴里听到。",
+  "他和盖斯特夫人、悖论、魔液的部分对话，官方只收录了一方的话。"
+ ]
+}

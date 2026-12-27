@@ -1,0 +1,4932 @@
+[
+ {
+  "dest": "hero-art/name_zh/inferno.svg",
+  "name": "Infernus_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Infernus_schinese.svg",
+  "bytes": 5133,
+  "w": 2081,
+  "h": 501,
+  "note": "Infernus 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/inferno.png",
+  "name": "Infernus_Render.png",
+  "url": "https://cdn.deadlock.wiki/Infernus_Render.png",
+  "bytes": 2068953,
+  "w": 1754,
+  "h": 1440,
+  "note": "Infernus 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/inferno_1.png",
+  "name": "Napalm.png",
+  "url": "https://cdn.deadlock.wiki/Napalm.png",
+  "bytes": 4714,
+  "w": 137,
+  "h": 137,
+  "note": "Infernus 技能1 图标：Napalm",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/inferno_2.png",
+  "name": "Flame_Dash.png",
+  "url": "https://cdn.deadlock.wiki/Flame_Dash.png",
+  "bytes": 5685,
+  "w": 137,
+  "h": 137,
+  "note": "Infernus 技能2 图标：Flame Dash",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/inferno_3.png",
+  "name": "Afterburn.png",
+  "url": "https://cdn.deadlock.wiki/Afterburn.png",
+  "bytes": 3962,
+  "w": 137,
+  "h": 137,
+  "note": "Infernus 技能3 图标：Afterburn",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/inferno_4.png",
+  "name": "Concussive_Combustion.png",
+  "url": "https://cdn.deadlock.wiki/Concussive_Combustion.png",
+  "bytes": 7500,
+  "w": 137,
+  "h": 137,
+  "note": "Infernus 技能4 图标：Concussive Combustion",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/gigawatt.svg",
+  "name": "Seven_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Seven_schinese.svg",
+  "bytes": 12166,
+  "w": 1964,
+  "h": 692,
+  "note": "Seven 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/gigawatt.png",
+  "name": "Seven_Render.png",
+  "url": "https://cdn.deadlock.wiki/Seven_Render.png",
+  "bytes": 2359804,
+  "w": 1680,
+  "h": 1440,
+  "note": "Seven 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/gigawatt_1.png",
+  "name": "Lightning_Ball.png",
+  "url": "https://cdn.deadlock.wiki/Lightning_Ball.png",
+  "bytes": 6690,
+  "w": 137,
+  "h": 137,
+  "note": "Seven 技能1 图标：Lightning Ball",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/gigawatt_2.png",
+  "name": "Static_Charge.png",
+  "url": "https://cdn.deadlock.wiki/Static_Charge.png",
+  "bytes": 5498,
+  "w": 137,
+  "h": 137,
+  "note": "Seven 技能2 图标：Static Charge",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/gigawatt_3.png",
+  "name": "Power_Surge.png",
+  "url": "https://cdn.deadlock.wiki/Power_Surge.png",
+  "bytes": 4139,
+  "w": 137,
+  "h": 137,
+  "note": "Seven 技能3 图标：Power Surge",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/gigawatt_4.png",
+  "name": "Storm_Cloud.png",
+  "url": "https://cdn.deadlock.wiki/Storm_Cloud.png",
+  "bytes": 4559,
+  "w": 137,
+  "h": 137,
+  "note": "Seven 技能4 图标：Storm Cloud",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/hornet.svg",
+  "name": "Vindicta_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Vindicta_schinese.svg",
+  "bytes": 7206,
+  "w": 2138,
+  "h": 453,
+  "note": "Vindicta 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/hornet.png",
+  "name": "Vindicta_Render.png",
+  "url": "https://cdn.deadlock.wiki/Vindicta_Render.png",
+  "bytes": 2461060,
+  "w": 1613,
+  "h": 1440,
+  "note": "Vindicta 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/hornet_1.png",
+  "name": "Stake.png",
+  "url": "https://cdn.deadlock.wiki/Stake.png",
+  "bytes": 5441,
+  "w": 137,
+  "h": 137,
+  "note": "Vindicta 技能1 图标：Stake",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/hornet_2.png",
+  "name": "Flight.png",
+  "url": "https://cdn.deadlock.wiki/Flight.png",
+  "bytes": 5407,
+  "w": 137,
+  "h": 137,
+  "note": "Vindicta 技能2 图标：Flight",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/hornet_3.png",
+  "name": "Crow_Familiar.png",
+  "url": "https://cdn.deadlock.wiki/Crow_Familiar.png",
+  "bytes": 4952,
+  "w": 137,
+  "h": 137,
+  "note": "Vindicta 技能3 图标：Crow Familiar",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/hornet_4.png",
+  "name": "Assassinate.png",
+  "url": "https://cdn.deadlock.wiki/Assassinate.png",
+  "bytes": 6421,
+  "w": 137,
+  "h": 137,
+  "note": "Vindicta 技能4 图标：Assassinate",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/ghost.svg",
+  "name": "Lady_geist_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Lady_geist_schinese.svg",
+  "bytes": 3377,
+  "w": 1601,
+  "h": 351,
+  "note": "Lady Geist 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/ghost.png",
+  "name": "Lady_Geist_Render.png",
+  "url": "https://cdn.deadlock.wiki/Lady_Geist_Render.png",
+  "bytes": 2508560,
+  "w": 1834,
+  "h": 1440,
+  "note": "Lady Geist 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/ghost_1.png",
+  "name": "Essence_Bomb.png",
+  "url": "https://cdn.deadlock.wiki/Essence_Bomb.png",
+  "bytes": 7929,
+  "w": 137,
+  "h": 137,
+  "note": "Lady Geist 技能1 图标：Essence Bomb",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/ghost_2.png",
+  "name": "Life_Drain.png",
+  "url": "https://cdn.deadlock.wiki/Life_Drain.png",
+  "bytes": 3093,
+  "w": 137,
+  "h": 137,
+  "note": "Lady Geist 技能2 图标：Life Drain",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/ghost_3.png",
+  "name": "Malice.png",
+  "url": "https://cdn.deadlock.wiki/Malice.png",
+  "bytes": 5886,
+  "w": 137,
+  "h": 137,
+  "note": "Lady Geist 技能3 图标：Malice",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/ghost_4.png",
+  "name": "Soul_Exchange.png",
+  "url": "https://cdn.deadlock.wiki/Soul_Exchange.png",
+  "bytes": 5812,
+  "w": 137,
+  "h": 137,
+  "note": "Lady Geist 技能4 图标：Soul Exchange",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/atlas.svg",
+  "name": "Abrams_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Abrams_schinese.svg",
+  "bytes": 31429,
+  "w": 2268,
+  "h": 752,
+  "note": "Abrams 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/atlas.png",
+  "name": "Abrams_Render.png",
+  "url": "https://cdn.deadlock.wiki/Abrams_Render.png",
+  "bytes": 2672294,
+  "w": 1639,
+  "h": 1440,
+  "note": "Abrams 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/atlas_1.png",
+  "name": "Siphon_Life.png",
+  "url": "https://cdn.deadlock.wiki/Siphon_Life.png",
+  "bytes": 5078,
+  "w": 137,
+  "h": 137,
+  "note": "Abrams 技能1 图标：Siphon Life",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/atlas_2.png",
+  "name": "Shoulder_Charge.png",
+  "url": "https://cdn.deadlock.wiki/Shoulder_Charge.png",
+  "bytes": 4979,
+  "w": 137,
+  "h": 137,
+  "note": "Abrams 技能2 图标：Shoulder Charge",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/atlas_3.png",
+  "name": "Infernal_Resilience.png",
+  "url": "https://cdn.deadlock.wiki/Infernal_Resilience.png",
+  "bytes": 5904,
+  "w": 137,
+  "h": 137,
+  "note": "Abrams 技能3 图标：Infernal Resilience",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/atlas_4.png",
+  "name": "Seismic_Impact.png",
+  "url": "https://cdn.deadlock.wiki/Seismic_Impact.png",
+  "bytes": 5649,
+  "w": 137,
+  "h": 137,
+  "note": "Abrams 技能4 图标：Seismic Impact",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/wraith.svg",
+  "name": "Wraith_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Wraith_schinese.svg",
+  "bytes": 6224,
+  "w": 2448,
+  "h": 685,
+  "note": "Wraith 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/wraith.png",
+  "name": "Wraith_Render.png",
+  "url": "https://cdn.deadlock.wiki/Wraith_Render.png",
+  "bytes": 2400370,
+  "w": 1683,
+  "h": 1440,
+  "note": "Wraith 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/wraith_1.png",
+  "name": "Card_Trick.png",
+  "url": "https://cdn.deadlock.wiki/Card_Trick.png",
+  "bytes": 4891,
+  "w": 137,
+  "h": 137,
+  "note": "Wraith 技能1 图标：Card Trick",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/wraith_2.png",
+  "name": "Project_Mind.png",
+  "url": "https://cdn.deadlock.wiki/Project_Mind.png",
+  "bytes": 7283,
+  "w": 137,
+  "h": 137,
+  "note": "Wraith 技能2 图标：Project Mind",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/wraith_3.png",
+  "name": "Full_Auto.png",
+  "url": "https://cdn.deadlock.wiki/Full_Auto.png",
+  "bytes": 7542,
+  "w": 137,
+  "h": 137,
+  "note": "Wraith 技能3 图标：Full Auto",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/wraith_4.png",
+  "name": "Telekinesis.png",
+  "url": "https://cdn.deadlock.wiki/Telekinesis.png",
+  "bytes": 5229,
+  "w": 137,
+  "h": 137,
+  "note": "Wraith 技能4 图标：Telekinesis",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/forge.svg",
+  "name": "Mcginnis_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Mcginnis_schinese.svg",
+  "bytes": 96023,
+  "w": 2252,
+  "h": 639,
+  "note": "McGinnis 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/forge.png",
+  "name": "McGinnis_Render.png",
+  "url": "https://cdn.deadlock.wiki/McGinnis_Render.png",
+  "bytes": 2939997,
+  "w": 1642,
+  "h": 1440,
+  "note": "McGinnis 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/forge_1.png",
+  "name": "Mini_Turret.png",
+  "url": "https://cdn.deadlock.wiki/Mini_Turret.png",
+  "bytes": 4669,
+  "w": 137,
+  "h": 137,
+  "note": "McGinnis 技能1 图标：Mini Turret",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/forge_2.png",
+  "name": "Medicinal_Specter.png",
+  "url": "https://cdn.deadlock.wiki/Medicinal_Specter.png",
+  "bytes": 2166,
+  "w": 137,
+  "h": 137,
+  "note": "McGinnis 技能2 图标：Medicinal Specter",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/forge_3.png",
+  "name": "Spectral_Wall.png",
+  "url": "https://cdn.deadlock.wiki/Spectral_Wall.png",
+  "bytes": 4054,
+  "w": 137,
+  "h": 137,
+  "note": "McGinnis 技能3 图标：Spectral Wall",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/forge_4.png",
+  "name": "Heavy_Barrage.png",
+  "url": "https://cdn.deadlock.wiki/Heavy_Barrage.png",
+  "bytes": 6964,
+  "w": 137,
+  "h": 137,
+  "note": "McGinnis 技能4 图标：Heavy Barrage",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/chrono.svg",
+  "name": "Paradox_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Paradox_schinese.svg",
+  "bytes": 1826,
+  "w": 3228,
+  "h": 576,
+  "note": "Paradox 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/chrono.png",
+  "name": "Paradox_Render.png",
+  "url": "https://cdn.deadlock.wiki/Paradox_Render.png",
+  "bytes": 2395157,
+  "w": 1704,
+  "h": 1440,
+  "note": "Paradox 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/chrono_1.png",
+  "name": "Pulse_Grenade.png",
+  "url": "https://cdn.deadlock.wiki/Pulse_Grenade.png",
+  "bytes": 4164,
+  "w": 137,
+  "h": 137,
+  "note": "Paradox 技能1 图标：Pulse Grenade",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/chrono_2.png",
+  "name": "Time_Wall.png",
+  "url": "https://cdn.deadlock.wiki/Time_Wall.png",
+  "bytes": 5177,
+  "w": 137,
+  "h": 137,
+  "note": "Paradox 技能2 图标：Time Wall",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/chrono_3.png",
+  "name": "Kinetic_Carbine.png",
+  "url": "https://cdn.deadlock.wiki/Kinetic_Carbine.png",
+  "bytes": 4900,
+  "w": 137,
+  "h": 137,
+  "note": "Paradox 技能3 图标：Kinetic Carbine",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/chrono_4.png",
+  "name": "Paradoxical_Swap.png",
+  "url": "https://cdn.deadlock.wiki/Paradoxical_Swap.png",
+  "bytes": 6207,
+  "w": 137,
+  "h": 137,
+  "note": "Paradox 技能4 图标：Paradoxical Swap",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/dynamo.svg",
+  "name": "Dynamo_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Dynamo_schinese.svg",
+  "bytes": 136777,
+  "w": 1718,
+  "h": 525,
+  "note": "Dynamo 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/dynamo.png",
+  "name": "Dynamo_Render.png",
+  "url": "https://cdn.deadlock.wiki/Dynamo_Render.png",
+  "bytes": 2943225,
+  "w": 1479,
+  "h": 1440,
+  "note": "Dynamo 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/dynamo_1.png",
+  "name": "Kinetic_Pulse.png",
+  "url": "https://cdn.deadlock.wiki/Kinetic_Pulse.png",
+  "bytes": 6168,
+  "w": 137,
+  "h": 137,
+  "note": "Dynamo 技能1 图标：Kinetic Pulse",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/dynamo_2.png",
+  "name": "Quantum_Entanglement.png",
+  "url": "https://cdn.deadlock.wiki/Quantum_Entanglement.png",
+  "bytes": 7026,
+  "w": 137,
+  "h": 137,
+  "note": "Dynamo 技能2 图标：Quantum Entanglement",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/dynamo_3.png",
+  "name": "Rejuvenating_Aurora.png",
+  "url": "https://cdn.deadlock.wiki/Rejuvenating_Aurora.png",
+  "bytes": 4383,
+  "w": 137,
+  "h": 137,
+  "note": "Dynamo 技能3 图标：Rejuvenating Aurora",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/dynamo_4.png",
+  "name": "Singularity.png",
+  "url": "https://cdn.deadlock.wiki/Singularity.png",
+  "bytes": 8750,
+  "w": 137,
+  "h": 137,
+  "note": "Dynamo 技能4 图标：Singularity",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/kelvin.svg",
+  "name": "Kelvin_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Kelvin_schinese.svg",
+  "bytes": 2269,
+  "w": 1496,
+  "h": 615,
+  "note": "Kelvin 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/kelvin.png",
+  "name": "Kelvin_Render.png",
+  "url": "https://cdn.deadlock.wiki/Kelvin_Render.png",
+  "bytes": 2983216,
+  "w": 1781,
+  "h": 1440,
+  "note": "Kelvin 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/kelvin_1.png",
+  "name": "Frost_Grenade.png",
+  "url": "https://cdn.deadlock.wiki/Frost_Grenade.png",
+  "bytes": 5956,
+  "w": 137,
+  "h": 137,
+  "note": "Kelvin 技能1 图标：Frost Grenade",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/kelvin_2.png",
+  "name": "Ice_Path.png",
+  "url": "https://cdn.deadlock.wiki/Ice_Path.png",
+  "bytes": 6419,
+  "w": 137,
+  "h": 137,
+  "note": "Kelvin 技能2 图标：Ice Path",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/kelvin_3.png",
+  "name": "Arctic_Beam.png",
+  "url": "https://cdn.deadlock.wiki/Arctic_Beam.png",
+  "bytes": 6788,
+  "w": 137,
+  "h": 137,
+  "note": "Kelvin 技能3 图标：Arctic Beam",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/kelvin_4.png",
+  "name": "Frozen_Shelter.png",
+  "url": "https://cdn.deadlock.wiki/Frozen_Shelter.png",
+  "bytes": 12656,
+  "w": 137,
+  "h": 137,
+  "note": "Kelvin 技能4 图标：Frozen Shelter",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/haze.svg",
+  "name": "Haze_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Haze_schinese.svg",
+  "bytes": 74145,
+  "w": 1367,
+  "h": 230,
+  "note": "Haze 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/haze.png",
+  "name": "Haze_Render.png",
+  "url": "https://cdn.deadlock.wiki/Haze_Render.png",
+  "bytes": 1643492,
+  "w": 1508,
+  "h": 1440,
+  "note": "Haze 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/haze_1.png",
+  "name": "Sleep_Dagger.png",
+  "url": "https://cdn.deadlock.wiki/Sleep_Dagger.png",
+  "bytes": 3200,
+  "w": 137,
+  "h": 137,
+  "note": "Haze 技能1 图标：Sleep Dagger",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/haze_2.png",
+  "name": "Smoke_Bomb.png",
+  "url": "https://cdn.deadlock.wiki/Smoke_Bomb.png",
+  "bytes": 5361,
+  "w": 137,
+  "h": 137,
+  "note": "Haze 技能2 图标：Smoke Bomb",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/haze_3.png",
+  "name": "Fixation.png",
+  "url": "https://cdn.deadlock.wiki/Fixation.png",
+  "bytes": 3188,
+  "w": 137,
+  "h": 137,
+  "note": "Haze 技能3 图标：Fixation",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/haze_4.png",
+  "name": "Bullet_Dance.png",
+  "url": "https://cdn.deadlock.wiki/Bullet_Dance.png",
+  "bytes": 6736,
+  "w": 137,
+  "h": 137,
+  "note": "Haze 技能4 图标：Bullet Dance",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/astro.svg",
+  "name": "Holliday_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Holliday_schinese.svg",
+  "bytes": 8513,
+  "w": 2077,
+  "h": 660,
+  "note": "Holliday 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/astro.png",
+  "name": "Holliday_Render.png",
+  "url": "https://cdn.deadlock.wiki/Holliday_Render.png",
+  "bytes": 1476518,
+  "w": 1112,
+  "h": 1024,
+  "note": "Holliday 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/astro_1.png",
+  "name": "Powder_Keg.png",
+  "url": "https://cdn.deadlock.wiki/Powder_Keg.png",
+  "bytes": 5124,
+  "w": 137,
+  "h": 137,
+  "note": "Holliday 技能1 图标：Powder Keg",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/astro_2.png",
+  "name": "Bounce_Pad.png",
+  "url": "https://cdn.deadlock.wiki/Bounce_Pad.png",
+  "bytes": 5836,
+  "w": 137,
+  "h": 137,
+  "note": "Holliday 技能2 图标：Bounce Pad",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/astro_3.png",
+  "name": "Crackshot.png",
+  "url": "https://cdn.deadlock.wiki/Crackshot.png",
+  "bytes": 4144,
+  "w": 137,
+  "h": 137,
+  "note": "Holliday 技能3 图标：Crackshot",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/astro_4.png",
+  "name": "Spirit_Lasso.png",
+  "url": "https://cdn.deadlock.wiki/Spirit_Lasso.png",
+  "bytes": 6401,
+  "w": 137,
+  "h": 137,
+  "note": "Holliday 技能4 图标：Spirit Lasso",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/bebop.svg",
+  "name": "Bebop_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Bebop_schinese.svg",
+  "bytes": 5357,
+  "w": 1159,
+  "h": 652,
+  "note": "Bebop 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/bebop.png",
+  "name": "Bebop_Render.png",
+  "url": "https://cdn.deadlock.wiki/Bebop_Render.png",
+  "bytes": 2407734,
+  "w": 1632,
+  "h": 1440,
+  "note": "Bebop 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/bebop_1.png",
+  "name": "Exploding_Uppercut.png",
+  "url": "https://cdn.deadlock.wiki/Exploding_Uppercut.png",
+  "bytes": 6928,
+  "w": 137,
+  "h": 137,
+  "note": "Bebop 技能1 图标：Exploding Uppercut",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/bebop_2.png",
+  "name": "Sticky_Bomb.png",
+  "url": "https://cdn.deadlock.wiki/Sticky_Bomb.png",
+  "bytes": 8834,
+  "w": 137,
+  "h": 137,
+  "note": "Bebop 技能2 图标：Sticky Bomb",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/bebop_3.png",
+  "name": "Grapple_Arm.png",
+  "url": "https://cdn.deadlock.wiki/Grapple_Arm.png",
+  "bytes": 3855,
+  "w": 137,
+  "h": 137,
+  "note": "Bebop 技能3 图标：Grapple Arm",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/bebop_4.png",
+  "name": "Hyper_Beam.png",
+  "url": "https://cdn.deadlock.wiki/Hyper_Beam.png",
+  "bytes": 8885,
+  "w": 137,
+  "h": 137,
+  "note": "Bebop 技能4 图标：Hyper Beam",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/nano.svg",
+  "name": "Calico_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Calico_schinese.svg",
+  "bytes": 2117,
+  "w": 1051,
+  "h": 528,
+  "note": "Calico 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/nano.png",
+  "name": "Calico_Render.png",
+  "url": "https://cdn.deadlock.wiki/Calico_Render.png",
+  "bytes": 1964912,
+  "w": 1760,
+  "h": 1440,
+  "note": "Calico 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/nano_1.png",
+  "name": "Gloom_Bombs.png",
+  "url": "https://cdn.deadlock.wiki/Gloom_Bombs.png",
+  "bytes": 6907,
+  "w": 137,
+  "h": 137,
+  "note": "Calico 技能1 图标：Gloom Bombs",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/nano_2.png",
+  "name": "Leaping_Slash.png",
+  "url": "https://cdn.deadlock.wiki/Leaping_Slash.png",
+  "bytes": 7592,
+  "w": 137,
+  "h": 137,
+  "note": "Calico 技能2 图标：Leaping Slash",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/nano_3.png",
+  "name": "Ava.png",
+  "url": "https://cdn.deadlock.wiki/Ava.png",
+  "bytes": 6470,
+  "w": 137,
+  "h": 137,
+  "note": "Calico 技能3 图标：Ava",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/nano_4.png",
+  "name": "Return_to_Shadows.png",
+  "url": "https://cdn.deadlock.wiki/Return_to_Shadows.png",
+  "bytes": 11958,
+  "w": 137,
+  "h": 137,
+  "note": "Calico 技能4 图标：Return to Shadows",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/orion.svg",
+  "name": "Grey_talon_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Grey_talon_schinese.svg",
+  "bytes": 5920,
+  "w": 3005,
+  "h": 647,
+  "note": "Grey Talon 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/orion.png",
+  "name": "Grey_Talon_Render.png",
+  "url": "https://cdn.deadlock.wiki/Grey_Talon_Render.png",
+  "bytes": 2634731,
+  "w": 1698,
+  "h": 1440,
+  "note": "Grey Talon 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/orion_1.png",
+  "name": "Charged_Shot.png",
+  "url": "https://cdn.deadlock.wiki/Charged_Shot.png",
+  "bytes": 4630,
+  "w": 137,
+  "h": 137,
+  "note": "Grey Talon 技能1 图标：Charged Shot",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/orion_2.png",
+  "name": "Rain_of_Arrows.png",
+  "url": "https://cdn.deadlock.wiki/Rain_of_Arrows.png",
+  "bytes": 153677,
+  "w": 1370,
+  "h": 1370,
+  "note": "Grey Talon 技能2 图标：Rain of Arrows",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/orion_3.png",
+  "name": "Spirit_Snare.png",
+  "url": "https://cdn.deadlock.wiki/Spirit_Snare.png",
+  "bytes": 62246,
+  "w": 1370,
+  "h": 1370,
+  "note": "Grey Talon 技能3 图标：Spirit Snare",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/orion_4.png",
+  "name": "Guided_Owl.png",
+  "url": "https://cdn.deadlock.wiki/Guided_Owl.png",
+  "bytes": 7251,
+  "w": 137,
+  "h": 137,
+  "note": "Grey Talon 技能4 图标：Guided Owl",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/krill.svg",
+  "name": "Mo_krill_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Mo_krill_schinese.svg",
+  "bytes": 7510,
+  "w": 1795,
+  "h": 632,
+  "note": "Mo & Krill 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/krill.png",
+  "name": "Mo_&_Krill_Render.png",
+  "url": "https://cdn.deadlock.wiki/Mo_%26_Krill_Render.png",
+  "bytes": 2654078,
+  "w": 1687,
+  "h": 1440,
+  "note": "Mo & Krill 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/krill_1.png",
+  "name": "Scorn.png",
+  "url": "https://cdn.deadlock.wiki/Scorn.png",
+  "bytes": 6943,
+  "w": 137,
+  "h": 137,
+  "note": "Mo & Krill 技能1 图标：Scorn",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/krill_2.png",
+  "name": "Burrow.png",
+  "url": "https://cdn.deadlock.wiki/Burrow.png",
+  "bytes": 6585,
+  "w": 137,
+  "h": 137,
+  "note": "Mo & Krill 技能2 图标：Burrow",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/krill_3.png",
+  "name": "Sand_Blast.png",
+  "url": "https://cdn.deadlock.wiki/Sand_Blast.png",
+  "bytes": 8375,
+  "w": 137,
+  "h": 137,
+  "note": "Mo & Krill 技能3 图标：Sand Blast",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/krill_4.png",
+  "name": "Combo.png",
+  "url": "https://cdn.deadlock.wiki/Combo.png",
+  "bytes": 3416,
+  "w": 137,
+  "h": 137,
+  "note": "Mo & Krill 技能4 图标：Combo",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/shiv.svg",
+  "name": "Shiv_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Shiv_schinese.svg",
+  "bytes": 27964,
+  "w": 2671,
+  "h": 1057,
+  "note": "Shiv 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/shiv.png",
+  "name": "Shiv_Render.png",
+  "url": "https://cdn.deadlock.wiki/Shiv_Render.png",
+  "bytes": 2067693,
+  "w": 1808,
+  "h": 1440,
+  "note": "Shiv 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/shiv_1.png",
+  "name": "Serrated_Knives.png",
+  "url": "https://cdn.deadlock.wiki/Serrated_Knives.png",
+  "bytes": 4964,
+  "w": 137,
+  "h": 137,
+  "note": "Shiv 技能1 图标：Serrated Knives",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/shiv_2.png",
+  "name": "Slice_and_Dice.png",
+  "url": "https://cdn.deadlock.wiki/Slice_and_Dice.png",
+  "bytes": 5998,
+  "w": 137,
+  "h": 137,
+  "note": "Shiv 技能2 图标：Slice and Dice",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/shiv_3.png",
+  "name": "Bloodletting.png",
+  "url": "https://cdn.deadlock.wiki/Bloodletting.png",
+  "bytes": 3015,
+  "w": 137,
+  "h": 137,
+  "note": "Shiv 技能3 图标：Bloodletting",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/shiv_4.png",
+  "name": "Killing_Blow.png",
+  "url": "https://cdn.deadlock.wiki/Killing_Blow.png",
+  "bytes": 4409,
+  "w": 137,
+  "h": 137,
+  "note": "Shiv 技能4 图标：Killing Blow",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/tengu.svg",
+  "name": "Ivy_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Ivy_schinese.svg",
+  "bytes": 14864,
+  "w": 994,
+  "h": 453,
+  "note": "Ivy 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/tengu.png",
+  "name": "Ivy_Render.png",
+  "url": "https://cdn.deadlock.wiki/Ivy_Render.png",
+  "bytes": 2923910,
+  "w": 1713,
+  "h": 1440,
+  "note": "Ivy 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/tengu_1.png",
+  "name": "Entangling_Thorns.png",
+  "url": "https://cdn.deadlock.wiki/Entangling_Thorns.png",
+  "bytes": 8136,
+  "w": 137,
+  "h": 137,
+  "note": "Ivy 技能1 图标：Entangling Thorns",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/tengu_2.png",
+  "name": "Kudzu_Connection.png",
+  "url": "https://cdn.deadlock.wiki/Kudzu_Connection.png",
+  "bytes": 5032,
+  "w": 137,
+  "h": 137,
+  "note": "Ivy 技能2 图标：Kudzu Connection",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/tengu_3.png",
+  "name": "Stone_Form.png",
+  "url": "https://cdn.deadlock.wiki/Stone_Form.png",
+  "bytes": 5447,
+  "w": 137,
+  "h": 137,
+  "note": "Ivy 技能3 图标：Stone Form",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/tengu_4.png",
+  "name": "Air_Drop.png",
+  "url": "https://cdn.deadlock.wiki/Air_Drop.png",
+  "bytes": 7277,
+  "w": 137,
+  "h": 137,
+  "note": "Ivy 技能4 图标：Air Drop",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/warden.svg",
+  "name": "Warden_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Warden_schinese.svg",
+  "bytes": 1503,
+  "w": 2624,
+  "h": 540,
+  "note": "Warden 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/warden.png",
+  "name": "Warden_Render.png",
+  "url": "https://cdn.deadlock.wiki/Warden_Render.png",
+  "bytes": 1973847,
+  "w": 1513,
+  "h": 1440,
+  "note": "Warden 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/warden_1.png",
+  "name": "Alchemical_Flask.png",
+  "url": "https://cdn.deadlock.wiki/Alchemical_Flask.png",
+  "bytes": 7461,
+  "w": 137,
+  "h": 137,
+  "note": "Warden 技能1 图标：Alchemical Flask",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/warden_2.png",
+  "name": "Willpower.png",
+  "url": "https://cdn.deadlock.wiki/Willpower.png",
+  "bytes": 5767,
+  "w": 137,
+  "h": 137,
+  "note": "Warden 技能2 图标：Willpower",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/warden_3.png",
+  "name": "Binding_Word.png",
+  "url": "https://cdn.deadlock.wiki/Binding_Word.png",
+  "bytes": 6165,
+  "w": 137,
+  "h": 137,
+  "note": "Warden 技能3 图标：Binding Word",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/warden_4.png",
+  "name": "Last_Stand.png",
+  "url": "https://cdn.deadlock.wiki/Last_Stand.png",
+  "bytes": 9621,
+  "w": 137,
+  "h": 137,
+  "note": "Warden 技能4 图标：Last Stand",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/yamato.svg",
+  "name": "Yamato_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Yamato_schinese.svg",
+  "bytes": 6053,
+  "w": 1778,
+  "h": 377,
+  "note": "Yamato 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/yamato.png",
+  "name": "Yamato_Render.png",
+  "url": "https://cdn.deadlock.wiki/Yamato_Render.png",
+  "bytes": 1955105,
+  "w": 1543,
+  "h": 1440,
+  "note": "Yamato 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/yamato_1.png",
+  "name": "Power_Slash.png",
+  "url": "https://cdn.deadlock.wiki/Power_Slash.png",
+  "bytes": 4901,
+  "w": 137,
+  "h": 137,
+  "note": "Yamato 技能1 图标：Power Slash",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/yamato_2.png",
+  "name": "Flying_Slash.png",
+  "url": "https://cdn.deadlock.wiki/Flying_Slash.png",
+  "bytes": 5356,
+  "w": 137,
+  "h": 137,
+  "note": "Yamato 技能2 图标：Flying Slash",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/yamato_3.png",
+  "name": "Crimson_Slash.png",
+  "url": "https://cdn.deadlock.wiki/Crimson_Slash.png",
+  "bytes": 7931,
+  "w": 137,
+  "h": 137,
+  "note": "Yamato 技能3 图标：Crimson Slash",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/yamato_4.png",
+  "name": "Shadow_Transformation.png",
+  "url": "https://cdn.deadlock.wiki/Shadow_Transformation.png",
+  "bytes": 7814,
+  "w": 137,
+  "h": 137,
+  "note": "Yamato 技能4 图标：Shadow Transformation",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/lash.svg",
+  "name": "Lash_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Lash_schinese.svg",
+  "bytes": 18580,
+  "w": 1819,
+  "h": 732,
+  "note": "Lash 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/lash.png",
+  "name": "Lash_Render.png",
+  "url": "https://cdn.deadlock.wiki/Lash_Render.png",
+  "bytes": 2802874,
+  "w": 1783,
+  "h": 1440,
+  "note": "Lash 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/lash_1.png",
+  "name": "Ground_Strike.png",
+  "url": "https://cdn.deadlock.wiki/Ground_Strike.png",
+  "bytes": 9396,
+  "w": 137,
+  "h": 137,
+  "note": "Lash 技能1 图标：Ground Strike",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/lash_2.png",
+  "name": "Grapple.png",
+  "url": "https://cdn.deadlock.wiki/Grapple.png",
+  "bytes": 9289,
+  "w": 137,
+  "h": 137,
+  "note": "Lash 技能2 图标：Grapple",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/lash_3.png",
+  "name": "Flog.png",
+  "url": "https://cdn.deadlock.wiki/Flog.png",
+  "bytes": 7387,
+  "w": 137,
+  "h": 137,
+  "note": "Lash 技能3 图标：Flog",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/lash_4.png",
+  "name": "Death_Slam.png",
+  "url": "https://cdn.deadlock.wiki/Death_Slam.png",
+  "bytes": 9244,
+  "w": 137,
+  "h": 137,
+  "note": "Lash 技能4 图标：Death Slam",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/viscous.svg",
+  "name": "Viscous_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Viscous_schinese.svg",
+  "bytes": 6880,
+  "w": 1883,
+  "h": 703,
+  "note": "Viscous 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/viscous.png",
+  "name": "Viscous_Render.png",
+  "url": "https://cdn.deadlock.wiki/Viscous_Render.png",
+  "bytes": 2460129,
+  "w": 1750,
+  "h": 1440,
+  "note": "Viscous 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/viscous_1.png",
+  "name": "Splatter.png",
+  "url": "https://cdn.deadlock.wiki/Splatter.png",
+  "bytes": 3889,
+  "w": 137,
+  "h": 137,
+  "note": "Viscous 技能1 图标：Splatter",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/viscous_2.png",
+  "name": "The_Cube.png",
+  "url": "https://cdn.deadlock.wiki/The_Cube.png",
+  "bytes": 5235,
+  "w": 137,
+  "h": 137,
+  "note": "Viscous 技能2 图标：The Cube",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/viscous_3.png",
+  "name": "Puddle_Punch.png",
+  "url": "https://cdn.deadlock.wiki/Puddle_Punch.png",
+  "bytes": 4569,
+  "w": 137,
+  "h": 137,
+  "note": "Viscous 技能3 图标：Puddle Punch",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/viscous_4.png",
+  "name": "Goo_Ball.png",
+  "url": "https://cdn.deadlock.wiki/Goo_Ball.png",
+  "bytes": 9754,
+  "w": 137,
+  "h": 137,
+  "note": "Viscous 技能4 图标：Goo Ball",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/synth.svg",
+  "name": "Pocket_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Pocket_schinese.svg",
+  "bytes": 1419,
+  "w": 896,
+  "h": 676,
+  "note": "Pocket 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/synth.png",
+  "name": "Pocket_Render.png",
+  "url": "https://cdn.deadlock.wiki/Pocket_Render.png",
+  "bytes": 2502046,
+  "w": 1794,
+  "h": 1440,
+  "note": "Pocket 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/synth_1.png",
+  "name": "Barrage.png",
+  "url": "https://cdn.deadlock.wiki/Barrage.png",
+  "bytes": 5066,
+  "w": 137,
+  "h": 137,
+  "note": "Pocket 技能1 图标：Barrage",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/synth_2.png",
+  "name": "Flying_Cloak.png",
+  "url": "https://cdn.deadlock.wiki/Flying_Cloak.png",
+  "bytes": 6819,
+  "w": 137,
+  "h": 137,
+  "note": "Pocket 技能2 图标：Flying Cloak",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/synth_3.png",
+  "name": "Enchanter's_Satchel.png",
+  "url": "https://cdn.deadlock.wiki/Enchanter%27s_Satchel.png",
+  "bytes": 4957,
+  "w": 137,
+  "h": 137,
+  "note": "Pocket 技能3 图标：Enchanter's Satchel",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/synth_4.png",
+  "name": "Affliction.png",
+  "url": "https://cdn.deadlock.wiki/Affliction.png",
+  "bytes": 8656,
+  "w": 137,
+  "h": 137,
+  "note": "Pocket 技能4 图标：Affliction",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/mirage.svg",
+  "name": "Mirage_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Mirage_schinese.svg",
+  "bytes": 7686,
+  "w": 1555,
+  "h": 758,
+  "note": "Mirage 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/mirage.png",
+  "name": "Mirage_Render.png",
+  "url": "https://cdn.deadlock.wiki/Mirage_Render.png",
+  "bytes": 2025219,
+  "w": 1555,
+  "h": 1440,
+  "note": "Mirage 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/mirage_1.png",
+  "name": "Fire_Scarabs.png",
+  "url": "https://cdn.deadlock.wiki/Fire_Scarabs.png",
+  "bytes": 5849,
+  "w": 137,
+  "h": 137,
+  "note": "Mirage 技能1 图标：Fire Scarabs",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/mirage_2.png",
+  "name": "Dust_Devil.png",
+  "url": "https://cdn.deadlock.wiki/Dust_Devil.png",
+  "bytes": 6403,
+  "w": 137,
+  "h": 137,
+  "note": "Mirage 技能2 图标：Dust Devil",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/mirage_3.png",
+  "name": "Djinn's_Mark.png",
+  "url": "https://cdn.deadlock.wiki/Djinn%27s_Mark.png",
+  "bytes": 4377,
+  "w": 137,
+  "h": 137,
+  "note": "Mirage 技能3 图标：Djinn's Mark",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/mirage_4.png",
+  "name": "Traveler.png",
+  "url": "https://cdn.deadlock.wiki/Traveler.png",
+  "bytes": 4808,
+  "w": 137,
+  "h": 137,
+  "note": "Mirage 技能4 图标：Traveler",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/viper.svg",
+  "name": "Vyper_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Vyper_schinese.svg",
+  "bytes": 26026,
+  "w": 2187,
+  "h": 1160,
+  "note": "Vyper 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/viper.png",
+  "name": "Vyper_Render.png",
+  "url": "https://cdn.deadlock.wiki/Vyper_Render.png",
+  "bytes": 2435183,
+  "w": 2080,
+  "h": 1440,
+  "note": "Vyper 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/viper_1.png",
+  "name": "Screwjab_Dagger.png",
+  "url": "https://cdn.deadlock.wiki/Screwjab_Dagger.png",
+  "bytes": 8002,
+  "w": 137,
+  "h": 137,
+  "note": "Vyper 技能1 图标：Screwjab Dagger",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/viper_2.png",
+  "name": "Lethal_Venom.png",
+  "url": "https://cdn.deadlock.wiki/Lethal_Venom.png",
+  "bytes": 6313,
+  "w": 137,
+  "h": 137,
+  "note": "Vyper 技能2 图标：Lethal Venom",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/viper_3.png",
+  "name": "Slither.png",
+  "url": "https://cdn.deadlock.wiki/Slither.png",
+  "bytes": 5220,
+  "w": 137,
+  "h": 137,
+  "note": "Vyper 技能3 图标：Slither",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/viper_4.png",
+  "name": "Petrifying_Bola.png",
+  "url": "https://cdn.deadlock.wiki/Petrifying_Bola.png",
+  "bytes": 7907,
+  "w": 137,
+  "h": 137,
+  "note": "Vyper 技能4 图标：Petrifying Bola",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/magician.svg",
+  "name": "Sinclair_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Sinclair_schinese.svg",
+  "bytes": 8068,
+  "w": 2561,
+  "h": 1092,
+  "note": "Sinclair 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/magician.png",
+  "name": "Sinclair_Render.png",
+  "url": "https://cdn.deadlock.wiki/Sinclair_Render.png",
+  "bytes": 1104424,
+  "w": 1562,
+  "h": 1440,
+  "note": "Sinclair 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/magician_1.png",
+  "name": "Vexing_Bolt.png",
+  "url": "https://cdn.deadlock.wiki/Vexing_Bolt.png",
+  "bytes": 4259,
+  "w": 137,
+  "h": 137,
+  "note": "Sinclair 技能1 图标：Vexing Bolt",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/magician_2.png",
+  "name": "Spectral_Assistant.png",
+  "url": "https://cdn.deadlock.wiki/Spectral_Assistant.png",
+  "bytes": 5705,
+  "w": 137,
+  "h": 137,
+  "note": "Sinclair 技能2 图标：Spectral Assistant",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/magician_3.png",
+  "name": "Rabbit_Hex.png",
+  "url": "https://cdn.deadlock.wiki/Rabbit_Hex.png",
+  "bytes": 4533,
+  "w": 137,
+  "h": 137,
+  "note": "Sinclair 技能3 图标：Rabbit Hex",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/magician_4.png",
+  "name": "Audience_Participation.png",
+  "url": "https://cdn.deadlock.wiki/Audience_Participation.png",
+  "bytes": 11349,
+  "w": 137,
+  "h": 137,
+  "note": "Sinclair 技能4 图标：Audience Participation",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/magician.png",
+  "name": "Sinclair_poster.png",
+  "url": "https://cdn.deadlock.wiki/Sinclair_poster.png",
+  "bytes": 269178,
+  "w": 501,
+  "h": 635,
+  "note": "Sinclair 游戏内街头海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/vampirebat.svg",
+  "name": "Mina_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Mina_schinese.svg",
+  "bytes": 2522,
+  "w": 1947,
+  "h": 861,
+  "note": "Mina 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/vampirebat.png",
+  "name": "Mina_Render.png",
+  "url": "https://cdn.deadlock.wiki/Mina_Render.png",
+  "bytes": 2580096,
+  "w": 1762,
+  "h": 1440,
+  "note": "Mina 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/vampirebat_1.png",
+  "name": "Rake.png",
+  "url": "https://cdn.deadlock.wiki/Rake.png",
+  "bytes": 3964,
+  "w": 137,
+  "h": 137,
+  "note": "Mina 技能1 图标：Rake",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/vampirebat_2.png",
+  "name": "Sanguine_Retreat.png",
+  "url": "https://cdn.deadlock.wiki/Sanguine_Retreat.png",
+  "bytes": 3373,
+  "w": 137,
+  "h": 137,
+  "note": "Mina 技能2 图标：Sanguine Retreat",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/vampirebat_3.png",
+  "name": "Love_Bites.png",
+  "url": "https://cdn.deadlock.wiki/Love_Bites.png",
+  "bytes": 5349,
+  "w": 137,
+  "h": 137,
+  "note": "Mina 技能3 图标：Love Bites",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/vampirebat_4.png",
+  "name": "Nox_Nostra.png",
+  "url": "https://cdn.deadlock.wiki/Nox_Nostra.png",
+  "bytes": 7625,
+  "w": 137,
+  "h": 137,
+  "note": "Mina 技能4 图标：Nox Nostra",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/vampirebat.png",
+  "name": "Mina_TitlePage.png",
+  "url": "https://cdn.deadlock.wiki/Mina_TitlePage.png",
+  "bytes": 1664631,
+  "w": 2000,
+  "h": 1125,
+  "note": "Mina 上线宣传页大图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/drifter.svg",
+  "name": "Drifter_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Drifter_schinese.svg",
+  "bytes": 36994,
+  "w": 1513,
+  "h": 442,
+  "note": "Drifter 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/drifter.png",
+  "name": "Drifter_Render.png",
+  "url": "https://cdn.deadlock.wiki/Drifter_Render.png",
+  "bytes": 2114303,
+  "w": 1684,
+  "h": 1440,
+  "note": "Drifter 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/drifter_1.png",
+  "name": "Rend.png",
+  "url": "https://cdn.deadlock.wiki/Rend.png",
+  "bytes": 9537,
+  "w": 137,
+  "h": 137,
+  "note": "Drifter 技能1 图标：Rend",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/drifter_2.png",
+  "name": "Stalker's_Mark.png",
+  "url": "https://cdn.deadlock.wiki/Stalker%27s_Mark.png",
+  "bytes": 6159,
+  "w": 137,
+  "h": 137,
+  "note": "Drifter 技能2 图标：Stalker's Mark",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/drifter_3.png",
+  "name": "Bloodscent.png",
+  "url": "https://cdn.deadlock.wiki/Bloodscent.png",
+  "bytes": 5551,
+  "w": 137,
+  "h": 137,
+  "note": "Drifter 技能3 图标：Bloodscent",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/drifter_4.png",
+  "name": "Eternal_Night.png",
+  "url": "https://cdn.deadlock.wiki/Eternal_Night.png",
+  "bytes": 6415,
+  "w": 137,
+  "h": 137,
+  "note": "Drifter 技能4 图标：Eternal Night",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/drifter.png",
+  "name": "Drifter_TitlePage.png",
+  "url": "https://cdn.deadlock.wiki/Drifter_TitlePage.png",
+  "bytes": 1609087,
+  "w": 2000,
+  "h": 1125,
+  "note": "Drifter 上线宣传页大图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/priest.svg",
+  "name": "Priest_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Priest_schinese.svg",
+  "bytes": 21969,
+  "w": 10016,
+  "h": 3780,
+  "note": "Venator 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/priest.png",
+  "name": "Venator_Render.png",
+  "url": "https://cdn.deadlock.wiki/Venator_Render.png",
+  "bytes": 2174237,
+  "w": 1639,
+  "h": 1440,
+  "note": "Venator 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/priest_1.png",
+  "name": "Consecrating_Grenade.png",
+  "url": "https://cdn.deadlock.wiki/Consecrating_Grenade.png",
+  "bytes": 7879,
+  "w": 137,
+  "h": 137,
+  "note": "Venator 技能1 图标：Consecrating Grenade",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/priest_2.png",
+  "name": "Gutshot.png",
+  "url": "https://cdn.deadlock.wiki/Gutshot.png",
+  "bytes": 9107,
+  "w": 137,
+  "h": 137,
+  "note": "Venator 技能2 图标：Gutshot",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/priest_3.png",
+  "name": "Hex-Lined_Snap_Trap.png",
+  "url": "https://cdn.deadlock.wiki/Hex-Lined_Snap_Trap.png",
+  "bytes": 6674,
+  "w": 137,
+  "h": 137,
+  "note": "Venator 技能3 图标：Hex-Lined Snap Trap",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/priest_4.png",
+  "name": "Ira_Domini.png",
+  "url": "https://cdn.deadlock.wiki/Ira_Domini.png",
+  "bytes": 6096,
+  "w": 137,
+  "h": 137,
+  "note": "Venator 技能4 图标：Ira Domini",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/priest.png",
+  "name": "Venator_Vote_Splash.png",
+  "url": "https://cdn.deadlock.wiki/Venator_Vote_Splash.png",
+  "bytes": 396090,
+  "w": 360,
+  "h": 850,
+  "note": "Venator 投票界面立绘",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/priest_voteposter.jpg",
+  "name": "Venator_VoterPoster.jpg",
+  "url": "https://cdn.deadlock.wiki/Venator_VoterPoster.jpg",
+  "bytes": 116980,
+  "w": 781,
+  "h": 1122,
+  "note": "Venator 投票海报/喷漆",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/priest_thanks.png",
+  "name": "Venator_Thank_You_Poster.png",
+  "url": "https://cdn.deadlock.wiki/Venator_Thank_You_Poster.png",
+  "bytes": 366587,
+  "w": 781,
+  "h": 1122,
+  "note": "Venator 投票感谢海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/frank.svg",
+  "name": "Victor_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Victor_schinese.svg",
+  "bytes": 2350,
+  "w": 1607,
+  "h": 469,
+  "note": "Victor 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/frank.png",
+  "name": "Victor_Render.png",
+  "url": "https://cdn.deadlock.wiki/Victor_Render.png",
+  "bytes": 2095322,
+  "w": 1594,
+  "h": 1440,
+  "note": "Victor 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/frank_1.png",
+  "name": "Pain_Battery.png",
+  "url": "https://cdn.deadlock.wiki/Pain_Battery.png",
+  "bytes": 5609,
+  "w": 137,
+  "h": 137,
+  "note": "Victor 技能1 图标：Pain Battery",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/frank_2.png",
+  "name": "Jumpstart.png",
+  "url": "https://cdn.deadlock.wiki/Jumpstart.png",
+  "bytes": 8638,
+  "w": 137,
+  "h": 137,
+  "note": "Victor 技能2 图标：Jumpstart",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/frank_3.png",
+  "name": "Aura_of_Suffering.png",
+  "url": "https://cdn.deadlock.wiki/Aura_of_Suffering.png",
+  "bytes": 13117,
+  "w": 137,
+  "h": 137,
+  "note": "Victor 技能3 图标：Aura of Suffering",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/frank_4.png",
+  "name": "Shocking_Reanimation.png",
+  "url": "https://cdn.deadlock.wiki/Shocking_Reanimation.png",
+  "bytes": 7639,
+  "w": 137,
+  "h": 137,
+  "note": "Victor 技能4 图标：Shocking Reanimation",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/frank.png",
+  "name": "Victor_TitlePage.png",
+  "url": "https://cdn.deadlock.wiki/Victor_TitlePage.png",
+  "bytes": 1564930,
+  "w": 2000,
+  "h": 1125,
+  "note": "Victor 上线宣传页大图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/bookworm.svg",
+  "name": "Paige_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Paige_schinese.svg",
+  "bytes": 7652,
+  "w": 1305,
+  "h": 763,
+  "note": "Paige 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/bookworm.png",
+  "name": "Paige_Render.png",
+  "url": "https://cdn.deadlock.wiki/Paige_Render.png",
+  "bytes": 2852662,
+  "w": 1608,
+  "h": 1440,
+  "note": "Paige 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/bookworm_1.png",
+  "name": "Bookwyrm.png",
+  "url": "https://cdn.deadlock.wiki/Bookwyrm.png",
+  "bytes": 6283,
+  "w": 137,
+  "h": 137,
+  "note": "Paige 技能1 图标：Bookwyrm",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/bookworm_2.png",
+  "name": "Plot_Armor.png",
+  "url": "https://cdn.deadlock.wiki/Plot_Armor.png",
+  "bytes": 3824,
+  "w": 137,
+  "h": 137,
+  "note": "Paige 技能2 图标：Plot Armor",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/bookworm_3.png",
+  "name": "Captivating_Read.png",
+  "url": "https://cdn.deadlock.wiki/Captivating_Read.png",
+  "bytes": 4909,
+  "w": 137,
+  "h": 137,
+  "note": "Paige 技能3 图标：Captivating Read",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/bookworm_4.png",
+  "name": "Rallying_Charge.png",
+  "url": "https://cdn.deadlock.wiki/Rallying_Charge.png",
+  "bytes": 5899,
+  "w": 137,
+  "h": 137,
+  "note": "Paige 技能4 图标：Rallying Charge",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/bookworm.png",
+  "name": "Paige_TitlePage.png",
+  "url": "https://cdn.deadlock.wiki/Paige_TitlePage.png",
+  "bytes": 1744581,
+  "w": 2000,
+  "h": 1125,
+  "note": "Paige 上线宣传页大图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/doorman.svg",
+  "name": "Doorman_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Doorman_schinese.svg",
+  "bytes": 3469,
+  "w": 1502,
+  "h": 386,
+  "note": "The Doorman 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/doorman.png",
+  "name": "The_Doorman_Render.png",
+  "url": "https://cdn.deadlock.wiki/The_Doorman_Render.png",
+  "bytes": 2031077,
+  "w": 1649,
+  "h": 1440,
+  "note": "The Doorman 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/doorman_1.png",
+  "name": "Call_Bell.png",
+  "url": "https://cdn.deadlock.wiki/Call_Bell.png",
+  "bytes": 4256,
+  "w": 137,
+  "h": 137,
+  "note": "The Doorman 技能1 图标：Call Bell",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/doorman_2.png",
+  "name": "Doorway.png",
+  "url": "https://cdn.deadlock.wiki/Doorway.png",
+  "bytes": 3513,
+  "w": 137,
+  "h": 137,
+  "note": "The Doorman 技能2 图标：Doorway",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/doorman_3.png",
+  "name": "Luggage_Cart.png",
+  "url": "https://cdn.deadlock.wiki/Luggage_Cart.png",
+  "bytes": 6568,
+  "w": 137,
+  "h": 137,
+  "note": "The Doorman 技能3 图标：Luggage Cart",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/doorman_4.png",
+  "name": "Hotel_Guest.png",
+  "url": "https://cdn.deadlock.wiki/Hotel_Guest.png",
+  "bytes": 5409,
+  "w": 137,
+  "h": 137,
+  "note": "The Doorman 技能4 图标：Hotel Guest",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/doorman.png",
+  "name": "Doorman_TitlePage.png",
+  "url": "https://cdn.deadlock.wiki/Doorman_TitlePage.png",
+  "bytes": 1563360,
+  "w": 2000,
+  "h": 1125,
+  "note": "The Doorman 上线宣传页大图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/punkgoat.svg",
+  "name": "Billy_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Billy_schinese.svg",
+  "bytes": 62270,
+  "w": 1671,
+  "h": 693,
+  "note": "Billy 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/punkgoat.png",
+  "name": "Billy_Render.png",
+  "url": "https://cdn.deadlock.wiki/Billy_Render.png",
+  "bytes": 2594150,
+  "w": 1988,
+  "h": 1440,
+  "note": "Billy 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/punkgoat_1.png",
+  "name": "Bashdown.png",
+  "url": "https://cdn.deadlock.wiki/Bashdown.png",
+  "bytes": 3476,
+  "w": 137,
+  "h": 137,
+  "note": "Billy 技能1 图标：Bashdown",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/punkgoat_2.png",
+  "name": "Rising_Ram.png",
+  "url": "https://cdn.deadlock.wiki/Rising_Ram.png",
+  "bytes": 4578,
+  "w": 137,
+  "h": 137,
+  "note": "Billy 技能2 图标：Rising Ram",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/punkgoat_3.png",
+  "name": "Blasted.png",
+  "url": "https://cdn.deadlock.wiki/Blasted.png",
+  "bytes": 5293,
+  "w": 137,
+  "h": 137,
+  "note": "Billy 技能3 图标：Blasted",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/punkgoat_4.png",
+  "name": "Chain_Gang.png",
+  "url": "https://cdn.deadlock.wiki/Chain_Gang.png",
+  "bytes": 5988,
+  "w": 137,
+  "h": 137,
+  "note": "Billy 技能4 图标：Chain Gang",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/punkgoat.png",
+  "name": "Billy_TitlePage.png",
+  "url": "https://cdn.deadlock.wiki/Billy_TitlePage.png",
+  "bytes": 1788843,
+  "w": 2000,
+  "h": 1125,
+  "note": "Billy 上线宣传页大图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/necro.svg",
+  "name": "Necro_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Necro_schinese.svg",
+  "bytes": 20990,
+  "w": 7559,
+  "h": 1890,
+  "note": "Graves 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/necro.png",
+  "name": "Graves_Render.png",
+  "url": "https://cdn.deadlock.wiki/Graves_Render.png",
+  "bytes": 2303472,
+  "w": 1558,
+  "h": 1440,
+  "note": "Graves 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/necro_1.png",
+  "name": "Jar_of_Dead.png",
+  "url": "https://cdn.deadlock.wiki/Jar_of_Dead.png",
+  "bytes": 7948,
+  "w": 137,
+  "h": 137,
+  "note": "Graves 技能1 图标：Jar of Dead",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/necro_2.png",
+  "name": "Grasping_Hands.png",
+  "url": "https://cdn.deadlock.wiki/Grasping_Hands.png",
+  "bytes": 10435,
+  "w": 137,
+  "h": 137,
+  "note": "Graves 技能2 图标：Grasping Hands",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/necro_3.png",
+  "name": "Essence_Theft.png",
+  "url": "https://cdn.deadlock.wiki/Essence_Theft.png",
+  "bytes": 9480,
+  "w": 137,
+  "h": 137,
+  "note": "Graves 技能3 图标：Essence Theft",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/necro_4.png",
+  "name": "Borrowed_Decree.png",
+  "url": "https://cdn.deadlock.wiki/Borrowed_Decree.png",
+  "bytes": 12143,
+  "w": 137,
+  "h": 137,
+  "note": "Graves 技能4 图标：Borrowed Decree",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/necro.png",
+  "name": "Graves_Vote_Splash.png",
+  "url": "https://cdn.deadlock.wiki/Graves_Vote_Splash.png",
+  "bytes": 425736,
+  "w": 360,
+  "h": 850,
+  "note": "Graves 投票界面立绘",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/necro_voteposter.jpg",
+  "name": "Graves_VoterPoster.jpg",
+  "url": "https://cdn.deadlock.wiki/Graves_VoterPoster.jpg",
+  "bytes": 178492,
+  "w": 781,
+  "h": 1122,
+  "note": "Graves 投票海报/喷漆",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/necro_thanks.png",
+  "name": "Graves_Thank_You_Poster.png",
+  "url": "https://cdn.deadlock.wiki/Graves_Thank_You_Poster.png",
+  "bytes": 264116,
+  "w": 781,
+  "h": 1122,
+  "note": "Graves 投票感谢海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/fencer.svg",
+  "name": "Fencer_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Fencer_schinese.svg",
+  "bytes": 5880,
+  "w": 8398,
+  "h": 3213,
+  "note": "Apollo 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/fencer.png",
+  "name": "Apollo_Render.png",
+  "url": "https://cdn.deadlock.wiki/Apollo_Render.png",
+  "bytes": 2619841,
+  "w": 1976,
+  "h": 1440,
+  "note": "Apollo 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/fencer_1.png",
+  "name": "Disengaging_Sigil.png",
+  "url": "https://cdn.deadlock.wiki/Disengaging_Sigil.png",
+  "bytes": 4988,
+  "w": 137,
+  "h": 137,
+  "note": "Apollo 技能1 图标：Disengaging Sigil",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/fencer_2.png",
+  "name": "Riposte.png",
+  "url": "https://cdn.deadlock.wiki/Riposte.png",
+  "bytes": 5328,
+  "w": 137,
+  "h": 137,
+  "note": "Apollo 技能2 图标：Riposte",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/fencer_3.png",
+  "name": "Flawless_Advance.png",
+  "url": "https://cdn.deadlock.wiki/Flawless_Advance.png",
+  "bytes": 6898,
+  "w": 137,
+  "h": 137,
+  "note": "Apollo 技能3 图标：Flawless Advance",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/fencer_4.png",
+  "name": "Itani_Lo_Sahn.png",
+  "url": "https://cdn.deadlock.wiki/Itani_Lo_Sahn.png",
+  "bytes": 4009,
+  "w": 137,
+  "h": 137,
+  "note": "Apollo 技能4 图标：Itani Lo Sahn",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/fencer.png",
+  "name": "Apollo_Vote_Box.png",
+  "url": "https://cdn.deadlock.wiki/Apollo_Vote_Box.png",
+  "bytes": 377476,
+  "w": 360,
+  "h": 850,
+  "note": "Apollo 投票界面立绘",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/fencer_voteposter.jpg",
+  "name": "Apollo_VoterPoster.jpg",
+  "url": "https://cdn.deadlock.wiki/Apollo_VoterPoster.jpg",
+  "bytes": 211625,
+  "w": 781,
+  "h": 1122,
+  "note": "Apollo 投票海报/喷漆",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/fencer_thanks.png",
+  "name": "Apollo_Thank_You_Voting_Poster.png",
+  "url": "https://cdn.deadlock.wiki/Apollo_Thank_You_Voting_Poster.png",
+  "bytes": 717414,
+  "w": 763,
+  "h": 1084,
+  "note": "Apollo 投票感谢海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/deadpack.svg",
+  "name": "Deadpack_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Deadpack_schinese.svg",
+  "bytes": 74755,
+  "w": 437,
+  "h": 201,
+  "note": "Deadman Danny 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/deadpack.png",
+  "name": "Deadman_Danny_Render.png",
+  "url": "https://cdn.deadlock.wiki/Deadman_Danny_Render.png",
+  "bytes": 2114144,
+  "w": 1464,
+  "h": 1440,
+  "note": "Deadman Danny 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/deadpack_1.png",
+  "name": "Strix_Salvo.png",
+  "url": "https://cdn.deadlock.wiki/Strix_Salvo.png",
+  "bytes": 4978,
+  "w": 137,
+  "h": 137,
+  "note": "Deadman Danny 技能1 图标：Strix Salvo",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/deadpack_2.png",
+  "name": "Chimera_Mk1.png",
+  "url": "https://cdn.deadlock.wiki/Chimera_Mk1.png",
+  "bytes": 6805,
+  "w": 137,
+  "h": 137,
+  "note": "Deadman Danny 技能2 图标：Chimera Mk1",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/deadpack_3.png",
+  "name": "Jettison_Fuel.png",
+  "url": "https://cdn.deadlock.wiki/Jettison_Fuel.png",
+  "bytes": 6572,
+  "w": 137,
+  "h": 137,
+  "note": "Deadman Danny 技能3 图标：Jettison Fuel",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/deadpack_4.png",
+  "name": "Close_The_Deal.png",
+  "url": "https://cdn.deadlock.wiki/Close_The_Deal.png",
+  "bytes": 4920,
+  "w": 137,
+  "h": 137,
+  "note": "Deadman Danny 技能4 图标：Close The Deal",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/deadpack.png",
+  "name": "Deadman_Danny_Release.png",
+  "url": "https://cdn.deadlock.wiki/Deadman_Danny_Release.png",
+  "bytes": 1915383,
+  "w": 2000,
+  "h": 1125,
+  "note": "Deadman Danny 上线公告图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/deadpack_voteposter.png",
+  "name": "Vote_deadpack_sm_png.png",
+  "url": "https://cdn.deadlock.wiki/Vote_deadpack_sm_png.png",
+  "bytes": 672343,
+  "w": 781,
+  "h": 1122,
+  "note": "Deadman Danny 投票海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/deadpack_thanks.png",
+  "name": "Thank_you_danny.png",
+  "url": "https://cdn.deadlock.wiki/Thank_you_danny.png",
+  "bytes": 458258,
+  "w": 781,
+  "h": 1122,
+  "note": "Deadman Danny 投票感谢海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/familiar.svg",
+  "name": "Familiar_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Familiar_schinese.svg",
+  "bytes": 13036,
+  "w": 1200,
+  "h": 713,
+  "note": "Rem 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/familiar.png",
+  "name": "Rem_Render.png",
+  "url": "https://cdn.deadlock.wiki/Rem_Render.png",
+  "bytes": 2319270,
+  "w": 1721,
+  "h": 1440,
+  "note": "Rem 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/familiar_1.png",
+  "name": "Pillow_Toss.png",
+  "url": "https://cdn.deadlock.wiki/Pillow_Toss.png",
+  "bytes": 11223,
+  "w": 137,
+  "h": 137,
+  "note": "Rem 技能1 图标：Pillow Toss",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/familiar_2.png",
+  "name": "Tag_Along.png",
+  "url": "https://cdn.deadlock.wiki/Tag_Along.png",
+  "bytes": 4725,
+  "w": 137,
+  "h": 137,
+  "note": "Rem 技能2 图标：Tag Along",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/familiar_3.png",
+  "name": "Lil_Helpers.png",
+  "url": "https://cdn.deadlock.wiki/Lil_Helpers.png",
+  "bytes": 5702,
+  "w": 137,
+  "h": 137,
+  "note": "Rem 技能3 图标：Lil Helpers",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/familiar_4.png",
+  "name": "Naptime.png",
+  "url": "https://cdn.deadlock.wiki/Naptime.png",
+  "bytes": 5793,
+  "w": 137,
+  "h": 137,
+  "note": "Rem 技能4 图标：Naptime",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/familiar.png",
+  "name": "Rem_Vote_Splash.png",
+  "url": "https://cdn.deadlock.wiki/Rem_Vote_Splash.png",
+  "bytes": 498836,
+  "w": 360,
+  "h": 850,
+  "note": "Rem 投票界面立绘",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/familiar_voteposter.jpg",
+  "name": "Rem_VoterPoster.jpg",
+  "url": "https://cdn.deadlock.wiki/Rem_VoterPoster.jpg",
+  "bytes": 114724,
+  "w": 781,
+  "h": 1122,
+  "note": "Rem 投票海报/喷漆",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/familiar_thanks.png",
+  "name": "Rem_Voting_Thank_You.png",
+  "url": "https://cdn.deadlock.wiki/Rem_Voting_Thank_You.png",
+  "bytes": 282584,
+  "w": 781,
+  "h": 1122,
+  "note": "Rem 投票感谢海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/werewolf.svg",
+  "name": "Werewolf_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Werewolf_schinese.svg",
+  "bytes": 12322,
+  "w": 7559,
+  "h": 3780,
+  "note": "Silver 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/werewolf.png",
+  "name": "Silver_Render.png",
+  "url": "https://cdn.deadlock.wiki/Silver_Render.png",
+  "bytes": 2233101,
+  "w": 1503,
+  "h": 1440,
+  "note": "Silver 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/werewolf_1.png",
+  "name": "Slam_Fire.png",
+  "url": "https://cdn.deadlock.wiki/Slam_Fire.png",
+  "bytes": 7614,
+  "w": 137,
+  "h": 137,
+  "note": "Silver 技能1 图标：Slam Fire",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/werewolf_2.png",
+  "name": "Boot_Kick.png",
+  "url": "https://cdn.deadlock.wiki/Boot_Kick.png",
+  "bytes": 11491,
+  "w": 137,
+  "h": 137,
+  "note": "Silver 技能2 图标：Boot Kick",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/werewolf_3.png",
+  "name": "Entangling_Bola.png",
+  "url": "https://cdn.deadlock.wiki/Entangling_Bola.png",
+  "bytes": 9063,
+  "w": 137,
+  "h": 137,
+  "note": "Silver 技能3 图标：Entangling Bola",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/werewolf_4.png",
+  "name": "Lycan_Curse.png",
+  "url": "https://cdn.deadlock.wiki/Lycan_Curse.png",
+  "bytes": 5825,
+  "w": 137,
+  "h": 137,
+  "note": "Silver 技能4 图标：Lycan Curse",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/werewolf.png",
+  "name": "Silver_Vote_Box.png",
+  "url": "https://cdn.deadlock.wiki/Silver_Vote_Box.png",
+  "bytes": 396701,
+  "w": 360,
+  "h": 850,
+  "note": "Silver 投票界面立绘",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/werewolf_voteposter.jpg",
+  "name": "Silver_VoterPoster.jpg",
+  "url": "https://cdn.deadlock.wiki/Silver_VoterPoster.jpg",
+  "bytes": 200944,
+  "w": 781,
+  "h": 1122,
+  "note": "Silver 投票海报/喷漆",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/werewolf_thanks.png",
+  "name": "Silver_Thank_You_Voting_Poster.png",
+  "url": "https://cdn.deadlock.wiki/Silver_Thank_You_Voting_Poster.png",
+  "bytes": 302470,
+  "w": 781,
+  "h": 1122,
+  "note": "Silver 投票感谢海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/unicorn.svg",
+  "name": "Unicorn_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Unicorn_schinese.svg",
+  "bytes": 13015,
+  "w": 1920,
+  "h": 1075,
+  "note": "Celeste 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/unicorn.png",
+  "name": "Celeste_Render.png",
+  "url": "https://cdn.deadlock.wiki/Celeste_Render.png",
+  "bytes": 2412135,
+  "w": 1681,
+  "h": 1440,
+  "note": "Celeste 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/unicorn_1.png",
+  "name": "Light_Eater.png",
+  "url": "https://cdn.deadlock.wiki/Light_Eater.png",
+  "bytes": 15735,
+  "w": 137,
+  "h": 137,
+  "note": "Celeste 技能1 图标：Light Eater",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/unicorn_2.png",
+  "name": "Dazzling_Trick.png",
+  "url": "https://cdn.deadlock.wiki/Dazzling_Trick.png",
+  "bytes": 16398,
+  "w": 137,
+  "h": 137,
+  "note": "Celeste 技能2 图标：Dazzling Trick",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/unicorn_3.png",
+  "name": "Radiant_Daggers.png",
+  "url": "https://cdn.deadlock.wiki/Radiant_Daggers.png",
+  "bytes": 15331,
+  "w": 137,
+  "h": 137,
+  "note": "Celeste 技能3 图标：Radiant Daggers",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/unicorn_4.png",
+  "name": "Shining_Wonder.png",
+  "url": "https://cdn.deadlock.wiki/Shining_Wonder.png",
+  "bytes": 21114,
+  "w": 137,
+  "h": 137,
+  "note": "Celeste 技能4 图标：Shining Wonder",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/unicorn.png",
+  "name": "Celeste_Vote_Box_Splash.png",
+  "url": "https://cdn.deadlock.wiki/Celeste_Vote_Box_Splash.png",
+  "bytes": 484182,
+  "w": 360,
+  "h": 850,
+  "note": "Celeste 投票界面立绘",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/unicorn_voteposter.jpg",
+  "name": "Celeste_VoterPoster.jpg",
+  "url": "https://cdn.deadlock.wiki/Celeste_VoterPoster.jpg",
+  "bytes": 238600,
+  "w": 781,
+  "h": 1122,
+  "note": "Celeste 投票海报/喷漆",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/unicorn_thanks.png",
+  "name": "Celeste_Thank_You_Voting_Poster.png",
+  "url": "https://cdn.deadlock.wiki/Celeste_Thank_You_Voting_Poster.png",
+  "bytes": 569700,
+  "w": 781,
+  "h": 1122,
+  "note": "Celeste 投票感谢海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/ratking.svg",
+  "name": "Rat_King_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Rat_King_schinese.svg",
+  "bytes": 179072,
+  "w": 1653,
+  "h": 928,
+  "note": "Rat King 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/ratking.png",
+  "name": "Rat_King_Render.png",
+  "url": "https://cdn.deadlock.wiki/Rat_King_Render.png",
+  "bytes": 2128589,
+  "w": 1779,
+  "h": 1440,
+  "note": "Rat King 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/ratking_1.png",
+  "name": "Scrap_Grenade.png",
+  "url": "https://cdn.deadlock.wiki/Scrap_Grenade.png",
+  "bytes": 6772,
+  "w": 137,
+  "h": 137,
+  "note": "Rat King 技能1 图标：Scrap Grenade",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/ratking_2.png",
+  "name": "Rat_Swarm.png",
+  "url": "https://cdn.deadlock.wiki/Rat_Swarm.png",
+  "bytes": 6273,
+  "w": 137,
+  "h": 137,
+  "note": "Rat King 技能2 图标：Rat Swarm",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/ratking_3.png",
+  "name": "Royal_Pestments.png",
+  "url": "https://cdn.deadlock.wiki/Royal_Pestments.png",
+  "bytes": 8499,
+  "w": 137,
+  "h": 137,
+  "note": "Rat King 技能3 图标：Royal Pestments",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/ratking_4.png",
+  "name": "Rule,_Ratannia!.png",
+  "url": "https://cdn.deadlock.wiki/Rule%2C_Ratannia%21.png",
+  "bytes": 5887,
+  "w": 137,
+  "h": 137,
+  "note": "Rat King 技能4 图标：Rule, Ratannia!",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/ratking.png",
+  "name": "Rat_King_Release.png",
+  "url": "https://cdn.deadlock.wiki/Rat_King_Release.png",
+  "bytes": 1743963,
+  "w": 2000,
+  "h": 1125,
+  "note": "Rat King 上线公告图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/ratking_voteposter.png",
+  "name": "Vote_ratking_sm_png.png",
+  "url": "https://cdn.deadlock.wiki/Vote_ratking_sm_png.png",
+  "bytes": 633515,
+  "w": 781,
+  "h": 1122,
+  "note": "Rat King 投票海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/ratking_thanks.png",
+  "name": "Rat_King_Thank_You_Voting_Poster.png",
+  "url": "https://cdn.deadlock.wiki/Rat_King_Thank_You_Voting_Poster.png",
+  "bytes": 522982,
+  "w": 781,
+  "h": 1122,
+  "note": "Rat King 投票感谢海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/chessmaster.svg",
+  "name": "Solomon_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Solomon_schinese.svg",
+  "bytes": 106367,
+  "w": 2293,
+  "h": 800,
+  "note": "Solomon 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/chessmaster.png",
+  "name": "Solomon_Render.png",
+  "url": "https://cdn.deadlock.wiki/Solomon_Render.png",
+  "bytes": 2535523,
+  "w": 1769,
+  "h": 1440,
+  "note": "Solomon 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/chessmaster_1.png",
+  "name": "Setup_Bishop.png",
+  "url": "https://cdn.deadlock.wiki/Setup_Bishop.png",
+  "bytes": 2790,
+  "w": 137,
+  "h": 137,
+  "note": "Solomon 技能1 图标：Setup Bishop",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/chessmaster_2.png",
+  "name": "Kingside_Knight.png",
+  "url": "https://cdn.deadlock.wiki/Kingside_Knight.png",
+  "bytes": 2696,
+  "w": 137,
+  "h": 137,
+  "note": "Solomon 技能2 图标：Kingside Knight",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/chessmaster_3.png",
+  "name": "Rook_Battery.png",
+  "url": "https://cdn.deadlock.wiki/Rook_Battery.png",
+  "bytes": 7860,
+  "w": 137,
+  "h": 137,
+  "note": "Solomon 技能3 图标：Rook Battery",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/chessmaster_4.png",
+  "name": "Develop_Queen.png",
+  "url": "https://cdn.deadlock.wiki/Develop_Queen.png",
+  "bytes": 6001,
+  "w": 137,
+  "h": 137,
+  "note": "Solomon 技能4 图标：Develop Queen",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/chessmaster.png",
+  "name": "Solomon_Release.png",
+  "url": "https://cdn.deadlock.wiki/Solomon_Release.png",
+  "bytes": 1884583,
+  "w": 2000,
+  "h": 1125,
+  "note": "Solomon 上线公告图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/chessmaster_voteposter.png",
+  "name": "Vote_chessmaster_sm_png.png",
+  "url": "https://cdn.deadlock.wiki/Vote_chessmaster_sm_png.png",
+  "bytes": 424786,
+  "w": 781,
+  "h": 1122,
+  "note": "Solomon 投票海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/chessmaster_thanks.png",
+  "name": "Solomon_Thank_you_voteing_poster.png",
+  "url": "https://cdn.deadlock.wiki/Solomon_Thank_you_voteing_poster.png",
+  "bytes": 427719,
+  "w": 781,
+  "h": 1122,
+  "note": "Solomon 投票感谢海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/artist.svg",
+  "name": "Violet_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Violet_schinese.svg",
+  "bytes": 154871,
+  "w": 855,
+  "h": 544,
+  "note": "Violet 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/artist.png",
+  "name": "Violet_Render.png",
+  "url": "https://cdn.deadlock.wiki/Violet_Render.png",
+  "bytes": 2321387,
+  "w": 1761,
+  "h": 1440,
+  "note": "Violet 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/artist_1.png",
+  "name": "Living_Ink.png",
+  "url": "https://cdn.deadlock.wiki/Living_Ink.png",
+  "bytes": 4717,
+  "w": 137,
+  "h": 137,
+  "note": "Violet 技能1 图标：Living Ink",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/artist_2.png",
+  "name": "Flow_State.png",
+  "url": "https://cdn.deadlock.wiki/Flow_State.png",
+  "bytes": 4596,
+  "w": 137,
+  "h": 137,
+  "note": "Violet 技能2 图标：Flow State",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/artist_3.png",
+  "name": "Still_Life.png",
+  "url": "https://cdn.deadlock.wiki/Still_Life.png",
+  "bytes": 4904,
+  "w": 137,
+  "h": 137,
+  "note": "Violet 技能3 图标：Still Life",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/artist_4.png",
+  "name": "Abstract_Landscape.png",
+  "url": "https://cdn.deadlock.wiki/Abstract_Landscape.png",
+  "bytes": 4304,
+  "w": 137,
+  "h": 137,
+  "note": "Violet 技能4 图标：Abstract Landscape",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/artist.png",
+  "name": "Vote_artist_sm_png.png",
+  "url": "https://cdn.deadlock.wiki/Vote_artist_sm_png.png",
+  "bytes": 587638,
+  "w": 781,
+  "h": 1122,
+  "note": "Violet 投票海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/artist_thanks.png",
+  "name": "Thank_you_violet.png",
+  "url": "https://cdn.deadlock.wiki/Thank_you_violet.png",
+  "bytes": 336697,
+  "w": 781,
+  "h": 1122,
+  "note": "Violet 投票感谢海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/nurse.svg",
+  "name": "Nurse_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Nurse_schinese.svg",
+  "bytes": 202320,
+  "w": 636,
+  "h": 181,
+  "note": "Nurse Harrow 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/nurse.png",
+  "name": "Nurse_Harrow_Render.png",
+  "url": "https://cdn.deadlock.wiki/Nurse_Harrow_Render.png",
+  "bytes": 1708758,
+  "w": 1400,
+  "h": 1125,
+  "note": "Nurse Harrow 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/nurse_1.png",
+  "name": "Leech_Therapy.png",
+  "url": "https://cdn.deadlock.wiki/Leech_Therapy.png",
+  "bytes": 6130,
+  "w": 137,
+  "h": 137,
+  "note": "Nurse Harrow 技能1 图标：Leech Therapy",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/nurse_2.png",
+  "name": "Wretched_Vapors.png",
+  "url": "https://cdn.deadlock.wiki/Wretched_Vapors.png",
+  "bytes": 8022,
+  "w": 137,
+  "h": 137,
+  "note": "Nurse Harrow 技能2 图标：Wretched Vapors",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/nurse_3.png",
+  "name": "Healing_Needles.png",
+  "url": "https://cdn.deadlock.wiki/Healing_Needles.png",
+  "bytes": 5571,
+  "w": 137,
+  "h": 137,
+  "note": "Nurse Harrow 技能3 图标：Healing Needles",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/nurse_4.png",
+  "name": "Lurking_Terrors.png",
+  "url": "https://cdn.deadlock.wiki/Lurking_Terrors.png",
+  "bytes": 9284,
+  "w": 137,
+  "h": 137,
+  "note": "Nurse Harrow 技能4 图标：Lurking Terrors",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/nurse.png",
+  "name": "Vote_nurse_sm_png.png",
+  "url": "https://cdn.deadlock.wiki/Vote_nurse_sm_png.png",
+  "bytes": 370725,
+  "w": 781,
+  "h": 1122,
+  "note": "Nurse Harrow 投票海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/nurse_thanks.png",
+  "name": "Vote_nurse.png",
+  "url": "https://cdn.deadlock.wiki/Vote_nurse.png",
+  "bytes": 807468,
+  "w": 781,
+  "h": 1122,
+  "note": "Nurse Harrow 投票感谢海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/name_zh/baba.svg",
+  "name": "Baba_schinese.svg",
+  "url": "https://cdn.deadlock.wiki/Baba_schinese.svg",
+  "bytes": 182701,
+  "w": 636,
+  "h": 181,
+  "note": "Baba 官方简体中文字标",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/render/baba.png",
+  "name": "Baba_Render.png",
+  "url": "https://cdn.deadlock.wiki/Baba_Render.png",
+  "bytes": 2410554,
+  "w": 1668,
+  "h": 1440,
+  "note": "Baba 游戏内全身渲染图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/baba_1.png",
+  "name": "Threadsap.png",
+  "url": "https://cdn.deadlock.wiki/Threadsap.png",
+  "bytes": 7335,
+  "w": 137,
+  "h": 137,
+  "note": "Baba 技能1 图标：Threadsap",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/baba_2.png",
+  "name": "Granny_Long_Legs.png",
+  "url": "https://cdn.deadlock.wiki/Granny_Long_Legs.png",
+  "bytes": 8665,
+  "w": 137,
+  "h": 137,
+  "note": "Baba 技能2 图标：Granny Long Legs",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/baba_3.png",
+  "name": "Baba's_Brew.png",
+  "url": "https://cdn.deadlock.wiki/Baba%27s_Brew.png",
+  "bytes": 5188,
+  "w": 137,
+  "h": 137,
+  "note": "Baba 技能3 图标：Baba's Brew",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/ability/baba_4.png",
+  "name": "Feed_The_Birds.png",
+  "url": "https://cdn.deadlock.wiki/Feed_The_Birds.png",
+  "bytes": 6539,
+  "w": 137,
+  "h": 137,
+  "note": "Baba 技能4 图标：Feed The Birds",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/baba.png",
+  "name": "Baba_Release.png",
+  "url": "https://cdn.deadlock.wiki/Baba_Release.png",
+  "bytes": 2027473,
+  "w": 2000,
+  "h": 1125,
+  "note": "Baba 上线公告图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/baba_voteposter.png",
+  "name": "Vote_baba_sm_png.png",
+  "url": "https://cdn.deadlock.wiki/Vote_baba_sm_png.png",
+  "bytes": 678589,
+  "w": 781,
+  "h": 1122,
+  "note": "Baba 投票海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/baba_thanks.png",
+  "name": "Thanks_for_Voting_Baba.png",
+  "url": "https://cdn.deadlock.wiki/Thanks_for_Voting_Baba.png",
+  "bytes": 442465,
+  "w": 781,
+  "h": 1122,
+  "note": "Baba 投票感谢海报",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/_group_four_heroes.jpg",
+  "name": "Four_heroes_update.jpg",
+  "url": "https://cdn.deadlock.wiki/Four_heroes_update.jpg",
+  "bytes": 205786,
+  "w": 1920,
+  "h": 620,
+  "note": "2025 年 1 月更新四英雄合图",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/_group_city_never_sleeps.png",
+  "name": "DeadlockHeroes_City_Never_Sleeps.png",
+  "url": "https://cdn.deadlock.wiki/DeadlockHeroes_City_Never_Sleeps.png",
+  "bytes": 1691289,
+  "w": 1748,
+  "h": 819,
+  "note": "City Never Sleeps 更新英雄群像（按文件名认定，无页面图注）",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/_group_title_thanksgiving.png",
+  "name": "Thanksgiving_2026_Title_Screen.png",
+  "url": "https://cdn.deadlock.wiki/Thanksgiving_2026_Title_Screen.png",
+  "bytes": 2069455,
+  "w": 1920,
+  "h": 1080,
+  "note": "2026 感恩节标题画面",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/_group_title_screen.png",
+  "name": "Title_screen.png",
+  "url": "https://cdn.deadlock.wiki/Title_screen.png",
+  "bytes": 2360897,
+  "w": 1920,
+  "h": 1080,
+  "note": "标题画面",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/shelly_visual.png",
+  "name": "Shelly_Fisher_Visual.png",
+  "url": "https://cdn.deadlock.wiki/Shelly_Fisher_Visual.png",
+  "bytes": 681035,
+  "w": 834,
+  "h": 834,
+  "note": "雪莉·费舍尔，视觉小说立绘",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/oathkeeper_visual.png",
+  "name": "Oathkeeper.png",
+  "url": "https://cdn.deadlock.wiki/Oathkeeper.png",
+  "bytes": 254037,
+  "w": 540,
+  "h": 917,
+  "note": "守誓者，视觉小说立绘",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/oathkeeper_menu.png",
+  "name": "Oathkeeper_menu.png",
+  "url": "https://cdn.deadlock.wiki/Oathkeeper_menu.png",
+  "bytes": 1555690,
+  "w": 1920,
+  "h": 1080,
+  "note": "守誓者视觉小说菜单画面",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/maximilian_portrait.png",
+  "name": "Maximilian_Fairfax_jpg.png",
+  "url": "https://cdn.deadlock.wiki/Maximilian_Fairfax_jpg.png",
+  "bytes": 913690,
+  "w": 1052,
+  "h": 1080,
+  "note": "马克西米利安·菲尔法克斯立绘",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/maximilian_oathkeeper.png",
+  "name": "Maximilian_Oathkeeper.png",
+  "url": "https://cdn.deadlock.wiki/Maximilian_Oathkeeper.png",
+  "bytes": 968078,
+  "w": 1920,
+  "h": 1080,
+  "note": "马克西米利安与守誓者场景",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/johann_jr_visual.png",
+  "name": "Geist_VN_-_Johann_Jr.png",
+  "url": "https://cdn.deadlock.wiki/Geist_VN_-_Johann_Jr.png",
+  "bytes": 485914,
+  "w": 583,
+  "h": 955,
+  "note": "约翰·盖斯特医生，视觉小说立绘",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/johann_sacrifice.png",
+  "name": "Geist_VN_Johann_sacrifice.png",
+  "url": "https://cdn.deadlock.wiki/Geist_VN_Johann_sacrifice.png",
+  "bytes": 2133051,
+  "w": 2560,
+  "h": 1440,
+  "note": "视觉小说场景：盖斯特夫人献祭 Johann Jr.（分支 G）",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/geist_tombstone.png",
+  "name": "Geist_Tombstone.png",
+  "url": "https://cdn.deadlock.wiki/Geist_Tombstone.png",
+  "bytes": 1373108,
+  "w": 1920,
+  "h": 1080,
+  "note": "盖斯特墓碑场景",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/geist_vn_cover.png",
+  "name": "Geist_VN_cover.png",
+  "url": "https://cdn.deadlock.wiki/Geist_VN_cover.png",
+  "bytes": 588896,
+  "w": 478,
+  "h": 680,
+  "note": "《The Binding of Oathkeeper》封面",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/geist_vn_fairfax_deal.png",
+  "name": "Geist_VN_Fairfax_deal.png",
+  "url": "https://cdn.deadlock.wiki/Geist_VN_Fairfax_deal.png",
+  "bytes": 2026827,
+  "w": 2560,
+  "h": 1440,
+  "note": "视觉小说场景：与菲尔法克斯交易",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/geist_vn_shelly_ward.png",
+  "name": "Geist_VN_Shelly_broken_ward.png",
+  "url": "https://cdn.deadlock.wiki/Geist_VN_Shelly_broken_ward.png",
+  "bytes": 3228231,
+  "w": 2560,
+  "h": 1440,
+  "note": "视觉小说场景：雪莉与破损结界",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/hank_visual.png",
+  "name": "Hank_Visual.png",
+  "url": "https://cdn.deadlock.wiki/Hank_Visual.png",
+  "bytes": 397243,
+  "w": 506,
+  "h": 690,
+  "note": "汉克，视觉小说立绘",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/ronnie_hideout.png",
+  "name": "Rabies_ronnie.png",
+  "url": "https://cdn.deadlock.wiki/Rabies_ronnie.png",
+  "bytes": 754475,
+  "w": 837,
+  "h": 889,
+  "note": "狂犬罗尼（藏身处）",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/dion_nashala_model.png",
+  "name": "Nashala.png",
+  "url": "https://cdn.deadlock.wiki/Nashala.png",
+  "bytes": 376222,
+  "w": 378,
+  "h": 844,
+  "note": "那沙拉·迪昂模型（wiki 标注未使用）",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/cadence_icon.png",
+  "name": "Cadence.png",
+  "url": "https://cdn.deadlock.wiki/Cadence.png",
+  "bytes": 20005,
+  "w": 256,
+  "h": 256,
+  "note": "卡登丝图标（未上线）",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/cadence_model.png",
+  "name": "Cadence_temp_model.png",
+  "url": "https://cdn.deadlock.wiki/Cadence_temp_model.png",
+  "bytes": 684078,
+  "w": 720,
+  "h": 804,
+  "note": "卡登丝临时占位模型（不是本人外观）",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/urn_icon.png",
+  "name": "Soul_Urn.png",
+  "url": "https://cdn.deadlock.wiki/Soul_Urn.png",
+  "bytes": 7308,
+  "w": 128,
+  "h": 128,
+  "note": "灵瓮图标",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/urn_render.png",
+  "name": "Soul_Urn_Render.png",
+  "url": "https://cdn.deadlock.wiki/Soul_Urn_Render.png",
+  "bytes": 405690,
+  "w": 502,
+  "h": 1024,
+  "note": "灵瓮渲染图",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/urn_favored.png",
+  "name": "Soul_Urn_favored.png",
+  "url": "https://cdn.deadlock.wiki/Soul_Urn_favored.png",
+  "bytes": 115482,
+  "w": 253,
+  "h": 324,
+  "note": "灵瓮（favored 状态）",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/broker_icon.png",
+  "name": "The_Broker.png",
+  "url": "https://cdn.deadlock.wiki/The_Broker.png",
+  "bytes": 2621,
+  "w": 100,
+  "h": 100,
+  "note": "经纪商图标",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/broker_name.png",
+  "name": "Broker_name.png",
+  "url": "https://cdn.deadlock.wiki/Broker_name.png",
+  "bytes": 103068,
+  "w": 1092,
+  "h": 331,
+  "note": "经纪商英文字标",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/broker_name_zh.png",
+  "name": "Broker_schinese.png",
+  "url": "https://cdn.deadlock.wiki/Broker_schinese.png",
+  "bytes": 128482,
+  "w": 1105,
+  "h": 331,
+  "note": "经纪商简中字标（带圣诞帽的节日版）",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/broker_logo.png",
+  "name": "Logo_broker.png",
+  "url": "https://cdn.deadlock.wiki/Logo_broker.png",
+  "bytes": 111672,
+  "w": 1105,
+  "h": 331,
+  "note": "经纪商标志（带圣诞帽的节日版）",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/broker_shop.jpg",
+  "name": "Broker_shop_chinatown.jpg",
+  "url": "https://cdn.deadlock.wiki/Broker_shop_chinatown.jpg",
+  "bytes": 132988,
+  "w": 1327,
+  "h": 1080,
+  "note": "经纪商唐人街铺面",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/broker_minimap.svg",
+  "name": "Minimap_icon_broker.svg",
+  "url": "https://cdn.deadlock.wiki/Minimap_icon_broker.svg",
+  "bytes": 1200,
+  "w": 50,
+  "h": 50,
+  "note": "经纪商小地图图标",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/broker_ring.png",
+  "name": "Ring_background_broker.png",
+  "url": "https://cdn.deadlock.wiki/Ring_background_broker.png",
+  "bytes": 219179,
+  "w": 940,
+  "h": 940,
+  "note": "雪花形界面底图（冬季活动用）",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/dealer_icon.png",
+  "name": "Curiosity_Dealer.png",
+  "url": "https://cdn.deadlock.wiki/Curiosity_Dealer.png",
+  "bytes": 858,
+  "w": 32,
+  "h": 32,
+  "note": "奇物商人小图标（与 map/icon_shop_minimap 同款图形）",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/dealer_shop.png",
+  "name": "The_Curiosity_Shop_in-game.png",
+  "url": "https://cdn.deadlock.wiki/The_Curiosity_Shop_in-game.png",
+  "bytes": 1682543,
+  "w": 1459,
+  "h": 1090,
+  "note": "奇物商店（游戏内）",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/dealer_hideout.png",
+  "name": "Hideout_curiosity_shop.png",
+  "url": "https://cdn.deadlock.wiki/Hideout_curiosity_shop.png",
+  "bytes": 2147392,
+  "w": 1920,
+  "h": 1080,
+  "note": "藏身处里的奇物商店",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/hidden_king_model.png",
+  "name": "Hidden_King_model.png",
+  "url": "https://cdn.deadlock.wiki/Hidden_King_model.png",
+  "bytes": 1444895,
+  "w": 743,
+  "h": 1080,
+  "note": "隐王模型图",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/hidden_king_art.png",
+  "name": "Hidden_king_art.png",
+  "url": "https://cdn.deadlock.wiki/Hidden_king_art.png",
+  "bytes": 534749,
+  "w": 1600,
+  "h": 1200,
+  "note": "隐王美术图",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/hidden_king_icon.png",
+  "name": "Hidden_King.png",
+  "url": "https://cdn.deadlock.wiki/Hidden_King.png",
+  "bytes": 40482,
+  "w": 285,
+  "h": 285,
+  "note": "隐王图标",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/hidden_king_team.png",
+  "name": "Hidden_King_team.png",
+  "url": "https://cdn.deadlock.wiki/Hidden_King_team.png",
+  "bytes": 2694,
+  "w": 60,
+  "h": 93,
+  "note": "隐王阵营徽记",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/hidden_king_alt_icon.png",
+  "name": "Hidden_King_alt_icon.png",
+  "url": "https://cdn.deadlock.wiki/Hidden_King_alt_icon.png",
+  "bytes": 17579,
+  "w": 153,
+  "h": 152,
+  "note": "隐王备用图标",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/hidden_king_name.png",
+  "name": "Hidden_King_name.png",
+  "url": "https://cdn.deadlock.wiki/Hidden_King_name.png",
+  "bytes": 184843,
+  "w": 2735,
+  "h": 870,
+  "note": "隐王英文字标",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/hidden_king_name_zh.png",
+  "name": "Hidden_King_schinese.png",
+  "url": "https://cdn.deadlock.wiki/Hidden_King_schinese.png",
+  "bytes": 136954,
+  "w": 2735,
+  "h": 870,
+  "note": "隐王简中字标",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/hidden_king_weak.png",
+  "name": "Hidden_King_weak.png",
+  "url": "https://cdn.deadlock.wiki/Hidden_King_weak.png",
+  "bytes": 462675,
+  "w": 622,
+  "h": 544,
+  "note": "隐王虚弱形态",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/hidden_king_shrine.png",
+  "name": "Hidden_king_shrine.png",
+  "url": "https://cdn.deadlock.wiki/Hidden_king_shrine.png",
+  "bytes": 3169406,
+  "w": 1819,
+  "h": 1575,
+  "note": "隐王神龛",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/archmother_model.png",
+  "name": "Archmother_model.png",
+  "url": "https://cdn.deadlock.wiki/Archmother_model.png",
+  "bytes": 1560568,
+  "w": 743,
+  "h": 1080,
+  "note": "源祖模型图",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/archmother_art.png",
+  "name": "Archmother_art.png",
+  "url": "https://cdn.deadlock.wiki/Archmother_art.png",
+  "bytes": 295472,
+  "w": 1600,
+  "h": 1200,
+  "note": "源祖美术图",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/archmother_icon.png",
+  "name": "Archmother.png",
+  "url": "https://cdn.deadlock.wiki/Archmother.png",
+  "bytes": 54049,
+  "w": 285,
+  "h": 285,
+  "note": "源祖图标",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/archmother_team.png",
+  "name": "Archmother_team.png",
+  "url": "https://cdn.deadlock.wiki/Archmother_team.png",
+  "bytes": 2228,
+  "w": 60,
+  "h": 93,
+  "note": "源祖阵营徽记",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/archmother_alt_icon.png",
+  "name": "Archmother_alt_icon.png",
+  "url": "https://cdn.deadlock.wiki/Archmother_alt_icon.png",
+  "bytes": 3344,
+  "w": 141,
+  "h": 131,
+  "note": "源祖备用图标",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/archmother_name.png",
+  "name": "Archmother_name.png",
+  "url": "https://cdn.deadlock.wiki/Archmother_name.png",
+  "bytes": 117926,
+  "w": 2735,
+  "h": 870,
+  "note": "源祖英文字标",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/archmother_name_zh.png",
+  "name": "Archmother_schinese.png",
+  "url": "https://cdn.deadlock.wiki/Archmother_schinese.png",
+  "bytes": 116325,
+  "w": 2735,
+  "h": 870,
+  "note": "源祖简中字标",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/archmother_weak.png",
+  "name": "Archmother_weak.png",
+  "url": "https://cdn.deadlock.wiki/Archmother_weak.png",
+  "bytes": 554493,
+  "w": 691,
+  "h": 632,
+  "note": "源祖虚弱形态",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/archmother_shrine.png",
+  "name": "Archmother_shrine.png",
+  "url": "https://cdn.deadlock.wiki/Archmother_shrine.png",
+  "bytes": 2097242,
+  "w": 1374,
+  "h": 1239,
+  "note": "源祖神龛",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/patron_hidden_king_hand.png",
+  "name": "Amber_Hand_Patron.png",
+  "url": "https://cdn.deadlock.wiki/Amber_Hand_Patron.png",
+  "bytes": 965781,
+  "w": 683,
+  "h": 832,
+  "note": "旧版琥珀之手守护神",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/patron_archmother_flame.png",
+  "name": "Sapphire_Flame_Patron.png",
+  "url": "https://cdn.deadlock.wiki/Sapphire_Flame_Patron.png",
+  "bytes": 991723,
+  "w": 674,
+  "h": 849,
+  "note": "蓝焰守护神（旧版）",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/patron_broken_crown.png",
+  "name": "The_broken_crown.png",
+  "url": "https://cdn.deadlock.wiki/The_broken_crown.png",
+  "bytes": 25462,
+  "w": 1388,
+  "h": 293,
+  "note": "破碎王冠（The broken crown）",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/patron_guided_hand.png",
+  "name": "The_guided_hand.png",
+  "url": "https://cdn.deadlock.wiki/The_guided_hand.png",
+  "bytes": 11012,
+  "w": 1798,
+  "h": 193,
+  "note": "指引之手（The guided hand）",
+  "verified": true
+ },
+ {
+  "dest": "npc-art/patron_icon.png",
+  "name": "Patron.png",
+  "url": "https://cdn.deadlock.wiki/Patron.png",
+  "bytes": 46514,
+  "w": 285,
+  "h": 285,
+  "note": "守护神图标",
+  "verified": true
+ },
+ {
+  "dest": "org-art/osic_door.png",
+  "name": "Osic.png",
+  "url": "https://cdn.deadlock.wiki/Osic.png",
+  "bytes": 477113,
+  "w": 595,
+  "h": 811,
+  "note": "藏身处未完工地图里的 OSIC 门（门上刻 O.S.I.C RESTRICTED AREA；不是徽标）",
+  "verified": true
+ },
+ {
+  "dest": "org-art/osic_letter.png",
+  "name": "OSIC_letter.png",
+  "url": "https://cdn.deadlock.wiki/OSIC_letter.png",
+  "bytes": 98806,
+  "w": 384,
+  "h": 265,
+  "note": "OSIC 信函",
+  "verified": true
+ },
+ {
+  "dest": "org-art/fairfax_wordmark.png",
+  "name": "Fairfax.png",
+  "url": "https://cdn.deadlock.wiki/Fairfax.png",
+  "bytes": 59663,
+  "w": 468,
+  "h": 120,
+  "note": "菲尔法克斯字标",
+  "verified": true
+ },
+ {
+  "dest": "org-art/fairfax_logo_alt.png",
+  "name": "Fairfax_logo.png",
+  "url": "https://cdn.deadlock.wiki/Fairfax_logo.png",
+  "bytes": 10817,
+  "w": 328,
+  "h": 182,
+  "note": "菲尔法克斯另一款标志",
+  "verified": true
+ },
+ {
+  "dest": "org-art/fairfax_crates.png",
+  "name": "Fairfax_crates.png",
+  "url": "https://cdn.deadlock.wiki/Fairfax_crates.png",
+  "bytes": 317241,
+  "w": 726,
+  "h": 410,
+  "note": "菲尔法克斯货箱",
+  "verified": true
+ },
+ {
+  "dest": "org-art/fairfax_books.png",
+  "name": "Fairfax_books.png",
+  "url": "https://cdn.deadlock.wiki/Fairfax_books.png",
+  "bytes": 407316,
+  "w": 636,
+  "h": 461,
+  "note": "Fairfax Books 出版物",
+  "verified": true
+ },
+ {
+  "dest": "org-art/fairfax_curtains.png",
+  "name": "Fairfax_curtains.png",
+  "url": "https://cdn.deadlock.wiki/Fairfax_curtains.png",
+  "bytes": 928933,
+  "w": 1147,
+  "h": 967,
+  "note": "FF 字样橱窗帘",
+  "verified": true
+ },
+ {
+  "dest": "org-art/fairfax_train.png",
+  "name": "Fairfax_train.png",
+  "url": "https://cdn.deadlock.wiki/Fairfax_train.png",
+  "bytes": 1192910,
+  "w": 1556,
+  "h": 687,
+  "note": "菲尔法克斯玩具火车",
+  "verified": true
+ },
+ {
+  "dest": "org-art/fairfax_factories.jpg",
+  "name": "OldFairfaxFactories_yellow.jpeg",
+  "url": "https://cdn.deadlock.wiki/OldFairfaxFactories_yellow.jpeg",
+  "bytes": 133022,
+  "w": 1920,
+  "h": 1080,
+  "note": "菲尔法克斯旧工厂",
+  "verified": true
+ },
+ {
+  "dest": "org-art/porky_smokey_sign.png",
+  "name": "Porky_Smokey_sign.png",
+  "url": "https://cdn.deadlock.wiki/Porky_Smokey_sign.png",
+  "bytes": 606931,
+  "w": 2048,
+  "h": 2048,
+  "note": "Porky Smokey 招牌（菲尔法克斯旗下品牌页收录）",
+  "verified": true
+ },
+ {
+  "dest": "org-art/ratannia_flag.png",
+  "name": "Ratannia_flag.png",
+  "url": "https://cdn.deadlock.wiki/Ratannia_flag.png",
+  "bytes": 1442189,
+  "w": 2048,
+  "h": 1024,
+  "note": "拉塔尼亚旗帜",
+  "verified": true
+ },
+ {
+  "dest": "org-art/ratannia_flag_torn.png",
+  "name": "Ratannia_flag_torn.png",
+  "url": "https://cdn.deadlock.wiki/Ratannia_flag_torn.png",
+  "bytes": 1486822,
+  "w": 2048,
+  "h": 1024,
+  "note": "拉塔尼亚破损旗帜",
+  "verified": true
+ },
+ {
+  "dest": "org-art/ratannia_rule_icon.png",
+  "name": "Rule,_Ratannia!.png",
+  "url": "https://cdn.deadlock.wiki/Rule%2C_Ratannia%21.png",
+  "bytes": 5887,
+  "w": 137,
+  "h": 137,
+  "note": "鼠王技能 Rule, Ratannia! 图标",
+  "verified": true
+ },
+ {
+  "dest": "org-art/tunnel_system_map.png",
+  "name": "Deadlockvtunnelsystemlayered.png",
+  "url": "https://cdn.deadlock.wiki/Deadlockvtunnelsystemlayered.png",
+  "bytes": 231948,
+  "w": 1024,
+  "h": 1024,
+  "note": "地道系统分层图（wiki 编辑者制作/标注，底图来自游戏）",
+  "verified": false
+ },
+ {
+  "dest": "org-art/subway_tunnel.png",
+  "name": "Subway_tunnel.png",
+  "url": "https://cdn.deadlock.wiki/Subway_tunnel.png",
+  "bytes": 4153351,
+  "w": 1920,
+  "h": 1080,
+  "note": "地铁隧道",
+  "verified": true
+ },
+ {
+  "dest": "org-art/oracle_logo.png",
+  "name": "NYO_Logo.png",
+  "url": "https://cdn.deadlock.wiki/NYO_Logo.png",
+  "bytes": 1032214,
+  "w": 1718,
+  "h": 911,
+  "note": "《纽约神谕报》楼体招牌特写",
+  "verified": true
+ },
+ {
+  "dest": "org-art/oracle_building.png",
+  "name": "New_York_Oracle_Building.png",
+  "url": "https://cdn.deadlock.wiki/New_York_Oracle_Building.png",
+  "bytes": 2418814,
+  "w": 1440,
+  "h": 1440,
+  "note": "《纽约神谕报》大楼",
+  "verified": true
+ },
+ {
+  "dest": "org-art/oracle_billboard.png",
+  "name": "New_york_Oracle_billboard.png",
+  "url": "https://cdn.deadlock.wiki/New_york_Oracle_billboard.png",
+  "bytes": 1837662,
+  "w": 1638,
+  "h": 896,
+  "note": "《纽约神谕报》旧广告牌",
+  "verified": true
+ },
+ {
+  "dest": "org-art/oracle_archmother_billboard.png",
+  "name": "NYO_Archmother_Billboard.png",
+  "url": "https://cdn.deadlock.wiki/NYO_Archmother_Billboard.png",
+  "bytes": 899689,
+  "w": 1440,
+  "h": 812,
+  "note": "《纽约神谕报》广告（源祖路）",
+  "verified": true
+ },
+ {
+  "dest": "org-art/oracle_sign_texture.png",
+  "name": "NYO_Sign_Texture_01.png",
+  "url": "https://cdn.deadlock.wiki/NYO_Sign_Texture_01.png",
+  "bytes": 146337,
+  "w": 662,
+  "h": 904,
+  "note": "NYO 广告牌贴图",
+  "verified": true
+ },
+ {
+  "dest": "org-art/oracle_newspaper_text.png",
+  "name": "NYO_Newspaper_Texture_01.png",
+  "url": "https://cdn.deadlock.wiki/NYO_Newspaper_Texture_01.png",
+  "bytes": 1589587,
+  "w": 1024,
+  "h": 2048,
+  "note": "NYO 报纸文字贴图",
+  "verified": true
+ },
+ {
+  "dest": "org-art/oracle_newspaper_photos.png",
+  "name": "NYO_Newspaper_Texture_02.png",
+  "url": "https://cdn.deadlock.wiki/NYO_Newspaper_Texture_02.png",
+  "bytes": 318915,
+  "w": 1024,
+  "h": 1024,
+  "note": "NYO 报纸照片贴图",
+  "verified": true
+ },
+ {
+  "dest": "org-art/oracle_variety.png",
+  "name": "NYO_Variety_Textures.png",
+  "url": "https://cdn.deadlock.wiki/NYO_Variety_Textures.png",
+  "bytes": 2431023,
+  "w": 2048,
+  "h": 2048,
+  "note": "NYO 报纸贴图与旧标志",
+  "verified": true
+ },
+ {
+  "dest": "org-art/baroness_broadway.png",
+  "name": "Baroness_Broadway.png",
+  "url": "https://cdn.deadlock.wiki/Baroness_Broadway.png",
+  "bytes": 1584999,
+  "w": 830,
+  "h": 1080,
+  "note": "巴隆妮斯酒店外景",
+  "verified": true
+ },
+ {
+  "dest": "org-art/baroness_poster.png",
+  "name": "Baroness_poster.png",
+  "url": "https://cdn.deadlock.wiki/Baroness_poster.png",
+  "bytes": 298884,
+  "w": 600,
+  "h": 990,
+  "note": "巴隆妮斯酒店海报",
+  "verified": true
+ },
+ {
+  "dest": "org-art/baroness_interior.png",
+  "name": "Baroness_Hotel_Guest_Interior.png",
+  "url": "https://cdn.deadlock.wiki/Baroness_Hotel_Guest_Interior.png",
+  "bytes": 1221523,
+  "w": 1280,
+  "h": 720,
+  "note": "巴隆妮斯酒店内部",
+  "verified": true
+ },
+ {
+  "dest": "org-art/jezebels_vn.png",
+  "name": "Jezebels_vn.png",
+  "url": "https://cdn.deadlock.wiki/Jezebels_vn.png",
+  "bytes": 1735152,
+  "w": 1920,
+  "h": 1080,
+  "note": "耶洗别台球厅（视觉小说背景）",
+  "verified": true
+ },
+ {
+  "dest": "org-art/jezebels_bar.png",
+  "name": "Jezebels_-_bar-min.png",
+  "url": "https://cdn.deadlock.wiki/Jezebels_-_bar-min.png",
+  "bytes": 1187600,
+  "w": 2559,
+  "h": 1439,
+  "note": "耶洗别吧台",
+  "verified": true
+ },
+ {
+  "dest": "org-art/jezebels_billiards.png",
+  "name": "Jezebels_-_biliards-min.png",
+  "url": "https://cdn.deadlock.wiki/Jezebels_-_biliards-min.png",
+  "bytes": 1289483,
+  "w": 2559,
+  "h": 1439,
+  "note": "耶洗别台球桌",
+  "verified": true
+ },
+ {
+  "dest": "org-art/jezebels_backroom.png",
+  "name": "Jezebels_-_backroom.png",
+  "url": "https://cdn.deadlock.wiki/Jezebels_-_backroom.png",
+  "bytes": 1974955,
+  "w": 2559,
+  "h": 1403,
+  "note": "耶洗别后屋",
+  "verified": true
+ },
+ {
+  "dest": "org-art/blackmore_crest.png",
+  "name": "Blackmore_Crest.png",
+  "url": "https://cdn.deadlock.wiki/Blackmore_Crest.png",
+  "bytes": 158237,
+  "w": 340,
+  "h": 435,
+  "note": "布莱克莫学院纹章",
+  "verified": true
+ },
+ {
+  "dest": "org-art/umbria_university.jpg",
+  "name": "UmbriaUniversity_green.jpeg",
+  "url": "https://cdn.deadlock.wiki/UmbriaUniversity_green.jpeg",
+  "bytes": 193511,
+  "w": 1920,
+  "h": 1080,
+  "note": "昂布里亚大学",
+  "verified": true
+ },
+ {
+  "dest": "org-art/paradox_portrait.png",
+  "name": "Paradox_portrait.png",
+  "url": "https://cdn.deadlock.wiki/Paradox_portrait.png",
+  "bytes": 323217,
+  "w": 513,
+  "h": 637,
+  "note": "悖论肖像（悖论组织页配图）",
+  "verified": true
+ },
+ {
+  "dest": "org-art/poster_jazz_1927.png",
+  "name": "Jazz_poster_1927.png",
+  "url": "https://cdn.deadlock.wiki/Jazz_poster_1927.png",
+  "bytes": 294627,
+  "w": 483,
+  "h": 685,
+  "note": "1927 爵士海报",
+  "verified": true
+ },
+ {
+  "dest": "org-art/poster_call_of_industry.jpg",
+  "name": "Call_of_industry_poster.jpg",
+  "url": "https://cdn.deadlock.wiki/Call_of_industry_poster.jpg",
+  "bytes": 397450,
+  "w": 1920,
+  "h": 1125,
+  "note": "Call of Industry 海报",
+  "verified": true
+ },
+ {
+  "dest": "org-art/poster_ethereal_strings.jpg",
+  "name": "Ethereal_strings_poster.jpg",
+  "url": "https://cdn.deadlock.wiki/Ethereal_strings_poster.jpg",
+  "bytes": 577814,
+  "w": 1920,
+  "h": 1920,
+  "note": "Ethereal Strings 海报",
+  "verified": true
+ },
+ {
+  "dest": "org-art/poster_somnex.jpg",
+  "name": "Somnex_poster.jpg",
+  "url": "https://cdn.deadlock.wiki/Somnex_poster.jpg",
+  "bytes": 296934,
+  "w": 1920,
+  "h": 677,
+  "note": "Somnex 海报",
+  "verified": true
+ },
+ {
+  "dest": "org-art/poster_spirattra.jpg",
+  "name": "Spirattra_poster.jpg",
+  "url": "https://cdn.deadlock.wiki/Spirattra_poster.jpg",
+  "bytes": 322805,
+  "w": 1432,
+  "h": 2031,
+  "note": "Spirattra 海报",
+  "verified": true
+ },
+ {
+  "dest": "org-art/poster_item_atlas.png",
+  "name": "Item_posters.png",
+  "url": "https://cdn.deadlock.wiki/Item_posters.png",
+  "bytes": 4107438,
+  "w": 2048,
+  "h": 2048,
+  "note": "道具海报合集",
+  "verified": true
+ },
+ {
+  "dest": "org-art/poster_basic_magazine.png",
+  "name": "Basic_Magazine_Poster.png",
+  "url": "https://cdn.deadlock.wiki/Basic_Magazine_Poster.png",
+  "bytes": 314294,
+  "w": 343,
+  "h": 557,
+  "note": "弹匣道具海报",
+  "verified": true
+ },
+ {
+  "dest": "org-art/poster_tesla_bullets.png",
+  "name": "Tesla_Bullets_Poster.png",
+  "url": "https://cdn.deadlock.wiki/Tesla_Bullets_Poster.png",
+  "bytes": 275155,
+  "w": 344,
+  "h": 558,
+  "note": "特斯拉子弹海报",
+  "verified": true
+ },
+ {
+  "dest": "org-art/centipede_sign.png",
+  "name": "Centipede_sign.png",
+  "url": "https://cdn.deadlock.wiki/Centipede_sign.png",
+  "bytes": 687067,
+  "w": 1106,
+  "h": 822,
+  "note": "蜈蚣招牌",
+  "verified": true
+ },
+ {
+  "dest": "org-art/signs_1.png",
+  "name": "Signs_1.png",
+  "url": "https://cdn.deadlock.wiki/Signs_1.png",
+  "bytes": 2112236,
+  "w": 2048,
+  "h": 2048,
+  "note": "街头招牌贴图 1",
+  "verified": true
+ },
+ {
+  "dest": "org-art/signs_2.png",
+  "name": "Signs_2.png",
+  "url": "https://cdn.deadlock.wiki/Signs_2.png",
+  "bytes": 4402155,
+  "w": 2048,
+  "h": 2048,
+  "note": "街头招牌贴图 2",
+  "verified": true
+ },
+ {
+  "dest": "org-art/signs_3.png",
+  "name": "Signs_3.png",
+  "url": "https://cdn.deadlock.wiki/Signs_3.png",
+  "bytes": 3063967,
+  "w": 2048,
+  "h": 2048,
+  "note": "招牌与报纸贴图 3",
+  "verified": true
+ },
+ {
+  "dest": "org-art/signs_4.png",
+  "name": "Signs_4.png",
+  "url": "https://cdn.deadlock.wiki/Signs_4.png",
+  "bytes": 2287899,
+  "w": 2048,
+  "h": 2048,
+  "note": "街头招牌贴图 4",
+  "verified": true
+ },
+ {
+  "dest": "org-art/signs_5.png",
+  "name": "Signs_5.png",
+  "url": "https://cdn.deadlock.wiki/Signs_5.png",
+  "bytes": 6307066,
+  "w": 4096,
+  "h": 4096,
+  "note": "百老汇路招牌贴图 5",
+  "verified": true
+ },
+ {
+  "dest": "org-art/signs_6.png",
+  "name": "Signs_6.png",
+  "url": "https://cdn.deadlock.wiki/Signs_6.png",
+  "bytes": 926441,
+  "w": 2048,
+  "h": 2048,
+  "note": "工业招牌贴图 6",
+  "verified": true
+ },
+ {
+  "dest": "org-art/signs_7.png",
+  "name": "Signs_7.png",
+  "url": "https://cdn.deadlock.wiki/Signs_7.png",
+  "bytes": 861761,
+  "w": 2048,
+  "h": 2048,
+  "note": "街头招牌贴图 7",
+  "verified": true
+ },
+ {
+  "dest": "org-art/signs_8.png",
+  "name": "Signs_8.png",
+  "url": "https://cdn.deadlock.wiki/Signs_8.png",
+  "bytes": 2003337,
+  "w": 2048,
+  "h": 2048,
+  "note": "街头招牌贴图 8",
+  "verified": true
+ },
+ {
+  "dest": "org-art/signs_store_unused.png",
+  "name": "Store_signs.png",
+  "url": "https://cdn.deadlock.wiki/Store_signs.png",
+  "bytes": 3111927,
+  "w": 2048,
+  "h": 2048,
+  "note": "未使用的店铺招牌",
+  "verified": true
+ },
+ {
+  "dest": "org-art/billboards_broadway.png",
+  "name": "Billboards_Broadway.png",
+  "url": "https://cdn.deadlock.wiki/Billboards_Broadway.png",
+  "bytes": 2148825,
+  "w": 1298,
+  "h": 1440,
+  "note": "百老汇广告牌",
+  "verified": true
+ },
+ {
+  "dest": "org-art/billboards_green_lane.png",
+  "name": "Billboards_green_lane.png",
+  "url": "https://cdn.deadlock.wiki/Billboards_green_lane.png",
+  "bytes": 2229419,
+  "w": 1179,
+  "h": 1080,
+  "note": "旧版广告牌",
+  "verified": true
+ },
+ {
+  "dest": "org-art/city_concept_signs.png",
+  "name": "City_concept_art.png",
+  "url": "https://cdn.deadlock.wiki/City_concept_art.png",
+  "bytes": 1430744,
+  "w": 1390,
+  "h": 743,
+  "note": "城市招牌概念图",
+  "verified": true
+ },
+ {
+  "dest": "org-art/walter_fairfax_statue.png",
+  "name": "Walter_fairfax.PNG",
+  "url": "https://cdn.deadlock.wiki/Walter_fairfax.PNG",
+  "bytes": 904639,
+  "w": 895,
+  "h": 1007,
+  "note": "Walter Fairfax 雕像（Fairfax Industries 页图注）",
+  "verified": true
+ },
+ {
+  "dest": "map/cursed_apple_map_colored.png",
+  "name": "Map_colored.png",
+  "url": "https://cdn.deadlock.wiki/Map_colored.png",
+  "bytes": 179400,
+  "w": 502,
+  "h": 560,
+  "note": "地图分区着色俯视图",
+  "verified": true
+ },
+ {
+  "dest": "map/cursed_apple_map_buildings.png",
+  "name": "Map_buildings.png",
+  "url": "https://cdn.deadlock.wiki/Map_buildings.png",
+  "bytes": 844447,
+  "w": 3000,
+  "h": 3000,
+  "note": "地图建筑俯视图（wiki 编辑者制作/标注，底图来自游戏）",
+  "verified": false
+ },
+ {
+  "dest": "map/minimap_current.png",
+  "name": "Map.png",
+  "url": "https://cdn.deadlock.wiki/Map.png",
+  "bytes": 202848,
+  "w": 380,
+  "h": 382,
+  "note": "小地图",
+  "verified": true
+ },
+ {
+  "dest": "map/minimap_4lane.png",
+  "name": "4_lane_map.png",
+  "url": "https://cdn.deadlock.wiki/4_lane_map.png",
+  "bytes": 221870,
+  "w": 508,
+  "h": 507,
+  "note": "四路小地图 dl_streets",
+  "verified": true
+ },
+ {
+  "dest": "map/map_with_tunnels.png",
+  "name": "Map_With_Tunnles.png",
+  "url": "https://cdn.deadlock.wiki/Map_With_Tunnles.png",
+  "bytes": 271570,
+  "w": 517,
+  "h": 612,
+  "note": "带地道的地图（无页面图注，来历不明）",
+  "verified": false
+ },
+ {
+  "dest": "map/map_shops.png",
+  "name": "Shops_map.png",
+  "url": "https://cdn.deadlock.wiki/Shops_map.png",
+  "bytes": 366191,
+  "w": 2048,
+  "h": 2048,
+  "note": "商店位置地图（wiki 标注版）（wiki 编辑者制作/标注，底图来自游戏）",
+  "verified": false
+ },
+ {
+  "dest": "map/map_old_deadlock.jpg",
+  "name": "Deadlock_Map.jpg",
+  "url": "https://cdn.deadlock.wiki/Deadlock_Map.jpg",
+  "bytes": 92472,
+  "w": 608,
+  "h": 586,
+  "note": "旧版地图",
+  "verified": true
+ },
+ {
+  "dest": "map/maelstrom.png",
+  "name": "Maelstrom.png",
+  "url": "https://cdn.deadlock.wiki/Maelstrom.png",
+  "bytes": 371764,
+  "w": 533,
+  "h": 487,
+  "note": "异度涡旋",
+  "verified": true
+ },
+ {
+  "dest": "map/maelstrom_cursed_apple.png",
+  "name": "Maelstrom_Cursed_Apple.png",
+  "url": "https://cdn.deadlock.wiki/Maelstrom_Cursed_Apple.png",
+  "bytes": 2775457,
+  "w": 1920,
+  "h": 1080,
+  "note": "异度涡旋笼罩下的纽约",
+  "verified": true
+ },
+ {
+  "dest": "map/logo_deadlock.png",
+  "name": "Deadlock_Logo.png",
+  "url": "https://cdn.deadlock.wiki/Deadlock_Logo.png",
+  "bytes": 73890,
+  "w": 1280,
+  "h": 287,
+  "note": "Deadlock 标志字",
+  "verified": true
+ },
+ {
+  "dest": "map/logo_icon.png",
+  "name": "Deadlock_logo_icon_new.png",
+  "url": "https://cdn.deadlock.wiki/Deadlock_logo_icon_new.png",
+  "bytes": 49972,
+  "w": 597,
+  "h": 595,
+  "note": "Deadlock 圆形图标",
+  "verified": true
+ },
+ {
+  "dest": "map/patron_crest.png",
+  "name": "Patron_playtest_crest.png",
+  "url": "https://cdn.deadlock.wiki/Patron_playtest_crest.png",
+  "bytes": 1361090,
+  "w": 1672,
+  "h": 967,
+  "note": "守护神纹章（测试版）（实为模型/游戏截图，不能直接当纹样）",
+  "verified": true
+ },
+ {
+  "dest": "map/patrons_pair.png",
+  "name": "Patrons.png",
+  "url": "https://cdn.deadlock.wiki/Patrons.png",
+  "bytes": 878717,
+  "w": 967,
+  "h": 764,
+  "note": "两位守护神",
+  "verified": true
+ },
+ {
+  "dest": "map/patrons_icon_split.png",
+  "name": "Patrons_Icon_Split.png",
+  "url": "https://cdn.deadlock.wiki/Patrons_Icon_Split.png",
+  "bytes": 46514,
+  "w": 285,
+  "h": 285,
+  "note": "守护神双色图标",
+  "verified": true
+ },
+ {
+  "dest": "map/patron_vn_art.png",
+  "name": "Patron_VisualNovel_Art.png",
+  "url": "https://cdn.deadlock.wiki/Patron_VisualNovel_Art.png",
+  "bytes": 1030564,
+  "w": 1263,
+  "h": 658,
+  "note": "视觉小说里的守护神画",
+  "verified": true
+ },
+ {
+  "dest": "map/sun_crest.png",
+  "name": "QuantumSunCrest.png",
+  "url": "https://cdn.deadlock.wiki/QuantumSunCrest.png",
+  "bytes": 2320224,
+  "w": 1920,
+  "h": 1080,
+  "note": "奇能技能落点的太阳纹章（实为模型/游戏截图，不能直接当纹样）",
+  "verified": true
+ },
+ {
+  "dest": "map/unstoppable_symbol.png",
+  "name": "Unstoppable_Symbol.png",
+  "url": "https://cdn.deadlock.wiki/Unstoppable_Symbol.png",
+  "bytes": 323672,
+  "w": 1080,
+  "h": 1080,
+  "note": "不可阻挡符号",
+  "verified": true
+ },
+ {
+  "dest": "map/alchemy_symbols.png",
+  "name": "Drifter_alchemy_symbols.png",
+  "url": "https://cdn.deadlock.wiki/Drifter_alchemy_symbols.png",
+  "bytes": 330828,
+  "w": 603,
+  "h": 553,
+  "note": "炼金符号（实为模型/游戏截图，不能直接当纹样）",
+  "verified": true
+ },
+ {
+  "dest": "map/sacrifice_machine.png",
+  "name": "Sinner's_Sacrifice_machine.png",
+  "url": "https://cdn.deadlock.wiki/Sinner%27s_Sacrifice_machine.png",
+  "bytes": 941509,
+  "w": 554,
+  "h": 1126,
+  "note": "罪人献祭机",
+  "verified": true
+ },
+ {
+  "dest": "map/book_icon.png",
+  "name": "Icon_book.png",
+  "url": "https://cdn.deadlock.wiki/Icon_book.png",
+  "bytes": 18670,
+  "w": 600,
+  "h": 600,
+  "note": "书本图标",
+  "verified": true
+ },
+ {
+  "dest": "map/sevens_skull.png",
+  "name": "Seven's_skull.png",
+  "url": "https://cdn.deadlock.wiki/Seven%27s_skull.png",
+  "bytes": 29532,
+  "w": 138,
+  "h": 197,
+  "note": "柒的头骨图形",
+  "verified": true
+ },
+ {
+  "dest": "map/icon_shop_minimap.png",
+  "name": "MinimapShopIcon.png",
+  "url": "https://cdn.deadlock.wiki/MinimapShopIcon.png",
+  "bytes": 858,
+  "w": 32,
+  "h": 32,
+  "note": "商店小地图图标",
+  "verified": true
+ },
+ {
+  "dest": "map/title_screen_hideout.png",
+  "name": "Hideout_main.png",
+  "url": "https://cdn.deadlock.wiki/Hideout_main.png",
+  "bytes": 1995388,
+  "w": 1920,
+  "h": 1080,
+  "note": "藏身处全景",
+  "verified": true
+ },
+ {
+  "dest": "map/old_map_eclipse.jpg",
+  "name": "Old_map_eclipse.jpg",
+  "url": "https://cdn.deadlock.wiki/Old_map_eclipse.jpg",
+  "bytes": 1078784,
+  "w": 1920,
+  "h": 1080,
+  "note": "旧版日蚀天空",
+  "verified": true
+ },
+ {
+  "dest": "map/menu_background_old.png",
+  "name": "DeadlockWikiBG.png",
+  "url": "https://cdn.deadlock.wiki/DeadlockWikiBG.png",
+  "bytes": 1804965,
+  "w": 1920,
+  "h": 1080,
+  "note": "旧主菜单画面",
+  "verified": true
+ },
+ {
+  "dest": "map/team2_bg.png",
+  "name": "Team2_bg_psd.png",
+  "url": "https://cdn.deadlock.wiki/Team2_bg_psd.png",
+  "bytes": 2130512,
+  "w": 2632,
+  "h": 1760,
+  "note": "未使用的源祖界面背景",
+  "verified": true
+ },
+ {
+  "dest": "map/paper_tile.png",
+  "name": "Paper_tile_1k_psd.png",
+  "url": "https://cdn.deadlock.wiki/Paper_tile_1k_psd.png",
+  "bytes": 716625,
+  "w": 1024,
+  "h": 1024,
+  "note": "纸张纹理",
+  "verified": true
+ },
+ {
+  "dest": "map/paper_tile_dark.png",
+  "name": "Paper_tile_1k_02_dark_psd.png",
+  "url": "https://cdn.deadlock.wiki/Paper_tile_1k_02_dark_psd.png",
+  "bytes": 1160087,
+  "w": 1024,
+  "h": 1024,
+  "note": "深色纸张纹理",
+  "verified": true
+ },
+ {
+  "dest": "map/card_wear.png",
+  "name": "Card_PaperWear_1.png",
+  "url": "https://cdn.deadlock.wiki/Card_PaperWear_1.png",
+  "bytes": 28312,
+  "w": 190,
+  "h": 296,
+  "note": "卡牌纸张磨损纹",
+  "verified": true
+ },
+ {
+  "dest": "map/card_texture.png",
+  "name": "Card_PaperTexture_1.png",
+  "url": "https://cdn.deadlock.wiki/Card_PaperTexture_1.png",
+  "bytes": 27892,
+  "w": 200,
+  "h": 286,
+  "note": "卡牌纸纹",
+  "verified": true
+ },
+ {
+  "dest": "map/card_border.png",
+  "name": "Card_border.png",
+  "url": "https://cdn.deadlock.wiki/Card_border.png",
+  "bytes": 2292,
+  "w": 130,
+  "h": 210,
+  "note": "卡牌边框",
+  "verified": true
+ },
+ {
+  "dest": "map/note_backer.png",
+  "name": "Note_backer_straight.png",
+  "url": "https://cdn.deadlock.wiki/Note_backer_straight.png",
+  "bytes": 192777,
+  "w": 738,
+  "h": 637,
+  "note": "便笺底板",
+  "verified": true
+ },
+ {
+  "dest": "map/backer_spirit.webp",
+  "name": "Tooltip_backer_spirit_psd.webp",
+  "url": "https://cdn.deadlock.wiki/Tooltip_backer_spirit_psd.webp",
+  "bytes": 46240,
+  "w": 1024,
+  "h": 878,
+  "note": "灵能提示框纹样",
+  "verified": true
+ },
+ {
+  "dest": "map/backer_weapon.webp",
+  "name": "Tooltip_backer_weapon_psd.webp",
+  "url": "https://cdn.deadlock.wiki/Tooltip_backer_weapon_psd.webp",
+  "bytes": 34028,
+  "w": 1024,
+  "h": 878,
+  "note": "武器提示框纹样",
+  "verified": true
+ },
+ {
+  "dest": "map/backer_vitality.webp",
+  "name": "Tooltip_backer_vitality_psd.webp",
+  "url": "https://cdn.deadlock.wiki/Tooltip_backer_vitality_psd.webp",
+  "bytes": 20034,
+  "w": 1024,
+  "h": 881,
+  "note": "活力提示框纹样",
+  "verified": true
+ },
+ {
+  "dest": "map/backer_spirit_corrupted.png",
+  "name": "Tooltip_backer_spirit_corrupted.png",
+  "url": "https://cdn.deadlock.wiki/Tooltip_backer_spirit_corrupted.png",
+  "bytes": 2370586,
+  "w": 2012,
+  "h": 1725,
+  "note": "腐化提示框纹样",
+  "verified": true
+ },
+ {
+  "dest": "map/shop_nav_backer.png",
+  "name": "Shop_catalog_filters_shop_catalog_backer_nav_page_psd.png",
+  "url": "https://cdn.deadlock.wiki/Shop_catalog_filters_shop_catalog_backer_nav_page_psd.png",
+  "bytes": 152513,
+  "w": 1431,
+  "h": 1488,
+  "note": "商店目录页底纹",
+  "verified": true
+ },
+ {
+  "dest": "map/chalk_doodle_01.webp",
+  "name": "Chalk_doodle_01.webp",
+  "url": "https://cdn.deadlock.wiki/Chalk_doodle_01.webp",
+  "bytes": 150704,
+  "w": 746,
+  "h": 406,
+  "note": "藏身处粉笔涂鸦 01",
+  "verified": true
+ },
+ {
+  "dest": "map/chalk_doodle_02.webp",
+  "name": "Chalk_doodle_02.webp",
+  "url": "https://cdn.deadlock.wiki/Chalk_doodle_02.webp",
+  "bytes": 73982,
+  "w": 687,
+  "h": 362,
+  "note": "藏身处粉笔涂鸦 02",
+  "verified": true
+ },
+ {
+  "dest": "map/chalk_doodle_03.webp",
+  "name": "Chalk_doodle_03.webp",
+  "url": "https://cdn.deadlock.wiki/Chalk_doodle_03.webp",
+  "bytes": 56276,
+  "w": 610,
+  "h": 335,
+  "note": "藏身处粉笔涂鸦 03",
+  "verified": true
+ },
+ {
+  "dest": "map/chalk_doodle_04.webp",
+  "name": "Chalk_doodle_04.webp",
+  "url": "https://cdn.deadlock.wiki/Chalk_doodle_04.webp",
+  "bytes": 73818,
+  "w": 674,
+  "h": 351,
+  "note": "藏身处粉笔涂鸦 04",
+  "verified": true
+ },
+ {
+  "dest": "map/chalk_doodle_05.webp",
+  "name": "Chalk_doodle_05.webp",
+  "url": "https://cdn.deadlock.wiki/Chalk_doodle_05.webp",
+  "bytes": 130644,
+  "w": 757,
+  "h": 388,
+  "note": "藏身处粉笔涂鸦 05",
+  "verified": true
+ },
+ {
+  "dest": "map/chalk_doodle_06.webp",
+  "name": "Chalk_doodle_06.webp",
+  "url": "https://cdn.deadlock.wiki/Chalk_doodle_06.webp",
+  "bytes": 71288,
+  "w": 700,
+  "h": 260,
+  "note": "藏身处粉笔涂鸦 06",
+  "verified": true
+ },
+ {
+  "dest": "map/chalk_doodle_07.webp",
+  "name": "Chalk_doodle_07.webp",
+  "url": "https://cdn.deadlock.wiki/Chalk_doodle_07.webp",
+  "bytes": 25606,
+  "w": 356,
+  "h": 256,
+  "note": "藏身处粉笔涂鸦 07",
+  "verified": true
+ },
+ {
+  "dest": "map/chalk_doodle_08.webp",
+  "name": "Chalk_doodle_08.webp",
+  "url": "https://cdn.deadlock.wiki/Chalk_doodle_08.webp",
+  "bytes": 102578,
+  "w": 656,
+  "h": 368,
+  "note": "藏身处粉笔涂鸦 08",
+  "verified": true
+ },
+ {
+  "dest": "map/chalk_doodle_09.webp",
+  "name": "Chalk_doodle_09.webp",
+  "url": "https://cdn.deadlock.wiki/Chalk_doodle_09.webp",
+  "bytes": 77368,
+  "w": 677,
+  "h": 385,
+  "note": "藏身处粉笔涂鸦 09",
+  "verified": true
+ },
+ {
+  "dest": "map/chalk_doodle_10.webp",
+  "name": "Chalk_doodle_10.webp",
+  "url": "https://cdn.deadlock.wiki/Chalk_doodle_10.webp",
+  "bytes": 21272,
+  "w": 344,
+  "h": 211,
+  "note": "藏身处粉笔涂鸦 10",
+  "verified": true
+ },
+ {
+  "dest": "map/chalk_doodle_11.webp",
+  "name": "Chalk_doodle_11.webp",
+  "url": "https://cdn.deadlock.wiki/Chalk_doodle_11.webp",
+  "bytes": 32176,
+  "w": 740,
+  "h": 331,
+  "note": "藏身处粉笔涂鸦 11",
+  "verified": true
+ },
+ {
+  "dest": "map/chalk_doodle_12.webp",
+  "name": "Chalk_doodle_12.webp",
+  "url": "https://cdn.deadlock.wiki/Chalk_doodle_12.webp",
+  "bytes": 64956,
+  "w": 439,
+  "h": 383,
+  "note": "藏身处粉笔涂鸦 12",
+  "verified": true
+ },
+ {
+  "dest": "map/chalk_doodle_13.webp",
+  "name": "Chalk_doodle_13.webp",
+  "url": "https://cdn.deadlock.wiki/Chalk_doodle_13.webp",
+  "bytes": 27830,
+  "w": 393,
+  "h": 225,
+  "note": "藏身处粉笔涂鸦 13",
+  "verified": true
+ },
+ {
+  "dest": "map/chalk_doodle_14.webp",
+  "name": "Chalk_doodle_14.webp",
+  "url": "https://cdn.deadlock.wiki/Chalk_doodle_14.webp",
+  "bytes": 97828,
+  "w": 624,
+  "h": 304,
+  "note": "藏身处粉笔涂鸦 14",
+  "verified": true
+ },
+ {
+  "dest": "map/chalk_doodle_15.webp",
+  "name": "Chalk_doodle_15.webp",
+  "url": "https://cdn.deadlock.wiki/Chalk_doodle_15.webp",
+  "bytes": 94236,
+  "w": 402,
+  "h": 420,
+  "note": "藏身处粉笔涂鸦 15",
+  "verified": true
+ },
+ {
+  "dest": "map/rank_initiate.png",
+  "name": "Rank_Initiate_Badge.png",
+  "url": "https://cdn.deadlock.wiki/Rank_Initiate_Badge.png",
+  "bytes": 147334,
+  "w": 500,
+  "h": 500,
+  "note": "段位徽章 Initiate（装饰纹章）",
+  "verified": true
+ },
+ {
+  "dest": "map/rank_seeker.png",
+  "name": "Rank_Seeker_Badge.png",
+  "url": "https://cdn.deadlock.wiki/Rank_Seeker_Badge.png",
+  "bytes": 181328,
+  "w": 500,
+  "h": 500,
+  "note": "段位徽章 Seeker（装饰纹章）",
+  "verified": true
+ },
+ {
+  "dest": "map/rank_alchemist.png",
+  "name": "Rank_Alchemist_Badge.png",
+  "url": "https://cdn.deadlock.wiki/Rank_Alchemist_Badge.png",
+  "bytes": 247525,
+  "w": 500,
+  "h": 500,
+  "note": "段位徽章 Alchemist（装饰纹章）",
+  "verified": true
+ },
+ {
+  "dest": "map/rank_arcanist.png",
+  "name": "Rank_Arcanist_Badge.png",
+  "url": "https://cdn.deadlock.wiki/Rank_Arcanist_Badge.png",
+  "bytes": 249829,
+  "w": 500,
+  "h": 500,
+  "note": "段位徽章 Arcanist（装饰纹章）",
+  "verified": true
+ },
+ {
+  "dest": "map/rank_ritualist.png",
+  "name": "Rank_Ritualist_Badge.png",
+  "url": "https://cdn.deadlock.wiki/Rank_Ritualist_Badge.png",
+  "bytes": 234009,
+  "w": 500,
+  "h": 500,
+  "note": "段位徽章 Ritualist（装饰纹章）",
+  "verified": true
+ },
+ {
+  "dest": "map/rank_emissary.png",
+  "name": "Rank_Emissary_Badge.png",
+  "url": "https://cdn.deadlock.wiki/Rank_Emissary_Badge.png",
+  "bytes": 271887,
+  "w": 500,
+  "h": 500,
+  "note": "段位徽章 Emissary（装饰纹章）",
+  "verified": true
+ },
+ {
+  "dest": "map/rank_archon.png",
+  "name": "Rank_Archon_Badge.png",
+  "url": "https://cdn.deadlock.wiki/Rank_Archon_Badge.png",
+  "bytes": 287000,
+  "w": 500,
+  "h": 500,
+  "note": "段位徽章 Archon（装饰纹章）",
+  "verified": true
+ },
+ {
+  "dest": "map/rank_oracle.png",
+  "name": "Rank_Oracle_Badge.png",
+  "url": "https://cdn.deadlock.wiki/Rank_Oracle_Badge.png",
+  "bytes": 381034,
+  "w": 906,
+  "h": 584,
+  "note": "段位徽章 Oracle（装饰纹章）",
+  "verified": true
+ },
+ {
+  "dest": "map/rank_phantom.png",
+  "name": "Rank_Phantom_Badge.png",
+  "url": "https://cdn.deadlock.wiki/Rank_Phantom_Badge.png",
+  "bytes": 429527,
+  "w": 906,
+  "h": 584,
+  "note": "段位徽章 Phantom（装饰纹章）",
+  "verified": true
+ },
+ {
+  "dest": "map/rank_ascendant.png",
+  "name": "Rank_Ascendant_Badge.png",
+  "url": "https://cdn.deadlock.wiki/Rank_Ascendant_Badge.png",
+  "bytes": 481135,
+  "w": 906,
+  "h": 584,
+  "note": "段位徽章 Ascendant（装饰纹章）",
+  "verified": true
+ },
+ {
+  "dest": "map/rank_eternus.png",
+  "name": "Rank_Eternus_Badge.png",
+  "url": "https://cdn.deadlock.wiki/Rank_Eternus_Badge.png",
+  "bytes": 727709,
+  "w": 906,
+  "h": 584,
+  "note": "段位徽章 Eternus（装饰纹章）",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/atlas_vn.png",
+  "name": "Abrams_visual_novel.png",
+  "url": "https://cdn.deadlock.wiki/Abrams_visual_novel.png",
+  "bytes": 868258,
+  "w": 832,
+  "h": 1051,
+  "note": "Abrams 视觉小说立绘",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/bebop_vn.png",
+  "name": "Bebop_visual_novel.png",
+  "url": "https://cdn.deadlock.wiki/Bebop_visual_novel.png",
+  "bytes": 459546,
+  "w": 416,
+  "h": 801,
+  "note": "Bebop 视觉小说立绘",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/dynamo_vn.png",
+  "name": "Dynamo_VN.png",
+  "url": "https://cdn.deadlock.wiki/Dynamo_VN.png",
+  "bytes": 1151754,
+  "w": 874,
+  "h": 1080,
+  "note": "Dynamo 视觉小说立绘",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/inferno_vn.png",
+  "name": "Infernus_VN.png",
+  "url": "https://cdn.deadlock.wiki/Infernus_VN.png",
+  "bytes": 1158754,
+  "w": 778,
+  "h": 1316,
+  "note": "Infernus 视觉小说立绘",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/forge_vn.png",
+  "name": "McGinnis_VN.png",
+  "url": "https://cdn.deadlock.wiki/McGinnis_VN.png",
+  "bytes": 673300,
+  "w": 579,
+  "h": 1080,
+  "note": "McGinnis 视觉小说立绘",
+  "verified": true
+ },
+ {
+  "dest": "hero-art/splash/ghost_vn.png",
+  "name": "Geist_VN_art.png",
+  "url": "https://cdn.deadlock.wiki/Geist_VN_art.png",
+  "bytes": 782697,
+  "w": 837,
+  "h": 942,
+  "note": "Lady Geist 视觉小说立绘",
+  "verified": true
+ },
+ {
+  "dest": "map/icon_spirit.png",
+  "name": "Spirit_Icon.png",
+  "url": "https://cdn.deadlock.wiki/Spirit_Icon.png",
+  "bytes": 2809,
+  "w": 48,
+  "h": 46,
+  "note": "灵能图标",
+  "verified": true
+ },
+ {
+  "dest": "map/icon_vitality.png",
+  "name": "Vitality_Icon.png",
+  "url": "https://cdn.deadlock.wiki/Vitality_Icon.png",
+  "bytes": 3365,
+  "w": 82,
+  "h": 84,
+  "note": "活力图标",
+  "verified": true
+ },
+ {
+  "dest": "map/frame_ability_active.png",
+  "name": "Active_ability_frame.png",
+  "url": "https://cdn.deadlock.wiki/Active_ability_frame.png",
+  "bytes": 4369,
+  "w": 160,
+  "h": 178,
+  "note": "主动技能框",
+  "verified": true
+ },
+ {
+  "dest": "map/frame_ability_passive.png",
+  "name": "Passive_ability_frame.png",
+  "url": "https://cdn.deadlock.wiki/Passive_ability_frame.png",
+  "bytes": 4446,
+  "w": 160,
+  "h": 160,
+  "note": "被动技能框",
+  "verified": true
+ },
+ {
+  "dest": "map/tier_corner_cap.svg",
+  "name": "Tier_corner_cap.svg",
+  "url": "https://cdn.deadlock.wiki/Tier_corner_cap.svg",
+  "bytes": 160,
+  "w": 137,
+  "h": 137,
+  "note": "角标装饰",
+  "verified": true
+ },
+ {
+  "dest": "map/camp_easy.png",
+  "name": "MapEasyCampIcon.png",
+  "url": "https://cdn.deadlock.wiki/MapEasyCampIcon.png",
+  "bytes": 668,
+  "w": 64,
+  "h": 64,
+  "note": "小型营地图标",
+  "verified": true
+ },
+ {
+  "dest": "map/camp_medium.png",
+  "name": "MapMediumCampIcon.png",
+  "url": "https://cdn.deadlock.wiki/MapMediumCampIcon.png",
+  "bytes": 813,
+  "w": 64,
+  "h": 64,
+  "note": "中型营地图标",
+  "verified": true
+ },
+ {
+  "dest": "map/camp_hard.png",
+  "name": "MapHardCampIcon.png",
+  "url": "https://cdn.deadlock.wiki/MapHardCampIcon.png",
+  "bytes": 887,
+  "w": 64,
+  "h": 64,
+  "note": "大型营地图标",
+  "verified": true
+ }
+]

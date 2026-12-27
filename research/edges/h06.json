@@ -1,0 +1,1303 @@
+[
+ {
+  "id": "wraith|yamato",
+  "a": "wraith",
+  "b": "yamato",
+  "tier": 1,
+  "type": "rival",
+  "dir": "both",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "两大帮派抢纽约",
+  "tag_ab": "不肯讲和的人",
+  "tag_ba": "要吞掉的对手",
+  "story_zh": "灵魅的赌场和大和的第七月都想要纽约。灵魅提议仪式之后别再为敌，大和回她：我不需要你的友谊，是你需要我的。灵魅也放了话，不许第七月在纽约站稳脚跟。",
+  "view_ab": {
+   "score": -1,
+   "zh": "真心想讲和，被当面回绝。不怕她，也不向第七月低头"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "嫌她弱，对自己没用。见她出手漂亮，又说第七月也许有她一个位子"
+  },
+  "quotes": [
+   {
+    "ev": "C:yamato|wraith|02#03",
+    "zh": "我是说以后。你的买卖和我的买卖，没必要当仇人。"
+   },
+   {
+    "ev": "C:yamato|wraith|02#04",
+    "zh": "我不需要你的友谊。是你需要我的。"
+   },
+   {
+    "ev": "V:wraith_kill_yamato_01_hero_3d",
+    "zh": "你别想在纽约站稳脚跟。"
+   }
+  ],
+  "note": "大和的日语台词官方字幕只写 Speaks Japanese，意思来自 wiki 听写。“要吞掉的对手”这个标签靠两句听写：V:yamato_ally_wraith_killed_in_lane_01“反正早晚要亲手收拾她”、V:yamato_kill_wraith_05“你的生意归第七月了”。引文只用了有英文字幕的句子。"
+ },
+ {
+  "id": "viper|wraith",
+  "a": "viper",
+  "b": "wraith",
+  "tier": 1,
+  "type": "pact",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "赌债和劫案旧账",
+  "tag_ab": "没还清的债主",
+  "tag_ba": "想抢牌室的贼",
+  "story_zh": "蝰邪欠灵魅的赌债没还清，还打过她一间扑克室的主意，想抢没抢成。蝰邪毛遂自荐当打手，灵魅说永远不会雇她，不过两人要是一起办成仪式，就算两清。",
+  "view_ab": {
+   "score": 0,
+   "zh": "想给她当打手，见面就问“咱俩没事了吧”。听说她倒下，先想到不用还钱"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "抢牌室的事没忘，永远不会雇她，但肯给一次两清的机会"
+  },
+  "quotes": [
+   {
+    "ev": "C:viper|wraith|02#03",
+    "zh": "为啥？就因为我想抢你一间扑克室？那都是老黄历了。"
+   },
+   {
+    "ev": "C:viper|wraith|02#04",
+    "zh": "没那么老。不过这么着吧，仪式要是办成了，咱们就两清。"
+   },
+   {
+    "ev": "V:viper_ally_wraith_killed_in_lane_01_hero_3d",
+    "zh": "他们把灵魅放倒了，看来我不用还她钱了。"
+   }
+  ],
+  "note": "欠的是钱（pay her back、clearing my marker）。档案写灵魅答应把债“一笔勾销”，原文 call things square 接的是抢牌室那件事，有没有连赌债一起免没说，所以只写“两清”。V:viper_select_05 说灵魅已不肯再让她打欠条，她“还清过一次”，说明是反复赊账。convos_zh 02#03 译成“抢过”，原文是 tried to rob，未遂。"
+ },
+ {
+  "id": "krill|wraith",
+  "a": "krill",
+  "b": "wraith",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": "pact",
+  "branch": null,
+  "title_zh": "拿欠条叫来的朋友",
+  "tag_ab": "当朋友的债主",
+  "tag_ba": "欠我钱的朋友",
+  "story_zh": "莫克双雄欠灵魅的赌账，灵魅拿欠条把他们叫来参加仪式。克里尔嘴上说这是强行征召，转头又认真告诉她：干这行朋友难得，能算她的朋友是荣幸。灵魅说彼此彼此。",
+  "view_ab": {
+   "score": 2,
+   "zh": "欠她钱，被她拿欠条使唤，还是把她当难得的朋友"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "那么多欠债的人里偏挑了他们，打倒了还说“我照样爱你，莫”"
+  },
+  "quotes": [
+   {
+    "ev": "C:krill|wraith|01#03",
+    "zh": "嘿，我能拿欠条叫来的人那么多，偏偏挑了你们，这总得算点什么吧。"
+   },
+   {
+    "ev": "C:krill|wraith|03#03",
+    "zh": "我是认真的。干咱们这行，朋友难得。能算作你的朋友，是我们的荣幸。"
+   },
+   {
+    "ev": "C:krill|wraith|03#04",
+    "zh": "彼此彼此。好了，咱们去请神吧。"
+   }
+  ],
+  "note": "两边档案各写了一条朋友、一条欠债，合成朋友为主、债务为副。欠的是钱：C:atlas|krill|02#03 We owe Wraith money；要他们还的是人情，来参加仪式。债主是灵魅。"
+ },
+ {
+  "id": "tengu|wraith",
+  "a": "tengu",
+  "b": "wraith",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "不许踏进我的街区",
+  "tag_ab": "下一个门多萨",
+  "tag_ba": "难缠的石像鬼",
+  "story_zh": "门多萨刚被赶跑，青藤就撞见灵魅在东哈勒姆转悠，警告她别想来接盘，灵魅说只是看朋友。蝰邪还抖了出来：青藤的妹妹就在给灵魅打工，青藤完全不知情。",
+  "view_ab": {
+   "score": -2,
+   "zh": "门多萨刚走，她就在街上打转，八成是来接盘的。罪犯都一个样"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "谁让门多萨不好过她就喜欢谁，想合作。被逼急了才说要去那条街开店"
+  },
+  "quotes": [
+   {
+    "ev": "C:tengu|wraith|02#03",
+    "zh": "门多萨被赶跑了，不代表你就能插进来。"
+   },
+   {
+    "ev": "C:viper|tengu|03#05",
+    "zh": "我就想知道，你妹妹给灵魅打工，你作何感想。"
+   },
+   {
+    "ev": "V:wraith_kill_tengu_03_hero_3d",
+    "zh": "再找我麻烦，下一家店我就开到东哈勒姆去。"
+   }
+  ],
+  "note": "青藤档案写互为仇敌，灵魅那边其实一直想拉拢她，改成青藤单方面。妹妹是索菲亚·阿若悠：她给灵魅打工有正式语音；青藤当场撞见、灵魅出学费、管账只在青藤视觉小说灵魅分支里，没写进正文，且和正式语音里青藤不知情对不上。Spanish Harlem 官方简中译“东哈勒姆区”，对话译文和多数档案用“东哈勒姆”，这里用后者。"
+ },
+ {
+  "id": "unicorn|wraith",
+  "a": "unicorn",
+  "b": "wraith",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": true,
+  "also": "pact",
+  "branch": null,
+  "title_zh": "莱尼的那笔赌债",
+  "tag_ab": "莱尼的债主",
+  "tag_ba": "替莱尼扛事的",
+  "story_zh": "赛凌的朋友莱尼为还赌债卖掉了部分灵魂，灵魅收到了钱。灵魅说自己提醒过莱尼，赛凌也知道。灵魅劝赛凌别替莱尼扛，又说帮赛凌就是帮莱尼，还托她向铁德问好。",
+  "view_ab": {
+   "score": -1,
+   "zh": "知道她提醒过莱尼，还是呛她钱都到手了管什么闲事。不开枪时倒挺有魅力"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "钱收回来了还愿意帮她，觉得莱尼是好人。真打起来，生意归生意"
+  },
+  "quotes": [
+   {
+    "ev": "C:unicorn|wraith|01#01",
+    "zh": "我只想让你知道，我提醒过你朋友了。"
+   },
+   {
+    "ev": "C:unicorn|wraith|02#02",
+    "zh": "你在意什么？钱你都拿到了。"
+   },
+   {
+    "ev": "C:unicorn|wraith|02#03",
+    "zh": "他是个好人。帮你就是帮他。"
+   }
+  ],
+  "note": "“莱尼欠的就是灵魅”靠 you got your money 推断，官方没有一句直说，所以 implied。灵魂卖给了谁也没说，不能写成灵魅收了灵魂。赛凌本人不欠灵魅，不归 pact 主类。赛凌还让灵魅免了 Dutch 的欠条（V:unicorn_kill_wraith_02），鼠王的老鼠里也有个 Dutch，是不是同一个没法确认。"
+ },
+ {
+  "id": "lash|wraith",
+  "a": "lash",
+  "b": "wraith",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "押错的那场拳",
+  "tag_ab": "押错宝的赌客",
+  "tag_ba": "害我赔钱的人",
+  "story_zh": "门多萨放话说劳什会打假拳，灵魅照着押他输，劳什偏偏赢了，她赔了一大笔。劳什说那叫交学费：永远别押劳什输。灵魅就拿他输给比波普那次回敬。",
+  "view_ab": {
+   "score": 0,
+   "zh": "笑她押错了宝，一被提起输给比波普就让她闭嘴"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "赔的钱还记着，嫌他烦得受不了，专挑他输给比波普那次戳"
+  },
+  "quotes": [
+   {
+    "ev": "C:lash|wraith|01#03",
+    "zh": "我输了一大笔钱。"
+   },
+   {
+    "ev": "C:lash|wraith|01#04",
+    "zh": "你那钱不叫输，叫交学费，学了宝贵的一课：永远别押劳什输。"
+   },
+   {
+    "ev": "C:lash|wraith|02#04",
+    "zh": "输一次就够当输家了。"
+   }
+  ],
+  "note": "欠债关系不成立，她是自己下注赔的，所以没用 pact。那场拳的对手是谁没说，不能和她押比波普的事合成同一场。“照着押他输”由 take a dive、lost a lot of money、Never bet against The Lash 三句合起来得出，很直接，没标 implied。"
+ },
+ {
+  "id": "ratking|wraith",
+  "a": "ratking",
+  "b": "wraith",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "被轰出赌场的仇",
+  "tag_ab": "轰我出门的人",
+  "tag_ba": "轰出去的赌客",
+  "story_zh": "鼠王去过灵魅的赌场，被赶了出来，一直记着。打倒她时先说这是还赶人的账，又嘴硬说本来就不想玩她那破牌，“地下世界女王”他更不认。",
+  "view_ab": {
+   "score": -2,
+   "zh": "记着被赶出赌场的仇，不认她是什么地下世界女王"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:ratking_kill_wraith_02_hero_3d",
+    "zh": "这一下，还你把我从那破赌场赶出去。"
+   },
+   {
+    "ev": "V:ratking_kill_wraith_03_hero_3d",
+    "zh": "你那破牌局，老子本来也不想玩。"
+   }
+  ],
+  "note": "灵魅没有回应台词，“轰出去的赌客”是按鼠王的说法反写的。旧事具体，按定义给 1 级；若线太多，这条可以降。"
+ },
+ {
+  "id": "familiar|wraith",
+  "a": "familiar",
+  "b": "wraith",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "保命换帽子",
+  "tag_ab": "四只手的姐姐",
+  "tag_ba": "要帽子的小孩",
+  "story_zh": "雷姆看上了灵魅的帽子，灵魅开价：你保我不死，帽子归你。雷姆确认她说话算话，当场成交。他还数过她有四只手，灵魅说其中两只是机械的。",
+  "view_ab": {
+   "score": 1,
+   "zh": "好奇她怎么有四只手，还随身带牌。为了帽子愿意保她的命"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "耐着性子答他的怪问题，叫他小家伙，说好的帽子不赖账"
+  },
+  "quotes": [
+   {
+    "ev": "C:familiar|wraith|02#02",
+    "zh": "这么着，你保我不死，帽子给你。"
+   },
+   {
+    "ev": "C:familiar|wraith|02#05",
+    "zh": "成交。"
+   }
+  ],
+  "note": "灵魅档案给雷姆 +2，原文只是和气，改成 +1。"
+ },
+ {
+  "id": "necro|wraith",
+  "a": "necro",
+  "b": "wraith",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": "know",
+  "branch": null,
+  "title_zh": "死人手里的钥匙",
+  "tag_ab": "死者不怨的人",
+  "tag_ba": "替死人传话的",
+  "story_zh": "灵魅早就打听过格瑞墓。她手下一个收注的死了，她想知道备用钥匙放哪儿，格瑞墓答应去问。格瑞墓和很多因灵魅而死的人聊过，想不通为什么没一个怪她，灵魅说因为自己公道。",
+  "view_ab": {
+   "score": 0,
+   "zh": "想不通死在她手里的人为什么都不怪她。肯帮忙，不肯交朋友，也不想和她为敌"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "专门打听过她，欣赏她有胆，想交个朋友，碰了软钉子"
+  },
+  "quotes": [
+   {
+    "ev": "C:necro|wraith|01#09",
+    "zh": "我有个收注的死了，我得知道他把公寓备用钥匙搁哪儿了，你到底能不能帮？"
+   },
+   {
+    "ev": "C:necro|wraith|01#10",
+    "zh": "哦。行，这个我能办。"
+   },
+   {
+    "ev": "C:necro|wraith|03#05",
+    "zh": "重点是他们说的全一样，没一个生你的气。我搞不懂为什么。"
+   }
+  ],
+  "note": "格瑞墓没提报酬，算帮忙，不是欠债。bookie 是替赌场收注的人，convos_zh 译“记账的”，档案译“庄家”，我写“收注的”。V:wraith_kill_necro_02 的 Sophie 多半是索菲亚·阿若悠，没点全名，未写入。"
+ },
+ {
+  "id": "chrono|wraith",
+  "a": "chrono",
+  "b": "wraith",
+  "tier": 2,
+  "type": "admire",
+  "dir": "both",
+  "implied": false,
+  "also": "know",
+  "branch": null,
+  "title_zh": "都爱赢得漂亮",
+  "tag_ab": "等开展的贵客",
+  "tag_ba": "开赃物展的人",
+  "story_zh": "灵魅欣赏悖论不光要赢，还要赢得漂亮，悖论说彼此彼此。灵魅追着问下一场展什么时候开，悖论报的展品里有菲尔法克斯的黑料，还有一本灵魅以为好好待在大都会博物馆的书。",
+  "view_ab": {
+   "score": 1,
+   "zh": "互相欣赏，觉得能做生意。真翻脸就说悖论不欠她，也不归她管"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "喜欢她赢得有派头，盼着她的展厅早点开门"
+  },
+  "quotes": [
+   {
+    "ev": "C:chrono|wraith|02#01",
+    "zh": "知道我喜欢你哪点吗，悖论？你不光喜欢赢，还喜欢赢得漂亮。"
+   },
+   {
+    "ev": "C:chrono|wraith|02#02",
+    "zh": "彼此彼此，灵魅。"
+   },
+   {
+    "ev": "C:chrono|wraith|03#01",
+    "zh": "下一场活动什么时候？"
+   }
+  ],
+  "note": "两边档案一写仰慕、一写旧识，取互相欣赏。有没有做过买卖不清楚，悖论说过 I thought we could do business。"
+ },
+ {
+  "id": "bebop|wraith",
+  "a": "bebop",
+  "b": "wraith",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "熊坑的老主顾",
+  "tag_ab": "押我赢的赌客",
+  "tag_ba": "挖不动的拳手",
+  "story_zh": "灵魅在熊坑爱押比波普赢。她想招他干活，他说正当的才接，她立刻说算了。她还问他打算骗雪莉小姐到什么时候，比波普不承认，她说他只是在骗自己。",
+  "view_ab": {
+   "score": 0,
+   "zh": "她给的活不正当就不接，也不认她说的骗雪莉小姐"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "下注常买他，想挖他来干活。看得出他瞒着雪莉小姐，也直说了"
+  },
+  "quotes": [
+   {
+    "ev": "C:lash|wraith|02#01",
+    "zh": "原来你就是那个押比波普的女士。"
+   },
+   {
+    "ev": "C:bebop|wraith|01#02",
+    "zh": "正当的话可以。"
+   },
+   {
+    "ev": "C:bebop|wraith|02#05",
+    "zh": "对，你只是在骗你自己。"
+   }
+  ],
+  "note": "押注这件事出自劳什之口，灵魅没否认。骗雪莉小姐什么没明说，多半是瞒着她打黑拳（V:bebop_select_03 说她不会赞成），正文没下结论。有往来但没有具体大事，给 2。"
+ },
+ {
+  "id": "doorman|wraith",
+  "a": "doorman",
+  "b": "wraith",
+  "tier": 2,
+  "type": "friend",
+  "dir": "a>b",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "出手大方的贵客",
+  "tag_ab": "小费大方的客",
+  "tag_ba": "巴隆妮斯门侍",
+  "story_zh": "灵魅给门侍的小费一向大方，门侍很喜欢她。两人站在不同的守护神一边时，他打倒她还不忘说她讨人喜欢，感叹今天友情要受考验了。",
+  "view_ab": {
+   "score": 2,
+   "zh": "大方又讨喜的客人，算得上朋友。困住她时还说“你真有意思”"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:doorman_kill_wraith_01_hero_3d",
+    "zh": "灵魅，我只想让您知道，我还是觉得您很讨人喜欢。"
+   },
+   {
+    "ev": "V:doorman_kill_wraith_02_hero_3d",
+    "zh": "她给小费还那么大方。"
+   }
+  ],
+  "note": "“朋友”来自打倒她时那句 My friendships will certainly be tested today，没点名，所以 implied。灵魅没有回应台词，tag_ba 只写他的身份。"
+ },
+ {
+  "id": "fencer|wraith",
+  "a": "fencer",
+  "b": "wraith",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "想攀高枝吃闭门羹",
+  "tag_ab": "带枪的打手",
+  "tag_ba": "请不动的少爷",
+  "story_zh": "灵魅想通过阿波罗结识他父亲，阿波罗说第一步是先变成值得交谈的人，而且他清楚她是谁。他同学斯宾塞欠着灵魅的钱，阿波罗撇清说那只是同学，不是朋友。",
+  "view_ab": {
+   "score": -2,
+   "zh": "靠别人的恶习赚钱，再想要体面，也只是个带枪的打手"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "想借他见他父亲，碰了钉子。嫌布莱克莫的孩子都一个样，也认他有本事"
+  },
+  "quotes": [
+   {
+    "ev": "C:fencer|wraith|02#01",
+    "zh": "我很想见见令尊。"
+   },
+   {
+    "ev": "C:fencer|wraith|02#04",
+    "zh": "第一步是先把自己变成一个值得交谈的人。"
+   },
+   {
+    "ev": "V:fencer_kill_wraith_02_hero_3d",
+    "zh": "你想要的体面你永远挣不来，灵魅……说到底，你就是个带枪的打手。"
+   }
+  ],
+  "note": "档案的类型是“看不起”，14 种里没有，归到单方面 enemy，没有真仇。欠灵魅钱的是斯宾塞·方丹，不是阿波罗。"
+ },
+ {
+  "id": "krill|yamato",
+  "a": "krill",
+  "b": "yamato",
+  "tier": 2,
+  "type": "use",
+  "dir": "b>a",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "第七月的威胁",
+  "tag_ab": "逼我们入伙的",
+  "tag_ba": "不听话的鼹鼠",
+  "story_zh": "大和命令莫克双雄替她干活，克里尔说两人看重自由身。大和说我不是在谈判，是在威胁。克里尔夸她的刀，她说碰就死。莫克双雄放话：第七月休想逼他们就范。",
+  "view_ab": {
+   "score": -1,
+   "zh": "佩服她的刀，不吃她的威胁，还劝过第七月该多跟人合作"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "要他们听命，不是跟他们商量。刀不许碰，建议也不想听"
+  },
+  "quotes": [
+   {
+    "ev": "C:yamato|krill|01#02",
+    "zh": "咱们的联盟恐怕只是暂时的……莫里斯和我很看重自由身。"
+   },
+   {
+    "ev": "C:yamato|krill|01#05",
+    "zh": "我不是在谈判。我是在威胁。"
+   },
+   {
+    "ev": "V:krill_kill_yamato_01_hero_3d",
+    "zh": "第七月休想逼我们就范！"
+   }
+  ],
+  "note": "两边档案一写利用、一写仇敌，取威胁为主。克里尔对她有称赞也有拒绝，分数由 -2 改 -1。档案里“大的做大衣、小的做帽子”是日语台词，意思来自 wiki 听写，没写进正文。"
+ },
+ {
+  "id": "tengu|yamato",
+  "a": "tengu",
+  "b": "yamato",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "谁也别碰这条街",
+  "tag_ab": "打街区主意的",
+  "tag_ba": "门多萨怕的人",
+  "story_zh": "青藤警告第七月别把手伸进东哈勒姆，大和用日语回了一句，青藤听着不对味。大和承认连门多萨都怕青藤，却只肯叫她石像鬼，还说想帮人的都是傻子。",
+  "view_ab": {
+   "score": -2,
+   "zh": "警告她别打街区的主意，直说自己和她不是一路人，心里又怕得要命"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "只看她做什么，不管她是谁。防着她背后捅刀，觉得她想帮人很傻"
+  },
+  "quotes": [
+   {
+    "ev": "C:yamato|tengu|03#01",
+    "zh": "第七月最好别打算把手伸进东哈勒姆。"
+   },
+   {
+    "ev": "C:yamato|tengu|02#04",
+    "zh": "你真用不着威胁我，我跟你不一样，我是真想帮人。"
+   },
+   {
+    "ev": "C:yamato|tengu|02#05",
+    "zh": "那你就是个傻子。"
+   }
+  ],
+  "note": "大和的日语台词官方字幕只写 Speaks Japanese，意思来自 wiki 听写。C:yamato|tengu|03#02 听写大意是“对你那破街区本来没兴趣，收进手里倒也不坏”，V:yamato_kill_tengu_03 是“下一个就拿下东哈勒姆”。正文没写内容，只写她用日语回了话。"
+ },
+ {
+  "id": "ratking|yamato",
+  "a": "ratking",
+  "b": "yamato",
+  "tier": 2,
+  "type": "rival",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "谁来欺压纽约",
+  "tag_ab": "抢纽约的外人",
+  "tag_ba": "讨厌的老鼠",
+  "story_zh": "鼠王让大和滚出纽约，说这城永远轮不到第七月，真要有人来欺压纽约，那也得是他自己。大和讨厌老鼠，宣布长岛归第七月，不归他。",
+  "view_ab": {
+   "score": -2,
+   "zh": "滚出纽约。她那点买卖跟自己的比，屁都不算"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "讨厌老鼠，长岛是第七月的，轮不到他"
+  },
+  "quotes": [
+   {
+    "ev": "V:ratking_kill_yamato_02_hero_3d",
+    "zh": "纽约永远轮不到第七月。"
+   },
+   {
+    "ev": "V:ratking_kill_yamato_03_hero_3d",
+    "zh": "要是有人来欺压纽约，那也得是我。"
+   },
+   {
+    "ev": "V:yamato_kill_ratking_04_hero_3d",
+    "zh": "（日语，据听写）长岛是第七月的，不是你的。"
+   }
+  ],
+  "note": "大和的日语台词官方字幕只写 Speaks Japanese，意思来自 wiki 听写。本条里大和的态度、长岛那句和第三条引文全靠听写（ネズミは嫌いだ；ロングアイランドはセブンスムーンのものだ）。两人没有开局对话，只有击杀台词。"
+ },
+ {
+  "id": "bookworm|yamato",
+  "a": "bookworm",
+  "b": "yamato",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "约好喝杯咖啡",
+  "tag_ab": "吓人的新朋友",
+  "tag_ba": "讨喜的傻小狗",
+  "story_zh": "佩吉对大和和她的家族有一肚子问题，壮着胆子说想交个朋友。大和说她像只在地毯上撒尿的小狗，又蠢又莫名讨喜，然后答应一起去喝咖啡。",
+  "view_ab": {
+   "score": 0,
+   "zh": "怕她怕得要命，又忍不住想交朋友、打听她家里的事"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "天真，还爱顶嘴，可莫名讨喜，肯赏脸喝杯咖啡"
+  },
+  "quotes": [
+   {
+    "ev": "C:yamato|bookworm|03#03",
+    "zh": "也许是交个朋友？"
+   },
+   {
+    "ev": "C:yamato|bookworm|03#06",
+    "zh": "你是条在地毯上撒尿的小狗。又蠢，又莫名讨喜。我们去喝咖啡。"
+   }
+  ],
+  "note": "佩吉主动来交朋友，但打倒大和后满嘴害怕，分数由 -1 改 0。"
+ },
+ {
+  "id": "viper|yamato",
+  "a": "viper",
+  "b": "yamato",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "进不去的第七月",
+  "tag_ab": "不收我的老大",
+  "tag_ba": "丢人的虫子",
+  "story_zh": "蝰邪想在第七月谋份差事，大和说宁可伏剑自尽，也不跟她共事丢第七月的脸。大和又向她打听莫莉·莫伦佐，说有要紧事。蝰邪岔开了话，没提自己捅过莫莉。",
+  "view_ab": {
+   "score": 0,
+   "zh": "觉得她吓人，又觉得第七月大有前途。惹毛第七月，自己也知道不妙"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "叫她虫子，跟她共事都嫌丢人。只有打听莫莉时才用得上她"
+  },
+  "quotes": [
+   {
+    "ev": "C:yamato|viper|02#01",
+    "zh": "你觉得我能在第七月谋个差事不？"
+   },
+   {
+    "ev": "C:yamato|viper|02#02",
+    "zh": "与其跟你共事，玷污第七月，我宁愿伏剑自尽。"
+   },
+   {
+    "ev": "C:yamato|viper|03#03",
+    "zh": "那你一定认识莫莉·莫伦佐。我有要紧事，必须和她谈。"
+   }
+  ],
+  "note": "捅莫莉的出处是 C:viper|wraith|01#04 和 V:viper_upgrade_power1_09。大和找莫莉的原因官方没说，她知不知道是蝰邪捅的也没说。大和的分数由 -3 改 -2，她是嫌弃，不是有仇。原档案类型“看不起”归到单方面 enemy。"
+ },
+ {
+  "id": "frank|yamato",
+  "a": "frank",
+  "b": "yamato",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "不该存在的人",
+  "tag_ab": "骂我怪物的人",
+  "tag_ba": "不该存在的怪",
+  "story_zh": "大和当面说维克多是怪物，是对自然的亵渎，根本不该存在。维克多听惯了，让她闭嘴。大和刚要发狠，他反问：你要怎样，杀了我？大和只好说没工夫陪他耗。",
+  "view_ab": {
+   "score": -1,
+   "zh": "这种话听多了，烦了就让她闭嘴。打起来承认她快得吓人"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "他是对自然的亵渎，根本不该存在。被顶了嘴更是火大"
+  },
+  "quotes": [
+   {
+    "ev": "C:yamato|frank|01#05",
+    "zh": "你不该存在。"
+   },
+   {
+    "ev": "C:yamato|frank|01#06",
+    "zh": "闭嘴，大和。"
+   },
+   {
+    "ev": "C:yamato|frank|01#08",
+    "zh": "你要怎样？杀了我？"
+   }
+  ],
+  "note": "维克多只是嫌烦，分数由 -2 改 -1。大和打倒他后的日语台词（wiki 听写）也都是同一个意思，没引用。"
+ },
+ {
+  "id": "fencer|yamato",
+  "a": "fencer",
+  "b": "yamato",
+  "tier": 2,
+  "type": "rival",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "两把家传的剑",
+  "tag_ab": "够格的陪练",
+  "tag_ba": "没见血的剑客",
+  "story_zh": "阿波罗嫌学校里没有对手，想请大和仪式之后陪自己练剑。大和问他杀过人没有，听说没有，就说那把剑没用。她最后松了口：也许，先证明你值得我花时间。",
+  "view_ab": {
+   "score": 1,
+   "zh": "学校没人能让他吃力，主动请她过招。真打赢了又嫌她不过如此"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "没杀过人，剑就是摆设。想让她陪练，先证明自己"
+  },
+  "quotes": [
+   {
+    "ev": "C:yamato|fencer|01#03",
+    "zh": "那你那把剑就没用。"
+   },
+   {
+    "ev": "C:yamato|fencer|02#03",
+    "zh": "没错。所以我才想跟你练，你到底帮不帮？"
+   },
+   {
+    "ev": "C:yamato|fencer|02#04",
+    "zh": "也许。先证明你值得我花时间。"
+   }
+  ],
+  "note": "大和还没答应，所以不算师徒。两把剑的事在 convo03：她说自己的刀是“家人”，阿波罗以为是传家宝，她说你不懂。档案说她承认他底子不差（V:yamato_kill_fencer_02），是日语台词，意思来自 wiki 听写，没写进正文。"
+ },
+ {
+  "id": "bebop|lash",
+  "a": "bebop",
+  "b": "lash",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": "rival",
+  "branch": null,
+  "title_zh": "熊坑死对头",
+  "tag_ab": "最想揍的混蛋",
+  "tag_ba": "想抹掉的对手",
+  "story_zh": "两人都在熊坑打拳，各赢过对方，谁也不服。为了救雪莉小姐，比波普忍着和他同队，但盼他死在半路上。劳什说赢了要许愿，要一个没有比波普的世界。",
+  "view_ab": {
+   "score": -3,
+   "zh": "恨他，因为他是劳什。坚持说输给他那次是对方走运"
+  },
+  "view_ba": {
+   "score": -3,
+   "zh": "比他强的理由编到第 87 条。他要死，也得死在自己手里"
+  },
+  "quotes": [
+   {
+    "ev": "C:bebop|lash|03#02",
+    "zh": "我对雪莉小姐的爱，胜过对你的恨。这一仗我们会赢……我只盼着你死在半路上。"
+   },
+   {
+    "ev": "C:bebop|lash|02#04",
+    "zh": "不可能。因为等我赢了，我要许愿世上没有比波普。"
+   },
+   {
+    "ev": "V:bebop_kill_lash_03_hero_3d",
+    "zh": "早跟你说了，劳什，你赢我那次是走运。"
+   }
+  ],
+  "note": "两边档案都写较劲，双方明说要对方死，改成仇敌，较劲放第二层。劳什输给比波普“就一次”（C:lash|wraith|02#03）；劳什赢过，出处是 V:lash_kill_bebop_05 和比波普的 beating me was a fluke。谁先赢没说。许愿那句像气话，他真正的愿望没讲过。"
+ },
+ {
+  "id": "lash|viper",
+  "a": "lash",
+  "b": "viper",
+  "tier": 1,
+  "type": "love",
+  "dir": "b>a",
+  "implied": false,
+  "also": "admire",
+  "branch": null,
+  "title_zh": "牢里寄来的信",
+  "tag_ab": "甩不掉的狂粉",
+  "tag_ba": "最爱的偶像",
+  "story_zh": "蝰邪迷恋劳什，坐牢时就给他写信，见了面说他醒着的时候更好闻。劳什记得那些信写得“非常具体”，当面只敢夸她很棒，背地里只盼她别再寄信、别来缠着自己。",
+  "view_ab": {
+   "score": -1,
+   "zh": "被她吓得不轻，当面客客气气。听说她倒下，来了句谢天谢地"
+  },
+  "view_ba": {
+   "score": 3,
+   "zh": "迷他迷到发疯，他死了都觉得帅，杀他时还说“我爱你”"
+  },
+  "quotes": [
+   {
+    "ev": "C:viper|lash|01#03",
+    "zh": "你醒着的时候闻起来更香。"
+   },
+   {
+    "ev": "C:viper|lash|03#02",
+    "zh": "收到了，写得……非常具体。"
+   },
+   {
+    "ev": "V:lash_kill_viper_05_hero_3d",
+    "zh": "我只求她别再缠着我。"
+   }
+  ],
+  "note": "两边档案都写仰慕，按 V:viper_kill_lash_02 I love you 和写信、闻味道这些改成单恋，方向只有蝰邪到劳什。她对赛凌说梦中情人就在眼前，没点名，多半也是劳什（C:unicorn|viper|01#03），未写进正文。"
+ },
+ {
+  "id": "lash|tengu",
+  "a": "lash",
+  "b": "tengu",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "门多萨的眼中钉",
+  "tag_ab": "比我还招恨的",
+  "tag_ba": "没凶我的混蛋",
+  "story_zh": "两人都招门多萨恨。劳什佩服青藤比自己还招恨，难得好声好气。青藤听人说他会很凶，有点意外，打完一架又觉得他确实是个混蛋。未上线的视觉小说里，有条分支写两人联手打门多萨的人。",
+  "view_ab": {
+   "score": 2,
+   "zh": "全纽约只有她比自己更招门多萨恨，佩服，难得说话客气"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "都说他会凶自己，结果没有。交过手才信他真是个混蛋"
+  },
+  "quotes": [
+   {
+    "ev": "C:tengu|lash|01#03",
+    "zh": "全纽约能让门多萨比恨我还恨的，就你一个，这可了不起。"
+   },
+   {
+    "ev": "C:tengu|lash|01#04",
+    "zh": "大家都跟我说你会对我很凶。"
+   },
+   {
+    "ev": "V:tengu_kill_lash_01_hero_3d",
+    "zh": "哈。劳什还真是个混蛋。"
+   }
+  ],
+  "note": "主体有正式语音支持，branch 写 null；联手那段来自青藤视觉小说“给劳什送文书”分支（3d、4e），不能当正史，所以只给 2。"
+ },
+ {
+  "id": "lash|unicorn",
+  "a": "lash",
+  "b": "unicorn",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "莱尼在熊坑的账",
+  "tag_ab": "不理我的熟人",
+  "tag_ba": "动过莱尼的人",
+  "story_zh": "赛凌的朋友莱尼在熊坑吃过劳什的亏，赛凌一直记着。劳什当没事一样跟她打招呼，说好久不见，三句话换来三个“免谈”。他还觉得莱尼当初该来找他帮忙。",
+  "view_ab": {
+   "score": 1,
+   "zh": "热络地套近乎，夸她有派头，像是忘了自己对莱尼做过什么"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "一个字都不想跟他多说，打倒他时说这是替莱尼还的"
+  },
+  "quotes": [
+   {
+    "ev": "V:unicorn_kill_lash_02_hero_3d",
+    "zh": "这是还你在熊坑对莱尼干的事。"
+   },
+   {
+    "ev": "C:unicorn|lash|01#03",
+    "zh": "好久不见了。"
+   },
+   {
+    "ev": "C:unicorn|lash|01#04",
+    "zh": "免谈。"
+   }
+  ],
+  "note": "原话只说“你在熊坑对莱尼干的事”，没说具体干了什么。档案写成“揍过”是推测，正文只写“吃过亏”。两人以前什么交情不清楚。原档案类型“看不起”，有具体旧账，改成赛凌单方面仇敌。"
+ },
+ {
+  "id": "lash|necro",
+  "a": "lash",
+  "b": "necro",
+  "tier": 2,
+  "type": "friend",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "巫妖手归我揍",
+  "tag_ab": "被利用的孩子",
+  "tag_ba": "罩我的讨厌鬼",
+  "story_zh": "劳什平时没少拿话损格瑞墓，有一回却认真说：那只巫妖手要是找你麻烦就告诉我，我去揍它。格瑞墓让他别怪里怪气，听他说是真的，答应会告诉他。",
+  "view_ab": {
+   "score": 2,
+   "zh": "觉得这孩子被巫妖利用了，难得认真，愿意替她出头"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "像体育课上所有讨厌男生的合体，不过这回信了他是说真的"
+  },
+  "quotes": [
+   {
+    "ev": "C:necro|lash|03#03",
+    "zh": "那只巫妖手要是敢给你找麻烦就告诉我，我把它揍出屎来。"
+   },
+   {
+    "ev": "C:necro|lash|03#06",
+    "zh": "行吧……我会的。"
+   },
+   {
+    "ev": "V:lash_kill_necro_03_hero_3d",
+    "zh": "放过这孩子，巫妖。"
+   }
+  ],
+  "note": "撑腰是劳什单方面给的，所以方向写 a>b。他也说过“不关劳什的事”（V:lash_kill_necro_05），别画得太暖。"
+ },
+ {
+  "id": "lash|viscous",
+  "a": "lash",
+  "b": "viscous",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "拳台边的帮手",
+  "tag_ab": "场边急救员",
+  "tag_ba": "想听喝彩的人",
+  "story_zh": "劳什找魔液当场边助手。魔液听成带刀的，要去叫蝰邪，吓得他连喊不要，弄明白是给他治伤，魔液答应了。魔液还问他：既然讨厌人，为什么那么想听他们喝彩？劳什答不上来。",
+  "view_ab": {
+   "score": 1,
+   "zh": "叫他黏液小子，信得过让他给自己治伤。被他一句话问哑了"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "想不通他图什么，愿意给他治伤。打倒他也承认很解气"
+  },
+  "quotes": [
+   {
+    "ev": "C:lash|viscous|02#03",
+    "zh": "你要是讨厌人，为什么又那么想让他们为你喝彩？"
+   },
+   {
+    "ev": "C:lash|viscous|03#03",
+    "zh": "不！不是。场边助手不跟踪人，也不捅人，是守在你那个角落给你治伤的。"
+   },
+   {
+    "ev": "C:lash|viscous|03#04",
+    "zh": "哦。好，这个我会。"
+   }
+  ],
+  "note": "cutman 是拳台边给拳手止血的人，cut 和刀的双关中文留不住，译成“场边助手”；convos_zh 译作“刀口师傅”，两处译法不同。"
+ },
+ {
+  "id": "krill|lash",
+  "a": "krill",
+  "b": "lash",
+  "tier": 2,
+  "type": "rival",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "仪式后再较量",
+  "tag_ab": "欠教训的狂人",
+  "tag_ba": "分不清的两位",
+  "story_zh": "克里尔说莫克双雄对打黑拳没兴趣，又说仪式之后，莫里斯很乐意教教劳什什么叫谦虚，两边像是还谈起了条件。劳什懒得分谁是莫、谁是克里尔。",
+  "view_ab": {
+   "score": -1,
+   "zh": "自大得招人恨，可本事确实配得上那张嘴"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "懒得分谁是谁，同队时倒会说句“别死啊”"
+  },
+  "quotes": [
+   {
+    "ev": "C:lash|krill|02#02",
+    "zh": "我相信仪式结束后，莫里斯会很乐意教教你什么叫谦虚。"
+   },
+   {
+    "ev": "V:krill_ally_lash_see_massive_stomp_01_hero_3d",
+    "zh": "行吧，至少他跟自己吹的一样能打……"
+   },
+   {
+    "ev": "V:lash_kill_krill_01_hero_3d",
+    "zh": "好了，哪个是莫，哪个是克里尔？开玩笑的，我不在乎。"
+   }
+  ],
+  "note": "三段对话里劳什的台词官方都没字幕，“谈条件”是从克里尔接的 What do you have in mind? 和 Twice. 推的，赌什么不知道。"
+ },
+ {
+  "id": "fencer|lash",
+  "a": "fencer",
+  "b": "lash",
+  "tier": 2,
+  "type": "rival",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "谁才是中等货色",
+  "tag_ab": "没多强的拳王",
+  "tag_ba": "害羞的小粉丝",
+  "story_zh": "阿波罗看过劳什打拳，当面评价：中等水平，熊坑的头衔他想拿随时能拿。劳什气得恨不得他在对面。另一次劳什把他当成害羞的粉丝，非要送签名，阿波罗气得直叹气。",
+  "view_ab": {
+   "score": -1,
+   "zh": "狂妄，水平一般。嘴上不服，看他踩人又说难怪他有名"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "欠揍的有钱小孩，要么没眼光，要么就是不好意思要签名"
+  },
+  "quotes": [
+   {
+    "ev": "C:fencer|lash|01#05",
+    "zh": "酒馆里对付个醉鬼，你肯定没问题，可真刀真枪地打，你只是中等水平。"
+   },
+   {
+    "ev": "C:fencer|lash|03#03",
+    "zh": "啊，原来你是害羞那一型。想要就开口，别怕。写给谁？"
+   },
+   {
+    "ev": "V:lash_kill_fencer_02_hero_3d",
+    "zh": "我就爱揍有钱人家的小孩。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "doorman|lash",
+  "a": "doorman",
+  "b": "lash",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "替大使要张照片",
+  "tag_ab": "自大的搬运工",
+  "tag_ba": "来求照片的人",
+  "story_zh": "门侍看不惯劳什拿人取乐，说他是个妄自尊大的码头搬运工。可他还是硬着头皮来求劳什帮忙：要一张八乘十的照片，给那沙拉大使。劳什答应没有，官方没收录。",
+  "view_ab": {
+   "score": -1,
+   "zh": "可悲又自大，来求他帮忙心里很痛苦，但得给大使办到"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "不怕他，嫌他的酒店烂，还拿他的红头发取笑"
+  },
+  "quotes": [
+   {
+    "ev": "C:doorman|lash|03#01",
+    "zh": "劳什，说来实在痛心，但我需要您帮个忙。"
+   },
+   {
+    "ev": "C:doorman|lash|03#05",
+    "zh": "那沙拉大使。"
+   },
+   {
+    "ev": "V:lash_kill_doorman_04_hero_3d",
+    "zh": "你家酒店真烂，红毛。"
+   }
+  ],
+  "note": "劳什的台词官方没字幕。“照片是给那沙拉的”靠最后一句单蹦的 Ambassador Nashala 推断，所以 implied。原文只说 an 8 x 10，没说签名。帮没帮不知道，方向写 both。"
+ },
+ {
+  "id": "necro|viper",
+  "a": "necro",
+  "b": "viper",
+  "tier": 1,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "盯上巫妖之手",
+  "tag_ab": "盯上巫妖手的",
+  "tag_ba": "迟早要抢的人",
+  "story_zh": "蝰邪看上了格瑞墓的巫妖之手，当面说横竖都要拿走，只看到时候她还喘不喘气：现在是队友，等用不着她了，就抢了东西丢下她等死。她还拿杀格瑞墓父母开过玩笑。",
+  "view_ab": {
+   "score": -2,
+   "zh": "骂她人渣，叫她别跟自己说话。不怕她，手也绝不给她"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "喜欢她硬气，更喜欢那只手。等没用了就抢走，留她等死"
+  },
+  "quotes": [
+   {
+    "ev": "C:necro|viper|02#05",
+    "zh": "说真的，这手我横竖都要拿走，唯一的问题是到时候你还喘不喘气。"
+   },
+   {
+    "ev": "C:necro|viper|02#07",
+    "zh": "眼下是，没错。等我用不着你了，我就抢走你的东西，把你扔那儿等死。"
+   },
+   {
+    "ev": "V:necro_kill_viper_03_hero_3d",
+    "zh": "这只手你拿不走，蝰邪。"
+   }
+  ],
+  "note": "是打算，还没动手。杀父母那句是玩笑（C:necro|viper|03#05），正文已注明。"
+ },
+ {
+  "id": "tengu|viper",
+  "a": "tengu",
+  "b": "viper",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": "hunt",
+  "branch": null,
+  "title_zh": "杀手和石像鬼",
+  "tag_ab": "背人命的逃犯",
+  "tag_ba": "断我财路的人",
+  "story_zh": "蝰邪替门多萨杀人，被青藤拦下过，定了十三项杀人罪。青藤一见她就要送她回牢里。蝰邪跟炽焱说，有点想拿守护神的愿望捅死青藤，还当面抖出她妹妹给灵魅打工。",
+  "view_ab": {
+   "score": -2,
+   "zh": "替门多萨杀了十三个人，拦过一次就能再拦一次，早该回牢里去"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "搅黄了门多萨的生意，还多管闲事。眼红她那个救星的名号"
+  },
+  "quotes": [
+   {
+    "ev": "C:viper|tengu|02#03",
+    "zh": "你替他杀了十三个人！"
+   },
+   {
+    "ev": "C:viper|tengu|02#06",
+    "zh": "是啊，定了十三项。实际数字可精彩多了。"
+   },
+   {
+    "ev": "C:viper|inferno|03#06",
+    "zh": "我有点想拿守护神的愿望，把青藤捅个稀巴烂。"
+   }
+  ],
+  "note": "拦下她和定罪是两句话，青藤有没有亲手把她送进牢官方没说，蝰邪档案写“送进去过”，我没采用。绑架阿若悠一家只是她对炽焱说的念头，没写进正文。门多萨的旧活她现在还干不干，她自己说不干了。"
+ },
+ {
+  "id": "krill|viper",
+  "a": "krill",
+  "b": "viper",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "a>b",
+  "implied": false,
+  "also": "use",
+  "branch": null,
+  "title_zh": "坑钱捅刀的旧账",
+  "tag_ab": "捅过莫的骗子",
+  "tag_ba": "坑过的旧伙伴",
+  "story_zh": "蝰邪和莫克双雄做过一笔买卖，因为贪心坑了他们，还捅过莫一刀。她只当小事，照样来求帮忙，还想入伙凑成三人组。克里尔让她别跟他们说话，一件忙都不帮。",
+  "view_ab": {
+   "score": -3,
+   "zh": "连社会渣滓都不如。吃过她的亏，莫挨过她的刀，再不跟她来往"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "嘴上说爱他们，还想入伙。捅过莫的事，回头道个歉就行"
+  },
+  "quotes": [
+   {
+    "ev": "C:viper|krill|01#03",
+    "zh": "哎呀，说得好像捅过莫的就我一个似的。"
+   },
+   {
+    "ev": "C:viper|krill|03#03",
+    "zh": "那是因为当时我纯粹是贪心，这回绝不会了。"
+   },
+   {
+    "ev": "V:krill_kill_viper_01_hero_3d",
+    "zh": "世上有社会渣滓，然后还有蝰邪。"
+   }
+  ],
+  "note": "捅莫和坑买卖是两段话，是不是同一回事没说，正文没连成因果。只有莫克双雄恨她，所以方向单向。蝰邪的分数由 +2 改 +1，嘴上亲热，下手照旧。"
+ },
+ {
+  "id": "punkgoat|viper",
+  "a": "punkgoat",
+  "b": "viper",
+  "tier": 1,
+  "type": "love",
+  "dir": "both",
+  "implied": true,
+  "also": "know",
+  "branch": null,
+  "title_zh": "暗巷里的老相好",
+  "tag_ab": "老相好兼笨贼",
+  "tag_ba": "没探监的相好",
+  "story_zh": "两人是会调情的老相识。蝰邪怪比利在她坐牢时从没来看过她，比利说以为她早越狱了。两人约好仪式后去暗巷，她问能不能到时管他叫劳什，比利说无所谓。",
+  "view_ab": {
+   "score": 1,
+   "zh": "叫她 V，乐意跟她鬼混搭伙。背地里骂她没脑子，三条街就能惹上官司"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "见了就夸，跟他搭伙最高兴。就是记恨他没来探监"
+  },
+  "quotes": [
+   {
+    "ev": "C:punkgoat|viper|01#02",
+    "zh": "那是因为你压根没来探过监。要不是了解你，我还以为你不在乎我了呢。"
+   },
+   {
+    "ev": "C:punkgoat|viper|01#07",
+    "zh": "哦，仪式完了去哪儿，我心里有数了。"
+   },
+   {
+    "ev": "C:punkgoat|viper|01#08",
+    "zh": "到时候我叫你劳什，你介意不？"
+   }
+  ],
+  "note": "一边档案写朋友、一边写情人，取情人，implied。旁证是 C:artist|punkgoat|01#02 到 #03：阿紫问他是不是把自己当蝰邪那样约，他说怕蝰邪看见会捅她。两人都没说认真交往，她真正迷的是劳什。"
+ },
+ {
+  "id": "ratking|viper",
+  "a": "ratking",
+  "b": "viper",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "偷到老鼠头上",
+  "tag_ab": "偷我们的贼",
+  "tag_ba": "被偷过的鼠王",
+  "story_zh": "蝰邪偷过鼠王和老鼠们的东西，偷了什么没说。鼠王放话：你惹错老鼠了，待在牢里反倒安全，这才是你苦日子的开头。",
+  "view_ab": {
+   "score": -2,
+   "zh": "敢偷老鼠的东西，要她拿命还"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:ratking_kill_viper_01_hero_3d",
+    "zh": "你以为偷了我们的东西还能没事？"
+   },
+   {
+    "ev": "V:ratking_kill_viper_03_hero_3d",
+    "zh": "你还不如待在牢里安全，蝰邪。"
+   }
+  ],
+  "note": "蝰邪没有回应台词，“被偷过的鼠王”是按鼠王的说法反写的。"
+ },
+ {
+  "id": "doorman|viper",
+  "a": "doorman",
+  "b": "viper",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": "hunt",
+  "branch": null,
+  "title_zh": "酒店黑名单",
+  "tag_ab": "想抢酒店的贼",
+  "tag_ba": "赶我走的门侍",
+  "story_zh": "蝰邪被门侍赶出过巴隆妮斯酒店。她扬言仪式后把酒店偷个精光，看门侍人还行就放他一马，门侍听完笑得停不下来。她又拉他合伙弄房客名单，被一口回绝。",
+  "view_ab": {
+   "score": -2,
+   "zh": "背后骂她人渣、卑劣，当面只觉得她可笑。绝不会出卖客人"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "记着被赶出来的事，早晚要搬空他的酒店。不过觉得他人还行"
+  },
+  "quotes": [
+   {
+    "ev": "C:doorman|viper|01#01",
+    "zh": "嘿，门侍，仪式完了我打算把巴隆妮斯偷个精光。不过你这人还行，我就放你一马。"
+   },
+   {
+    "ev": "C:doorman|viper|03#04",
+    "zh": "我既不会出卖客人，也不会跟您去任何地方。"
+   },
+   {
+    "ev": "V:viper_kill_doorman_02_hero_3d",
+    "zh": "这是还你把我赶出巴隆妮斯。"
+   }
+  ],
+  "note": "抢酒店还只是打算，没动手。"
+ }
+]

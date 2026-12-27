@@ -1,0 +1,670 @@
+{
+ "code": "warden",
+ "real_name": null,
+ "identity_zh": "炼金世家养大的守护神克星",
+ "life": [
+  {
+   "zh": "出身好战的炼金术士世家，祖祖辈辈都在训练，准备有朝一日抵挡神秘末日。",
+   "ev": [
+    "L:warden::Coming from a lineage of militant alchemists"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "时间一长，祖训被家里人当成了迷信老人讲的趣闻。",
+   "ev": [
+    "L:warden::amusing anecdotes told by their superstitious grandparents"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "星际大门在中央公园打开，他的父母才明白祖训全是真的，而自己毫无准备。他说家族那一次没能守住这座城市。",
+   "ev": [
+    "L:warden::they were unprepared",
+    "V:warden_select_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "父母不许下一代再松懈，从他出生起就把他训练成对付超自然力量的杀人机器，目的只有一个：不让守护神进入这个世界。",
+   "ev": [
+    "L:warden::Warden was trained since birth to be a supernatural killing machine"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "没有正常的童年。门侍直说自己没法还给他那个被剥夺的童年；灰爪问他这是不是他自己会选的人生，听完回答后只说了句抱歉。",
+   "ev": [
+    "V:doorman_power4_on_warden_ability_3d",
+    "C:orion|warden|01#01",
+    "C:orion|warden|01#03"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "曾经敬仰过灰爪。",
+   "ev": [
+    "V:warden_kill_orion_02_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "明明痛恨守护神，还是进了仪式。开局前撂下的话是“该去杀个神了”。",
+   "ev": [
+    "V:warden_ping_pre_game_01_ping_2d",
+    "V:patron_female_ally_warden_start_05_announcer"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "用家里一代代传下来的炼金秘方配烧瓶上阵。",
+   "ev": [
+    "V:warden_upgrade_power1_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "把纽约当成自己的防区，放话不让第七月在这里站稳脚跟。",
+   "ev": [
+    "V:warden_kill_yamato_04_hero_3d",
+    "V:warden_kill_yamato_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "认定亚伯兰的宝书必须毁掉，也盯上了口袋的箱子，说会替TA处理好。",
+   "ev": [
+    "V:warden_kill_atlas_03_hero_3d",
+    "V:warden_kill_synth_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "瞒着守护神行事。隐王的使者说看不透他想要什么，只看出他害怕失败。",
+   "ev": [
+    "V:patron_male_ally_warden_start_03_announcer",
+    "V:patron_male_ally_warden_start_05_announcer"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "阻止守护神降临，弥补父母当年的失职。他进仪式不是为了许愿，应是想借机除掉守护神，具体打算没明说。",
+  "ev": [
+   "V:warden_select_01_hero_3d",
+   "V:warden_select_02_hero_3d",
+   "V:warden_select_03_hero_3d",
+   "V:warden_ping_pre_game_01_ping_2d",
+   "L:warden::stopping the Patrons from ever entering our world"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "严肃、自律、不要命，把使命看得比自己的命重。最怕像父母那样失败，几乎不会放松。",
+  "ev": [
+   "V:warden_select_08_hero_3d",
+   "V:warden_sad_03_hero_3d",
+   "V:patron_male_ally_warden_start_05_announcer",
+   "V:viper_ally_warden_pass_on_zipline_01_hero_3d"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "warden_family",
+   "role_zh": "家族这一代的守护者，从小受训",
+   "status": "member",
+   "ev": [
+    "L:warden::Coming from a lineage of militant alchemists"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "atlas",
+   "score": 1,
+   "weight": 3,
+   "zh": "认可他的意志和打法，说他打起来像恶魔，想想也不奇怪。但坚持那本宝书必须毁掉。",
+   "ev": [
+    "V:warden_ally_atlas_unkillable_03_hero_3d",
+    "V:warden_kill_atlas_03_hero_3d",
+    "V:warden_kill_atlas_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -2,
+   "weight": 3,
+   "zh": "看来当面警告过他，孤猎反问“你在威胁我？”，还说他得多恨守护神才肯跟自己这种人合作。",
+   "ev": [
+    "C:drifter|warden|01#02",
+    "C:drifter|warden|02#01"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 2,
+   "zh": "似乎劝过他躲在自己身后，奇能谢绝了。佩服他的黑洞，也欠他人情，但不会让他完成仪式。",
+   "ev": [
+    "C:dynamo|warden|02#02",
+    "V:warden_ally_dynamo_clutch_heal_03_hero_3d",
+    "V:warden_kill_dynamo_05_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "orion",
+   "score": 2,
+   "weight": 4,
+   "zh": "曾经敬仰过他，所以想不通偏偏是他会站到守护神那边。对他下手时会道歉。",
+   "ev": [
+    "V:warden_kill_orion_01_hero_3d",
+    "V:warden_kill_orion_02_hero_3d",
+    "V:warden_kill_orion_03_hero_3d",
+    "V:warden_kill_orion_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 1,
+   "weight": 3,
+   "zh": "佩服她训练有素，说能从她身上学到东西。但认为OSIC应付不了这种局面，也不吃她吓唬人那套。",
+   "ev": [
+    "V:warden_ally_haze_big_ult_03_hero_3d",
+    "V:warden_ally_haze_interrupt_with_finesse_02_hero_3d",
+    "V:warden_kill_haze_02_hero_3d",
+    "V:warden_kill_haze_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 1,
+   "weight": 3,
+   "zh": "觉得两人本可以联手，对她下手时先请她原谅，又说路是她自己选的。",
+   "ev": [
+    "V:warden_kill_astro_01_hero_3d",
+    "V:warden_kill_astro_03_hero_3d",
+    "V:warden_kill_astro_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -2,
+   "weight": 3,
+   "zh": "骂她是怪胎、水蛭、吸命的，要守誓者和她一起死。",
+   "ev": [
+    "V:warden_kill_ghost_01_hero_3d",
+    "V:warden_kill_ghost_02_hero_3d",
+    "V:warden_kill_ghost_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": -1,
+   "weight": 2,
+   "zh": "把他当恶魔看，警告他人间不是他的游乐场，不许他烧了纽约。",
+   "ev": [
+    "V:warden_kill_inferno_04_hero_3d",
+    "V:warden_kill_inferno_05_hero_3d",
+    "V:warden_enemy_inferno_killed_mid_ult_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 1,
+   "weight": 2,
+   "zh": "称她是高贵的生灵，也觉得两人配合得好，只是认为她在掺和自己不懂的事。",
+   "ev": [
+    "V:warden_kill_tengu_01_hero_3d",
+    "V:warden_kill_tengu_05_hero_3d",
+    "V:warden_ally_tengu_take_objective_with_teather_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 0,
+   "weight": 2,
+   "zh": "被他救过会说欠他一次，成了对手就说死人该好好待在土里。",
+   "ev": [
+    "V:warden_ally_kelvin_clutch_heal_02_hero_3d",
+    "V:warden_kill_kelvin_01_hero_3d",
+    "V:warden_kill_kelvin_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -2,
+   "weight": 2,
+   "zh": "看不起他，说他把自负当本事，只配去打镇上的醉汉。对欺负人的家伙零容忍。",
+   "ev": [
+    "V:warden_kill_lash_01_hero_3d",
+    "V:warden_kill_lash_03_hero_3d",
+    "V:warden_kill_lash_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": -1,
+   "weight": 3,
+   "zh": "反感她的发明，说人不该扮演上帝，还说菲尔法克斯实业必须垮台。",
+   "ev": [
+    "V:warden_kill_forge_01_hero_3d",
+    "V:warden_kill_forge_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 1,
+   "weight": 3,
+   "zh": "敬重他的信念，但绝不能让他完成仪式。",
+   "ev": [
+    "V:warden_kill_mirage_01_hero_3d",
+    "V:warden_kill_mirage_02_hero_3d",
+    "V:warden_kill_mirage_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -1,
+   "weight": 2,
+   "zh": "说她空有一身本事却浪费在小打小闹上，嘴上讲规矩，其实全是虚荣。",
+   "ev": [
+    "V:warden_kill_chrono_02_hero_3d",
+    "V:warden_kill_chrono_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 1,
+   "weight": 3,
+   "zh": "相信口袋真心想让世界变好，只是选错了朋友。警告那只箱子会害了TA。",
+   "ev": [
+    "V:warden_kill_synth_02_hero_3d",
+    "V:warden_kill_synth_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -3,
+   "weight": 3,
+   "zh": "当他是怪物，要他为杀过的每一个人偿命，没有任何宽恕可言。",
+   "ev": [
+    "V:warden_kill_gigawatt_01_hero_3d",
+    "V:warden_kill_gigawatt_02_hero_3d",
+    "V:warden_kill_gigawatt_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 0,
+   "weight": 2,
+   "zh": "承认她报仇有理，但认为她早该安息了。",
+   "ev": [
+    "V:warden_kill_hornet_02_hero_3d",
+    "V:warden_kill_hornet_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 0,
+   "weight": 2,
+   "zh": "笑他花在头发上的工夫比练武多，质疑拜克斯特协会怎么变成这样。见过他出手后承认他不是花架子。",
+   "ev": [
+    "V:warden_kill_shiv_01_hero_3d",
+    "V:warden_kill_shiv_03_hero_3d",
+    "V:warden_ally_shiv_unkillable_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -1,
+   "weight": 3,
+   "zh": "赞她身手优雅、本领无双，但不许第七月在他保护的城市里扎根。",
+   "ev": [
+    "V:warden_ally_yamato_kills_with_hook_03_hero_3d",
+    "V:warden_kill_yamato_03_hero_3d",
+    "V:warden_kill_yamato_04_hero_3d",
+    "V:warden_kill_yamato_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -1,
+   "weight": 2,
+   "zh": "把她当害人的赌徒，说钱在棺材里可暖不了身子。",
+   "ev": [
+    "V:warden_kill_wraith_02_hero_3d",
+    "V:warden_kill_wraith_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 0,
+   "weight": 1,
+   "zh": "没想到自己会欠一只大鼹鼠的人情，成了对手就当地道暗鼠一并收拾。",
+   "ev": [
+    "V:warden_ally_krill_grab_mid_enemy_ult_02_hero_3d",
+    "V:warden_kill_krill_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 0,
+   "weight": 1,
+   "zh": "叫他魔像，说人的意志胜过任何机器，还回嘴“我长得像劳什吗”。",
+   "ev": [
+    "V:warden_kill_bebop_01_hero_3d",
+    "V:warden_kill_bebop_02_hero_3d",
+    "V:warden_kill_bebop_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 0,
+   "weight": 1,
+   "zh": "觉得他是个怪东西，还说他算不上谁的王。被他的方块救了倒也感激。",
+   "ev": [
+    "V:warden_kill_viscous_02_hero_3d",
+    "V:warden_kill_viscous_03_hero_3d",
+    "V:warden_ally_viscous_clutch_cube_02_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "npc:new_warden_parents",
+   "b": "warden",
+   "type": "family",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "父母没守住纽约，便从他出生起把他训练成对付守护神的武器。他要替他们弥补过失，也最怕重蹈他们的覆辙。",
+   "ev": [
+    "L:warden::Refusing to let the next generation fall asleep on the job",
+    "V:warden_select_03_hero_3d",
+    "V:warden_sad_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "warden",
+   "b": "npc:hidden_king",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "他认定守护神会带来人类的末日，不惜代价也要阻止。源祖的使者正是拿“彻底消灭隐王”来拉拢他。",
+   "ev": [
+    "V:warden_select_01_hero_3d",
+    "V:warden_select_06_hero_3d",
+    "V:patron_female_ally_warden_start_05_announcer"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "warden",
+   "b": "npc:archmother",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "源祖也在他要阻止的守护神之列。连她的使者都承认他恨源祖，只求他今天先别当她是敌人。",
+   "ev": [
+    "V:warden_select_01_hero_3d",
+    "V:warden_select_06_hero_3d",
+    "V:patron_female_ally_warden_start_05_announcer"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "warden",
+   "b": "orion",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "他曾经敬仰灰爪，无法接受灰爪会站到守护神那边。灰爪则对他说，他们俩过的都是空洞的人生。",
+   "ev": [
+    "V:warden_kill_orion_02_hero_3d",
+    "V:warden_kill_orion_03_hero_3d",
+    "C:orion|warden|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "warden",
+   "b": "ghost",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "他视盖斯特夫人为怪胎，要守誓者跟她一起死。",
+   "ev": [
+    "V:warden_kill_ghost_01_hero_3d",
+    "V:warden_kill_ghost_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "warden",
+   "b": "gigawatt",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "他要柒为杀过的每一个人付出代价。",
+   "ev": [
+    "V:warden_kill_gigawatt_01_hero_3d",
+    "V:warden_kill_gigawatt_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "warden",
+   "b": "npc:tome",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "他认为亚伯兰带着的宝书必须毁掉。亚伯兰其实也想摆脱它，只是不能随手丢下。",
+   "ev": [
+    "V:warden_kill_atlas_03_hero_3d",
+    "C:atlas|warden|01#04",
+    "C:atlas|warden|01#06",
+    "C:familiar|atlas|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "warden",
+   "b": "org:seventh_moon",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "他说纽约归他保护，不会让第七月在这里站稳脚跟。",
+   "ev": [
+    "V:warden_kill_yamato_01_hero_3d",
+    "V:warden_kill_yamato_04_hero_3d",
+    "V:warden_kill_yamato_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "warden",
+   "b": "org:fairfax",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "他打倒麦金妮时说，菲尔法克斯实业必须垮台。",
+   "ev": [
+    "V:warden_kill_forge_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "haze",
+   "b": "warden",
+   "type": "rival",
+   "dir": "both",
+   "weight": 3,
+   "zh": "都把守护纽约当成自己的事。她认为义警不过是罪犯，纽约有她就够了；他说OSIC应付不了这种局面。",
+   "ev": [
+    "V:haze_kill_warden_01_hero_3d",
+    "V:haze_kill_warden_02_hero_3d",
+    "V:warden_kill_haze_02_hero_3d",
+    "V:warden_kill_yamato_05_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "new_warden_parents",
+   "en": "Warden's parents",
+   "zh": "沃督的父母",
+   "who_zh": "炼金世家的上一代，没把祖训当真，星际大门打开时毫无准备。之后把儿子从出生起训练成武器，他的使命和恐惧都来自他们。",
+   "ev": [
+    "L:warden::Warden's parents realized",
+    "V:warden_select_03_hero_3d",
+    "V:warden_sad_03_hero_3d"
+   ]
+  },
+  {
+   "id": "hidden_king",
+   "en": "The Hidden King",
+   "zh": "隐王",
+   "who_zh": "他要阻止的守护神之一。隐王的使者看不透他真正的目的。",
+   "ev": [
+    "V:patron_male_ally_warden_start_05_announcer",
+    "V:warden_select_01_hero_3d"
+   ]
+  },
+  {
+   "id": "archmother",
+   "en": "The Archmother",
+   "zh": "源祖",
+   "who_zh": "他要阻止的守护神之一。源祖的使者知道他恨源祖，仍以消灭隐王为条件争取他。",
+   "ev": [
+    "V:patron_female_ally_warden_start_05_announcer",
+    "V:warden_select_01_hero_3d"
+   ]
+  },
+  {
+   "id": "tome",
+   "en": "The Tome",
+   "zh": "宝书",
+   "who_zh": "亚伯兰随身带着的危险书籍，沃督认为必须销毁。",
+   "ev": [
+    "V:warden_kill_atlas_03_hero_3d"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:warden_select_02_hero_3d",
+   "zh": "我的家族已经有一次没守住这座城市，绝不能再有第二次。"
+  },
+  {
+   "ev": "V:warden_ping_pre_game_01_ping_2d",
+   "zh": "该去杀个神了。"
+  },
+  {
+   "ev": "V:warden_select_10_hero_3d",
+   "zh": "这无关善恶，这是生死存亡。"
+  },
+  {
+   "ev": "V:warden_sad_03_hero_3d",
+   "zh": "我不能像我父母那样失败……"
+  },
+  {
+   "ev": "V:warden_kill_orion_03_hero_3d",
+   "zh": "偏偏是你，怎么会跟那种东西站在一边？"
+  },
+  {
+   "ev": "V:warden_ping_pre_game_06_ping_2d",
+   "zh": "懦夫要死很多回，勇者只死一回。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "名牌一侧挂一只炼金烧瓶，悬停时瓶里液体翻滚冒泡，瓶身浮出一代代手写叠加的配方批注。",
+   "ev": [
+    "V:warden_upgrade_power1_02_hero_3d",
+    "V:warden_upgrade_power1_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "他从不笑。悬停时胡子嘴角努力往上抬一点，抖两下又垮回去，旁边冒出一句“沃督该多笑笑”。",
+   "ev": [
+    "V:viscous_kill_warden_02_hero_3d",
+    "V:viper_ally_warden_pass_on_zipline_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "名牌背面藏着一只落灰的棒球手套。悬停久了会滚出一颗球，来自雷姆那句“来玩接球吧，沃督”，对应他没有过的童年。",
+   "ev": [
+    "V:familiar_sleepy_use_power_warden_ability_3d",
+    "V:doorman_power4_on_warden_ability_3d"
+   ]
+  },
+  {
+   "zh": "底纹是一面刻满正字的训练墙，从出生那天开始记数，悬停时最新一笔当场刻上去。",
+   "ev": [
+    "L:warden::Warden was trained since birth",
+    "V:warden_killstreak_mid_03_hero_announcer"
+   ]
+  },
+  {
+   "zh": "悬停时地上展开一圈发光的束缚法阵，把光标短暂圈住，字幕问“你是跑，还是打？”",
+   "ev": [
+    "V:warden_use_power3_03_ability_3d",
+    "V:warden_use_power3_04_ability_3d"
+   ]
+  },
+  {
+   "zh": "一张“在家上学毕业证”小彩蛋。亚伯兰、哈雷黛、比利、格瑞墓全都猜他是在家上学长大的。",
+   "ev": [
+    "C:atlas|warden|03#06",
+    "C:astro|warden|02#05",
+    "V:punkgoat_ally_warden_big_ult_03_hero_3d",
+    "V:necro_kill_warden_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "古玩商递来一杯热可可，放在名牌边上冒热气，他一直没有伸手去拿。",
+   "ev": [
+    "V:shopkeeper_hotdog_seasonal_t4_warden_02_shopkeeper"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki说他“用己方守护神去杀敌方守护神”。这是源祖使者劝他的话，他本人没有说过具体计划，正文按推断处理。",
+  "wiki说炼金血统来自父亲一方，依据应是门侍骂他“和你父亲一样失败”，官方背景没有写明是哪一方。",
+  "wiki说门侍似乎认识他的父母。门侍只是拿父母来羞辱他，台词不能证明他们见过。",
+  "wiki提到旧版形象是警察、腰上挂着一只关在笼子里的发光断手。这是模型外观，没有官方文本说明来历，他也不是警察。"
+ ],
+ "open_questions": [
+  "他在开局对话里的台词全部没有收录，只有对方的半边。凡是靠对方回应推断的内容都标了implied，包括对孤猎、奇能的态度。",
+  "盖斯特夫人问他“那你为什么还替守护神作战”，他的回答缺失。他打算怎么在帮一方召唤成功后再阻止那位守护神，没有说明。",
+  "没有台词说他在抓捕某个特定的人。开尔文说他不过是美化过的赏金猎人，那是骂他的话，不是身份。",
+  "岚梦和他有三段对话，缺了他那一半。从岚梦的回答看，他问过一件她不能说的事，也谈到了她的行事方式，具体内容不清楚。",
+  "他没有本名，父母的姓名和下落也没有交代。"
+ ]
+}

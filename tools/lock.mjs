@@ -1,0 +1,5 @@
+// 浏览器测试排队：量帧率时旁边不能有别的浏览器在跑。命令行用法：node tools/lock.mjs node tools/shot.mjs …
+import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { spawn } from 'node:child_process';
+const D = path.join(os.tmpdir(), 'deadlock-browser.lock'); let beat;
+export async function lock() { for (;;) { try { fs.mkdirSync(D); break; } catch { const s = fs.statSync(D, { throwIfNoEntry: false }); if (s && Date.now() - s.mtimeMs > 20e3) { try { fs.rmdirSync(D); } catch {} continue; } await new Promise(r => setTimeout(r, 300)); } } beat = setInterval(() => { try { fs.utimesSync(D, new Date(), new Date()); } catch {} }, 3000); beat.unref(); const off = () => { try { fs.rmdirSync(D); } catch {} }; process.on('exit', off); for (const s of ['SIGTERM', 'SIGINT', 'SIGHUP']) process.on(s, () => process.exit(1)); }
+if (path.resolve(process.argv[1] || '') === import.meta.filename) { await lock(); const c = spawn(process.argv[2], process.argv.slice(3), { stdio: 'inherit' }); c.on('exit', x => process.exit(x ?? 1)); }

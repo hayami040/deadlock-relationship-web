@@ -1,0 +1,1188 @@
+{
+  "code": "nano",
+  "real_name": null,
+  "identity_zh": "从猎怪物改行杀人的顶级职业杀手",
+  "life": [
+    {
+      "zh": "曾是拜克斯特协会受过表彰的成员，和灰爪共事，也跟诛邪者合作过。",
+      "ev": [
+        "L:nano::Once a decorated member of The Baxter Society",
+        "C:nano|hornet|02#02",
+        "C:priest|nano|02#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "发现免费杀怪物不如收钱杀人划算，就离开了协会。外面传她是被踢出去的，她坚称是自己走的。",
+      "ev": [
+        "L:nano::killing monsters for free was less profitable than killing people for money",
+        "C:atlas|nano|02#04",
+        "C:atlas|nano|02#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "做成第一单买凶杀人后，买了盖斯特夫人亡夫的画《Die Zitadelle》庆祝。",
+      "ev": [
+        "C:nano|ghost|01#01",
+        "C:nano|ghost|01#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "五年前，在艾伦·菲尔法克斯（口袋）18岁生日那天朝TA胸口开了一枪，人没死。",
+      "ev": [
+        "C:nano|synth|02#01",
+        "C:nano|synth|02#02",
+        "C:nano|synth|02#03",
+        "L:synth::shot and left for dead on their 18th birthday"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "几年前参加过 Kelsey Evans 的游艇派对，在那里见过米娜。",
+      "ev": [
+        "C:vampirebat|nano|03#02",
+        "C:vampirebat|nano|03#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "去年在科隆峰会上杀了齐格弗里德，蜃景认出是她。她只肯说是据称遇刺。",
+      "ev": [
+        "C:nano|mirage|03#03",
+        "C:nano|mirage|03#04",
+        "C:nano|mirage|03#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "去年去了 Whiteside and Graves 律所的圣诞派对，甜点上来之前杀了他们一位客户，格瑞墓当时也在场见过她。",
+      "ev": [
+        "C:necro|nano|01#05",
+        "C:necro|nano|01#07",
+        "C:necro|nano|01#08"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "有个儿子，只在台词里提过一句。",
+      "ev": [
+        "V:nano_unselect_07_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "如今被称作全世界最危险的女人，国际刑警、苏格兰场和 OSIC 都在找她。她买了游艇。",
+      "ev": [
+        "C:nano|lash|03#01",
+        "V:nano_upgrade_power4_09_hero_3d",
+        "V:nano_kill_astro_05_hero_3d",
+        "V:haze_kill_nano_03_hero_3d",
+        "C:nano|mirage|01#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "平时不住纽约，这次回来说是私事不是公事，算是一次老友重聚。",
+      "ev": [
+        "C:doorman|nano|02#02",
+        "C:doorman|nano|02#04",
+        "C:nano|ghost|02#02",
+        "V:nano_ping_pre_game_03_ping_2d"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "deeds": [
+    {
+      "zh": "仍在接单杀人，自称杀的是各国元首这个级别的目标。",
+      "ev": [
+        "C:werewolf|nano|01#04",
+        "C:unicorn|nano|03#08"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "开口就道破别人的底细：奇能太太的名字、麦金妮的身份、维克多正身处危险，她都知道。",
+      "ev": [
+        "C:nano|dynamo|02#01",
+        "C:nano|forge|03#03",
+        "C:frank|nano|03#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "谢莫克双雄照顾了某人或某样东西，话没说完就被打断。很像在说口袋，但没有点名。",
+      "ev": [
+        "C:nano|krill|02#01",
+        "C:nano|krill|02#02",
+        "C:krill|synth|01#04"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "zh": "对米娜夸衣服、订裙子、叙旧，没告诉她当年朝她未婚夫开枪的就是自己。",
+      "ev": [
+        "C:vampirebat|nano|01#01",
+        "C:vampirebat|nano|02#01",
+        "C:vampirebat|nano|03#02",
+        "C:nano|synth|02#02"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "口袋问该防的是谁，她拒绝透露；另有一次说杀了口袋，马克西米利安会有话要问。",
+      "ev": [
+        "C:nano|synth|03#04",
+        "C:nano|synth|03#06",
+        "V:nano_kill_synth_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "当着希弗的面说米拉·阿尔丁可能快出意外了。",
+      "ev": [
+        "C:nano|shiv|02#03"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "motive": {
+    "zh": "没有明说。她等这天很久了，要写自己的命运；使者许给她的是保护、安宁，还有不被过去追上。她对门侍说这次来是私事。",
+    "ev": [
+      "V:nano_ping_pre_game_06_ping_2d",
+      "V:nano_ping_pre_game_05_ping_2d",
+      "V:patron_female_ally_nano_start_02_announcer",
+      "V:patron_female_ally_nano_start_04_announcer",
+      "V:patron_male_ally_nano_start_01_announcer",
+      "C:doorman|nano|02#02"
+    ],
+    "certainty": "implied"
+  },
+  "personality": {
+    "zh": "优雅、势利、自负，威胁人也彬彬有礼。对谁都留后路，唯独对猫掏心掏肺。",
+    "ev": [
+      "C:viper|nano|01#06",
+      "V:nano_happy_07_hero_3d",
+      "C:atlas|nano|01#02",
+      "V:nano_upgrade_power3_04_hero_3d"
+    ]
+  },
+  "affiliations": [
+    {
+      "org": "baxter",
+      "role_zh": "前受勋成员，已离开",
+      "status": "former",
+      "ev": [
+        "L:nano::Once a decorated member of The Baxter Society",
+        "C:drifter|nano|01#02"
+      ]
+    },
+    {
+      "org": "osic",
+      "role_zh": "睡魔作战队的追捕目标",
+      "status": "target",
+      "ev": [
+        "C:nano|haze|01#04",
+        "V:haze_kill_nano_03_hero_3d",
+        "V:nano_kill_haze_03_hero_3d"
+      ]
+    }
+  ],
+  "stances": [
+    {
+      "to": "atlas",
+      "score": 1,
+      "weight": 2,
+      "zh": "敬他是难得的老实人，也老实告诉他，情况不妙自己一定会丢下他。",
+      "ev": [
+        "C:atlas|nano|01#02",
+        "C:atlas|nano|03#01",
+        "C:atlas|nano|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "fencer",
+      "score": 0,
+      "weight": 3,
+      "zh": "想借他牵线认识他父亲。他不肯，怕她哪天收钱来杀人，她说这担心很合理。",
+      "ev": [
+        "C:fencer|nano|03#01",
+        "C:fencer|nano|03#03",
+        "C:fencer|nano|03#06",
+        "C:fencer|nano|03#07",
+        "V:nano_kill_fencer_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "bebop",
+      "score": 0,
+      "weight": 2,
+      "zh": "觉得他听话得无聊，又看中他的身手，劝他别打黑拳，改行当杀手。",
+      "ev": [
+        "C:bebop|nano|01#03",
+        "C:bebop|nano|02#01",
+        "C:bebop|nano|02#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "unicorn",
+      "score": -1,
+      "weight": 2,
+      "zh": "盯着她的角说有人肯出大价钱，还嫌弃她满身亮片。",
+      "ev": [
+        "C:unicorn|nano|01#01",
+        "C:unicorn|nano|02#03",
+        "V:nano_kill_unicorn_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "drifter",
+      "score": -2,
+      "weight": 4,
+      "zh": "老冤家，知道他折磨 Jeffries 一家三代。被他奚落是二线队员也只能先忍着，打倒他会说我做到了卫斯理没做到的事。",
+      "ev": [
+        "C:drifter|nano|01#04",
+        "C:drifter|nano|01#06",
+        "C:drifter|nano|02#01",
+        "C:drifter|nano|02#03",
+        "V:nano_kill_drifter_01_hero_3d",
+        "V:nano_kill_drifter_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "dynamo",
+      "score": 1,
+      "weight": 3,
+      "zh": "摸过他的底，连他太太叫玛拉都知道，还向他保证她很安全。敬他一声教授，也笑学者总高估自己。",
+      "ev": [
+        "C:nano|dynamo|01#01",
+        "C:nano|dynamo|01#05",
+        "C:nano|dynamo|02#01",
+        "C:nano|dynamo|02#05",
+        "V:nano_kill_dynano_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "necro",
+      "score": 0,
+      "weight": 3,
+      "zh": "去过她父母律所的派对，顺手杀了个客户。说带着巫妖的手是糟糕的主意，但不拦着别人自毁。",
+      "ev": [
+        "C:necro|nano|01#08",
+        "C:necro|nano|02#03",
+        "V:nano_kill_necro_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "orion",
+      "score": 2,
+      "weight": 4,
+      "zh": "老同事，私下叫他卫斯理。没去他家人的葬礼，觉得自己不合适，心里过意不去；真杀了他也会哀悼。",
+      "ev": [
+        "C:nano|orion|01#01",
+        "C:nano|orion|01#03",
+        "C:nano|orion|03#01",
+        "V:nano_kill_orion_04_hero_3d",
+        "V:nano_ally_orion_missile_stops_ult_03_hero_3d",
+        "C:nano|hornet|02#02"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "haze",
+      "score": 1,
+      "weight": 5,
+      "zh": "明知对方当天就要杀自己，反倒觉得她有趣，很欣赏她杀人的手艺，还故意提她的上司马洛。",
+      "ev": [
+        "C:nano|haze|01#03",
+        "C:nano|haze|02#01",
+        "C:nano|haze|02#03",
+        "V:nano_ally_haze_big_ult_03_hero_3d",
+        "V:nano_kill_haze_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "astro",
+      "score": 0,
+      "weight": 2,
+      "zh": "承认知道游吟杀手，劝她离远点。觉得她和灰爪一样闷，真打起来又瞧不起小地方警长。",
+      "ev": [
+        "C:nano|astro|02#04",
+        "C:nano|astro|03#03",
+        "V:nano_kill_astro_01_hero_3d",
+        "V:nano_kill_astro_05_hero_3d",
+        "V:nano_kill_astro_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "inferno",
+      "score": -1,
+      "weight": 2,
+      "zh": "不稀罕他的评判和同情，说他根本不了解自己的人生。",
+      "ev": [
+        "C:nano|inferno|02#02",
+        "C:nano|inferno|03#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "tengu",
+      "score": 1,
+      "weight": 2,
+      "zh": "合作很愉快，说随时可以再搭档；对上时就说她没见过高级货色的罪犯。",
+      "ev": [
+        "V:nano_ally_tengu_take_objective_with_teather_03_hero_3d",
+        "V:nano_kill_tengu_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "kelvin",
+      "score": 0,
+      "weight": 2,
+      "zh": "读过他的书，嫌书里的他太爱说教。",
+      "ev": [
+        "C:nano|kelvin|03#03",
+        "C:nano|kelvin|03#05",
+        "C:nano|kelvin|03#08",
+        "V:nano_kill_kelvin_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "ghost",
+      "score": 1,
+      "weight": 3,
+      "zh": "收藏着她亡夫的画，约好仪式后一起品酒。背后又说只有傻瓜才跟守誓者做交易，还叫她水蛭。",
+      "ev": [
+        "C:nano|ghost|01#01",
+        "C:nano|ghost|01#05",
+        "C:nano|ghost|02#04",
+        "V:nano_kill_ghost_02_hero_3d",
+        "V:nano_ping_see_ghost_02_ping_2d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "lash",
+      "score": 0,
+      "weight": 2,
+      "zh": "先骂他是粗鲁的拳手，被他逗乐后答应去喝一杯。",
+      "ev": [
+        "C:nano|lash|01#02",
+        "C:nano|lash|02#02",
+        "C:nano|lash|02#06",
+        "V:nano_kill_lash_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "forge",
+      "score": 0,
+      "weight": 3,
+      "zh": "对她了如指掌，说今天她不用担心，把麦金妮听得发毛。",
+      "ev": [
+        "C:nano|forge|03#03",
+        "C:nano|forge|03#05",
+        "C:nano|forge|03#06",
+        "V:nano_kill_forge_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "vampirebat",
+      "score": 1,
+      "weight": 4,
+      "zh": "喜欢她的设计，想请她做条裙子，对她客客气气。知道她是何米娜，没提自己朝她未婚夫开过枪。",
+      "ev": [
+        "C:vampirebat|nano|01#01",
+        "C:vampirebat|nano|01#03",
+        "C:vampirebat|nano|02#01",
+        "V:nano_kill_vampirebat_02_hero_3d",
+        "V:nano_kill_vampirebat_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "mirage",
+      "score": 1,
+      "weight": 3,
+      "zh": "被他骂没有荣誉也不恼，还约他杀完人去逛博物馆。暗笑他当保镖没看住人。",
+      "ev": [
+        "C:nano|mirage|01#04",
+        "C:nano|mirage|01#06",
+        "C:nano|mirage|02#03",
+        "C:nano|mirage|03#05",
+        "V:nano_kill_mirage_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "krill",
+      "score": 2,
+      "weight": 4,
+      "zh": "老相识，叫得出莫里斯的名字，为他们照顾过的某人道谢，说他们是好人。",
+      "ev": [
+        "C:nano|krill|01#01",
+        "C:nano|krill|01#05",
+        "C:nano|krill|02#01",
+        "C:nano|krill|02#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "synth",
+      "score": 0,
+      "weight": 5,
+      "zh": "五年前的目标。她说我开了枪，但没想杀你，又说自己没那么准、是对方命大，还说真正该防的另有其人。可打倒TA时又说喜欢收拾没了结的事。",
+      "ev": [
+        "C:nano|synth|02#02",
+        "C:nano|synth|02#04",
+        "C:nano|synth|03#02",
+        "C:nano|synth|03#04",
+        "V:nano_kill_synth_03_hero_3d",
+        "V:nano_ping_see_synth_02_ping_2d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "familiar",
+      "score": 1,
+      "weight": 3,
+      "zh": "他敢碰猫就让猫吃了他。可一听说他看得见艾娃的梦，立刻要他仪式后全讲出来。",
+      "ev": [
+        "C:familiar|nano|01#04",
+        "C:familiar|nano|02#04",
+        "C:familiar|nano|02#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "gigawatt",
+      "score": 0,
+      "weight": 2,
+      "zh": "打趣两人是一对犹大，他立刻翻脸。承认他聪明，但觉得名不副实。",
+      "ev": [
+        "C:nano|gigawatt|03#01",
+        "C:nano|gigawatt|03#03",
+        "V:nano_kill_gigawatt_01_hero_3d",
+        "V:nano_kill_gigawatt_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "shiv",
+      "score": -1,
+      "weight": 4,
+      "zh": "被他骂叛徒，反过来说他永远成不了协会的自己人。看过他的身手后承认懂了灰爪为什么选他。",
+      "ev": [
+        "C:nano|shiv|01#02",
+        "C:nano|shiv|01#04",
+        "V:nano_ally_shiv_multikill_02_hero_3d",
+        "V:nano_kill_shiv_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "werewolf",
+      "score": -2,
+      "weight": 4,
+      "zh": "觉得赏金猎人和自己差不多，只是档次低。她想来领自己的悬赏，卡厉可说她想得美。",
+      "ev": [
+        "C:werewolf|nano|01#04",
+        "C:werewolf|nano|03#03",
+        "V:nano_kill_werewolf_03_hero_3d",
+        "V:nano_kill_werewolf_05_hero_3d",
+        "C:werewolf|nano|02#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "chessmaster",
+      "score": 0,
+      "weight": 3,
+      "zh": "旧识。所罗门说很高兴她回家了，也说对她失望。卡厉可自己的话没有收录，看不出她怎么想。",
+      "ev": [
+        "C:chessmaster|nano|01#04",
+        "C:chessmaster|nano|02#04",
+        "V:nano_ally_chessmaster_killed_in_lane_01_hero_3d"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "to": "doorman",
+      "score": 2,
+      "weight": 4,
+      "zh": "老熟客，信得过他，托他在自己出事后照顾艾娃。就算他想杀自己，也说巴隆妮斯是曼哈顿最好的酒店。",
+      "ev": [
+        "C:doorman|nano|01#02",
+        "C:doorman|nano|03#01",
+        "C:doorman|nano|03#03",
+        "V:nano_kill_doorman_02_hero_3d",
+        "V:nano_kill_doorman_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "priest",
+      "score": -1,
+      "weight": 4,
+      "zh": "以前搭档得不错，现在笑他也没资格站在道德高地上，还说他该去养老院陪灰爪。",
+      "ev": [
+        "C:priest|nano|01#03",
+        "C:priest|nano|01#05",
+        "C:priest|nano|02#01",
+        "C:priest|nano|02#03",
+        "V:nano_kill_priest_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "frank",
+      "score": 0,
+      "weight": 4,
+      "zh": "怀疑他身上有零件来自自己杀过的人。又主动说他的处境比他想的更危险，叫他仪式后来找自己。",
+      "ev": [
+        "C:frank|nano|02#03",
+        "C:frank|nano|02#05",
+        "C:frank|nano|03#03",
+        "C:frank|nano|03#05",
+        "V:nano_kill_frank_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "hornet",
+      "score": 1,
+      "weight": 2,
+      "zh": "同行式的调侃，求她少杀点人类之友的人，给别的杀手留口饭吃。",
+      "ev": [
+        "C:nano|hornet|01#03",
+        "V:nano_ally_hornet_pass_on_zipline_01_hero_3d",
+        "V:nano_kill_hornet_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "artist",
+      "score": 0,
+      "weight": 1,
+      "zh": "阿紫看她有钱想找她资助。卡厉可的回话没有收录。",
+      "ev": [
+        "C:artist|nano|01#01",
+        "C:artist|nano|01#03",
+        "V:nano_ally_artist_killed_in_lane_01_hero_3d"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "to": "viper",
+      "score": -3,
+      "weight": 2,
+      "zh": "最恨别人把她俩归成一类，说自己杀人为钱，蝰邪杀人为一包烟。敢碰她的猫就要对方的手。",
+      "ev": [
+        "C:viper|nano|01#04",
+        "C:viper|nano|01#06",
+        "C:viper|nano|03#04",
+        "V:nano_kill_viper_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "yamato",
+      "score": 1,
+      "weight": 2,
+      "zh": "向第七月推销自己的服务，被拒也不介意，觉得和她合作会很愉快。",
+      "ev": [
+        "C:yamato|nano|01#01",
+        "C:yamato|nano|01#03",
+        "C:yamato|nano|03#03",
+        "V:nano_kill_yamato_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "punkgoat",
+      "score": -2,
+      "weight": 1,
+      "zh": "嫌他讨厌又没脑子，嘲讽说又一位美国知识分子走了。",
+      "ev": [
+        "V:nano_kill_punkgoat_02_hero_3d",
+        "V:nano_kill_punkgoat_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "bookworm",
+      "score": 1,
+      "weight": 1,
+      "zh": "打倒她会说可惜，艾娃也喜欢你。",
+      "ev": [
+        "V:nano_kill_bookworm_02_hero_3d",
+        "V:nano_kill_bookworm_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "chrono",
+      "score": 2,
+      "weight": 2,
+      "zh": "欣赏她，早想和悖论过过招，也喜欢他们的博物馆。",
+      "ev": [
+        "V:nano_kill_chrono_01_hero_3d",
+        "V:nano_kill_chrono_02_hero_3d",
+        "V:nano_kill_chrono_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "magician",
+      "score": -1,
+      "weight": 1,
+      "zh": "讨厌魔术师，还安慰艾娃说没人会把她变成兔子了。",
+      "ev": [
+        "V:nano_kill_magician_01_hero_3d",
+        "V:nano_kill_magician_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "viscous",
+      "score": 0,
+      "weight": 1,
+      "zh": "觉得他是个怪东西，深海该派个能干点的使者，还叮嘱艾娃别把黏液咽下去。",
+      "ev": [
+        "V:nano_kill_viscous_04_hero_3d",
+        "V:nano_kill_viscous_05_hero_3d",
+        "V:nano_kill_viscous_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "warden",
+      "score": -1,
+      "weight": 2,
+      "zh": "说他的信念放错了地方，总有一天会明白盲目忠诚的代价。",
+      "ev": [
+        "V:nano_kill_warden_01_hero_3d",
+        "V:nano_kill_warden_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "wraith",
+      "score": 1,
+      "weight": 3,
+      "zh": "觉得两人本该能玩到一块儿去，动手后直说可惜。",
+      "ev": [
+        "V:nano_kill_wraith_02_hero_3d",
+        "V:nano_kill_wraith_04_hero_3d",
+        "V:nano_kill_wraith_01_hero_3d"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "ties": [
+    {
+      "a": "nano",
+      "b": "synth",
+      "type": "kill",
+      "dir": "a>b",
+      "weight": 5,
+      "zh": "五年前朝口袋胸口开枪的人。她坚称没想杀TA，口袋不信。她暗示幕后另有其人，但不肯说是谁。",
+      "ev": [
+        "C:nano|synth|02#01",
+        "C:nano|synth|02#02",
+        "C:nano|synth|02#04",
+        "C:nano|synth|03#04",
+        "C:nano|synth|03#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "npc:maximilian",
+      "b": "nano",
+      "type": "work",
+      "dir": "a>b",
+      "weight": 4,
+      "zh": "多半是当年的雇主。她说杀了口袋，马克西米利安会有话要问；麦金妮问她是不是麦克斯的朋友，她答差不多吧。没有人明说是他下的单。",
+      "ev": [
+        "V:nano_kill_synth_04_hero_3d",
+        "C:nano|forge|01#03",
+        "C:nano|forge|01#04",
+        "C:nano|synth|03#06",
+        "V:synth_select_04_hero_3d"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "nano",
+      "b": "npc:new_ava",
+      "type": "family",
+      "dir": "both",
+      "weight": 5,
+      "zh": "她的无毛猫，也是她的使魔，自称妈咪，走到哪儿带到哪儿。谁碰这只猫谁倒霉。",
+      "ev": [
+        "C:unicorn|nano|03#02",
+        "V:nano_upgrade_power3_04_hero_3d",
+        "V:nano_upgrade_power3_05_hero_3d",
+        "C:nano|hornet|03#01",
+        "C:nano|hornet|03#02",
+        "C:viper|nano|03#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "nano",
+      "b": "orion",
+      "type": "work",
+      "dir": "both",
+      "weight": 4,
+      "zh": "拜克斯特协会的老同事。灰爪对她失望，但还跟人夸过她；她没敢去他家人的葬礼，这次亲口道歉，他说你现在来了更重要。",
+      "ev": [
+        "C:nano|hornet|02#02",
+        "C:nano|hornet|02#03",
+        "C:nano|hornet|02#05",
+        "C:nano|orion|01#03",
+        "C:nano|orion|01#04",
+        "V:orion_kill_nano_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "haze",
+      "b": "nano",
+      "type": "hunt",
+      "dir": "a>b",
+      "weight": 5,
+      "zh": "睡魔作战队追了她很久。岚梦当面说今天结束前会杀了她，她笑着夸对方有睡魔的老派魅力。",
+      "ev": [
+        "C:nano|haze|01#04",
+        "C:nano|haze|01#05",
+        "V:haze_kill_nano_03_hero_3d",
+        "C:nano|haze|03#01"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "nano",
+      "b": "krill",
+      "type": "friend",
+      "dir": "both",
+      "weight": 4,
+      "zh": "老相识，见面就打听他们有没有惹麻烦，他们也宠她的猫。她谢他们照顾了某人，多半是指口袋，但没有说出名字。",
+      "ev": [
+        "C:nano|krill|01#02",
+        "C:nano|krill|01#03",
+        "C:nano|krill|02#01",
+        "C:nano|krill|02#02",
+        "C:nano|krill|03#01",
+        "C:nano|krill|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "nano",
+      "b": "doorman",
+      "type": "friend",
+      "dir": "both",
+      "weight": 4,
+      "zh": "巴隆妮斯的老熟客。她托门侍在自己出事后照顾艾娃，门侍答应把猫当女王伺候，对这只猫也确实有点惦记。",
+      "ev": [
+        "C:doorman|nano|01#01",
+        "C:doorman|nano|03#01",
+        "C:doorman|nano|03#02",
+        "V:doorman_kill_nano_01_hero_3d",
+        "V:doorman_kill_nano_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "nano",
+      "b": "priest",
+      "type": "know",
+      "dir": "both",
+      "weight": 4,
+      "zh": "她还在协会时两人合作得不错。如今诛邪者骂她是怪物，说那三十块银币值不值；她说他手上一样有血。",
+      "ev": [
+        "C:priest|nano|02#03",
+        "C:priest|nano|02#04",
+        "C:priest|nano|01#05",
+        "V:priest_kill_nano_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "nano",
+      "b": "drifter",
+      "type": "enemy",
+      "dir": "both",
+      "weight": 4,
+      "zh": "协会没能拿下的老吸血鬼。孤猎早知道她，奚落她是二线队员，说猎人和猎他不是一回事。",
+      "ev": [
+        "C:drifter|nano|01#01",
+        "C:drifter|nano|01#03",
+        "C:drifter|nano|02#03",
+        "V:drifter_kill_nano_01_hero_3d",
+        "V:drifter_kill_nano_03_hero_3d",
+        "V:nano_kill_drifter_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "nano",
+      "b": "vampirebat",
+      "type": "know",
+      "dir": "both",
+      "weight": 4,
+      "zh": "几年前在游艇派对上打过照面，现在她还想找米娜做裙子。朝米娜未婚夫开枪的就是她，两人聊天时她没提过这件事。",
+      "ev": [
+        "C:vampirebat|nano|03#02",
+        "C:vampirebat|nano|03#06",
+        "C:vampirebat|nano|01#01",
+        "C:vampirebat|nano|02#01",
+        "C:nano|synth|02#02",
+        "L:vampirebat::Then her betrothed was assassinated"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "nano",
+      "b": "mirage",
+      "type": "know",
+      "dir": "both",
+      "weight": 4,
+      "zh": "去年科隆峰会上，她在蜃景在场的地方杀了齐格弗里德。蜃景说她背叛了自己信的一切，她却约他逛博物馆。",
+      "ev": [
+        "C:nano|mirage|03#03",
+        "C:nano|mirage|03#04",
+        "C:nano|mirage|01#03",
+        "C:nano|mirage|02#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "nano",
+      "b": "necro",
+      "type": "know",
+      "dir": "both",
+      "weight": 3,
+      "zh": "去年在格瑞墓父母律所的圣诞派对上见过，那天她杀了律所的一位客户。格瑞墓还挺想跟她保持联系。",
+      "ev": [
+        "C:necro|nano|01#05",
+        "C:necro|nano|01#07",
+        "C:necro|nano|01#08",
+        "V:necro_kill_nano_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "nano",
+      "b": "frank",
+      "type": "know",
+      "dir": "both",
+      "weight": 4,
+      "zh": "她怀疑维克多有一部分来自她杀的人，还知道他有危险。两人约好仪式后谈。",
+      "ev": [
+        "C:frank|nano|02#03",
+        "C:frank|nano|02#06",
+        "C:frank|nano|03#05",
+        "V:nano_kill_frank_01_hero_3d"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "shiv",
+      "b": "nano",
+      "type": "enemy",
+      "dir": "both",
+      "weight": 4,
+      "zh": "希弗认定她玷污了协会的名声，张口就叫叛徒。她提到米拉可能出意外，希弗放话敢动米拉就杀她。",
+      "ev": [
+        "C:nano|shiv|01#01",
+        "C:nano|shiv|01#03",
+        "C:nano|shiv|01#04",
+        "C:nano|shiv|02#03",
+        "C:nano|shiv|02#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "chessmaster",
+      "b": "nano",
+      "type": "know",
+      "dir": "both",
+      "weight": 3,
+      "zh": "所罗门认识以前的她，说高兴她回家，又说很失望，她当初就不该离开协会。",
+      "ev": [
+        "C:chessmaster|nano|01#04",
+        "C:chessmaster|nano|02#04",
+        "V:chessmaster_kill_nano_03_hero_3d",
+        "V:chessmaster_kill_nano_04_hero_3d"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "werewolf",
+      "b": "nano",
+      "type": "hunt",
+      "dir": "a>b",
+      "weight": 4,
+      "zh": "西尔芙是赏金猎人，想抓她领赏。",
+      "ev": [
+        "V:werewolf_kill_nano_01_hero_3d",
+        "V:werewolf_ally_nano_killed_in_lane_02_hero_3d",
+        "V:nano_kill_werewolf_03_hero_3d"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "wraith",
+      "b": "nano",
+      "type": "pact",
+      "dir": "both",
+      "weight": 3,
+      "zh": "灵魅说两人之间本来有约定，内容没人说。",
+      "ev": [
+        "V:wraith_kill_nano_03_hero_3d",
+        "V:wraith_kill_nano_02_hero_3d",
+        "V:nano_kill_wraith_02_hero_3d"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "nano",
+      "b": "ghost",
+      "type": "friend",
+      "dir": "both",
+      "weight": 3,
+      "zh": "气味相投的两位贵妇。她收藏着约翰·盖斯特的画，盖斯特夫人邀她仪式后品酒，两人都答应了。",
+      "ev": [
+        "C:nano|ghost|01#01",
+        "C:nano|ghost|01#03",
+        "C:nano|ghost|02#03",
+        "C:nano|ghost|02#04",
+        "C:nano|ghost|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "nano",
+      "b": "familiar",
+      "type": "pact",
+      "dir": "both",
+      "weight": 3,
+      "zh": "雷姆能看见艾娃的梦，她要他仪式后全部讲给自己听。",
+      "ev": [
+        "C:familiar|nano|02#03",
+        "C:familiar|nano|02#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "nano",
+      "b": "npc:new_calico_son",
+      "type": "family",
+      "dir": "both",
+      "weight": 3,
+      "zh": "她的儿子，只留下一句：你可以随便做各种糟糕的决定。",
+      "ev": [
+        "V:nano_unselect_07_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "nano",
+      "b": "npc:mira",
+      "type": "enemy",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "多半也是协会的人，希弗就是向她付的代价。卡厉可很讨厌她，说她可能快出意外了。",
+      "ev": [
+        "C:nano|shiv|02#02",
+        "C:nano|shiv|02#03",
+        "C:nano|shiv|02#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "nano",
+      "b": "npc:new_sigfreid",
+      "type": "kill",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "去年科隆峰会上的死者。蜃景认定是她干的，她拿没有目击者打哈哈。",
+      "ev": [
+        "C:nano|mirage|03#04",
+        "C:nano|mirage|03#05"
+      ],
+      "certainty": "implied"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "new_ava",
+      "en": "Ava",
+      "zh": "艾娃",
+      "who_zh": "卡厉可的无毛猫兼使魔，陪她上班，也是她最在乎的。门侍、蝰邪、鼠王都惦记着，理由各不相同。",
+      "ev": [
+        "C:unicorn|nano|03#02",
+        "V:nano_upgrade_power3_05_hero_3d",
+        "V:vampirebat_kill_nano_04_hero_3d",
+        "C:nano|hornet|03#01"
+      ]
+    },
+    {
+      "id": "maximilian",
+      "en": "Maximilian Fairfax",
+      "zh": "马克西米利安·菲尔法克斯",
+      "who_zh": "口袋的父亲，很可能是当年雇她开枪的人，也是麦金妮口中她认识的那位麦克斯。",
+      "ev": [
+        "V:nano_kill_synth_04_hero_3d",
+        "C:nano|forge|01#03",
+        "C:nano|forge|01#04"
+      ]
+    },
+    {
+      "id": "mira",
+      "en": "Mira Al-din",
+      "zh": "米拉·阿尔丁",
+      "who_zh": "多半是拜克斯特协会的人，希弗入会时就是向她付的代价。卡厉可说这女人糟透了。",
+      "ev": [
+        "C:nano|shiv|02#02",
+        "C:nano|shiv|02#03",
+        "C:nano|shiv|02#05"
+      ]
+    },
+    {
+      "id": "new_calico_son",
+      "en": "Calico's son",
+      "zh": "卡厉可的儿子",
+      "who_zh": "没有名字，只在换人台词里被提过一次。",
+      "ev": [
+        "V:nano_unselect_07_hero_3d"
+      ]
+    },
+    {
+      "id": "new_sigfreid",
+      "en": "Sigfreid",
+      "zh": "齐格弗里德",
+      "who_zh": "去年死在科隆峰会上的人，蜃景认定是卡厉可杀的。",
+      "ev": [
+        "C:nano|mirage|03#03",
+        "C:nano|mirage|03#04",
+        "C:nano|mirage|03#05"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "ev": "C:nano|synth|02#04",
+      "zh": "对。我没那么准，是你命太好。"
+    },
+    {
+      "ev": "C:nano|synth|03#06",
+      "zh": "淑女从不多嘴。"
+    },
+    {
+      "ev": "C:unicorn|nano|02#03",
+      "zh": "我说的不是你的表演，是你怎么受得了带着一身亮片回家，那东西太可怕了。"
+    },
+    {
+      "ev": "C:viper|nano|01#04",
+      "zh": "我杀人是为钱。你杀人是为一包烟和一顿热饭，我们不是一类人。"
+    },
+    {
+      "ev": "V:nano_upgrade_power3_05_hero_3d",
+      "zh": "谢谢你陪妈咪来上班，艾娃。"
+    },
+    {
+      "ev": "C:nano|mirage|01#06",
+      "zh": "我以前还没有游艇呢，现在有了，你想说什么？"
+    }
+  ],
+  "plate_ideas": [
+    {
+      "zh": "艾娃趴在名牌顶上睡觉，悬停时睁开黄眼睛，尾巴垂下来扫过名字。点它会哈气。",
+      "ev": [
+        "V:nano_upgrade_power3_07_hero_3d",
+        "V:familiar_kill_nano_02_hero_3d"
+      ]
+    },
+    {
+      "zh": "名牌右下角压着一枚紫色骷髅胸针，阿紫画她时专门夸过。悬停时骷髅眼窝亮一下。",
+      "ev": [
+        "V:artist_portrait_nano_02_ability_3d"
+      ]
+    },
+    {
+      "zh": "一张通缉令垫底，盖着国际刑警、苏格兰场、OSIC 三个章，悬赏金额被她用红笔改高。",
+      "ev": [
+        "V:nano_upgrade_power4_09_hero_3d",
+        "V:nano_kill_astro_05_hero_3d",
+        "V:haze_kill_nano_03_hero_3d"
+      ]
+    },
+    {
+      "zh": "一幅小画框，标牌写 Die Zitadelle，连到盖斯特夫人的线从画框背后牵出来。",
+      "ev": [
+        "C:nano|ghost|01#01",
+        "C:nano|ghost|01#03"
+      ]
+    },
+    {
+      "zh": "一杯红酒和一本侍酒师证书的备考笔记，酒液里映出目标的影子。",
+      "ev": [
+        "C:unicorn|nano|03#06"
+      ]
+    },
+    {
+      "zh": "悬停时整块名牌沉进阴影，只剩眼镜两片白圆，再从另一侧浮出来。",
+      "ev": [
+        "V:nano_use_power4_02_ult_3d",
+        "V:nano_use_power4_08_ult_3d"
+      ]
+    },
+    {
+      "zh": "一张没退的拜克斯特协会旧徽章，被划掉却没扔。",
+      "ev": [
+        "L:nano::Once a decorated member of The Baxter Society",
+        "V:nano_upgrade_power4_05_hero_3d",
+        "V:nano_kill_drifter_05_hero_3d"
+      ]
+    },
+    {
+      "zh": "一张多出来的《南太平洋》明天日场戏票，她赛后会问有没有人想去。",
+      "ev": [
+        "V:nano_ping_post_game_02_ping_2d"
+      ]
+    }
+  ],
+  "wiki_conflicts": [
+    "wiki 说莫克双雄可能是受卡厉可之托收留口袋。台词只有她那句没说完的道谢，莫克双雄和口袋都没提过受她所托，只能写作暗示。",
+    "wiki 说她的失手给自己落下活儿糙的名声。蝰邪只说有一单出了问题、细节记不清，没点名是口袋那单。",
+    "wiki 说她不知道门侍的真面目。但她打倒门侍时说你的本性吓不倒我，应该是知道一些的。",
+    "盖斯特夫人叫她军火商，她自己也说展示产品、给下周拍卖会的货编目录，这些对应已经作废的旧版背景（神秘学军火商），没写进生平。"
+  ],
+  "open_questions": [
+    "她为什么参加仪式没有正面答案。使者说能保护她、让她安宁，她自己说是私事和重聚，也说过杀个神来展示产品。",
+    "五年前那枪是失手还是留了活口。没想杀你、你只是命大、喜欢收拾没了结的事，这三句互相打架。",
+    "雇主是不是马克西米利安。她只说该防的另有其人，还说淑女从不多嘴。",
+    "她谢莫克双雄照顾的到底是谁。",
+    "她认得米娜，却没提自己朝对方未婚夫开过枪。她知不知道米娜就是目标的未婚妻，台词里没说。",
+    "她离开协会是自己走的还是被赶走的，她和外面的传闻说法不同。",
+    "灵魅说的约定是什么，没有下文。",
+    "她和所罗门、阿紫、青藤的对话里，自己那半边没有收录。"
+  ]
+}

@@ -1,0 +1,1053 @@
+{
+ "code": "frank",
+ "real_name": null,
+ "identity_zh": "被人用多具尸体拼成的活死人，正在寻找自己的来历",
+ "life": [
+  {
+   "zh": "他在停尸间的桌子上醒来，不知道是谁造了他、为什么造他，也不知道身体各部分原来是谁的。",
+   "ev": [
+    "L:frank::woke up on a mortuary table with no knowledge of his creator, why he was made, and whom he is made of"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "那之前的事他完全没有记忆。",
+   "ev": [
+    "C:frank|gigawatt|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他不是纽约本地人，是从外地赶来的，还去过怀俄明。",
+   "ev": [
+    "V:frank_killstreak_high_03_hero_announcer",
+    "V:frank_kill_mirage_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他一度以为左脚属于密尔沃基一个被献祭杀害的手风琴手，坐了4个小时灰狗巴士去查，结果那人的脚早就因为坏疽没了。",
+   "ev": [
+    "C:frank|inferno|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "现在他在纽约五个区里到处打听，想找到能认出他身上任何一部分的人。",
+   "ev": [
+    "L:frank::Now searching the five boroughs for answers, Victor is hoping to find someone who can identify any part of him"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他给写生课当裸体模特，阿紫就在那个班上画他。他喜欢那里，因为一屋子人可以不说话。",
+   "ev": [
+    "C:artist|frank|01#01",
+    "C:artist|frank|01#02",
+    "C:artist|frank|01#03",
+    "C:artist|frank|01#05",
+    "V:artist_kill_frank_01_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "他见人就打听线索：问亚伯兰办案时有没有碰上弄丢作品的疯狂天才，问奇能哥大医学院的尸体从哪来，问莫克双雄下水道里有没有捡到过残肢，问孤猎有没有杀过他身上的哪一部分。",
+   "ev": [
+    "C:frank|atlas|03#01",
+    "C:frank|dynamo|02#05",
+    "C:frank|krill|01#01",
+    "C:drifter|frank|01#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他左臂老是掉，但他至今没换过任何零件。不知道原主是谁就把它扔掉，他觉得不对。",
+   "ev": [
+    "C:frank|bebop|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他想从身上的刺青查起，托阿紫介绍纹身师，自己找了一阵没什么收获。婆婆也给他指了一位苏荷区的纹身师。",
+   "ev": [
+    "C:artist|frank|03#01",
+    "C:artist|frank|03#03",
+    "C:baba|frank|02#03",
+    "C:baba|frank|02#04"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "他长期忍着疼痛，把受到的伤害存起来再还给敌人，也会电击自己提神。",
+   "ev": [
+    "C:frank|tengu|02#02",
+    "V:frank_upgrade_power1_03_hero_3d",
+    "V:frank_upgrade_power1_06_hero_3d",
+    "V:frank_upgrade_power2_06_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "仪式之后，他准备看守护神给的答案行事：可能去查资料，可能坐巴士出门，也可能去逼问一个杀人如麻的凶手。",
+   "ev": [
+    "C:frank|tengu|03#02"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "他想让守护神告诉他自己从哪来、谁造了他、为什么造他。为了答案他什么代价都肯付，拿到答案以后做什么，他还没想过。",
+  "ev": [
+   "V:frank_select_01_hero_3d",
+   "V:frank_select_02_hero_3d",
+   "V:frank_select_10_hero_3d",
+   "V:frank_upgrade_power3_07_hero_3d",
+   "C:chessmaster|frank|01#02",
+   "C:frank|haze|02#02"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "阴沉寡言，爱拿自己的惨状说冷笑话；对人客气，别人对他好反而会愣住。",
+  "ev": [
+   "V:frank_select_08_hero_3d",
+   "C:frank|ghost|03#04",
+   "C:nurse|frank|01#06",
+   "V:frank_unselect_07_hero_3d",
+   "V:frank_upgrade_power3_02_hero_3d"
+  ]
+ },
+ "affiliations": [],
+ "stances": [
+  {
+   "to": "atlas",
+   "score": 1,
+   "weight": 3,
+   "zh": "他听说亚伯兰爱查悬案，请对方帮忙查自己的来历。亚伯兰答应召唤出守护神之后再看能做什么。两人都一副经历过事的样子，也都不想谈。",
+   "ev": [
+    "C:frank|atlas|01#01",
+    "C:frank|atlas|01#03",
+    "C:frank|atlas|01#04",
+    "C:frank|atlas|02#04",
+    "V:frank_kill_atlas_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "baba",
+   "score": 1,
+   "weight": 3,
+   "zh": "他先误会人家得了绝症才来许愿，挨了一句骂。后来婆婆给他介绍懂符号的纹身师，还逼他发誓：要是有别的灵魂来抢这具身体，一定拼命抵抗。他答应了。",
+   "ev": [
+    "C:baba|frank|01#03",
+    "C:baba|frank|02#03",
+    "C:baba|frank|02#06",
+    "C:baba|frank|03#07",
+    "C:baba|frank|03#10"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 2,
+   "weight": 3,
+   "zh": "他羡慕比波普有一个值得骄傲的创造者。比波普说同类要抱团，要带他去见雪莉小姐，他先推辞，后来道了谢。",
+   "ev": [
+    "C:frank|bebop|01#03",
+    "C:frank|bebop|01#06",
+    "C:frank|bebop|01#07",
+    "V:frank_kill_bebop_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -1,
+   "weight": 4,
+   "zh": "他怕艾娃扯掉缝线，也觉得猫主人是个混账。卡厉可问他介不介意身上有一部分来自她杀过的人，却不说是不是真有其事，又说他的处境比他知道的危险，他要求仪式之后把话说清楚。",
+   "ev": [
+    "C:frank|nano|01#03",
+    "C:frank|nano|02#03",
+    "C:frank|nano|02#06",
+    "C:frank|nano|03#05",
+    "V:frank_kill_nano_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "deadpack",
+   "score": 0,
+   "weight": 2,
+   "zh": "他问丹尼是不是被菲尔法克斯造出来的，丹尼拿保密协议挡了回去。他不理解有人为了薪水这样糟蹋身体，觉得丹尼不像雇员，更像信徒。",
+   "ev": [
+    "C:deadpack|frank|02#01",
+    "C:deadpack|frank|02#04",
+    "C:deadpack|frank|03#01",
+    "V:frank_kill_deadpack_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": 0,
+   "weight": 3,
+   "zh": "他当面问孤猎有没有杀过自己身上的哪一部分，孤猎说杀得太多记不清了，他也没生气。但站到对面时，他不会让孤猎屠杀自己的朋友。",
+   "ev": [
+    "C:drifter|frank|01#01",
+    "C:drifter|frank|01#02",
+    "C:drifter|frank|01#05",
+    "V:frank_kill_drifter_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 3,
+   "zh": "他和这位教授处得来，被救了会说欠你一次。他追问哥大医学院的尸体来源，奇能答应活下来就去帮他问。",
+   "ev": [
+    "C:frank|dynamo|01#03",
+    "C:frank|dynamo|02#05",
+    "C:frank|dynamo|02#08",
+    "V:frank_ally_dynamo_clutch_heal_03_hero_3d",
+    "V:frank_kill_dynamo_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 0,
+   "weight": 2,
+   "zh": "他看得出灰爪心里有伤，也听说过对方猎杀怪物。灰爪说现在的“怪物”是个比喻，他直接回：那你就是在杀人。",
+   "ev": [
+    "C:frank|orion|01#01",
+    "C:frank|orion|01#03",
+    "C:frank|orion|03#04",
+    "C:frank|orion|03#05",
+    "V:frank_kill_orion_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 0,
+   "weight": 2,
+   "zh": "岚梦问他的梦是不是自己的，他觉得是。岚梦劝他查清来历后考虑进OSIC，他说会记着；做对手时他只希望她别来烦自己。",
+   "ev": [
+    "C:frank|haze|01#07",
+    "C:frank|haze|01#08",
+    "C:frank|haze|02#04",
+    "C:frank|haze|02#05",
+    "V:frank_kill_haze_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 1,
+   "weight": 1,
+   "zh": "哈雷黛不爱聊天，他正好不介意安静，还会问她是不是有心事。",
+   "ev": [
+    "C:frank|astro|01#02",
+    "C:frank|astro|02#01",
+    "V:frank_kill_astro_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 2,
+   "weight": 3,
+   "zh": "他管炽焱叫阿焱，会跟他讲查案碰壁的糗事。炽焱劝他别老盯着过去，他说自己在努力。",
+   "ev": [
+    "C:frank|inferno|01#02",
+    "C:frank|inferno|01#03",
+    "C:frank|inferno|03#04",
+    "V:frank_ally_inferno_burns_down_objective_01_hero_3d",
+    "V:frank_kill_inferno_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 2,
+   "weight": 3,
+   "zh": "他问同样被造出来的青藤知不知道是谁造了她，青藤说遇到阿若悠一家之前的事不重要。他喜欢和她搭档，青藤约他吃晚饭，他想了想说：吃个热狗？",
+   "ev": [
+    "C:frank|tengu|01#05",
+    "C:frank|tengu|01#06",
+    "C:frank|tengu|03#03",
+    "C:frank|tengu|03#04",
+    "V:frank_ally_tengu_take_objective_with_teather_02_hero_3d",
+    "V:frank_ally_tengu_take_objective_with_teather_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 1,
+   "weight": 3,
+   "zh": "两个死人彼此有些同类的情分。开尔文劝他旅行、写书、找个爱人，他说不听一个在纽约穿派克大衣的人的建议。",
+   "ev": [
+    "C:frank|kelvin|01#05",
+    "C:frank|kelvin|01#06",
+    "C:frank|kelvin|03#02",
+    "V:frank_kill_kelvin_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": 0,
+   "weight": 3,
+   "zh": "盖斯特夫人嫌他是一堆烂肉，却主动说要把当医生的约翰介绍给他维护身体。他想不通：你为什么对我这么好？",
+   "ev": [
+    "C:frank|ghost|02#02",
+    "C:frank|ghost|03#01",
+    "C:frank|ghost|03#03",
+    "C:frank|ghost|03#04",
+    "V:frank_kill_ghost_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -2,
+   "weight": 2,
+   "zh": "劳什叫他“补丁”，还想拿他当诱饵，他当面说对方嘴贱。他承认劳什混账归混账，打架确实有一手。",
+   "ev": [
+    "C:frank|lash|02#05",
+    "C:frank|lash|02#04",
+    "C:frank|lash|03#02",
+    "V:frank_ally_lash_see_massive_stomp_02_hero_3d",
+    "V:frank_kill_lash_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 3,
+   "zh": "他觉得米娜话多又烦人，还说吸血鬼最差劲。但米娜嫌他的缝线手艺烂，答应走一场她的秀就帮他重缝，他同意了。",
+   "ev": [
+    "C:frank|vampirebat|02#01",
+    "C:frank|vampirebat|02#07",
+    "C:frank|vampirebat|02#08",
+    "V:frank_kill_vampirebat_04_hero_3d",
+    "V:frank_kill_vampirebat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 1,
+   "weight": 2,
+   "zh": "他想去下水道翻残肢看有没有配得上的，被告知他们捡到也不会留着，他马上道歉。他还琢磨过自己装一条鼹鼠人的胳膊会怎样。",
+   "ev": [
+    "C:frank|krill|01#03",
+    "C:frank|krill|01#04",
+    "C:frank|krill|01#05",
+    "C:frank|krill|02#02",
+    "V:frank_kill_krill_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nurse",
+   "score": -1,
+   "weight": 2,
+   "zh": "他躲着亥芮护士，觉得她是会把人关进软包病房再丢掉钥匙的那种人。当面他只敢说“是，女士”。",
+   "ev": [
+    "C:nurse|frank|02#05",
+    "C:nurse|frank|01#04",
+    "V:frank_kill_nurse_05_hero_3d",
+    "V:frank_kill_nurse_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 1,
+   "weight": 3,
+   "zh": "佩吉把他当成会走路的推理小说，他有点吃不消。她说看得出他难过、想帮他，他认真地谢了她。",
+   "ev": [
+    "C:bookworm|frank|02#05",
+    "C:bookworm|frank|02#06",
+    "C:bookworm|frank|03#03",
+    "C:bookworm|frank|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ratking",
+   "score": -1,
+   "weight": 3,
+   "zh": "鼠王一见面就骂造他的人变态，他回嘴说你不用这么混蛋。后来他答应鼠王，会温柔地拒绝看上他的瓦莱丽。",
+   "ev": [
+    "C:ratking|frank|01#01",
+    "C:ratking|frank|01#04",
+    "C:ratking|frank|03#07",
+    "C:ratking|frank|03#08",
+    "V:frank_kill_ratking_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": 0,
+   "weight": 3,
+   "zh": "柒夸他造得精妙，他立刻问对方有没有造过像他这样的人，柒否认了。他猜自己的躯干也许和柒一样，被政府抹掉过灵魂。",
+   "ev": [
+    "C:frank|gigawatt|01#01",
+    "C:frank|gigawatt|01#02",
+    "C:frank|gigawatt|01#03",
+    "C:frank|gigawatt|03#05",
+    "V:frank_ally_gigawatt_multi_kill_ult_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chessmaster",
+   "score": 1,
+   "weight": 2,
+   "zh": "所罗门提醒他守护神的话未必全真，他说半真半假也够他往下查。所罗门夸他选了难走的路，他挺领情。",
+   "ev": [
+    "C:chessmaster|frank|02#01",
+    "C:chessmaster|frank|02#04",
+    "C:chessmaster|frank|03#03",
+    "C:chessmaster|frank|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": 0,
+   "weight": 3,
+   "zh": "门侍请他去巴隆妮斯，说酒店裁缝能补他掉下来的零件，他觉得那地方太高档。他认定门侍绝不是普通门童。",
+   "ev": [
+    "C:frank|doorman|01#01",
+    "C:frank|doorman|01#02",
+    "V:frank_kill_doorman_03_hero_3d",
+    "V:frank_kill_doorman_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": 2,
+   "weight": 4,
+   "zh": "阿紫是在写生课上画他的人，两人说话很随便。他托她介绍纹身师，也不明白她明明知道父母是谁，为什么不联系。打倒她时他说欠她一次坐着当模特。",
+   "ev": [
+    "C:artist|frank|01#01",
+    "C:artist|frank|02#05",
+    "C:artist|frank|03#03",
+    "V:frank_kill_artist_01_hero_3d",
+    "V:frank_kill_artist_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -1,
+   "weight": 2,
+   "zh": "蝰邪约他去小巷里，他说不太想。蝰邪羡慕他能随时换手换指纹，他解释说自己不会随便换零件。打倒她后他说总算能让她闭嘴了。",
+   "ev": [
+    "C:frank|viper|01#03",
+    "C:frank|viper|01#04",
+    "C:frank|viper|02#03",
+    "C:frank|viper|02#04",
+    "V:frank_kill_viper_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -2,
+   "weight": 3,
+   "zh": "大和当面说他是不该存在的怪物，他听烦了让她闭嘴，还反问：你要怎样，杀了我？",
+   "ev": [
+    "C:yamato|frank|01#01",
+    "C:yamato|frank|01#05",
+    "C:yamato|frank|01#06",
+    "C:yamato|frank|01#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": 0,
+   "weight": 2,
+   "zh": "他羡慕阿波罗清楚自己从哪来，又觉得太清楚也有毛病。他说动手杀阿波罗的那部分身体可能是伊克斯亚人的。",
+   "ev": [
+    "V:frank_kill_fencer_01_hero_3d",
+    "V:frank_kill_fencer_02_hero_3d",
+    "V:frank_kill_fencer_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 1,
+   "weight": 3,
+   "zh": "他本来盼着这位布莱克莫的死灵法师能帮上忙，打算仪式结束后去找她，只是很怕她那只手。",
+   "ev": [
+    "V:frank_kill_necro_05_hero_3d",
+    "V:frank_kill_necro_04_hero_3d",
+    "V:frank_kill_necro_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 1,
+   "weight": 2,
+   "zh": "他感激麦金妮护着自己，想请她喝一杯。她会造东西，所以打倒她时他嘀咕了一句：希望她不是造我的人。",
+   "ev": [
+    "V:frank_ally_forge_clutch_heal_01_hero_3d",
+    "V:frank_ally_forge_clutch_heal_03_hero_3d",
+    "V:frank_kill_forge_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 1,
+   "weight": 2,
+   "zh": "他看得出口袋背着心魔，换个日子会祝TA好运。比波普听他说“不是每个人的父母都是好人”，就猜他跟口袋聊过。",
+   "ev": [
+    "V:frank_kill_synth_04_hero_3d",
+    "V:frank_kill_synth_03_hero_3d",
+    "C:frank|bebop|02#02",
+    "C:frank|bebop|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 1,
+   "weight": 2,
+   "zh": "他不愿意打小孩。杀了雷姆之后他说：我知道自己是怪物，可是这也太……",
+   "ev": [
+    "V:frank_kill_familiar_02_hero_3d",
+    "V:frank_kill_familiar_03_hero_3d",
+    "V:frank_kill_familiar_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": 1,
+   "weight": 2,
+   "zh": "他羡慕西尔芙只要应付两个自己，也拿她提醒自己别放弃。",
+   "ev": [
+    "V:frank_kill_werewolf_01_hero_3d",
+    "V:frank_kill_werewolf_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 1,
+   "weight": 2,
+   "zh": "他觉得魔液根本不知道自己卷进了什么，劝他回家。被魔方包住时，他难得感觉不到疼。",
+   "ev": [
+    "V:frank_kill_viscous_01_hero_3d",
+    "V:frank_kill_viscous_02_hero_3d",
+    "V:frank_ally_viscous_clutch_cube_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -1,
+   "weight": 2,
+   "zh": "他觉得跟狂热分子讲不通道理，也知道诛邪者还会再来。他叫得出对方姓 Rourke。",
+   "ev": [
+    "V:frank_kill_priest_05_hero_3d",
+    "V:frank_kill_priest_04_hero_3d",
+    "V:frank_kill_priest_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -1,
+   "weight": 1,
+   "zh": "他没心情陪悖论玩花样，觉得她很烦。",
+   "ev": [
+    "V:frank_kill_chrono_03_hero_3d",
+    "V:frank_kill_chrono_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 2,
+   "zh": "他说比利是个火气很大的小个子，宁可去对付劳什。他还怀疑比利会啃他的胳膊。",
+   "ev": [
+    "V:frank_kill_punkgoat_01_hero_3d",
+    "V:frank_kill_punkgoat_02_hero_3d",
+    "V:frank_kill_punkgoat_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 0,
+   "weight": 2,
+   "zh": "他佩服希弗打不死又快，也不怕他的刀：能怎样，让我漏点防腐液？",
+   "ev": [
+    "V:frank_ally_shiv_multikill_03_hero_3d",
+    "V:frank_kill_shiv_02_hero_3d",
+    "V:frank_kill_shiv_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": 0,
+   "weight": 1,
+   "zh": "他嫌两人想把自己变成兔子，还劝他们去做心理咨询。",
+   "ev": [
+    "V:frank_kill_magician_04_hero_3d",
+    "V:frank_kill_magician_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 0,
+   "weight": 1,
+   "zh": "他受不了那么多亮粉，但打倒赛凌还是道了歉，说自己也有要为之而战的人。",
+   "ev": [
+    "V:frank_kill_unicorn_01_hero_3d",
+    "V:frank_kill_unicorn_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 0,
+   "weight": 1,
+   "zh": "他去过怀俄明，告诉蜃景那地方不值得要。",
+   "ev": [
+    "V:frank_kill_mirage_03_hero_3d",
+    "V:frank_kill_mirage_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 0,
+   "weight": 1,
+   "zh": "他庆幸薇妲的狙击枪在自己这边，做对手时说她该挑好一点的朋友。",
+   "ev": [
+    "V:frank_ally_hornet_far_snipe_03_hero_3d",
+    "V:frank_kill_hornet_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": 0,
+   "weight": 1,
+   "zh": "他把沃督当成一台杀戮机器，知道打倒一次对方还会回来。",
+   "ev": [
+    "V:frank_ally_warden_big_ult_03_hero_3d",
+    "V:frank_kill_warden_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -1,
+   "weight": 1,
+   "zh": "他不吃灵魅吓唬人那一套，说她该押自己赢。",
+   "ev": [
+    "V:frank_kill_wraith_04_hero_3d",
+    "V:frank_kill_wraith_03_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "npc:new_victor_creator",
+   "b": "frank",
+   "type": "creator",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "有人用几具尸体把他拼成了活人。他醒来时不知道对方是谁，也不知道为什么，参加仪式就是为了弄清这件事。",
+   "ev": [
+    "L:frank::no knowledge of his creator, why he was made, and whom he is made of",
+    "V:frank_select_07_hero_3d",
+    "V:frank_select_10_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "nano",
+   "b": "frank",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "卡厉可问过他：要是你身上有一部分属于我杀的人，你介意吗？杀他之后她又说有一块看着眼熟。她还说他有危险，约好仪式之后谈。她没有承认，也没说那是谁。",
+   "ev": [
+    "C:frank|nano|02#03",
+    "C:frank|nano|02#05",
+    "C:frank|nano|02#06",
+    "V:nano_kill_frank_01_hero_3d",
+    "C:frank|nano|03#05"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "artist",
+   "b": "frank",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "维克多是阿紫写生课的裸体模特，她说他是自己最喜欢的一个。阿紫答应帮他介绍纹身师。",
+   "ev": [
+    "C:artist|frank|01#01",
+    "C:artist|frank|01#02",
+    "V:artist_kill_frank_01_hero_3d",
+    "V:artist_portrait_frank_01_ability_3d",
+    "C:artist|frank|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "bebop",
+   "b": "frank",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "两个都是被造出来的。比波普坚持仪式后带他去见雪莉小姐，说我们这种人要抱团。",
+   "ev": [
+    "C:frank|bebop|01#04",
+    "C:frank|bebop|01#06",
+    "C:frank|bebop|01#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "frank",
+   "type": "ally",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "盖斯特夫人说他没人维护只会越来越糟，答应仪式结束后介绍约翰医生给他，还叮嘱他别说出去。",
+   "ev": [
+    "C:frank|ghost|03#01",
+    "C:frank|ghost|03#03",
+    "C:frank|ghost|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "vampirebat",
+   "b": "frank",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "两人谈好条件：他给米娜走一场秀，米娜帮他把缝线重做。",
+   "ev": [
+    "C:frank|vampirebat|02#06",
+    "C:frank|vampirebat|02#07",
+    "C:frank|vampirebat|02#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "frank",
+   "type": "ally",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "婆婆介绍苏荷区的纹身师帮他认身上的符号，并要他保证，有别的灵魂来抢身体时死也不让。",
+   "ev": [
+    "C:baba|frank|02#03",
+    "C:baba|frank|03#07",
+    "C:baba|frank|03#10"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "atlas",
+   "b": "frank",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "维克多请亚伯兰查自己的身世，条件是先帮他把守护神召唤出来。",
+   "ev": [
+    "C:frank|atlas|01#03",
+    "C:frank|atlas|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "dynamo",
+   "b": "frank",
+   "type": "ally",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "奇能答应活下来就去哥大医学院问清楚尸体的来源。",
+   "ev": [
+    "C:frank|dynamo|02#05",
+    "C:frank|dynamo|02#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "tengu",
+   "b": "frank",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "青藤约他仪式后吃晚饭，做对手时也说之后会帮他。维克多喜欢和她搭档，说不用一个人干活挺好。",
+   "ev": [
+    "C:frank|tengu|03#03",
+    "V:tengu_kill_frank_03_hero_3d",
+    "V:frank_ally_tengu_take_objective_with_teather_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "frank",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "两人本来就熟：炽焱会问他查出点什么没有，他叫炽焱阿焱，给他讲密尔沃基那趟白跑的路。",
+   "ev": [
+    "C:frank|inferno|03#01",
+    "C:frank|inferno|03#04",
+    "C:frank|inferno|01#02"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "kelvin",
+   "b": "frank",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "两人都是活死人，开尔文希望死人能抱团，也祝他查到真相。",
+   "ev": [
+    "C:frank|kelvin|01#01",
+    "V:kelvin_kill_frank_02_hero_3d",
+    "V:frank_kill_kelvin_01_hero_3d",
+    "V:kelvin_kill_frank_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "bookworm",
+   "b": "frank",
+   "type": "ally",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "佩吉主动要帮他查身世，因为她懂那种难过。",
+   "ev": [
+    "C:bookworm|frank|03#03",
+    "C:bookworm|frank|03#05",
+    "C:bookworm|frank|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "yamato",
+   "b": "frank",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "大和认为他违背自然，根本不该存在。",
+   "ev": [
+    "C:yamato|frank|01#01",
+    "C:yamato|frank|01#03",
+    "C:yamato|frank|01#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_valerie",
+   "b": "frank",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "鼠王手下的瓦莱丽看上了他。鼠王让他拿出绅士风度，温柔地拒绝她。",
+   "ev": [
+    "C:ratking|frank|03#05",
+    "C:ratking|frank|03#07",
+    "C:ratking|frank|03#08",
+    "V:ratking_use_power1_97_ability_3d"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "new_victor_creator",
+   "en": "Victor's creator (unknown)",
+   "zh": "维克多的创造者（身份不明）",
+   "who_zh": "把几具尸体拼成维克多的人，身份、动机都没有公开。维克多想象过两种可能：一个想要儿子的笨拙科学家，或者一个把战利品缝在一起的连环杀人犯。使者说造他是有目的的，门侍说只是某个科学家一时兴起。",
+   "ev": [
+    "L:frank::no knowledge of his creator",
+    "V:frank_select_06_hero_3d",
+    "V:frank_select_07_hero_3d",
+    "V:patron_male_ally_frank_start_05_announcer",
+    "V:doorman_power4_on_frank_short_ability_3d"
+   ]
+  },
+  {
+   "id": "johann_jr",
+   "en": "Dr. Johann Geist",
+   "zh": "约翰·盖斯特医生",
+   "who_zh": "盖斯特夫人口中当医生的儿子，据说是纽约最好的医生之一。她想请他来维护维克多的身体。",
+   "ev": [
+    "C:frank|ghost|03#01",
+    "C:frank|ghost|03#03"
+   ]
+  },
+  {
+   "id": "shelly",
+   "en": "Miss Shelly",
+   "zh": "雪莉小姐",
+   "who_zh": "比波普的创造者。比波普要在仪式后把维克多介绍给她。",
+   "ev": [
+    "C:frank|bebop|01#02",
+    "C:frank|bebop|01#04"
+   ]
+  },
+  {
+   "id": "new_valerie",
+   "en": "Valerie",
+   "zh": "瓦莱丽",
+   "who_zh": "鼠王的老鼠子民之一，心思活络，看上了维克多。",
+   "ev": [
+    "C:ratking|frank|03#05",
+    "V:ratking_use_power1_97_ability_3d"
+   ]
+  },
+  {
+   "id": "new_soho_tattoo_artist",
+   "en": "Baba's tattoo guy in SoHo",
+   "zh": "苏荷区的纹身师",
+   "who_zh": "婆婆认识的纹身师，以前给女巫团干活，现在自己开店，店名大概叫 The Wizard's Sleeve。婆婆说维克多身上的记号要是有含义，他会知道。",
+   "ev": [
+    "C:baba|frank|02#03",
+    "C:baba|frank|02#05"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:frank_select_07_hero_3d",
+   "zh": "别人说“去见你的造物主吧”，当成威胁。我呢，为了见到我的造物主，什么都肯干。"
+  },
+  {
+   "ev": "V:frank_select_04_hero_3d",
+   "zh": "什么人生的意义先放一边，我只想知道我的左胳膊原来是谁的。"
+  },
+  {
+   "ev": "V:frank_select_06_hero_3d",
+   "zh": "想到造我的人，我脑子里是个不善交际、想要个儿子的科学家。按我这运气，我多半是哪个连环杀人犯会走路的战利品柜。"
+  },
+  {
+   "ev": "V:frank_select_09_hero_3d",
+   "zh": "我讨厌照镜子，看见的是陌生人的眼睛。他到哪儿为止，我从哪儿开始？"
+  },
+  {
+   "ev": "V:frank_upgrade_power1_06_hero_3d",
+   "zh": "我不怕疼。我拿它当武器。"
+  },
+  {
+   "ev": "C:frank|inferno|03#04",
+   "zh": "有一阵我以为左脚是密尔沃基一个手风琴手的，那人被献祭杀了……结果他的脚早就因为坏疽没了。灰狗巴士上那4个小时，我是要不回来了。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "名牌本身由几块颜色、材质、字体都对不上的旧名牌拼成，接缝用订书钉和粗线固定。悬停时接缝轻轻绷开一点又收回去。奇物商人会白送他一包订书钉。",
+   "ev": [
+    "C:frank|tengu|02#02",
+    "V:shopkeeper_hotdog_t4_frank_01_shopkeeper"
+   ]
+  },
+  {
+   "zh": "左胳膊老是自己掉：待机时名牌左下角的胳膊隔一阵就滑落，过一会儿又被装回去。",
+   "ev": [
+    "C:frank|bebop|03#02",
+    "V:frank_unselect_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "悬停时各个部位弹出停尸间的脚趾标签：一只手写“短笛手？”，另一只写“香肠手指强尼？”，左脚写“密尔沃基手风琴手”并被划掉，右臂写“伊克斯亚人？”之类的问号标签。伊克斯亚那张不要指定是哪条胳膊，台词没说。",
+   "ev": [
+    "V:frank_select_08_hero_3d",
+    "C:frank|inferno|03#04",
+    "V:frank_kill_fencer_04_hero_3d"
+   ]
+  },
+  {
+   "zh": "疼痛蓄积：每点他一下，名牌边上的铁丝就多亮一格，蓄满后放出一圈绿色电弧，把相连的关系线都电得一闪。",
+   "ev": [
+    "V:frank_upgrade_power1_10_hero_3d",
+    "V:frank_upgrade_power1_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "连点几下他会散成一堆零件，停一秒，通电，自己拼回来，弹出一句“我总会回来的”。",
+   "ev": [
+    "V:frank_upgrade_power4_05_hero_3d",
+    "V:frank_upgrade_power4_03_hero_3d",
+    "V:frank_use_power4_01_ult_3d"
+   ]
+  },
+  {
+   "zh": "名牌背面是一张阿紫写生课的炭笔速写。和阿紫的关系线高亮时翻过来。",
+   "ev": [
+    "V:artist_kill_frank_01_hero_3d",
+    "V:artist_portrait_frank_02_ability_3d"
+   ]
+  },
+  {
+   "zh": "不穿上衣的梗：佩吉让他永远别穿，比利和西尔芙让他穿上，奇物商人推荐“我爱纽约”T恤。可以做成一件飘过来的T恤，碰到他就被甩开。",
+   "ev": [
+    "C:bookworm|frank|01#03",
+    "V:punkgoat_kill_frank_02_hero_3d",
+    "V:werewolf_kill_frank_02_hero_3d",
+    "V:shopkeeper_hotdog_t4_frank_03_shopkeeper"
+   ]
+  },
+  {
+   "zh": "一面镜子：悬停时照出来的脸和他自己的差一点，眼睛是陌生人的。",
+   "ev": [
+    "V:frank_select_09_hero_3d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 说他在 Jamie West（阿紫的艺术学校）当模特。官方台词只说到写生课，没说在哪所学校，写学校名属于推断。",
+  "wiki 说他右臂是蓝色、可能是伊克斯亚人的手臂。官方台词只有“杀你的那部分我想是伊克斯亚人的”，没说是哪条胳膊。",
+  "wiki 说他的订书枪上刻着 GIGAWATT（柒的内部代号）。官方文本没提这件事，不能当成柒造了他的证据，柒当面否认造过他这样的人 [C:frank|gigawatt|01#03]。",
+  "wiki 记录了大和打倒他时的日语台词，官方英文语音表里只有占位文字，没有引用。"
+ ],
+ "open_questions": [
+  "约翰医生和盖斯特夫人是什么关系，官方台词前后不一：对维克多她说是“儿子” [C:frank|ghost|03#01]，对青藤又说自己有个“孙子” [C:tengu|ghost|01#03]。wiki 认为医生是孙子。以盖斯特夫人的档案为准。",
+  "创造者是谁，官方没有答案，他醒来的停尸间在哪里也没说。下面是全部线索。",
+  "线索1（目的）：隐王和源祖的使者都说他是为了某个目的造出来的 [V:patron_male_ally_frank_start_05_announcer][V:patron_female_ally_frank_start_05_announcer]，门侍却说只是某个科学家一时兴起、满足狂妄 [V:doorman_power4_on_frank_short_ability_3d]。两种说法对不上，使者的话也可能只是劝诱。",
+  "线索2（手艺）：柒说他造得精妙 [C:frank|gigawatt|01#01]，麦金妮说造他的人有本事 [V:forge_kill_frank_02_hero_3d]，灵瓮说造他的人很懂行 [V:spirit_jar_holder_stalls_frank_02_idol]；米娜只嫌缝线手艺差 [C:frank|vampirebat|02#01]。",
+  "线索3（刺青）：灵瓮说他身上的刺青很有意思 [V:spirit_jar_holder_stalls_frank_01_idol]，婆婆觉得那些记号可能有含义，懂行的是一个以前给女巫团干活的纹身师 [C:baba|frank|02#03]。",
+  "线索4（见过零件的人）：只有卡厉可说他有一部分眼熟 [V:nano_kill_frank_01_hero_3d]，没说是哪一块。她问过他介不介意身上有一部分属于自己杀的人，被追问时推说看不见他的腿、没法知道 [C:frank|nano|02#03][C:frank|nano|02#05]。她说的“危险”是什么没有下文 [C:frank|nano|03#05]。",
+  "线索5（可能的凶手）：孤猎不否认杀过他身上某部分的原主，只说记不清了 [C:drifter|frank|01#02]。",
+  "线索6（身体原主）：他猜一只手属于短笛手、另一只属于外号“香肠手指强尼”的人 [V:frank_select_08_hero_3d]，动手杀阿波罗的部分是伊克斯亚人的 [V:frank_kill_fencer_04_hero_3d]，躯干的灵魂也许被政府抹掉了 [C:frank|gigawatt|03#05]。都是他自己的猜测，左脚属于手风琴手这条已经查否。",
+  "线索7（灵魂）：婆婆郑重要他保证，有别的灵魂来敲门就拼命抵抗 [C:baba|frank|03#07]。她是只在担心附身，还是知道他身上会发生什么，没有说明。",
+  "排除情况：柒否认造过他这样的人 [C:frank|gigawatt|01#03]，亚伯兰没碰过相关案子 [C:frank|atlas|03#02]。麦金妮夸造他的人有本事，口气像在说别人，基本可以排除。丹尼拿保密协议回避的是自己的来历 [C:deadpack|frank|02#04]，跟维克多无关。",
+  "他身体到底是几个人拼成的、那些人是死后被拼还是活着被拼，他自己也不知道 [V:frank_select_05_hero_3d]。"
+ ]
+}

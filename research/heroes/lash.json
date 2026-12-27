@@ -1,0 +1,1042 @@
+{
+ "code": "lash",
+ "real_name": {
+  "en": "Jacob Lash",
+  "zh": "雅各布·劳什",
+  "ev": [
+   "L:lash::Jacob Lash is an asshole."
+  ]
+ },
+ "identity_zh": "熊坑拳手，自封战神，人见人烦的混蛋",
+ "life": [
+  {
+   "zh": "官方背景故事总共一句话：雅各布·劳什是个混蛋。",
+   "ev": [
+    "L:lash::Jacob Lash is an asshole."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "没上过大学。",
+   "ev": [
+    "V:lash_kill_dynamo_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "好几个人叫他码头装卸工，应该是他的本行。",
+   "ev": [
+    "V:krill_ping_see_lash_02_ping_2d",
+    "V:ghost_kill_lash_02_hero_3d",
+    "V:doorman_power4_on_lash_short_ability_3d",
+    "C:drifter|lash|02#01"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "在地下格斗场熊坑打拳，自称冠军，别人也认这个头衔。",
+   "ev": [
+    "C:gigawatt|lash|03#02",
+    "C:frank|lash|01#03",
+    "V:deadpack_ally_lash_see_massive_stomp_02_hero_3d",
+    "V:fencer_kill_lash_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "输给过比波普一次，他也赢过比波普。这一场败仗谁见了都要拿来说。",
+   "ev": [
+    "C:lash|wraith|02#02",
+    "C:lash|wraith|02#03",
+    "V:lash_kill_bebop_05_hero_3d",
+    "V:bebop_kill_lash_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "比利说他也就三年前红过二十分钟。",
+   "ev": [
+    "V:punkgoat_select_06_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "门多萨放话说他会放水输掉一场，他偏不听，照样打赢，害灵魅赔了一大笔。炽焱说敢对门多萨说不很不容易。",
+   "ev": [
+    "C:lash|wraith|01#01",
+    "C:lash|wraith|01#04",
+    "C:lash|inferno|01#01",
+    "C:lash|inferno|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "在熊坑收拾过赛凌的朋友木头人莱尼，赛凌一直记着。",
+   "ev": [
+    "V:unicorn_kill_lash_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "因为对方是右撇子，就“好心”打断他的左胳膊；还当面说一位母亲的宝宝戴发带难看。他拿这两件事证明自己是慈善家。",
+   "ev": [
+    "C:lash|kelvin|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "从前也用上勾拳，看见比波普用了，从此再也不用，改成飞身踩踏。",
+   "ev": [
+    "V:lash_select_04_hero_3d",
+    "V:lash_upgrade_power2_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "跑去给人体素描班当模特，也想去哥伦比亚学院开一门“如何变得了不起”的课。",
+   "ev": [
+    "V:lash_unselect_10_hero_3d",
+    "C:dynamo|lash|01#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "在还没上线的青藤视觉小说里，门多萨派了一群人来堵他，他打算一个人全收拾掉，青藤出手帮了忙。",
+   "ev": [
+    "N:ivy::He just needs a little bit of time to figure out whose teeth he's gonna kick in first.",
+    "N:ivy::I know it's hard to believe but not everyone is a fan of the Lash."
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "说自己很清楚要许什么愿，但没说是什么。两位使者都许诺让世界承认他的伟大。对比波普放过狠话，要许一个没有比波普的世界。",
+  "ev": [
+   "V:lash_select_12_hero_3d",
+   "V:lash_select_03_hero_3d",
+   "V:patron_male_ally_lash_start_05_announcer",
+   "V:patron_female_ally_lash_start_03_announcer",
+   "C:bebop|lash|02#04"
+  ],
+  "certainty": "implied"
+ },
+ "personality": {
+  "zh": "自大到用第三人称叫自己，嘴贱爱起外号，骨子里很想被人喝彩，输的时候会怀疑自己。",
+  "ev": [
+   "C:lash|inferno|01#02",
+   "C:lash|viscous|02#03",
+   "C:lash|viscous|02#04",
+   "V:lash_sad_08_hero_3d",
+   "V:lash_select_10_hero_3d"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "bear_pit",
+   "role_zh": "拳手，自称冠军",
+   "status": "member",
+   "ev": [
+    "C:frank|lash|01#03",
+    "C:gigawatt|lash|03#02",
+    "V:fencer_kill_lash_04_hero_3d"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "bebop",
+   "score": -3,
+   "weight": 5,
+   "zh": "做什么都要拿他垫背，“我比比波普强的理由”编到了第 87 条。为了赢可以一起打，但说过别让别人先杀了你，得留给我。",
+   "ev": [
+    "V:lash_select_06_hero_3d",
+    "V:lash_select_09_hero_3d",
+    "C:bebop|lash|02#04",
+    "V:lash_ally_bebop_pass_on_zipline_01_hero_3d",
+    "V:lash_killstreak_high_03_hero_announcer",
+    "V:lash_kill_bebop_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -1,
+   "weight": 4,
+   "zh": "被这个狂热粉丝吓得不轻，收过她从牢里寄来的信，当面只敢说“你很棒”。听说她倒下，松了口气。",
+   "ev": [
+    "C:viper|lash|03#02",
+    "C:viper|lash|02#05",
+    "V:lash_ally_viper_killed_in_lane_02_hero_3d",
+    "V:lash_kill_viper_02_hero_3d",
+    "V:lash_kill_viper_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": 0,
+   "weight": 4,
+   "zh": "拿她押错宝的事取笑她，说那不叫赔钱，叫花钱买教训：永远别押劳什输。被提起输给比波普就让她闭嘴。",
+   "ev": [
+    "C:lash|wraith|01#04",
+    "C:lash|wraith|02#05",
+    "V:lash_kill_wraith_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 2,
+   "weight": 3,
+   "zh": "佩服她是全纽约唯一比自己更招门多萨恨的人，难得好声好气，说讲他坏话的都是蠢人。",
+   "ev": [
+    "C:tengu|lash|01#01",
+    "C:tengu|lash|01#03",
+    "C:tengu|lash|01#05",
+    "V:lash_kill_tengu_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 2,
+   "weight": 3,
+   "zh": "一边嘴欠，一边主动说巫妖那只手要是找你麻烦就告诉我，我揍它。觉得这孩子被人利用了。",
+   "ev": [
+    "C:necro|lash|03#03",
+    "C:necro|lash|03#05",
+    "V:lash_kill_necro_03_hero_3d",
+    "V:lash_kill_necro_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 1,
+   "weight": 3,
+   "zh": "知道他替门多萨干过活、又全身而退，好奇他年轻时有多厉害。还是要叫他火柴棍，说他当酒保比打架在行。",
+   "ev": [
+    "C:lash|inferno|02#01",
+    "C:lash|inferno|02#03",
+    "C:lash|inferno|03#01",
+    "C:lash|inferno|03#03",
+    "V:lash_kill_inferno_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 1,
+   "weight": 3,
+   "zh": "热乎乎地跟赛凌套近乎，说好久不见，三句都被“不”挡回来。说莱尼当初该来找他帮忙。",
+   "ev": [
+    "C:unicorn|lash|01#01",
+    "C:unicorn|lash|01#03",
+    "C:unicorn|lash|01#05",
+    "V:lash_kill_unicorn_03_hero_3d",
+    "V:lash_kill_unicorn_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": 1,
+   "weight": 3,
+   "zh": "冲“地球上最危险的女人”这个名头来搭讪，居然约成了事后喝一杯。敌对时又说没人会想念她。",
+   "ev": [
+    "C:nano|lash|03#01",
+    "C:nano|lash|02#05",
+    "C:nano|lash|02#07",
+    "V:lash_kill_nano_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": 0,
+   "weight": 3,
+   "zh": "记不住也懒得记亚伯兰的名字，叫他“小蓝”。对方说赢了以后要揍他一拳，他说欢迎来试。",
+   "ev": [
+    "C:atlas|lash|01#01",
+    "C:atlas|lash|01#03",
+    "C:atlas|lash|01#05",
+    "V:lash_kill_atlas_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 3,
+   "zh": "被说成二流货色，恨不得阿波罗在对面好让他见识见识。以为人家是害羞的粉丝，非要送签名。",
+   "ev": [
+    "C:fencer|lash|01#05",
+    "C:fencer|lash|01#06",
+    "C:fencer|lash|03#03",
+    "V:lash_kill_fencer_02_hero_3d",
+    "V:lash_kill_fencer_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 1,
+   "weight": 3,
+   "zh": "叫他黏液小子，让他给自己当场边医疗助手。被问到既然讨厌人为什么又想让他们喝彩，当场卡壳。",
+   "ev": [
+    "C:lash|viscous|03#01",
+    "C:lash|viscous|03#03",
+    "C:lash|viscous|02#04",
+    "V:lash_ally_viscous_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 1,
+   "weight": 2,
+   "zh": "本来想撩，看见她抱着画了叉的照片像连环杀手，立刻老实了。",
+   "ev": [
+    "C:lash|hornet|03#05",
+    "C:lash|hornet|03#07",
+    "V:lash_kill_hornet_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 1,
+   "weight": 2,
+   "zh": "被麦金妮回敬了个外号，乐得说“我喜欢你”。认定她对自己有意思。",
+   "ev": [
+    "C:lash|forge|01#04",
+    "C:lash|forge|01#05",
+    "C:lash|forge|03#04",
+    "V:lash_kill_forge_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 0,
+   "weight": 2,
+   "zh": "把灰爪当成不肯服老的老头，又想听他说自己够格进拜克斯特协会。给自己立过不打老人的规矩，为他破了例。",
+   "ev": [
+    "C:lash|orion|01#03",
+    "C:lash|orion|02#01",
+    "C:lash|orion|03#02",
+    "V:lash_kill_orion_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 0,
+   "weight": 2,
+   "zh": "夸他胡子漂亮，说两人都是帅哥。被劝对人好点，他说自己彻头彻尾是个慈善家。",
+   "ev": [
+    "C:lash|kelvin|01#01",
+    "C:lash|kelvin|01#03",
+    "C:lash|kelvin|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 1,
+   "weight": 2,
+   "zh": "把两人想象成一部电影的男女主角，看不出她其实在问他最后死不死。打赢她就说联邦探员该把她的位子给自己。",
+   "ev": [
+    "C:haze|lash|02#03",
+    "C:haze|lash|02#05",
+    "C:haze|lash|03#02",
+    "V:lash_kill_haze_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 1,
+   "weight": 2,
+   "zh": "拿她的套索和小镇出身开下流玩笑。她说少开口，不然打掉你的牙，他接受了。",
+   "ev": [
+    "C:astro|lash|01#01",
+    "C:astro|lash|02#03",
+    "C:astro|lash|03#04",
+    "V:lash_kill_astro_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": 0,
+   "weight": 2,
+   "zh": "叫她“绿胳膊莎莉”，被嫌弃也照样贴上去，好奇什么都有的人还想向守护神要什么。",
+   "ev": [
+    "C:ghost|lash|01#01",
+    "C:ghost|lash|01#05",
+    "C:ghost|lash|03#01",
+    "V:lash_kill_ghost_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": 1,
+   "weight": 2,
+   "zh": "用蹩脚日语搭讪，被威胁泼硫酸还说是翻译的问题。打倒她后想把那把刀挂在壁炉上，又说她买不动自己。",
+   "ev": [
+    "C:yamato|lash|01#01",
+    "C:yamato|lash|03#03",
+    "C:yamato|lash|03#05",
+    "V:lash_kill_yamato_04_hero_3d",
+    "V:lash_kill_yamato_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -1,
+   "weight": 2,
+   "zh": "管全国头号通缉犯叫“荧光棒”，被威胁挖眼珠才改口叫柒。骂他自大，完全没觉得在说自己。",
+   "ev": [
+    "C:gigawatt|lash|03#04",
+    "C:gigawatt|lash|03#08",
+    "V:lash_kill_gigawatt_05_hero_3d",
+    "V:lash_kill_gigawatt_06_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 0,
+   "weight": 2,
+   "zh": "想去哥伦比亚学院讲课。拿奇能的太太开玩笑被教训，说自己会帮他把身体弄回来。",
+   "ev": [
+    "C:dynamo|lash|01#01",
+    "C:dynamo|lash|02#01",
+    "C:dynamo|lash|03#01",
+    "V:lash_kill_dynamo_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": 0,
+   "weight": 2,
+   "zh": "给孤猎起外号“杀人流浪汉”。说自己不是喜欢伤人，只是喜欢证明比别人强。",
+   "ev": [
+    "C:drifter|lash|01#01",
+    "C:drifter|lash|01#03",
+    "C:drifter|lash|03#02",
+    "V:lash_kill_drifter_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": 0,
+   "weight": 3,
+   "zh": "不正经地打听有没有漂亮修女，又说漏嘴：熊坑里有个自称诛邪者的派恩神父。担心诛邪者把人杀了。",
+   "ev": [
+    "C:priest|lash|01#03",
+    "C:priest|lash|02#01",
+    "C:priest|lash|02#03",
+    "C:priest|lash|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 0,
+   "weight": 2,
+   "zh": "邀维克多去熊坑打拳，说冠军的奖品就是输给他。叫人家补丁，被指出就是嘴贱，他认了。",
+   "ev": [
+    "C:frank|lash|01#03",
+    "C:frank|lash|02#03",
+    "C:frank|lash|02#05",
+    "C:frank|lash|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": 0,
+   "weight": 2,
+   "zh": "搭讪没成。认定狼人都互相认识，向她打听一个叫吉米的。说她在熊坑撑不过三分钟。",
+   "ev": [
+    "C:werewolf|lash|01#04",
+    "C:werewolf|lash|02#02",
+    "C:werewolf|lash|02#06",
+    "V:lash_kill_werewolf_01_hero_3d",
+    "V:lash_kill_werewolf_02_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "krill",
+   "score": 0,
+   "weight": 2,
+   "zh": "懒得分哪个是莫、哪个是克瑞尔，说自己跟鼹鼠人摔过跤。对话里他自己的台词没有字幕，只看得出两边约了个输赢。",
+   "ev": [
+    "V:lash_kill_krill_01_hero_3d",
+    "V:lash_kill_krill_05_hero_3d",
+    "C:lash|krill|02#02",
+    "C:lash|krill|02#04",
+    "C:lash|krill|02#06"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "doorman",
+   "score": -1,
+   "weight": 2,
+   "zh": "打倒门侍后骂他的酒店烂，叫他红毛。门侍倒是硬着头皮来找他要签名照。",
+   "ev": [
+    "V:lash_kill_doorman_04_hero_3d",
+    "V:lash_kill_doorman_05_hero_3d",
+    "C:doorman|lash|03#01",
+    "C:doorman|lash|03#03"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "bookworm",
+   "score": 1,
+   "weight": 3,
+   "zh": "觉得佩吉人不错，还佩服她念过大学。说等仪式结束教她怎么打架不输。",
+   "ev": [
+    "V:lash_kill_bookworm_01_hero_3d",
+    "V:lash_kill_bookworm_04_hero_3d",
+    "V:lash_kill_bookworm_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 0,
+   "weight": 1,
+   "zh": "把口袋当小孩，让 TA 回家，说这种日子不适合你。",
+   "ev": [
+    "V:lash_kill_synth_01_hero_3d",
+    "V:lash_kill_synth_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 1,
+   "weight": 2,
+   "zh": "喜欢希弗的派头和头发，但英俊混蛋这个位子只容得下他自己一个。",
+   "ev": [
+    "V:lash_kill_shiv_01_hero_3d",
+    "V:lash_kill_shiv_02_hero_3d",
+    "V:lash_ally_shiv_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌比利抢自己惹是生非的名头，说这里容不下两个。",
+   "ev": [
+    "V:lash_kill_punkgoat_01_hero_3d",
+    "V:lash_kill_punkgoat_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": 0,
+   "weight": 1,
+   "zh": "觉得米娜想喝他的血很正常，换他也想喝。",
+   "ev": [
+    "V:lash_kill_vampirebat_01_hero_3d",
+    "V:lash_kill_vampirebat_02_hero_3d",
+    "V:lash_kill_vampirebat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 0,
+   "weight": 2,
+   "zh": "知道蜃景是那沙拉大使的保镖，打倒他后说大使该换人了，镇尼选错了人。",
+   "ev": [
+    "V:lash_kill_mirage_02_hero_3d",
+    "V:lash_kill_mirage_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": 0,
+   "weight": 1,
+   "zh": "搞不懂悖论有什么了不起，叫她鱼缸脑袋。",
+   "ev": [
+    "V:lash_kill_chrono_01_hero_3d",
+    "V:lash_kill_chrono_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 0,
+   "weight": 1,
+   "zh": "分不清雷姆是什么东西，说是长得像鼠又像鸟的怪小孩。",
+   "ev": [
+    "V:lash_kill_familiar_01_hero_3d",
+    "V:lash_kill_familiar_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": 0,
+   "weight": 2,
+   "zh": "叫沃督是个吓人的狠角色，又拿他的打扮开玩笑，说像要去参加换伴派对。",
+   "ev": [
+    "V:lash_ally_warden_pass_on_zipline_01_hero_3d",
+    "V:lash_kill_warden_03_hero_3d",
+    "V:lash_kill_warden_04_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "lash",
+   "b": "bebop",
+   "type": "rival",
+   "dir": "both",
+   "weight": 5,
+   "zh": "熊坑里的死对头，各赢过对方。劳什处处跟他比，比波普说自己只盼赢下仪式时劳什死在里头。",
+   "ev": [
+    "C:lash|wraith|02#02",
+    "V:lash_kill_bebop_05_hero_3d",
+    "C:bebop|lash|03#02",
+    "V:bebop_kill_lash_03_hero_3d",
+    "V:lash_select_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "viper",
+   "b": "lash",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "蝰邪迷恋他，坐牢时给他写信，见面就说他“醒着的时候更好闻”。劳什只想让她别再寄信。",
+   "ev": [
+    "C:viper|lash|01#03",
+    "C:viper|lash|03#01",
+    "C:viper|lash|03#02",
+    "V:lash_kill_viper_02_hero_3d",
+    "V:viper_kill_lash_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:mendoza",
+   "b": "lash",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "门多萨说他会输掉一场，他偏要赢，因此结仇。未上线的青藤视觉小说里，门多萨还派人来堵他。",
+   "ev": [
+    "C:lash|wraith|01#01",
+    "C:lash|inferno|01#01",
+    "C:tengu|lash|01#03",
+    "N:ivy::Did he say Mendoza?"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "lash",
+   "b": "wraith",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "灵魅信了门多萨的话押他输，赔了大钱。两人见面就互相揭短。",
+   "ev": [
+    "C:lash|wraith|01#01",
+    "C:lash|wraith|01#03",
+    "C:lash|wraith|01#04",
+    "C:lash|wraith|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "unicorn",
+   "b": "lash",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "劳什在熊坑打过她的朋友莱尼，她见到劳什只说“不”。",
+   "ev": [
+    "V:unicorn_kill_lash_02_hero_3d",
+    "C:unicorn|lash|01#02",
+    "C:unicorn|lash|01#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "lash",
+   "b": "npc:lenny",
+   "type": "rival",
+   "dir": "both",
+   "weight": 3,
+   "zh": "在熊坑交过手，莱尼吃了亏。劳什后来说他当初该来找自己帮忙。",
+   "ev": [
+    "V:unicorn_kill_lash_02_hero_3d",
+    "V:lash_kill_unicorn_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "lash",
+   "b": "tengu",
+   "type": "ally",
+   "dir": "both",
+   "weight": 3,
+   "zh": "两人都是门多萨的眼中钉。未上线的青藤视觉小说里，她帮他打跑来堵他的人，他答应带她去找门多萨。",
+   "ev": [
+    "C:tengu|lash|01#03",
+    "V:lash_kill_tengu_02_hero_3d",
+    "N:ivy::After we take out these guys, no problem."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "lash",
+   "b": "inferno",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "炽焱敬他敢拒绝门多萨。他在炽焱的酒吧还有账没结。",
+   "ev": [
+    "C:lash|inferno|01#01",
+    "C:lash|inferno|02#01",
+    "V:inferno_ally_lash_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "lash",
+   "b": "npc:lich",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "他看不惯巫妖利用格瑞墓，说那只手敢找麻烦就去揍它。",
+   "ev": [
+    "C:necro|lash|03#03",
+    "V:lash_kill_necro_02_hero_3d",
+    "V:lash_kill_necro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "lash",
+   "b": "necro",
+   "type": "friend",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "认真提出要替她撑腰，她将信将疑地答应了。",
+   "ev": [
+    "C:necro|lash|03#03",
+    "C:necro|lash|03#05",
+    "C:necro|lash|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "lash",
+   "b": "nano",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "约好仪式结束后去喝一杯，卡厉可说“为什么不呢”。",
+   "ev": [
+    "C:nano|lash|02#05",
+    "C:nano|lash|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "lash",
+   "b": "viscous",
+   "type": "ally",
+   "dir": "both",
+   "weight": 3,
+   "zh": "魔液答应在场边给他当医疗助手。",
+   "ev": [
+    "C:lash|viscous|03#01",
+    "C:lash|viscous|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "lash",
+   "b": "atlas",
+   "type": "rival",
+   "dir": "both",
+   "weight": 3,
+   "zh": "亚伯兰说赢了之后要往他脸上来一拳，他应战了。",
+   "ev": [
+    "C:atlas|lash|01#04",
+    "C:atlas|lash|01#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "lash",
+   "b": "krill",
+   "type": "rival",
+   "dir": "both",
+   "weight": 3,
+   "zh": "克瑞尔说仪式后莫很乐意教训他一顿，两边似乎还加了赌注。",
+   "ev": [
+    "C:lash|krill|02#02",
+    "C:lash|krill|02#04",
+    "C:lash|krill|02#06"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "lash",
+   "b": "npc:new_father_payne",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "他认识熊坑里自称诛邪者的派恩神父，诛邪者听说后要去会会这个冒牌货。",
+   "ev": [
+    "C:priest|lash|02#01",
+    "C:priest|lash|02#03",
+    "C:priest|lash|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:coney",
+   "b": "lash",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "赛凌说跟她一起干活的有几个劳什的铁杆粉丝。她自己不是。",
+   "ev": [
+    "C:unicorn|bebop|01#01",
+    "C:unicorn|bebop|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:dion",
+   "b": "lash",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "门侍来求签名照，报出的名字是那沙拉大使，看来是她想要。",
+   "ev": [
+    "C:doorman|lash|03#01",
+    "C:doorman|lash|03#03",
+    "C:doorman|lash|03#05"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "mendoza",
+   "en": "Mendoza",
+   "zh": "门多萨",
+   "who_zh": "想让他打假拳的黑道头子，被他拒绝，从此恨他。",
+   "ev": [
+    "C:lash|wraith|01#01",
+    "C:tengu|lash|01#03"
+   ]
+  },
+  {
+   "id": "lenny",
+   "en": "Blockhead Lenny",
+   "zh": "木头人莱尼",
+   "who_zh": "在熊坑被他打过的人，赛凌的朋友。",
+   "ev": [
+    "V:unicorn_kill_lash_02_hero_3d",
+    "V:lash_kill_unicorn_03_hero_3d"
+   ]
+  },
+  {
+   "id": "lich",
+   "en": "The Lich",
+   "zh": "巫妖",
+   "who_zh": "缠着格瑞墓的那只手，劳什觉得它在利用小孩。",
+   "ev": [
+    "C:necro|lash|03#03",
+    "V:lash_kill_necro_02_hero_3d"
+   ]
+  },
+  {
+   "id": "new_father_payne",
+   "en": "Father Payne",
+   "zh": "派恩神父",
+   "who_zh": "在熊坑打拳、自称诛邪者的人，诛邪者说是骗子。",
+   "ev": [
+    "C:priest|lash|02#01",
+    "C:priest|lash|02#04"
+   ]
+  },
+  {
+   "id": "new_werewolf_jimmy",
+   "en": "Jimmy",
+   "zh": "吉米",
+   "who_zh": "他向西尔芙打听的人，应该是个狼人，西尔芙说不认识。",
+   "ev": [
+    "C:werewolf|lash|02#02",
+    "C:werewolf|lash|02#06"
+   ]
+  },
+  {
+   "id": "dion",
+   "en": "Nashala Dion",
+   "zh": "那沙拉·迪昂",
+   "who_zh": "镇尼大使，门侍替她来要劳什的签名照。",
+   "ev": [
+    "C:doorman|lash|03#03",
+    "C:doorman|lash|03#05"
+   ]
+  },
+  {
+   "id": "new_sandra",
+   "en": "Sandra",
+   "zh": "桑德拉",
+   "who_zh": "米娜认识的人，觉得劳什很性感。",
+   "ev": [
+    "V:vampirebat_kill_lash_01_hero_3d"
+   ]
+  },
+  {
+   "id": "new_sideshow_fans",
+   "en": "Celeste's coworkers",
+   "zh": "赛凌的同事们",
+   "who_zh": "康尼岛杂耍班里有几个劳什的铁杆粉丝，赛凌说他们人都不错。",
+   "ev": [
+    "C:unicorn|bebop|01#01",
+    "C:unicorn|bebop|01#03"
+   ]
+  },
+  {
+   "id": "shelly",
+   "en": "Miss Shelly",
+   "zh": "雪莉小姐",
+   "who_zh": "他记不住名字，叫成 Miss Cheri，嘴上保证她会没事。",
+   "ev": [
+    "C:bebop|lash|01#01",
+    "C:bebop|lash|01#03"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "C:lash|wraith|01#04",
+   "zh": "你那不叫赔钱，叫花钱买了个宝贵的教训：永远别押劳什输。"
+  },
+  {
+   "ev": "V:lash_select_06_hero_3d",
+   "zh": "我比比波普强的第 87 条理由：他是比波普。"
+  },
+  {
+   "ev": "V:lash_select_08_hero_3d",
+   "zh": "我唯一打不着的恶魔，是我自己心里的那些。"
+  },
+  {
+   "ev": "V:lash_select_10_hero_3d",
+   "zh": "我不傻，我知道好多人恨我。说真的这是种诅咒，我实在太牛了，全城每个平庸的家伙都只能怨我。"
+  },
+  {
+   "ev": "C:tengu|lash|02#04",
+   "zh": "青藤，计划就是一串不会发生的事。我们需要的是劳什。"
+  },
+  {
+   "ev": "C:lash|viscous|02#04",
+   "zh": "呃，我……你看，这个……（叹气）这事咱们今天先别往下聊。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "闪亮的卷胡子。悬停时两撇胡子往上一翘，冒一颗星星。“第 26 条理由：只有我有帅得离谱的胡子”。",
+   "ev": [
+    "V:lash_select_05_hero_3d"
+   ]
+  },
+  {
+   "zh": "一张不断翻页的清单“我比比波普强的理由”，翻到第 26 条和第 87 条停一下。点亮和比波普的连线时翻得飞快。",
+   "ev": [
+    "V:lash_select_05_hero_3d",
+    "V:lash_select_06_hero_3d"
+   ]
+  },
+  {
+   "zh": "8x10 签名照，悬停时唰地签上名甩出来。连到阿波罗、门侍时照片飞过去。",
+   "ev": [
+    "V:lash_kill_fencer_04_hero_3d",
+    "C:fencer|lash|03#01",
+    "C:doorman|lash|03#03"
+   ]
+  },
+  {
+   "zh": "点击时名牌从高处砸下来，落地震起灰尘，弹出“BOOSH”。",
+   "ev": [
+    "V:lash_use_power2_11_ability_3d",
+    "C:lash|krill|03#01",
+    "V:lash_upgrade_power2_06_hero_3d"
+   ]
+  },
+  {
+   "zh": "连到蝰邪时，名牌底下塞进一封封从监狱寄来的信，名牌往反方向缩一缩。",
+   "ev": [
+    "C:viper|lash|03#01",
+    "C:viper|lash|03#02",
+    "V:lash_kill_viper_02_hero_3d"
+   ]
+  },
+  {
+   "zh": "六杯含羞草鸡尾酒排成一排，失败状态时倒掉一杯。",
+   "ev": [
+    "V:lash_concerned_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "外号贴纸：小蓝、荧光棒、火柴棍、绿胳膊莎莉、补丁、小麦。悬停到谁的连线就贴到谁头上。",
+   "ev": [
+    "C:atlas|lash|01#05",
+    "C:gigawatt|lash|03#06",
+    "C:lash|inferno|03#03",
+    "C:ghost|lash|01#01",
+    "C:frank|lash|02#05",
+    "C:lash|forge|01#03"
+   ]
+  },
+  {
+   "zh": "绿色的凯尔特人队旗插在角落，纽约人看了都要骂一句。",
+   "ev": [
+    "V:shopkeeper_hotdog_t4_lash_01_shopkeeper",
+    "V:baba_kill_lash_02_hero_3d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 说他把收入的 3% 捐给自己的慈善机构 Lash Back，引用的 lash_select_11、lash_select_13 在官方字幕数据里没有，本档案没有采用。",
+  "wiki 说比波普先赢一次、劳什后来赢回来。官方台词只能确认各赢过，先后没说。",
+  "官方简中把背景故事译成“不是好人”，英文是 asshole，语气重得多。",
+  "wiki 说除了比波普他没输过，依据是别人的语气，官方没有给出战绩。"
+ ],
+ "open_questions": [
+  "他真正的愿望没说，“没有比波普的世界”像是气话。",
+  "他和莫克双雄、西尔芙、门侍的对话，劳什自己的台词都缺字幕，只能从对方的回应猜。赌约内容、吉米是谁都没有定论。",
+  "门多萨派人堵他、青藤帮忙这段来自还没上线的青藤视觉小说支线，以后可能改。",
+  "他和赛凌以前是什么交情不清楚，只听得出很久没见。"
+ ]
+}

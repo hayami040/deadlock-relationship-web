@@ -1,0 +1,24 @@
+// 马布尔山附身科病房：白十字，正中是亥芮医疗包搭扣上那只带尖芒的眼睛（官方立绘；V:nurse_upgrade_power5_02 包里关着病人的痛苦）。绳子是缠紧的绷带，别针固定，里头渗出橙色；出院或离开的人绷带散开；被盯上的末端那只眼睁开了。
+const TAU = Math.PI * 2, h1 = n => { const s = Math.sin(n * 127.1) * 43758.5453; return s - Math.floor(s); };
+const upto = (p, k, n) => { const e = Math.min(1, k) * (n - 1), i = Math.floor(e), f = e - i, o = p.slice(0, i + 1); if (f > .01 && p[i + 1]) o.push([p[i][0] + (p[i + 1][0] - p[i][0]) * f, p[i][1] + (p[i + 1][1] - p[i][1]) * f]); return o; };
+const dir = (p, i) => { const a = p[Math.max(0, i - 1)], b = p[Math.min(p.length - 1, i + 1)], l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1; return [(b[0] - a[0]) / l, (b[1] - a[1]) / l]; };
+const run = (g, q, off) => { g.beginPath(); q.forEach((a, i) => { let x = a[0], y = a[1]; if (off) { const [u, v] = dir(q, i), o = off(i); x -= v * o; y += u * o; } i ? g.lineTo(x, y) : g.moveTo(x, y); }); };
+const ink = (g, w, c) => { g.lineWidth = w; g.strokeStyle = c; g.stroke(); };
+const spot = (g, p, i, f) => { const a = p[i]; if (!a) return; const [u, v] = dir(p, i); g.save(); g.translate(a[0], a[1]); g.rotate(Math.atan2(v, u)); f(); g.restore(); };
+// 断开的绳子分成两截；其余状态整根
+const parts = (p, s) => { const q = upto(p, s.k, s.n); if (s.status !== 'former') return [q]; const m = Math.round(s.n * .5); return [q.slice(0, m), q.slice(m + 6)].filter(a => a.length > 1); };
+const lock = (g, p, s, c) => { if (s.status !== 'prisoner' || s.k < .55) return; const a = p[Math.round((s.n - 1) * .5)]; g.save(); g.translate(a[0], a[1]); g.lineWidth = 9; g.strokeStyle = '#120f0e'; g.beginPath(); g.arc(0, -8, 9, Math.PI, 0); g.stroke(); g.lineWidth = 5; g.strokeStyle = '#D9CBAA'; g.stroke(); g.fillStyle = '#120f0e'; g.fillRect(-17, -9, 34, 28); g.fillStyle = c; g.fillRect(-13, -5, 26, 20); g.fillStyle = '#120f0e'; g.fillRect(-2.5, 0, 5, 10); g.restore(); };
+export default {
+  color: '#E4E0C8',
+  emblem: `<path d="M39 5H81L79 37L115 40V80L81 82L83 115H37L41 82L5 80V40L41 37Z" fill="#ECE6D0" stroke="#120f0e" stroke-width="6" stroke-linejoin="round"/><path d="M81 82L83 115H37L38 102L70 100L71 72L103 70V41L115 40V80Z" fill="#b7b89f"/><path d="M60 14L66 29L80 19L79 36L96 33L87 47L104 53L90 62L102 75L85 75L87 92L73 83L67 99L60 85L50 98L47 82L32 91L35 74L18 73L31 61L17 51L34 47L26 32L42 36L43 19L55 30Z" fill="#F0802A" stroke="#120f0e" stroke-width="5" stroke-linejoin="round"/><path d="M31 58Q60 25 90 58Q60 88 31 58Z" fill="#FFE9B0" stroke="#120f0e" stroke-width="5" stroke-linejoin="round"/><path d="M60 37L69 57L60 78L51 57Z" fill="#120f0e"/>`,
+  cord(g, p, s) { const thin = s.status === 'client' || s.status === 'ally', w = thin ? .6 : s.status === 'leader' ? 1.15 : 1, L = parts(p, s), old = s.status === 'former', A = old ? '#a39e86' : '#ECE6D0', B = old ? '#7b775f' : '#b7b89f'; g.lineCap = 'butt'; g.lineJoin = 'round';
+    L.forEach((q, a) => { run(g, q); ink(g, 21 * w, '#120f0e'); ink(g, 16 * w, A); run(g, q, () => 5.5 * w); ink(g, 5 * w, B);
+      // 一圈压一圈的绷带
+      g.beginPath(); for (let i = 1; i < q.length - 1; i += 2) { const [u, v] = dir(q, i), [x, y] = q[i], h = 8 * w, z = 7 + h1(i) * 5; g.moveTo(x - v * h - u * z, y + u * h - v * z); g.lineTo(x + v * h + u * z, y - u * h + v * z); } ink(g, 2.8, '#55564a');
+      // 渗出来的橙色
+      if (!thin && !old) for (let i = 8; i < q.length - 3; i += 17) { const r = 6.5 + Math.sin(s.t * 2 + i) * 1.3, [x, y] = q[i]; g.beginPath(); g.ellipse(x, y, r * 1.5, r, .4, 0, TAU); g.fillStyle = '#F0802A'; g.fill(); g.beginPath(); g.ellipse(x, y, r * .7, r * .45, .4, 0, TAU); g.fillStyle = '#a8441a'; g.fill(); }
+      if (old && (a ? 1 : s.k > .5)) spot(g, q, a ? 0 : q.length - 1, () => { const d = a ? -1 : 1; g.beginPath(); g.moveTo(-4 * d, 0); g.bezierCurveTo(18 * d, 0, 26 * d, 10, 18 * d, 20); g.bezierCurveTo(10 * d, 30, 22 * d, 36, 30 * d, 30); ink(g, 15, '#120f0e'); ink(g, 10, A); ink(g, 2.4, B); }); });
+    // 别针
+    if (!old && !thin && s.k * (s.n - 1) > 5) spot(g, p, 4, () => { g.rotate(-.25); g.beginPath(); g.moveTo(-15, 5); g.lineTo(13, 5); g.arc(13, 0, 5, Math.PI / 2, -Math.PI / 2, true); g.lineTo(-15, -5); ink(g, 7, '#120f0e'); ink(g, 3.2, '#E3B45C'); g.fillStyle = '#120f0e'; g.fillRect(-20, -9, 11, 18); g.fillStyle = '#E3B45C'; g.fillRect(-17.500, -6.500, 6, 13); });
+    if (s.status === 'target' && s.k > .98) { const a = p[s.n - 6]; g.save(); g.translate(a[0], a[1]); g.beginPath(); for (let i = 0; i < 22; i++) { const t = i / 22 * TAU, r = i % 2 ? 19 : 30 + Math.sin(s.t * 3 + i) * 2; g[i ? 'lineTo' : 'moveTo'](Math.cos(t) * r, Math.sin(t) * r); } g.closePath(); ink(g, 7, '#120f0e'); g.fillStyle = '#F0802A'; g.fill(); g.beginPath(); g.moveTo(-17, 0); g.quadraticCurveTo(0, -18, 17, 0); g.quadraticCurveTo(0, 18, -17, 0); g.fillStyle = '#FFE9B0'; g.fill(); g.fillStyle = '#120f0e'; g.fillRect(-3, -9, 6, 18); g.restore(); } lock(g, p, s, '#E3B45C'); },
+};

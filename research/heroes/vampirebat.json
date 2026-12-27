@@ -1,0 +1,988 @@
+{
+ "code": "vampirebat",
+ "real_name": {
+  "en": "Mina Ha",
+  "zh": "何米娜",
+  "ev": [
+   "L:vampirebat::Mina Ha had it all"
+  ]
+ },
+ "identity_zh": "想当纽约子爵的新血族，时装设计师",
+ "life": [
+  {
+   "zh": "有钱人家的女儿，读的是精英学校，和阿波罗一样是布莱克莫学院校友。",
+   "ev": [
+    "L:vampirebat::rich parents, elite education",
+    "V:vampirebat_kill_fencer_04_hero_3d",
+    "V:fencer_kill_vampirebat_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "16岁生日那天拿着写了 Rosita Lopez 的假证去炽焱的酒吧，被当场拦下，掏钱贿赂也没用。",
+   "ev": [
+    "C:vampirebat|inferno|01#01",
+    "C:vampirebat|inferno|01#03",
+    "V:vampirebat_kill_inferno_02_hero_3d",
+    "C:necro|inferno|01#02",
+    "C:necro|inferno|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "父母给她安排了和菲尔法克斯家继承人艾伦（现在的口袋）的婚事，嫁过去就能从普通有钱人变成美国的顶级豪门。",
+   "ev": [
+    "L:vampirebat::an arranged marriage that would see her ascend from run-of-the-mill upper class to American royalty",
+    "C:vampirebat|synth|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "婚礼还没办，未婚夫遇刺。她哭的不是人，是被夺走的前途，还埋怨杀手为什么不能等到婚礼以后。",
+   "ev": [
+    "L:vampirebat::Then her betrothed was assassinated",
+    "L:vampirebat::not for the life of her fiancé, but for the future that was stolen from her",
+    "L:vampirebat::Why couldn't the killer just wait until after the wedding?"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "她让父母摆平这件事。父母花了一大笔钱，找到一个愿意转化她的血族，拿永生当补偿。",
+   "ev": [
+    "L:vampirebat::she told her parents to fix it",
+    "L:vampirebat::It took a small fortune, but eventually they found a vampire who was willing to turn her"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "她自己说父母把转化这件事搞砸了，现在得从头经营人生。做人时的排场在血族上流圈一文不值，她排在最底层。",
+   "ev": [
+    "V:vampirebat_unselect_03_hero_3d",
+    "L:vampirebat::the clout she held as a human has no weight in vampire high society",
+    "V:vampirebat_select_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "同时是有自己系列的时装设计师，会亲手缝纫。去年时装周口碑很差，柒说她最近两个系列都该让人忘掉。",
+   "ev": [
+    "C:vampirebat|nano|01#03",
+    "C:vampirebat|nano|01#05",
+    "C:vampirebat|gigawatt|02#03",
+    "C:frank|vampirebat|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "几年前在 Kelsey Evans 的游艇派对上见过卡厉可，那时她已经只喝血了。她只觉得对方眼熟。",
+   "ev": [
+    "C:vampirebat|nano|03#01",
+    "C:vampirebat|nano|03#02",
+    "C:vampirebat|nano|03#03",
+    "C:vampirebat|nano|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "如今知道艾伦没死。她怪对方没告诉自己，一口咬定是为了逃避责任才装死；口袋则告诉她，是父亲要杀TA。",
+   "ev": [
+    "C:vampirebat|synth|02#01",
+    "C:vampirebat|synth|03#02",
+    "C:vampirebat|synth|01#02"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "打算借仪式顶掉现任纽约子爵西蒙·帕多纳，同时照样去巴结他。",
+   "ev": [
+    "C:fencer|vampirebat|03#02",
+    "C:fencer|vampirebat|03#03",
+    "V:vampirebat_unselect_07_hero_3d",
+    "C:drifter|vampirebat|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "参加仪式的路上到处拉关系：答应孤猎上位后撤掉对他的追猎令，跟灵魅谈合作，叫阿波罗仪式后找她谈。",
+   "ev": [
+    "C:drifter|vampirebat|01#01",
+    "C:vampirebat|wraith|01#08",
+    "C:fencer|vampirebat|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "一路物色模特和客户：想给阿波罗走秀定装，说好替维克多重新缝线换他走秀，还要给孤猎做一件定制外套。",
+   "ev": [
+    "C:fencer|vampirebat|01#01",
+    "C:fencer|vampirebat|01#03",
+    "C:frank|vampirebat|02#06",
+    "C:frank|vampirebat|02#07",
+    "C:frank|vampirebat|02#08",
+    "C:drifter|vampirebat|03#03",
+    "C:drifter|vampirebat|03#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "见谁都挑衣服的毛病，奇能的外套、薇妲的光脚、佩吉的穿搭都被她嫌弃过。",
+   "ev": [
+    "C:vampirebat|dynamo|03#03",
+    "V:vampirebat_ally_hornet_pass_on_zipline_01_hero_3d",
+    "V:vampirebat_ally_bookworm_pass_on_zipline_01_hero_3d",
+    "V:vampirebat_ping_pre_game_01_ping_2d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "据蝰邪说，她闯过一次时装周，米娜就盘算着要她的命。",
+   "ev": [
+    "V:viper_kill_vampirebat_04_hero_3d"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "motive": {
+  "zh": "当上纽约子爵，掌管纽约的血族。她受够了排在血族圈子最底层，要长老们都看清她的分量。",
+  "ev": [
+   "V:vampirebat_select_10_hero_3d",
+   "V:vampirebat_select_05_hero_3d",
+   "V:vampirebat_select_06_hero_3d",
+   "C:vampirebat|wraith|01#02",
+   "L:vampirebat::She will be the Viscount of New York",
+   "V:patron_female_ally_vampirebat_start_02_announcer"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "骄纵刻薄，势利眼，记仇。对真正有派头或惹不起的人又很会来事。",
+  "ev": [
+   "C:vampirebat|atlas|01#02",
+   "C:vampirebat|doorman|01#02",
+   "C:vampirebat|hornet|02#03",
+   "V:vampirebat_happy_02_hero_3d"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "vampires",
+   "role_zh": "纽约男爵领的新血族，觊觎子爵之位",
+   "status": "member",
+   "ev": [
+    "L:vampirebat::Now a fledgling vampire",
+    "V:vampirebat_select_05_hero_3d",
+    "C:drifter|vampirebat|02#02"
+   ]
+  },
+  {
+   "org": "blackmore",
+   "role_zh": "校友",
+   "status": "former",
+   "ev": [
+    "V:vampirebat_kill_fencer_04_hero_3d",
+    "V:fencer_kill_vampirebat_04_hero_3d"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "atlas",
+   "score": -1,
+   "weight": 1,
+   "zh": "当面说自己尽量不跟穷人讲话，要他乖乖听命令，还嫌他的外套丑。",
+   "ev": [
+    "C:vampirebat|atlas|01#02",
+    "C:vampirebat|atlas|02#01",
+    "C:vampirebat|atlas|02#03",
+    "V:vampirebat_kill_atlas_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": 1,
+   "weight": 3,
+   "zh": "认他是号人物，又是校友，想让他走秀，也想等自己当上子爵后和他打交道。",
+   "ev": [
+    "C:fencer|vampirebat|01#01",
+    "C:fencer|vampirebat|02#01",
+    "C:fencer|vampirebat|02#03",
+    "V:vampirebat_kill_fencer_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": -1,
+   "weight": 1,
+   "zh": "嫌他一身垃圾和机油味，还捎带着说雪莉小姐是穷人，把他惹火了。",
+   "ev": [
+    "C:vampirebat|bebop|01#01",
+    "C:vampirebat|bebop|01#05",
+    "C:vampirebat|bebop|01#06",
+    "V:vampirebat_kill_bebop_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 2,
+   "zh": "叫他羊小子，说他不是什么好人，火气这么大该去找个爱好。",
+   "ev": [
+    "V:vampirebat_kill_punkgoat_02_hero_3d",
+    "V:vampirebat_kill_punkgoat_04_hero_3d",
+    "V:vampirebat_ping_attack_punkgoat_ping_2d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": 1,
+   "weight": 4,
+   "zh": "只把她当派对上见过的体面客人，说换个活法她能当自己的酷阿姨。从头到尾没提过未婚夫遇刺，看样子不知道开枪的就是她。",
+   "ev": [
+    "C:vampirebat|nano|03#01",
+    "C:vampirebat|nano|03#03",
+    "C:vampirebat|nano|02#02",
+    "V:vampirebat_kill_nano_01_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "unicorn",
+   "score": 0,
+   "weight": 2,
+   "zh": "馋她的血，猜是棉花糖加薄荷冰淇淋味。觉得她怪，但有股范儿，头发好看，纹身太丑。",
+   "ev": [
+    "V:vampirebat_kill_unicorn_03_hero_3d",
+    "V:vampirebat_kill_unicorn_04_hero_3d",
+    "V:vampirebat_kill_unicorn_01_hero_3d",
+    "V:vampirebat_kill_unicorn_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": 1,
+   "weight": 3,
+   "zh": "又怕又敬。知道他能把自己撕成两半，所以不照子爵的命令追猎他，还想给这位传奇做外套。",
+   "ev": [
+    "C:drifter|vampirebat|02#04",
+    "C:drifter|vampirebat|01#01",
+    "C:drifter|vampirebat|03#07",
+    "V:vampirebat_ally_drifter_pass_on_zipline_01_hero_3d",
+    "V:vampirebat_kill_drifter_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": -1,
+   "weight": 1,
+   "zh": "笑他聪明却不去赚大钱，更受不了他那件外套，劝他烧了。",
+   "ev": [
+    "C:vampirebat|dynamo|01#01",
+    "C:vampirebat|dynamo|01#03",
+    "C:vampirebat|dynamo|03#03",
+    "V:vampirebat_kill_dynamo_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": -1,
+   "weight": 2,
+   "zh": "拿他的年纪和死去的孙辈开刀，说节哀就去养条狗。他劝过她别去动子爵。",
+   "ev": [
+    "V:vampirebat_kill_orion_04_hero_3d",
+    "V:vampirebat_kill_orion_02_hero_3d",
+    "C:vampirebat|orion|01#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得她把制服和领带穿出了味道，适合走秀。想塞钱收买她，被回绝。",
+   "ev": [
+    "V:vampirebat_ally_haze_big_ult_03_hero_3d",
+    "V:vampirebat_kill_haze_02_hero_3d",
+    "V:vampirebat_kill_haze_01_hero_3d",
+    "C:vampirebat|haze|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": -1,
+   "weight": 1,
+   "zh": "管她叫乡巴佬，拿马库姆惨案当耳旁风，不过夸过她的帽子可爱。",
+   "ev": [
+    "V:vampirebat_kill_astro_05_hero_3d",
+    "V:vampirebat_kill_astro_02_hero_3d",
+    "V:vampirebat_ally_astro_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": -2,
+   "weight": 4,
+   "zh": "16岁生日被他查证件赶出酒吧，记恨到现在，咒他的店关门。",
+   "ev": [
+    "C:vampirebat|inferno|02#01",
+    "C:vampirebat|inferno|02#03",
+    "C:vampirebat|inferno|03#04",
+    "V:vampirebat_kill_inferno_02_hero_3d",
+    "V:vampirebat_kill_inferno_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": -1,
+   "weight": 1,
+   "zh": "嫌他难闻，还拿他全军覆没的北极探险戳他。",
+   "ev": [
+    "V:vampirebat_kill_kelvin_01_hero_3d",
+    "V:vampirebat_kill_kelvin_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": -1,
+   "weight": 5,
+   "zh": "嘴上说恨TA、说TA毁了自己一辈子，又说过因为我爱过你。被反问爱的是不是那个姓，她自己也说不准。",
+   "ev": [
+    "C:vampirebat|synth|01#01",
+    "C:vampirebat|synth|02#03",
+    "C:vampirebat|synth|02#05",
+    "V:vampirebat_kill_synth_01_hero_3d",
+    "V:vampirebat_kill_synth_03_hero_3d",
+    "V:vampirebat_ally_synth_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -1,
+   "weight": 2,
+   "zh": "笑他是被抓去处决的失败者、天底下最俗气的灯。但亲眼看他放完大招，也承认他有点吓人。",
+   "ev": [
+    "C:vampirebat|gigawatt|01#01",
+    "V:vampirebat_kill_gigawatt_04_hero_3d",
+    "V:vampirebat_ally_gigawatt_multi_kill_ult_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": -1,
+   "weight": 2,
+   "zh": "把他当佣人，懒得搭话。其实她知道他是个超凡的存在。",
+   "ev": [
+    "C:vampirebat|doorman|01#02",
+    "C:vampirebat|doorman|02#01",
+    "V:vampirebat_kill_doorman_04_hero_3d",
+    "V:vampirebat_kill_doorman_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -2,
+   "weight": 3,
+   "zh": "吸血鬼猎人，见面先放话敢拿木桩捅她就撕了他喉咙，要他离血族远点。",
+   "ev": [
+    "C:priest|vampirebat|01#01",
+    "C:priest|vampirebat|02#02",
+    "V:vampirebat_kill_priest_05_hero_3d",
+    "V:vampirebat_kill_priest_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 1,
+   "weight": 3,
+   "zh": "损他是尸体小子，却真看上了他的模特潜质，嫌他的缝线太烂，答应亲手重缝。",
+   "ev": [
+    "C:frank|vampirebat|02#01",
+    "C:frank|vampirebat|02#07",
+    "C:frank|vampirebat|03#01",
+    "V:vampirebat_kill_frank_01_hero_3d",
+    "V:vampirebat_kill_frank_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 1,
+   "weight": 2,
+   "zh": "难得客气，因为当了血族就学会要敬重说话老派的老人家。背后还是会说她该穿双鞋。",
+   "ev": [
+    "C:vampirebat|hornet|02#01",
+    "C:vampirebat|hornet|02#03",
+    "C:vampirebat|hornet|03#02",
+    "V:vampirebat_kill_hornet_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -3,
+   "weight": 3,
+   "zh": "最看不上的人，脸、态度、中西部口音全都讨厌。只承认她杀人有一手。",
+   "ev": [
+    "V:vampirebat_kill_viper_05_hero_3d",
+    "V:vampirebat_kill_viper_04_hero_3d",
+    "V:vampirebat_kill_viper_01_hero_3d",
+    "V:vampirebat_ally_viper_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": 1,
+   "weight": 3,
+   "zh": "先嫌她没有自己要的东西，听说她认识时尚编辑和模特，立刻道歉改口要做朋友。心里仍当她是暴发户。",
+   "ev": [
+    "C:vampirebat|wraith|01#06",
+    "C:vampirebat|wraith|01#08",
+    "V:vampirebat_kill_wraith_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": 3,
+   "weight": 3,
+   "zh": "头号偶像。被她打过还说她了不起，生怕没给她留下印象，做梦都想给她做大都会晚宴的礼服。",
+   "ev": [
+    "V:vampirebat_select_01_hero_3d",
+    "V:vampirebat_kill_ghost_02_hero_3d",
+    "V:vampirebat_kill_ghost_05_hero_3d",
+    "V:vampirebat_ally_ghost_pass_on_zipline_01_hero_3d",
+    "V:vampirebat_ally_ghost_see_big_swap_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -1,
+   "weight": 1,
+   "zh": "说他全是嘴上功夫，不过懂 Sandra 为什么觉得他帅。",
+   "ev": [
+    "V:vampirebat_kill_lash_03_hero_3d",
+    "V:vampirebat_kill_lash_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": -2,
+   "weight": 2,
+   "zh": "讨厌她，叫她菲尔法克斯的宠物天才，还酸溜溜地说自己要是肯用功也能当她。",
+   "ev": [
+    "V:vampirebat_ally_forge_pass_on_zipline_01_hero_3d",
+    "V:vampirebat_enemy_forge_destroy_turrets_02_hero_3d",
+    "V:vampirebat_kill_forge_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 0,
+   "weight": 1,
+   "zh": "当他是大使的跑腿，夸他懂得自己的位置。",
+   "ev": [
+    "V:vampirebat_kill_mirage_02_hero_3d",
+    "V:vampirebat_ally_mirage_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": -2,
+   "weight": 3,
+   "zh": "嫌鼹鼠又臭又脏，还怀疑卖她裙子仿货的就是他们。",
+   "ev": [
+    "V:vampirebat_kill_krill_01_hero_3d",
+    "V:vampirebat_kill_krill_05_hero_3d",
+    "V:vampirebat_ally_krill_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": -1,
+   "weight": 1,
+   "zh": "叫她书呆子、行走的时尚灾难。嘴硬说亚瑟王的结局自己也读过。",
+   "ev": [
+    "V:vampirebat_kill_bookworm_01_hero_3d",
+    "V:vampirebat_kill_bookworm_02_hero_3d",
+    "V:vampirebat_ally_bookworm_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": 0,
+   "weight": 1,
+   "zh": "觉得悖论早就过气了，但同队时欣赏她的鬼点子。",
+   "ev": [
+    "V:vampirebat_kill_chrono_02_hero_3d",
+    "V:vampirebat_ally_chrono_swap_to_boss_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": -1,
+   "weight": 1,
+   "zh": "赶小孩一样赶他走，说睡觉是失败者干的事。",
+   "ev": [
+    "V:vampirebat_kill_familiar_02_hero_3d",
+    "V:vampirebat_kill_familiar_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": -1,
+   "weight": 1,
+   "zh": "嫌他的大背头，说拿刀捅人是三年前的潮流。",
+   "ev": [
+    "V:vampirebat_kill_shiv_04_hero_3d",
+    "V:vampirebat_enemy_shiv_unkillable_02_hero_3d",
+    "V:vampirebat_ally_shiv_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": -2,
+   "weight": 1,
+   "zh": "骂她是泼妇，说她野得像没驯过。",
+   "ev": [
+    "V:vampirebat_kill_werewolf_01_hero_3d",
+    "V:vampirebat_kill_werewolf_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": -1,
+   "weight": 1,
+   "zh": "说戏法很蠢，这一家早就没人在意了。",
+   "ev": [
+    "V:vampirebat_kill_magician_01_hero_3d",
+    "V:vampirebat_kill_magician_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": -1,
+   "weight": 2,
+   "zh": "受不了她的好人劲儿，合作过后倒承认她意外地有用。",
+   "ev": [
+    "V:vampirebat_kill_tengu_01_hero_3d",
+    "V:vampirebat_kill_tengu_02_hero_3d",
+    "V:vampirebat_ally_tengu_take_objective_with_teather_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": -1,
+   "weight": 1,
+   "zh": "叫她哥特怪小孩，说死灵术土透了。",
+   "ev": [
+    "V:vampirebat_kill_necro_01_hero_3d",
+    "V:vampirebat_kill_necro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 0,
+   "weight": 1,
+   "zh": "嫌他恶心，被他的方块包住以后又说对皮肤真好。",
+   "ev": [
+    "V:vampirebat_kill_viscous_01_hero_3d",
+    "V:vampirebat_ally_viscous_clutch_cube_01_hero_3d",
+    "V:vampirebat_ally_viscous_clutch_cube_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": -1,
+   "weight": 1,
+   "zh": "说他比血族长老还死板，该先处理一下爸妈留下的问题。",
+   "ev": [
+    "V:vampirebat_kill_warden_01_hero_3d",
+    "V:vampirebat_kill_warden_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": 0,
+   "weight": 1,
+   "zh": "笑她还在挥古董刀，见识过后又庆幸她是队友。",
+   "ev": [
+    "V:vampirebat_kill_yamato_01_hero_3d",
+    "V:vampirebat_kill_yamato_02_hero_3d",
+    "V:vampirebat_ally_yamato_kills_with_hook_03_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "vampirebat",
+   "b": "synth",
+   "type": "love",
+   "dir": "both",
+   "weight": 5,
+   "zh": "包办的未婚夫妻。她要的是菲尔法克斯这个姓，未婚夫中枪后一切落空。现在发现人还活着，她又气又委屈，说自己爱过TA，口袋不信。",
+   "ev": [
+    "L:vampirebat::an arranged marriage",
+    "L:vampirebat::Then she'd have the last name she always dreamed of",
+    "C:vampirebat|synth|02#01",
+    "C:vampirebat|synth|02#03",
+    "C:vampirebat|synth|02#04",
+    "C:vampirebat|synth|02#05",
+    "C:vampirebat|synth|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_mina_parents",
+   "b": "vampirebat",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "有求必应的爸妈。女儿丢了婚事，他们就花钱给她买来永生。她埋怨他们把转化办砸了。",
+   "ev": [
+    "L:vampirebat::she told her parents to fix it",
+    "L:vampirebat::They had to promise their daughter immortality",
+    "V:vampirebat_unselect_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_mina_sire",
+   "b": "vampirebat",
+   "type": "creator",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "收了何家一大笔钱，把她变成血族的那位。官方没有给名字。",
+   "ev": [
+    "L:vampirebat::eventually they found a vampire who was willing to turn her"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "vampirebat",
+   "b": "npc:pardoner",
+   "type": "rival",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "现任纽约子爵。她要取代他，说他马上就过时了，平时又照样去讨好他。",
+   "ev": [
+    "C:fencer|vampirebat|03#01",
+    "C:fencer|vampirebat|03#02",
+    "V:vampirebat_unselect_07_hero_3d",
+    "V:shiv_kill_vampirebat_02_hero_3d",
+    "C:vampirebat|orion|01#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "vampirebat",
+   "b": "nano",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "几年前在 Kelsey Evans 的游艇派对上见过。卡厉可夸她的系列，还想请她做裙子。朝她未婚夫开枪的正是卡厉可，两人的对话里谁也没提这件事。",
+   "ev": [
+    "C:vampirebat|nano|03#01",
+    "C:vampirebat|nano|03#02",
+    "C:vampirebat|nano|03#06",
+    "C:vampirebat|nano|01#03",
+    "C:vampirebat|nano|02#01",
+    "C:nano|synth|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "vampirebat",
+   "b": "inferno",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "16岁生日用假证混进他的酒吧，被他拦下，贿赂也没用，从此进不了门。",
+   "ev": [
+    "C:vampirebat|inferno|01#01",
+    "C:vampirebat|inferno|01#03",
+    "C:vampirebat|inferno|02#02",
+    "V:vampirebat_kill_inferno_02_hero_3d",
+    "C:necro|inferno|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "vampirebat",
+   "b": "drifter",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她答应当上子爵就撤销对孤猎的追猎令，反正他也不会理，留着只显得自己没面子。另外还要给他做件定制外套，他点了头。",
+   "ev": [
+    "C:drifter|vampirebat|01#01",
+    "C:drifter|vampirebat|01#03",
+    "C:drifter|vampirebat|03#03",
+    "C:drifter|vampirebat|03#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "vampirebat",
+   "b": "frank",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "说好了：仪式后她给维克多重新缝线，维克多替她走一场秀。",
+   "ev": [
+    "C:frank|vampirebat|02#06",
+    "C:frank|vampirebat|02#07",
+    "C:frank|vampirebat|02#08",
+    "C:frank|vampirebat|02#10"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "vampirebat",
+   "b": "wraith",
+   "type": "ally",
+   "dir": "both",
+   "weight": 3,
+   "zh": "灵魅拿时尚编辑和模特的人脉换她将来的子爵关系，两人当场说好做朋友。",
+   "ev": [
+    "C:vampirebat|wraith|01#03",
+    "C:vampirebat|wraith|01#05",
+    "C:vampirebat|wraith|01#07",
+    "C:vampirebat|wraith|01#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "punkgoat",
+   "b": "vampirebat",
+   "type": "ally",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "比利讨厌她这种有钱混蛋，但子爵是更老更有钱的混蛋，所以愿意帮她把人拉下来。先说好不当朋友。",
+   "ev": [
+    "C:punkgoat|vampirebat|01#01",
+    "C:punkgoat|vampirebat|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "vampirebat",
+   "b": "ghost",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "狂热粉丝和偶像。盖斯特夫人说她有潜力，有自己的野心，可惜没自己的本事。",
+   "ev": [
+    "V:vampirebat_select_01_hero_3d",
+    "V:vampirebat_kill_ghost_05_hero_3d",
+    "V:ghost_kill_vampirebat_01_hero_3d",
+    "V:ghost_kill_vampirebat_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "vampirebat",
+   "b": "viper",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "蝰邪闯过她的时装周，据蝰邪说她因此起了杀心。她是真的恨蝰邪，蝰邪倒惦记着她的手包，还开玩笑似的要了20块钱。",
+   "ev": [
+    "V:viper_kill_vampirebat_04_hero_3d",
+    "V:vampirebat_kill_viper_04_hero_3d",
+    "V:vampirebat_kill_viper_02_hero_3d",
+    "C:vampirebat|viper|01#01",
+    "C:vampirebat|viper|03#03"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "vampirebat",
+   "b": "krill",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "她认为莫克双雄在卖她裙子的仿货。这是她单方面的说法。",
+   "ev": [
+    "V:vampirebat_kill_krill_01_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "vampirebat",
+   "b": "fencer",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "布莱克莫校友。她想拉他走秀被一口回绝，但谈到她当子爵，他倒祝她长久掌权。",
+   "ev": [
+    "V:vampirebat_kill_fencer_04_hero_3d",
+    "V:fencer_kill_vampirebat_04_hero_3d",
+    "C:fencer|vampirebat|01#06",
+    "C:fencer|vampirebat|03#05"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "pardoner",
+   "en": "Viscount Simon Pardoner",
+   "zh": "西蒙·帕多纳子爵",
+   "who_zh": "现任纽约子爵，统领纽约的血族，米娜要坐的就是他的位子。",
+   "ev": [
+    "V:shiv_kill_vampirebat_02_hero_3d",
+    "V:chessmaster_kill_vampirebat_05_hero_3d",
+    "C:fencer|vampirebat|03#01"
+   ]
+  },
+  {
+   "id": "new_mina_parents",
+   "en": "Mr. and Mrs. Ha",
+   "zh": "何先生和何太太",
+   "who_zh": "米娜的父母，有钱，对女儿百依百顺，花钱替她买来永生。",
+   "ev": [
+    "L:vampirebat::Mr. And Mrs. Ha knew that the only way to appease their daughter",
+    "V:vampirebat_unselect_03_hero_3d"
+   ]
+  },
+  {
+   "id": "new_mina_sire",
+   "en": "The vampire who turned Mina",
+   "zh": "转化米娜的血族",
+   "who_zh": "收钱把米娜变成血族的人，身份不明。米娜说这次转化搞砸了，具体哪里砸了没讲。",
+   "ev": [
+    "L:vampirebat::a vampire who was willing to turn her",
+    "V:vampirebat_unselect_03_hero_3d"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "C:vampirebat|synth|03#02",
+   "zh": "有多尴尬？你跟你以为早死了的未婚夫一起干活，结果人家是装死，因为TA烂透了，还讨厌自由市场，讨厌一切看着像责任的东西。你说有多尴尬？"
+  },
+  {
+   "ev": "V:vampirebat_ally_synth_pass_on_zipline_01_hero_3d",
+   "zh": "臭艾伦，臭围巾，臭箱子，还有TA那臭家人！"
+  },
+  {
+   "ev": "V:vampirebat_select_02_hero_3d",
+   "zh": "不来这儿就得去参加无聊的血族沙龙。跟你说，我可不打算听六个小时的羽管键琴。"
+  },
+  {
+   "ev": "C:vampirebat|atlas|01#02",
+   "zh": "我们当然没见过，我尽量不跟穷人说话。"
+  },
+  {
+   "ev": "V:vampirebat_kill_inferno_02_hero_3d",
+   "zh": "这是还你在我16岁生日那天查我证件。"
+  },
+  {
+   "ev": "V:vampirebat_select_03_hero_3d",
+   "zh": "旧世界留给那帮长老吧，纽约归我玩。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "黑伞撑开当名牌的顶，伞面内侧红色。悬停时伞一转，甩出一群小蝙蝠，她管它们叫亲爱的。",
+   "ev": [
+    "V:vampirebat_upgrade_power4_02_hero_3d",
+    "V:vampirebat_use_power4_02_ult_3d",
+    "V:vampirebat_upgrade_power4_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "名牌背面别着一张做工极差的假证，照片是她，名字写 Rosita Lopez，盖着拒绝入内的红戳。",
+   "ev": [
+    "C:vampirebat|inferno|01#01",
+    "C:vampirebat|inferno|01#03"
+   ]
+  },
+  {
+   "zh": "名字下面有个划掉的姓：何米娜旁边用铅笔练过签名的菲尔法克斯，又被狠狠涂掉。",
+   "ev": [
+    "V:vampirebat_kill_synth_03_hero_3d",
+    "L:vampirebat::the last name she always dreamed of"
+   ]
+  },
+  {
+   "zh": "一个40分钟倒计时，写着距离就任子爵，悬停时开始走。",
+   "ev": [
+    "C:vampirebat|wraith|01#02"
+   ]
+  },
+  {
+   "zh": "名牌边缘做成没锁边的布料毛边，针线自己走两针。柒嘲笑过她的毛边实验。",
+   "ev": [
+    "C:vampirebat|gigawatt|03#05",
+    "C:frank|vampirebat|02#05"
+   ]
+  },
+  {
+   "zh": "红色手包挂在名牌一角，蝰邪的线靠近时手包会往回缩。",
+   "ev": [
+    "C:vampirebat|viper|01#01",
+    "C:vampirebat|viper|01#03"
+   ]
+  },
+  {
+   "zh": "悬停时响起几声羽管键琴，她的头像翻个白眼。",
+   "ev": [
+    "V:vampirebat_select_02_hero_3d"
+   ]
+  },
+  {
+   "zh": "靠近别的名牌时弹出时尚点评小标签，比如给奇能打上烧掉外套。",
+   "ev": [
+    "V:vampirebat_kill_dynamo_01_hero_3d",
+    "V:vampirebat_ping_pre_game_01_ping_2d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 说她父母是新贵，依据只是她的枪叫 New Money。官方背景写的是普通上流社会，她自己还拿新钱笑话灵魅。",
+  "wiki 直接写卡厉可毁了何家的计划，事实没错，但两人的对话和她的台词里都没有她知情的痕迹。",
+  "wiki 说其他血族不会赞成她参加仪式，依据是岚梦一句子爵要欠我们人情，属于推测。"
+ ],
+ "open_questions": [
+  "她知不知道卡厉可就是朝艾伦开枪的人。两人对话里都没提，她只觉得对方眼熟，这里按不知情处理，标 implied。",
+  "她说艾伦是装死。背景故事明写遇刺，口袋也当面解释过父亲要杀TA，她对这次枪击到底信不信没有下文。",
+  "她说不确定自己爱的是不是那个姓，而背景故事说她哭的是前途不是人，两边留着矛盾。",
+  "转化被搞砸具体指什么，没有说明。",
+  "台词里提到的 Sandra 和 Espina 是谁，没有别的资料。",
+  "她和灰爪、岚梦、哈雷黛、开尔文、赛凌、比利、蝰邪的对话有缺句，她自己的话没有收录。"
+ ]
+}

@@ -1,0 +1,1211 @@
+{
+  "code": "dynamo",
+  "real_name": null,
+  "identity_zh": "身体被星际大门毁掉、仍在教书的哥伦比亚教授",
+  "life": [
+    {
+      "zh": "年轻时没少打架，自己说挥拳让他想起念本科的日子，还提过在布里斯托尔打皮纳克尔牌的那些架。",
+      "ev": [
+        "V:dynamo_melee_kill_05_hero_3d",
+        "V:dynamo_parry_02_hero_3d",
+        "C:atlas|dynamo|01#02"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "zh": "和玛拉结婚，马上就是31周年。",
+      "ev": [
+        "C:dynamo|kelvin|03#02",
+        "C:dynamo|kelvin|03#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "中央公园裂开一道时空裂缝，他第一个赶到现场调查，身体当场被原子化，缩成一颗小小的濒死恒星，只剩精神还在。",
+      "ev": [
+        "L:dynamo::when a rift in space and time opened up in central park he was first on the scene to investigate",
+        "L:dynamo::having his body atomized and reduced to a tiny dying star"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "出事大约在50年前：他说过可以“再等50年”，沃督的背景也提到一般人认为超自然力量是50年前来的，并写到中央公园开了门。",
+      "ev": [
+        "V:dynamo_lose_late_02_hero_3d",
+        "L:warden::50 years ago",
+        "L:warden::the portal opened in Central Park"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "zh": "没有放弃教职。他是哥伦比亚学院的终身教授，教神秘形而上学，一边研究自己的状况一边照常上课。",
+      "ev": [
+        "L:dynamo::A tenured professor at Columbia College, Dynamo looks to learn more about his condition while maintaining his class load",
+        "C:punkgoat|dynamo|01#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "他关于星际大门的研究在圈内很有名，连柒都说是靠他铺的路。自己出事以后，他就对星际大门敬而远之。",
+      "ev": [
+        "C:dynamo|gigawatt|02#03",
+        "C:dynamo|orion|03#02",
+        "V:newscaster_headline_16_newscaster"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "去过学者云集的黑堡，在那里和失踪前的开尔文见过面，几年前还和朱利安神父聊过。",
+      "ev": [
+        "C:dynamo|kelvin|01#01",
+        "C:dynamo|kelvin|01#02",
+        "C:priest|dynamo|01#01",
+        "C:priest|dynamo|01#02",
+        "C:priest|dynamo|01#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "曾经是口袋父亲的朋友，也是口袋的教父。口袋中枪后躲了起来，没告诉他自己还活着。",
+      "ev": [
+        "C:dynamo|synth|02#01",
+        "C:dynamo|synth|02#02",
+        "C:dynamo|synth|03#01",
+        "C:dynamo|synth|03#03"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "deeds": [
+    {
+      "zh": "自己设计了手里那把枪，没申请专利。麦金妮听完说“没事，就问问”。",
+      "ev": [
+        "C:dynamo|forge|03#02",
+        "C:dynamo|forge|03#03",
+        "C:dynamo|forge|03#04",
+        "C:dynamo|forge|03#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "OSIC的马洛探员招揽他，隔了一阵又托岚梦来问，他还是没答应，说自己在私营部门挺开心。",
+      "ev": [
+        "C:dynamo|haze|01#01",
+        "C:dynamo|haze|01#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "发现索菲亚上课老睡着，就请她姐姐青藤去谈谈。和青藤打起来时也保证，不会因此影响索菲亚的成绩。",
+      "ev": [
+        "C:dynamo|tengu|02#03",
+        "C:dynamo|tengu|02#05",
+        "V:dynamo_kill_tengu_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "当面警告灵魅别占他学生的便宜，也不许蝰邪进教室向学生卖货。",
+      "ev": [
+        "C:dynamo|wraith|01#03",
+        "C:dynamo|wraith|01#05",
+        "C:viper|dynamo|01#03",
+        "C:viper|dynamo|01#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "接受《纽约神谕报》独家专访，谈星际大门、日食和没有身体的生活。",
+      "ev": [
+        "V:newscaster_headline_16_newscaster"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "视觉小说的一条分支里，他嘴上说两周内办不成，一听每位专家值25万美元捐款，立刻替盖斯特夫人凑齐了晚宴嘉宾。",
+      "ev": [
+        "N:oath::Ah-uh-that's simply impossible",
+        "N:oath::Annnd what a gala it will be!"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "zh": "学会用自己的状况帮人：给队友疗伤、带人瞬移、开黑洞。以前他只当这是诅咒。",
+      "ev": [
+        "V:dynamo_upgrade_power3_08_hero_3d",
+        "V:dynamo_upgrade_power2_03_hero_3d"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "motive": {
+    "zh": "想要回自己的身体。这么多年过去，他觉得玛拉该有一个摸得到心跳、看得见表情的丈夫，也想把身体当结婚纪念日礼物送她。",
+    "ev": [
+      "C:unicorn|dynamo|02#04",
+      "C:dynamo|kelvin|03#06",
+      "C:doorman|dynamo|01#02",
+      "V:dynamo_select_04_hero_3d",
+      "V:dynamo_killstreak_high_02_hero_announcer"
+    ],
+    "certainty": "stated"
+  },
+  "personality": {
+    "zh": "和气乐观，好奇心压不住，爱操心学生。杀了人会道歉，谁说玛拉不好他会翻脸。",
+    "ev": [
+      "L:dynamo::always had an inquisitive mind",
+      "C:dynamo|warden|01#03",
+      "C:dynamo|lash|02#04",
+      "V:dynamo_kill_anyhero_01_hero_3d"
+    ]
+  },
+  "affiliations": [
+    {
+      "org": "columbia",
+      "role_zh": "终身教授，教神秘形而上学",
+      "status": "employee",
+      "ev": [
+        "L:dynamo::A tenured professor at Columbia College",
+        "C:punkgoat|dynamo|01#04"
+      ]
+    }
+  ],
+  "stances": [
+    {
+      "to": "atlas",
+      "score": 1,
+      "weight": 3,
+      "zh": "叫他“侦探”，说自己也会护着他。最惦记的是亚伯兰手里那本书，想等仪式结束借来看看，亚伯兰说顺利的话书就不在了。",
+      "ev": [
+        "C:atlas|dynamo|02#02",
+        "C:atlas|dynamo|03#01",
+        "C:atlas|dynamo|03#02",
+        "V:dynamo_ally_atlas_unkillable_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "fencer",
+      "score": 1,
+      "weight": 2,
+      "zh": "问他是务实还是反社会，因为这个高中生只惦记人脉不惦记舞会。阿波罗肯虚心请教，奇能很意外，也愿意带他，觉得这孩子有潜力。",
+      "ev": [
+        "C:fencer|dynamo|01#05",
+        "C:fencer|dynamo|02#04",
+        "C:fencer|dynamo|02#06",
+        "V:dynamo_kill_fencer_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "bebop",
+      "score": 2,
+      "weight": 2,
+      "zh": "觉得两人都是装在铁壳里的灵魂，很有共同语言。夸比波普有礼貌，说他的制造者该为这个儿子骄傲。",
+      "ev": [
+        "C:bebop|dynamo|01#04",
+        "C:bebop|dynamo|02#02",
+        "C:bebop|dynamo|03#01",
+        "C:bebop|dynamo|03#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "punkgoat",
+      "score": -1,
+      "weight": 2,
+      "zh": "比利说大学是骗钱的，奇能当场反驳，还提出可以找人监考来场数学比试。背后说他是个糟糕的榜样，光会生气不等于有意思。",
+      "ev": [
+        "C:punkgoat|dynamo|01#02",
+        "C:punkgoat|dynamo|02#04",
+        "V:dynamo_kill_punkgoat_01_hero_3d",
+        "V:dynamo_kill_punkgoat_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "nano",
+      "score": -1,
+      "weight": 3,
+      "zh": "卡厉可连他老婆叫什么、去过黑堡都一清二楚，他被弄得发毛，警告她别替他决定该担心什么。知道她是离开拜克斯特协会的职业杀手。",
+      "ev": [
+        "C:nano|dynamo|01#02",
+        "C:nano|dynamo|01#06",
+        "C:nano|dynamo|02#03",
+        "C:nano|dynamo|02#04",
+        "C:nano|dynamo|03#01",
+        "C:nano|dynamo|03#02",
+        "V:dynamo_kill_nano_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "unicorn",
+      "score": 2,
+      "weight": 2,
+      "zh": "主动说会护着她，也愿意跟她讲心里话：他觉得玛拉该有一个摸得到心跳、看得见表情的丈夫。打倒她会很内疚。",
+      "ev": [
+        "C:unicorn|dynamo|01#01",
+        "C:unicorn|dynamo|02#04",
+        "V:dynamo_kill_unicorn_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "drifter",
+      "score": -2,
+      "weight": 3,
+      "zh": "孤猎问出玛拉的名字，转头说仪式失败玛拉就会替他死，还拿他的学生开吃人玩笑。奇能说这东西是邪恶的，是个怪物。",
+      "ev": [
+        "C:drifter|dynamo|01#06",
+        "C:drifter|dynamo|01#07",
+        "C:drifter|dynamo|03#02",
+        "C:drifter|dynamo|03#03",
+        "V:dynamo_kill_drifter_01_hero_3d",
+        "V:dynamo_kill_drifter_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "necro",
+      "score": 1,
+      "weight": 3,
+      "zh": "操心她逃课，劝她考法学院，把死灵术当业余爱好。被问是不是她爸妈的朋友，他只回了句“看你怎么定义朋友”。",
+      "ev": [
+        "C:necro|dynamo|02#03",
+        "C:necro|dynamo|03#03",
+        "C:necro|dynamo|03#04",
+        "C:necro|dynamo|03#05",
+        "V:dynamo_kill_necro_05_hero_3d"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "to": "orion",
+      "score": 1,
+      "weight": 3,
+      "zh": "敬重他的箭术，还说仪式结束有份砂锅菜给他留着。还邀他带上太太一起去南伊克斯亚玩，被灰爪婉拒。",
+      "ev": [
+        "C:dynamo|orion|03#04",
+        "C:dynamo|orion|03#05",
+        "V:dynamo_ally_orion_far_shot_02_hero_3d",
+        "V:dynamo_ally_orion_missile_stops_ult_02_hero_3d",
+        "V:dynamo_kill_orion_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "haze",
+      "score": 0,
+      "weight": 3,
+      "zh": "替上司马洛来问他要不要接受那份邀请，他说自己在私营部门待得挺好。对睡魔作战队人数多到能成一个“作战队”感到不安。",
+      "ev": [
+        "C:dynamo|haze|01#01",
+        "C:dynamo|haze|01#04",
+        "C:dynamo|haze|02#01",
+        "C:dynamo|haze|02#05",
+        "V:dynamo_kill_haze_06_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "astro",
+      "score": 1,
+      "weight": 2,
+      "zh": "听说过梅肯的惨案，盼她抓到凶手。觉得要是游吟杀手真在纽约，城里用得上她的本事。",
+      "ev": [
+        "C:dynamo|astro|01#01",
+        "C:dynamo|astro|03#01",
+        "C:dynamo|astro|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "inferno",
+      "score": 2,
+      "weight": 3,
+      "zh": "炽焱说活下来就算欠他一个人情，他只求对方陪自己去帽子店挑顶帽子，炽焱一口答应。",
+      "ev": [
+        "C:dynamo|inferno|02#01",
+        "C:dynamo|inferno|02#02",
+        "C:dynamo|inferno|02#03",
+        "C:dynamo|inferno|02#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "tengu",
+      "score": 2,
+      "weight": 4,
+      "zh": "青藤的妹妹索菲亚是他的学生。他私下告诉青藤索菲亚上课总睡着、说打工太累，请她去谈谈，还主动提出给青藤写推荐信。",
+      "ev": [
+        "C:dynamo|tengu|02#01",
+        "C:dynamo|tengu|02#03",
+        "C:dynamo|tengu|02#05",
+        "C:dynamo|tengu|03#03",
+        "V:dynamo_kill_tengu_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "kelvin",
+      "score": 3,
+      "weight": 4,
+      "zh": "老朋友，也是开尔文的书迷。开尔文失踪前两人在黑堡见过，现在一起为拿回自己的人生而战。偶尔会把他叫成“凯文”。",
+      "ev": [
+        "C:dynamo|kelvin|01#01",
+        "C:dynamo|kelvin|01#02",
+        "C:dynamo|kelvin|01#04",
+        "C:dynamo|kelvin|02#01",
+        "C:dynamo|kelvin|02#02",
+        "V:dynamo_kill_kelvin_02_hero_3d",
+        "V:dynamo_ally_kelvin_clutch_heal_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "ghost",
+      "score": -1,
+      "weight": 4,
+      "zh": "当面客气，看出她的束缚结界快撑不住，提醒她早点处理。背后说她是个邪恶的女人，世上没她会安全一点。",
+      "ev": [
+        "C:dynamo|ghost|02#01",
+        "C:dynamo|ghost|02#03",
+        "V:dynamo_kill_ghost_01_hero_3d",
+        "V:dynamo_kill_ghost_02_hero_3d",
+        "V:dynamo_kill_ghost_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "lash",
+      "score": -1,
+      "weight": 2,
+      "zh": "受不了他拿玛拉开玩笑，当场要求他尊重自己的太太。说他是个自大狂，该学学谦虚。",
+      "ev": [
+        "C:dynamo|lash|02#02",
+        "C:dynamo|lash|02#04",
+        "V:dynamo_kill_lash_01_hero_3d",
+        "V:dynamo_kill_lash_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "forge",
+      "score": 1,
+      "weight": 3,
+      "zh": "欣赏她的脑子，问过她愿不愿意来当兼职教授，也谢绝了她升级身体的提议。认为她给菲尔法克斯干活是浪费才华。",
+      "ev": [
+        "C:dynamo|forge|01#04",
+        "C:dynamo|forge|02#01",
+        "V:dynamo_kill_forge_01_hero_3d",
+        "V:dynamo_kill_forge_02_hero_3d",
+        "V:dynamo_kill_forge_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "vampirebat",
+      "score": -1,
+      "weight": 2,
+      "zh": "想请她去同事那门讲血族的课上做嘉宾，被一口回绝，还被嫌外套丢太太的脸。觉得她对人刻薄得漫不经心。",
+      "ev": [
+        "C:vampirebat|dynamo|02#01",
+        "C:vampirebat|dynamo|02#04",
+        "C:vampirebat|dynamo|03#03",
+        "C:vampirebat|dynamo|03#04",
+        "V:dynamo_kill_vampirebat_02_hero_3d",
+        "V:dynamo_kill_vampirebat_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "mirage",
+      "score": 1,
+      "weight": 3,
+      "zh": "早就想和镇尼聊聊。答应带他和那沙拉参观哥伦比亚，两人还都喜欢纽约的图书馆。",
+      "ev": [
+        "C:dynamo|mirage|01#01",
+        "C:dynamo|mirage|02#01",
+        "C:dynamo|mirage|02#02",
+        "C:dynamo|mirage|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "krill",
+      "score": 1,
+      "weight": 3,
+      "zh": "托他们给玛拉找一本珍本书当结婚纪念日礼物，克里尔接下了这单。为了不让他们去威胁招生办，他改口说能找人问问莫想旁听的陶艺课。",
+      "ev": [
+        "C:dynamo|krill|01#03",
+        "C:dynamo|krill|01#05",
+        "C:dynamo|krill|01#06",
+        "C:dynamo|krill|03#03",
+        "C:dynamo|krill|03#05",
+        "C:dynamo|krill|03#08"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "bookworm",
+      "score": 1,
+      "weight": 2,
+      "zh": "觉得她是个正派姑娘，很高兴搭档不是杀人狂，也喜欢她用天赋让孩子们感受故事的力量。打倒她会难过到第二天。",
+      "ev": [
+        "C:bookworm|dynamo|01#01",
+        "C:bookworm|dynamo|01#03",
+        "C:bookworm|dynamo|03#01",
+        "V:dynamo_kill_bookworm_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "chrono",
+      "score": 1,
+      "weight": 3,
+      "zh": "对悖论组织着迷，带玛拉去看过他们上一次快闪展，悖论答应下次一定让他进场。但也直问她为什么老偷东西。",
+      "ev": [
+        "C:dynamo|chrono|02#01",
+        "C:dynamo|chrono|02#03",
+        "C:dynamo|chrono|02#04",
+        "C:dynamo|chrono|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "synth",
+      "score": 3,
+      "weight": 4,
+      "zh": "他是口袋的教父，一直叫TA艾伦。怪TA没告诉自己还活着，说早知道一定会帮忙，好在现在能陪着了。",
+      "ev": [
+        "C:dynamo|synth|03#01",
+        "C:dynamo|synth|03#03",
+        "C:dynamo|synth|03#05",
+        "V:dynamo_ally_synth_pass_on_zipline_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "familiar",
+      "score": 2,
+      "weight": 2,
+      "zh": "被雷姆的傻问题逗得认真逐条作答，觉得这小家伙很迷人。认为对面在利用雷姆，抱歉没能帮上忙。",
+      "ev": [
+        "C:familiar|dynamo|01#03",
+        "C:familiar|dynamo|01#05",
+        "C:familiar|dynamo|01#07",
+        "V:dynamo_kill_familiar_01_hero_3d",
+        "V:dynamo_kill_familiar_04_hero_3d",
+        "V:dynamo_kill_familiar_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "gigawatt",
+      "score": -2,
+      "weight": 4,
+      "zh": "发现自己的星际大门研究给柒铺了路，只觉得可怕。好奇他的灵魂怎么没被抹掉，但不肯承认两人是一类人。柒死了他会说谢天谢地。",
+      "ev": [
+        "C:dynamo|gigawatt|02#03",
+        "C:dynamo|gigawatt|02#04",
+        "C:dynamo|gigawatt|03#01",
+        "C:dynamo|gigawatt|03#05",
+        "V:dynamo_kill_gigawatt_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "shiv",
+      "score": 1,
+      "weight": 2,
+      "zh": "私下觉得他酷毙了，也佩服拜克斯特协会做的事。嘴上又说他是花架子的典型。",
+      "ev": [
+        "V:dynamo_ally_shiv_pass_on_zipline_01_hero_3d",
+        "V:dynamo_kill_shiv_03_hero_3d",
+        "V:dynamo_kill_shiv_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "werewolf",
+      "score": 0,
+      "weight": 2,
+      "zh": "说狼人症是种迷人的病，被她怼了回来，连忙道歉。觉得她吓人，但劝她现在改也不晚。",
+      "ev": [
+        "C:werewolf|dynamo|02#01",
+        "C:werewolf|dynamo|02#03",
+        "V:dynamo_kill_werewolf_01_hero_3d",
+        "V:dynamo_kill_werewolf_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "magician",
+      "score": 0,
+      "weight": 2,
+      "zh": "觉得他们俩要的不是守护神，是婚姻咨询，也真心盼两人能和好。",
+      "ev": [
+        "V:dynamo_kill_magician_04_hero_3d",
+        "V:dynamo_kill_magician_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "doorman",
+      "score": 1,
+      "weight": 2,
+      "zh": "还能吃东西那会儿，很爱去巴隆妮斯吃周日早午餐。对门侍又怕又好奇，各占一半。",
+      "ev": [
+        "C:doorman|dynamo|02#01",
+        "V:dynamo_kill_doorman_04_hero_3d",
+        "V:dynamo_kill_doorman_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "priest",
+      "score": -1,
+      "weight": 3,
+      "zh": "见过他的同僚朱利安神父，当面客气，还想请他去讲“浮士德式交易”。背后说他算不上侍奉神的人，就是个疯子，为达目的能烧了整座城。",
+      "ev": [
+        "C:priest|dynamo|01#01",
+        "C:priest|dynamo|01#03",
+        "C:priest|dynamo|01#05",
+        "C:priest|dynamo|02#01",
+        "V:dynamo_kill_priest_01_hero_3d",
+        "V:dynamo_kill_priest_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "frank",
+      "score": 1,
+      "weight": 2,
+      "zh": "答应活下来就帮他问医学院的尸体从哪来，也劝他别拿身体硬拼。看他是个受折磨的人，抱歉自己帮不上忙。",
+      "ev": [
+        "C:frank|dynamo|02#08",
+        "C:frank|dynamo|03#03",
+        "V:dynamo_kill_frank_01_hero_3d",
+        "V:dynamo_kill_frank_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "hornet",
+      "score": 0,
+      "weight": 3,
+      "zh": "想介绍历史系的朋友见她，被回了句“我不是展品”，马上道歉。约翰·霍桑要来他学校演讲，他也不情愿，但不认同用子弹改变人心。",
+      "ev": [
+        "C:dynamo|hornet|02#01",
+        "C:dynamo|hornet|02#03",
+        "C:dynamo|hornet|03#03",
+        "C:dynamo|hornet|03#04",
+        "V:dynamo_kill_hornet_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "artist",
+      "score": 0,
+      "weight": 1,
+      "zh": "两人聊过学业，但游戏文本里只留下阿紫那几句。她逃课来参加仪式，怕他向学校告状。",
+      "ev": [
+        "C:artist|dynamo|03#01",
+        "C:artist|dynamo|03#03"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "to": "viscous",
+      "score": 1,
+      "weight": 3,
+      "zh": "觉得这团黏液是个迷人的生物，约好仪式后好好问他一堆问题，也会追问恶魔的事。被立方救过，正经道过谢。",
+      "ev": [
+        "C:dynamo|viscous|01#01",
+        "C:dynamo|viscous|01#03",
+        "C:dynamo|viscous|01#06",
+        "C:dynamo|viscous|03#01",
+        "V:dynamo_ally_viscous_clutch_cube_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "viper",
+      "score": -1,
+      "weight": 2,
+      "zh": "她想旁听是为了向学生卖货，他一口拒绝。一直劝她改过自新，也怕自己的学生变成她那样。",
+      "ev": [
+        "C:viper|dynamo|01#03",
+        "C:viper|dynamo|01#04",
+        "C:viper|dynamo|02#01",
+        "V:dynamo_kill_viper_01_hero_3d",
+        "V:dynamo_kill_viper_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "warden",
+      "score": 0,
+      "weight": 2,
+      "zh": "欣赏他的胆量，说会和他并肩而不是躲在身后。打倒他时又说信不过狂热分子，进步挡不住。",
+      "ev": [
+        "C:dynamo|warden|02#02",
+        "V:dynamo_ally_warden_big_ult_03_hero_3d",
+        "V:dynamo_kill_warden_01_hero_3d",
+        "V:dynamo_kill_warden_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "wraith",
+      "score": -1,
+      "weight": 3,
+      "zh": "听说自己的一个学生常去她的场子，警告她要是占学生便宜，他会当成私人恩怨。",
+      "ev": [
+        "C:dynamo|wraith|01#01",
+        "C:dynamo|wraith|01#03",
+        "C:dynamo|wraith|01#05",
+        "V:dynamo_kill_wraith_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "yamato",
+      "score": -1,
+      "weight": 2,
+      "zh": "对她那把祖传刀好奇，问了半天只得到“很老”。说第七月别想在纽约扎根，这座城的黑帮头子够多了。",
+      "ev": [
+        "C:yamato|dynamo|03#01",
+        "C:yamato|dynamo|03#03",
+        "C:yamato|dynamo|03#05",
+        "V:dynamo_kill_yamato_03_hero_3d",
+        "V:dynamo_kill_yamato_04_hero_3d"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "ties": [
+    {
+      "a": "dynamo",
+      "b": "npc:marla",
+      "type": "love",
+      "dir": "both",
+      "weight": 5,
+      "zh": "结婚快31年的妻子。他想拿回身体，首先是想让她能抱到一个有体温的丈夫。玛拉给他缝外套、烤青柠派，尽管他根本吃不了。",
+      "ev": [
+        "C:dynamo|kelvin|03#02",
+        "C:dynamo|kelvin|03#04",
+        "C:dynamo|kelvin|03#06",
+        "C:unicorn|dynamo|02#04",
+        "C:dynamo|lash|03#02",
+        "C:viper|dynamo|03#02",
+        "V:dynamo_melee_kill_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "dynamo",
+      "b": "synth",
+      "type": "family",
+      "dir": "a>b",
+      "weight": 4,
+      "zh": "奇能是口袋的教父。口袋死里逃生后不知道能信谁，连他也没联系，他说要是知道一定会帮。",
+      "ev": [
+        "C:dynamo|synth|03#01",
+        "C:dynamo|synth|03#03",
+        "C:dynamo|synth|03#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "dynamo",
+      "b": "npc:maximilian",
+      "type": "know",
+      "dir": "both",
+      "weight": 4,
+      "zh": "口袋的父亲，奇能的旧友。奇能说现在算不算朋友难讲，对方大概还对他留着点旧情。他不肯附和口袋说此人是坏人，只说“复杂”。",
+      "ev": [
+        "C:dynamo|synth|02#01",
+        "C:dynamo|synth|02#02",
+        "C:dynamo|synth|02#03",
+        "C:dynamo|synth|02#04",
+        "L:synth::the eldest heir to Fairfax Industries",
+        "V:newscaster_seasonal_headline_04_newscaster"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "dynamo",
+      "b": "kelvin",
+      "type": "friend",
+      "dir": "both",
+      "weight": 4,
+      "zh": "失踪前就认识的老朋友，在黑堡见过。开尔文记得玛拉，还后悔探险时没带上他。",
+      "ev": [
+        "C:dynamo|kelvin|01#01",
+        "C:dynamo|kelvin|01#04",
+        "C:dynamo|kelvin|02#01",
+        "C:dynamo|kelvin|02#02",
+        "C:dynamo|kelvin|03#01",
+        "V:kelvin_ally_dynamo_clutch_heal_02_hero_3d",
+        "V:kelvin_ally_dynamo_clutch_heal_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "dynamo",
+      "b": "npc:sophia",
+      "type": "mentor",
+      "dir": "a>b",
+      "weight": 4,
+      "zh": "索菲亚是他班上的好学生，在姐姐面前对他赞不绝口。最近她总在课上睡着，说是打工累的，他很担心。",
+      "ev": [
+        "C:dynamo|tengu|01#01",
+        "C:dynamo|tengu|02#01",
+        "C:dynamo|tengu|02#03",
+        "V:dynamo_kill_tengu_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "dynamo",
+      "b": "tengu",
+      "type": "ally",
+      "dir": "both",
+      "weight": 4,
+      "zh": "因索菲亚认识。他把索菲亚打工累垮的事告诉了毫不知情的青藤，请她去谈谈，青藤答应了。",
+      "ev": [
+        "C:dynamo|tengu|02#03",
+        "C:dynamo|tengu|02#04",
+        "C:dynamo|tengu|02#05",
+        "C:dynamo|tengu|02#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "gigawatt",
+      "b": "dynamo",
+      "type": "admire",
+      "dir": "a>b",
+      "weight": 4,
+      "zh": "柒是他的读者。柒自己说，奇能对星际大门的研究给他铺了路，没有奇能，他可能成不了今天这个人。奇能只觉得毛骨悚然。",
+      "ev": [
+        "C:dynamo|gigawatt|02#01",
+        "C:dynamo|gigawatt|02#03",
+        "C:dynamo|gigawatt|02#04",
+        "V:gigawatt_kill_dynamo_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "dynamo",
+      "b": "ghost",
+      "type": "pact",
+      "dir": "both",
+      "weight": 4,
+      "zh": "视觉小说的一条分支里，盖斯特夫人的结界快失效，请他两周内凑齐顶尖学者办晚宴，每请来一位给他的系捐25万美元，他照办了。",
+      "ev": [
+        "N:oath::For every expert you bring, I will donate a quarter-million dollars to your department.",
+        "N:oath::I'll get you a list of names soon.",
+        "N:oath::Next, I'd like to introduce you to Professor Birk from Smith.",
+        "C:dynamo|ghost|02#01"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "dynamo",
+      "b": "npc:johann_jr",
+      "type": "know",
+      "dir": "both",
+      "weight": 3,
+      "zh": "同一条分支里，是约翰·盖斯特医生先跟奇能打招呼，说自己的祖母想找他聊聊。",
+      "ev": [
+        "N:oath::I believe Johann told you to expect me.",
+        "N:oath::he said his grandmother would like to have a chat"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "npc:marlowe",
+      "b": "dynamo",
+      "type": "know",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "OSIC的马洛探员一直想招揽他，托岚梦带话说邀请仍然有效。奇能回绝了。",
+      "ev": [
+        "C:dynamo|haze|01#01",
+        "C:dynamo|haze|01#03",
+        "C:dynamo|haze|01#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "dynamo",
+      "b": "npc:julian",
+      "type": "know",
+      "dir": "both",
+      "weight": 3,
+      "zh": "几年前在黑堡聊过天的神父，诛邪者的同僚。奇能问起近况，才知道他现在正被附身。",
+      "ev": [
+        "C:priest|dynamo|01#01",
+        "C:priest|dynamo|01#02",
+        "C:priest|dynamo|01#03",
+        "C:priest|dynamo|01#04",
+        "C:priest|dynamo|01#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "dynamo",
+      "b": "npc:hathorne",
+      "type": "scorn",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "霍桑快要来奇能任教的哥伦比亚演讲，薇妲问起这事，奇能只回了一句“很遗憾，是的”。",
+      "ev": [
+        "C:dynamo|hornet|03#01",
+        "C:dynamo|hornet|03#02",
+        "C:dynamo|hornet|03#03",
+        "C:dynamo|hornet|03#04"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "dynamo",
+      "b": "wraith",
+      "type": "scorn",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "奇能的一个学生常去灵魅的场子。他当面警告灵魅别占学生便宜，否则就是跟他本人过不去。",
+      "ev": [
+        "C:dynamo|wraith|01#01",
+        "C:dynamo|wraith|01#03",
+        "C:dynamo|wraith|01#05",
+        "V:dynamo_kill_wraith_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "drifter",
+      "b": "dynamo",
+      "type": "enemy",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "孤猎记下了玛拉的名字，扬言奇能死后就轮到他太太。",
+      "ev": [
+        "C:drifter|dynamo|01#03",
+        "C:drifter|dynamo|01#04",
+        "C:drifter|dynamo|01#07",
+        "V:drifter_kill_dynamo_02_hero_3d",
+        "V:drifter_kill_dynamo_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "dynamo",
+      "b": "krill",
+      "type": "pact",
+      "dir": "both",
+      "weight": 3,
+      "zh": "奇能托莫克双雄给玛拉找一本买得起的珍本书，他们答应去寻。奇能则帮莫打听旁听陶艺课的门路。",
+      "ev": [
+        "C:dynamo|krill|01#03",
+        "C:dynamo|krill|01#06",
+        "C:dynamo|krill|03#03",
+        "C:dynamo|krill|03#05",
+        "C:dynamo|krill|03#08"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "dynamo",
+      "b": "inferno",
+      "type": "ally",
+      "dir": "both",
+      "weight": 3,
+      "zh": "炽焱觉得活下来就欠奇能一个人情，奇能只要他陪自己去挑帽子，炽焱说这点小事不用算人情。",
+      "ev": [
+        "C:dynamo|inferno|02#02",
+        "C:dynamo|inferno|02#03",
+        "C:dynamo|inferno|02#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "dynamo",
+      "b": "mirage",
+      "type": "ally",
+      "dir": "both",
+      "weight": 3,
+      "zh": "奇能答应带蜃景和那沙拉参观哥伦比亚。",
+      "ev": [
+        "C:dynamo|mirage|02#01",
+        "C:dynamo|mirage|02#02",
+        "C:dynamo|mirage|02#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "dynamo",
+      "b": "chrono",
+      "type": "admire",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "奇能带玛拉看过悖论组织的快闪展，对这个组织着迷。悖论答应下次给他留位置。",
+      "ev": [
+        "C:dynamo|chrono|02#01",
+        "C:dynamo|chrono|02#03",
+        "C:dynamo|chrono|02#04",
+        "C:dynamo|chrono|02#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "orion",
+      "b": "dynamo",
+      "type": "admire",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "灰爪敬佩他遭了那么大的罪还照常过日子，说真希望能像他一样。",
+      "ev": [
+        "C:dynamo|orion|02#01",
+        "C:dynamo|orion|02#03",
+        "C:dynamo|orion|02#04",
+        "C:dynamo|orion|02#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "dynamo",
+      "b": "viscous",
+      "type": "know",
+      "dir": "both",
+      "weight": 3,
+      "zh": "奇能想研究这个稀奇生物，魔液弄明白“pick your brain”不是要捅他的脸之后，答应仪式后陪他聊。",
+      "ev": [
+        "C:dynamo|viscous|01#03",
+        "C:dynamo|viscous|01#04",
+        "C:dynamo|viscous|01#05",
+        "C:dynamo|viscous|01#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "dynamo",
+      "b": "npc:new_graves_parents",
+      "type": "know",
+      "dir": "both",
+      "weight": 3,
+      "zh": "格瑞墓劈头问他是不是自己爸妈的朋友，他答“看你怎么定义朋友”。听起来认识，但没细说。",
+      "ev": [
+        "C:necro|dynamo|03#04",
+        "C:necro|dynamo|03#05",
+        "C:necro|dynamo|03#06"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "dynamo",
+      "b": "bookworm",
+      "type": "know",
+      "dir": "both",
+      "weight": 3,
+      "zh": "佩吉说他在图书馆总是很有礼貌，奇能也说图书馆是他最爱去想事情的地方，两人仪式前应该就见过。",
+      "ev": [
+        "V:bookworm_kill_dynamo_03_hero_3d",
+        "C:dynamo|mirage|03#03"
+      ],
+      "certainty": "implied"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "marla",
+      "en": "Marla",
+      "zh": "玛拉",
+      "who_zh": "奇能的妻子，结婚快31年。爱看书，会烤青柠派，替他缝外套，圣诞和他一起唱颂歌。他参加仪式就是为了她。",
+      "ev": [
+        "C:dynamo|kelvin|03#02",
+        "C:dynamo|kelvin|03#04",
+        "C:dynamo|krill|03#05",
+        "V:dynamo_ping_pre_game_05_ping_2d",
+        "V:shopkeeper_hotdog_seasonal_t4_dynamo_02_shopkeeper"
+      ]
+    },
+    {
+      "id": "maximilian",
+      "en": "Maximilian Fairfax",
+      "zh": "马克西米利安·菲尔法克斯",
+      "who_zh": "菲尔法克斯实业的CEO，口袋的父亲，奇能从前的朋友。对话里只称“我父亲”，没点名。",
+      "ev": [
+        "C:dynamo|synth|02#01",
+        "C:dynamo|synth|02#02",
+        "C:dynamo|synth|02#04",
+        "V:newscaster_seasonal_headline_04_newscaster"
+      ]
+    },
+    {
+      "id": "sophia",
+      "en": "Sophia Arroyo",
+      "zh": "索菲亚·阿若悠",
+      "who_zh": "青藤的妹妹，奇能的好学生。最近因为打工总在课上睡着。",
+      "ev": [
+        "C:dynamo|tengu|02#01",
+        "C:dynamo|tengu|02#03"
+      ]
+    },
+    {
+      "id": "julian",
+      "en": "Father Julian",
+      "zh": "朱利安神父",
+      "who_zh": "诛邪者的同僚，几年前在黑堡和奇能聊过。诛邪者说他眼下正被附身。",
+      "ev": [
+        "C:priest|dynamo|01#01",
+        "C:priest|dynamo|01#02",
+        "C:priest|dynamo|01#04"
+      ]
+    },
+    {
+      "id": "marlowe",
+      "en": "Agent Marlowe",
+      "zh": "马洛探员",
+      "who_zh": "岚梦在OSIC的上线，一直想招揽奇能。奇能第一次听差点以为说的是玛拉。",
+      "ev": [
+        "C:dynamo|haze|01#01",
+        "C:dynamo|haze|01#02",
+        "V:haze_match_start_bookworm_haze_convo02_02_hero_zipline_3d"
+      ]
+    },
+    {
+      "id": "johann_jr",
+      "en": "Dr. Johann Geist (Jr.)",
+      "zh": "约翰·盖斯特医生",
+      "who_zh": "视觉小说里替盖斯特夫人牵线找奇能的人，向奇能称她为祖母。",
+      "ev": [
+        "N:oath::I believe Johann told you to expect me.",
+        "N:oath::he said his grandmother would like to have a chat"
+      ]
+    },
+    {
+      "id": "hathorne",
+      "en": "John Hathorne",
+      "zh": "约翰·霍桑",
+      "who_zh": "快要来哥伦比亚演讲的人，薇妲盯着他。奇能对他来校很不情愿。",
+      "ev": [
+        "C:dynamo|hornet|03#03",
+        "C:dynamo|hornet|03#04"
+      ]
+    },
+    {
+      "id": "new_graves_parents",
+      "en": "Graves's parents",
+      "zh": "格瑞墓的父母",
+      "who_zh": "格瑞墓怀疑奇能是替他们来劝学的，奇能含糊地没否认认识。",
+      "ev": [
+        "C:necro|dynamo|03#04",
+        "C:necro|dynamo|03#05"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "ev": "C:unicorn|dynamo|02#04",
+      "zh": "都这么多年了。她该有一个摸得到心跳的丈夫，该看见他在她进门时脸上亮起来的样子。"
+    },
+    {
+      "ev": "V:dynamo_select_05_hero_3d",
+      "zh": "等我把手脚收拢一下，马上就来。"
+    },
+    {
+      "ev": "V:dynamo_use_power4_05_ult_3d",
+      "zh": "我即宇宙！"
+    },
+    {
+      "ev": "C:doorman|dynamo|03#02",
+      "zh": "没有脸的好处就是，吓坏了也看不出来。"
+    },
+    {
+      "ev": "V:dynamo_killstreak_high_03_hero_announcer",
+      "zh": "看教务长还敢不敢砍我的经费……"
+    },
+    {
+      "ev": "V:dynamo_lose_late_02_hero_3d",
+      "zh": "没事的……我已经……已经习惯这副身体了。再等50年也行……"
+    }
+  ],
+  "plate_ideas": [
+    {
+      "zh": "名牌中间嵌一圈圈同心圆的铁肚皮。光标移上去，圆环逐层打开露出黑洞，旁边的碎纸和星点被吸进去，移开再吐出来。",
+      "ev": [
+        "V:artist_portrait_dynamo_01_ability_3d",
+        "V:dynamo_use_power4_01_ult_3d"
+      ]
+    },
+    {
+      "zh": "名牌底纹用棕色粗花呢，肘部有补丁，边上一道歪歪扭扭的新缝线，是玛拉刚补好的。",
+      "ev": [
+        "V:artist_portrait_dynamo_02_ability_3d",
+        "V:dynamo_melee_kill_03_hero_3d",
+        "V:atlas_kill_dynamo_05_hero_3d"
+      ]
+    },
+    {
+      "zh": "一块玛拉烤的青柠派放在名牌角上，冒着热气，永远没人动过，因为他没有嘴。",
+      "ev": [
+        "C:viper|dynamo|03#02",
+        "C:viper|dynamo|03#03",
+        "V:dynamo_ping_pre_game_05_ping_2d"
+      ]
+    },
+    {
+      "zh": "头、手、脚都是分开飘着的。悬停时手脚先散开再慢慢归位，对应那句“等我把手脚收拢一下”。",
+      "ev": [
+        "V:dynamo_select_05_hero_3d",
+        "V:artist_portrait_dynamo_03_ability_3d"
+      ]
+    },
+    {
+      "zh": "名牌上打一个领结，阿紫画他时说领结才是主角。悬停时领结转半圈再弹回来。",
+      "ev": [
+        "V:artist_portrait_dynamo_04_ability_3d"
+      ]
+    },
+    {
+      "zh": "名牌后面压着一沓没批完的试卷和期末论文，悬停时最上面那张翻起来，盖上红色分数。",
+      "ev": [
+        "V:dynamo_select_01_hero_3d",
+        "V:dynamo_select_07_hero_3d",
+        "V:dynamo_ping_post_game_06_ping_2d"
+      ]
+    },
+    {
+      "zh": "左手无名指的婚戒单独发一点金光。悬停到玛拉那条线时戒指亮起，和她的名牌呼应。",
+      "ev": [
+        "C:drifter|dynamo|01#01",
+        "C:drifter|dynamo|01#02"
+      ]
+    },
+    {
+      "zh": "连到开尔文的线上，名字先写成“凯文”，划掉再改成“开尔文”。",
+      "ev": [
+        "V:dynamo_ally_kelvin_clutch_heal_01_hero_3d",
+        "V:dynamo_ping_see_kelvin_02_ping_2d"
+      ]
+    }
+  ],
+  "wiki_conflicts": [
+    "wiki说他50年前第一次异度涡旋时失去身体、19年后才和玛拉结婚。这是拿“再等50年”、沃督的背景和31周年减出来的，没有一句台词直接这么说，也没说他出事前认不认识玛拉。",
+    "wiki说他是和一队教授一起研究星际大门、因为自负靠得太近才出事。官方背景只写他第一个赶到现场，没提团队也没提自负。",
+    "wiki有两句节日语音（去施粥处帮忙、异度涡旋前夜怕死没睡着），本地官方文本里找不到，没有采用。",
+    "wiki说奇能暗示知道索菲亚常去灵魅的赌场。台词里他只说“我的一个学生”，没点名。",
+    "背景故事写Columbia College，视觉小说的场景说明写Columbia University，按译名表统一用哥伦比亚学院。"
+  ],
+  "open_questions": [
+    "没有任何台词说明是谁请他参加仪式、他怎么知道仪式的。",
+    "盖斯特夫人请他办晚宴只发生在视觉小说的一条分支（选“多了解结界”），而且wiki说这部小说目前在游戏里打不开，所以相关条目都标了implied。",
+    "所罗门说他参加仪式不是为了太太，是为了自己的面子（V:chessmaster_kill_dynamo_04_hero_3d）。这是所罗门的看法，他本人没回应过。",
+    "他和玛拉是出事前还是出事后结的婚，没有定论。孤猎说看见他戴着婚戒。",
+    "他和格瑞墓父母、佩吉到底有多熟，只有一两句侧面的话。",
+    "和佩吉、沃督、阿紫的对话在官方文本里只剩一方的台词，另一方说了什么不知道。佩吉那段他称赞的“绝妙的隐居处”很像黑堡，但没有点名。"
+  ]
+}

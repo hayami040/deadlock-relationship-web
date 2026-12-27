@@ -1,0 +1,1763 @@
+[
+ {
+  "id": "osic",
+  "en": "Occult Security and Investigation Commission",
+  "zh": "玄冥力量安全和调查委员会（OSIC）",
+  "what_zh": "美国政府的黑箱机构，专门处理地方执法部门应付不了的超自然威胁。下设睡魔作战队（潜入目标梦境，必要时让人长眠）、管物件的 Curator 部门和灵媒（Medium）部门。",
+  "wants_zh": "派岚梦带着任务进仪式，任务内容没有公开。岚梦对大和的说法是赢了以后大和会用守护神壮大第七月、OSIC 会盯着她。",
+  "leader": [],
+  "members": [
+   {
+    "who": "haze",
+    "status": "employee",
+    "role_zh": "睡魔作战队探员",
+    "ev": [
+     "L:haze::As a member of the notorious Sandman Division",
+     "V:haze_select_03_hero_3d"
+    ]
+   },
+   {
+    "who": "npc:marlowe",
+    "status": "member",
+    "role_zh": "探员，岚梦的上线（handler）",
+    "ev": [
+     "C:bookworm|haze|02#02",
+     "C:bookworm|haze|02#04",
+     "N:holliday::Agent Marlowe, OSIC."
+    ]
+   },
+   {
+    "who": "nano",
+    "status": "target",
+    "role_zh": "岚梦当面说今天之内要杀她",
+    "ev": [
+     "C:nano|haze|01#04"
+    ]
+   },
+   {
+    "who": "gigawatt",
+    "status": "target",
+    "role_zh": "在追捕中；柒躲进地铁隧道避联邦探员",
+    "ev": [
+     "V:haze_kill_gigawatt_04_hero_3d",
+     "C:unicorn|gigawatt|01#03",
+     "C:gigawatt|krill|02#05"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "yamato",
+    "type": "hunt",
+    "zh": "监视第七月；组织一旦大到成卡特尔，上级就会考虑让岚梦在睡梦中杀掉大和。",
+    "ev": [
+     "C:yamato|haze|03#04",
+     "C:yamato|haze|02#01"
+    ]
+   },
+   {
+    "to": "ghost",
+    "type": "enemy",
+    "zh": "要求盖斯特夫人解决守誓者的问题，否则 OSIC 出手。",
+    "ev": [
+     "C:haze|ghost|01#01",
+     "C:haze|ghost|01#03"
+    ]
+   },
+   {
+    "to": "kelvin",
+    "type": "know",
+    "zh": "对开尔文的身体状况有疑问，开尔文决定仪式后躲一躲。",
+    "ev": [
+     "C:haze|kelvin|02#01",
+     "C:haze|kelvin|02#04"
+    ]
+   },
+   {
+    "to": "drifter",
+    "type": "know",
+    "zh": "不是来抓他的，是在利用他。",
+    "ev": [
+     "C:drifter|haze|01#02"
+    ]
+   },
+   {
+    "to": "wraith",
+    "type": "know",
+    "zh": "对灵魅的小赌场不感兴趣。",
+    "ev": [
+     "C:haze|wraith|01#02"
+    ]
+   },
+   {
+    "to": "viscous",
+    "type": "ally",
+    "zh": "仪式后要魔液讲清楚恶魔，好为下一个类似的东西做准备。",
+    "ev": [
+     "C:haze|viscous|01#01",
+     "C:haze|viscous|01#03"
+    ]
+   },
+   {
+    "to": "dynamo",
+    "type": "know",
+    "zh": "马洛给奇能开过一个职位，奇能说待在民间挺好，邀约仍然有效。",
+    "ev": [
+     "C:dynamo|haze|01#01",
+     "C:dynamo|haze|01#04"
+    ]
+   },
+   {
+    "to": "necro",
+    "type": "know",
+    "zh": "岚梦劝格瑞墓毕业后考虑灵媒部门。",
+    "ev": [
+     "C:necro|haze|02#05"
+    ]
+   },
+   {
+    "to": "bookworm",
+    "type": "know",
+    "zh": "佩吉一家是 OSIC 的关注对象。",
+    "ev": [
+     "C:bookworm|haze|01#03"
+    ]
+   },
+   {
+    "to": "priest",
+    "type": "know",
+    "zh": "诛邪者认识马洛，让岚梦带个好。",
+    "ev": [
+     "C:priest|haze|01#02",
+     "C:priest|haze|01#04"
+    ]
+   },
+   {
+    "to": "baba",
+    "type": "know",
+    "zh": "婆婆认识马洛，叫他老妖怪。",
+    "ev": [
+     "C:baba|haze|03#01",
+     "C:baba|haze|03#03"
+    ]
+   },
+   {
+    "to": "viper",
+    "type": "know",
+    "zh": "蝰邪以为联邦终于找上门了，岚梦说政府根本不知道有她。",
+    "ev": [
+     "C:viper|haze|01#02"
+    ]
+   },
+   {
+    "to": "fairfax",
+    "type": "work",
+    "zh": "菲尔法克斯实业和 OSIC 有合同，岚梦的两把定制手枪也是它造的。",
+    "ev": [
+     "V:deadpack_kill_haze_01_hero_3d",
+     "V:deadpack_ally_haze_big_ult_01_hero_3d"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "资料里没有写官方徽记的样子。可用的官方图只有一张寄给奇能的 OSIC 信件和测试版藏身处里写着 OSIC 的一扇门。",
+   "colors_zh": "资料没写。",
+   "motifs_zh": [
+    "寄给奇能的 OSIC 信函",
+    "OSIC 限制区的门",
+    "档案卷宗（人人都有一份档案）",
+    "睡魔与梦境",
+    "岚梦的小领带",
+    "口号式台词：Leave this to the OSIC."
+   ],
+   "wiki_files": [
+    "OSIC_letter.png",
+    "Osic.png"
+   ]
+  },
+  "facts": [
+   {
+    "zh": "OSIC 对重要人物都建了档，哈雷黛也有。",
+    "ev": [
+     "C:haze|astro|01#01",
+     "C:haze|astro|01#03"
+    ]
+   },
+   {
+    "zh": "Curator 管东西，睡魔管人。",
+    "ev": [
+     "C:necro|haze|03#02"
+    ]
+   },
+   {
+    "zh": "睡魔人数多到能编成一个部门。",
+    "ev": [
+     "C:dynamo|haze|02#04"
+    ]
+   },
+   {
+    "zh": "OSIC 在纽约设了临时据点，岚梦认为以后会开常设办事处。",
+    "ev": [
+     "C:haze|forge|01#02",
+     "C:gigawatt|inferno|03#01"
+    ]
+   },
+   {
+    "zh": "仪式期间 OSIC 劝市民待在室内。",
+    "ev": [
+     "V:newscaster_headline_17_newscaster"
+    ]
+   },
+   {
+    "zh": "马洛在哈雷黛的视觉小说里宣布接手游吟杀手案。",
+    "ev": [
+     "N:holliday::Agent Marlowe, OSIC."
+    ]
+   },
+   {
+    "zh": "柒叫雷姆远离一切提到 OSIC 的人，说他们不会帮他回家。",
+    "ev": [
+     "C:familiar|gigawatt|03#03",
+     "C:familiar|gigawatt|03#05"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "baxter",
+  "en": "The Baxter Society",
+  "zh": "拜克斯特协会",
+  "what_zh": "国际性的猎魔组织，专杀捕食活人的超自然生物。灰爪是创始成员之一。",
+  "wants_zh": "希弗是协会派进仪式的；希弗怕协会哪天翻脸，也想向老头子证明自己配得上。",
+  "leader": [],
+  "members": [
+   {
+    "who": "orion",
+    "status": "founder",
+    "role_zh": "创始成员，干了近 40 年后退休；为复仇重新拿起弓",
+    "ev": [
+     "L:orion::A founding member of \"The Baxter Society\"",
+     "C:punkgoat|orion|02#04"
+    ]
+   },
+   {
+    "who": "shiv",
+    "status": "member",
+    "role_zh": "灰爪亲自挑的接班人，老派成员不放心他",
+    "ev": [
+     "L:shiv::A loyal member of \"The Baxter Society\"",
+     "C:astro|shiv|01#02",
+     "V:shiv_select_03_hero_3d"
+    ]
+   },
+   {
+    "who": "nano",
+    "status": "former",
+    "role_zh": "功勋成员，嫌打怪不给钱，走人当杀手",
+    "ev": [
+     "L:nano::Once a decorated member of The Baxter Society",
+     "C:nano|dynamo|03#02"
+    ]
+   },
+   {
+    "who": "npc:mira",
+    "status": "member",
+    "role_zh": "让希弗付『代价』的人（按台词推断她在协会里管这件事）",
+    "ev": [
+     "C:nano|shiv|02#02",
+     "C:nano|shiv|02#03"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "venators",
+    "type": "ally",
+    "zh": "互相打过配合，诛邪者说不总认同但一直敬重；灰爪也会问候诛邪者那边的近况。",
+    "ev": [
+     "C:priest|orion|02#01",
+     "V:priest_kill_orion_04_hero_3d",
+     "V:priest_ally_orion_missile_stops_ult_01_hero_3d"
+    ]
+   },
+   {
+    "to": "paradox_org",
+    "type": "enemy",
+    "zh": "悖论组织有人试过偷协会，下场不好；悖论想让灰爪带她进庄园。",
+    "ev": [
+     "C:orion|chrono|02#03",
+     "C:orion|chrono|02#01"
+    ]
+   },
+   {
+    "to": "doorman",
+    "type": "know",
+    "zh": "协会出手干预过巴隆妮斯酒店，之后酒店运转正常。",
+    "ev": [
+     "C:doorman|orion|02#02"
+    ]
+   },
+   {
+    "to": "ghost",
+    "type": "know",
+    "zh": "灰爪说协会要是知道她和守誓者的约定，大概早把她埋了。",
+    "ev": [
+     "C:ghost|orion|03#01"
+    ]
+   },
+   {
+    "to": "gigawatt",
+    "type": "know",
+    "zh": "灰爪说自己还在协会的话，多半会被派去追捕柒。",
+    "ev": [
+     "C:gigawatt|orion|01#01"
+    ]
+   },
+   {
+    "to": "werewolf",
+    "type": "enemy",
+    "zh": "西尔芙警告希弗：协会护不住你，早晚要你还账。",
+    "ev": [
+     "C:werewolf|shiv|03#01"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "资料里没有协会徽记，wiki 图片里也没有专属标志。",
+   "colors_zh": "资料没写。",
+   "motifs_zh": [
+    "协会的庄园（The Manor House）",
+    "入会要付的『代价』",
+    "灰爪的长弓与箭",
+    "已知三名成员右臂都是义肢（画面观察）",
+    "葡萄牙或丹麦的蓄水池（灰爪说成员尸体总在那儿发现）"
+   ],
+   "wiki_files": []
+  },
+  "facts": [
+   {
+    "zh": "协会有座庄园，悖论组织想进去。",
+    "ev": [
+     "C:orion|chrono|02#01",
+     "C:orion|chrono|02#03"
+    ]
+   },
+   {
+    "zh": "灰爪退休时确认击杀数是协会里最高的。",
+    "ev": [
+     "C:orion|wraith|02#03"
+    ]
+   },
+   {
+    "zh": "希弗入会才几年，说还没赢得大家尊重。",
+    "ev": [
+     "C:atlas|shiv|01#02",
+     "C:atlas|shiv|01#04"
+    ]
+   },
+   {
+    "zh": "希弗说协会眼下有自家的麻烦要清理，顾不上游吟杀手。",
+    "ev": [
+     "C:astro|shiv|02#02",
+     "C:astro|shiv|02#04"
+    ]
+   },
+   {
+    "zh": "画面上已知的三名成员都装了右臂义肢。",
+    "ev": [
+     "W:The_Baxter_Society::All 3 known members of the Baxter Society have a prosthetic right arm."
+    ]
+   },
+   {
+    "zh": "护士的台词说灰爪带领过协会；背景故事只说他是创始成员。现任首领没有资料。",
+    "ev": [
+     "V:nurse_ally_orion_far_shot_03_hero_3d",
+     "L:orion::A founding member of \"The Baxter Society\""
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fairfax",
+  "en": "Fairfax Industries",
+  "zh": "菲尔法克斯实业",
+  "what_zh": "神秘学军工财团，造灵能武器和各种消费品，掌门人是马克西米利安。广告语是 All's Fair。",
+  "wants_zh": "麦金妮被派来参加仪式（原因未说明）。丹尼只想做产品展示；源祖和隐王对他的许诺分别是让菲尔法克斯知道他的功劳、保公司兴旺。",
+  "leader": [
+   {
+    "who": "npc:maximilian",
+    "ev": [
+     "V:newscaster_headline_61_newscaster",
+     "C:baba|deadpack|03#06"
+    ]
+   }
+  ],
+  "members": [
+   {
+    "who": "npc:maximilian",
+    "status": "leader",
+    "role_zh": "现任掌门人",
+    "ev": [
+     "C:baba|deadpack|03#06",
+     "V:newscaster_headline_61_newscaster"
+    ]
+   },
+   {
+    "who": "npc:new_walter",
+    "status": "former",
+    "role_zh": "沃尔特·菲尔法克斯，马克西米利安的父亲，前任掌门，儿子接手约十年后去世",
+    "ev": [
+     "C:baba|deadpack|03#03",
+     "C:baba|deadpack|03#04",
+     "C:baba|deadpack|03#06"
+    ]
+   },
+   {
+    "who": "forge",
+    "status": "employee",
+    "role_zh": "军事研发部主管，马克西米利安亲手挑的天才",
+    "ev": [
+     "L:forge::Now the head of Fairfax Industries Military R&D department",
+     "V:punkgoat_kill_forge_05_hero_3d"
+    ]
+   },
+   {
+    "who": "deadpack",
+    "status": "employee",
+    "role_zh": "军品测试员兼推销员，对老板崇拜到极点",
+    "ev": [
+     "L:deadpack::at Fairfax Industries we know nothing about safety",
+     "V:deadpack_desperation_power3_02_ability_3d"
+    ]
+   },
+   {
+    "who": "synth",
+    "status": "target",
+    "role_zh": "长子继承人，18 岁生日中枪被扔下等死，现在要阻止父亲、瓦解 ETS",
+    "ev": [
+     "L:synth::Arin Fairfax, the eldest heir to Fairfax Industries",
+     "V:synth_select_04_hero_3d",
+     "V:synth_kill_wrecker_04_hero_3d"
+    ]
+   },
+   {
+    "who": "ghost",
+    "status": "ally",
+    "role_zh": "投资人",
+    "ev": [
+     "V:deadpack_kill_ghost_02_hero_3d"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "synth",
+    "type": "hunt",
+    "zh": "口袋认定父亲想要他们手里的箱子、生日那天那一枪是父亲的『礼物』。",
+    "ev": [
+     "V:synth_select_02_hero_3d",
+     "V:synth_select_04_hero_3d"
+    ]
+   },
+   {
+    "to": "nano",
+    "type": "work",
+    "zh": "卡厉可杀口袋后说马克西米利安会有话要问，暗示两者有牵连（推断）。",
+    "ev": [
+     "V:nano_kill_synth_04_hero_3d"
+    ]
+   },
+   {
+    "to": "osic",
+    "type": "work",
+    "zh": "和 OSIC 有合同与默契。",
+    "ev": [
+     "V:deadpack_kill_haze_01_hero_3d",
+     "V:deadpack_kill_haze_04_hero_3d"
+    ]
+   },
+   {
+    "to": "kelvin",
+    "type": "ally",
+    "zh": "投资过开尔文最后一次远征。",
+    "ev": [
+     "C:deadpack|kelvin|02#01"
+    ]
+   },
+   {
+    "to": "ratannia",
+    "type": "enemy",
+    "zh": "丹尼推销过灭鼠药，也向鼠王递名片卖炮；鼠王扬言要菲尔法克斯全死。",
+    "ev": [
+     "V:ratking_kill_forge_02_hero_3d",
+     "C:deadpack|ratking|03#03"
+    ]
+   },
+   {
+    "to": "paradox_org",
+    "type": "enemy",
+    "zh": "悖论组织手里有对菲尔法克斯的把柄，打算拿去展览。",
+    "ev": [
+     "C:chrono|wraith|03#04"
+    ]
+   },
+   {
+    "to": "punkgoat",
+    "type": "enemy",
+    "zh": "比利看不起丹尼给军工财团卖命。",
+    "ev": [
+     "C:deadpack|punkgoat|03#01"
+    ]
+   },
+   {
+    "to": "priest",
+    "type": "enemy",
+    "zh": "诛邪者认为这家公司干的事是错的。",
+    "ev": [
+     "C:priest|forge|01#01",
+     "V:priest_kill_synth_02_hero_3d"
+    ]
+   },
+   {
+    "to": "tengu",
+    "type": "enemy",
+    "zh": "青藤转述卡洛斯的话：菲尔法克斯对国家没好处。",
+    "ev": [
+     "C:tengu|forge|01#01"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "wiki 记有两种公司标志图和带 FF 字样的橱窗帘子；旗下 Porky Smokey 的猪吉祥物也有招牌。",
+   "colors_zh": "资料没写颜色。",
+   "motifs_zh": [
+    "All's Fair 口号",
+    "FF 橱窗帘",
+    "菲尔法克斯货箱",
+    "沃尔特·菲尔法克斯雕像",
+    "Porky Smokey 猪招牌和游行气球",
+    "嵌合体一型喷气背包（Chimera Mk1）",
+    "菲尔法克斯图书、铁路玩具"
+   ],
+   "wiki_files": [
+    "Fairfax.png",
+    "Fairfax_logo.png",
+    "Fairfax_crates.png",
+    "Fairfax_books.png",
+    "Fairfax_curtains.png",
+    "Fairfax_train.png",
+    "Train_and_Manual.png",
+    "Porky_Smokey_sign.png",
+    "Porky_Smokey_float.jpg",
+    "Balloon_Porky.webp",
+    "Walter_fairfax.PNG",
+    "Maximilian_Fairfax_jpg.png",
+    "Geist_VN_Fairfax_deal.png",
+    "Weapon_shop.png",
+    "Chimera_Mk1.png",
+    "OldFairfaxFactories_yellow.jpeg",
+    "Plaza.jpg"
+   ]
+  },
+  "facts": [
+   {
+    "zh": "麦金妮承认是马克西米利安派她来仪式的，原因让口袋自己去问。",
+    "ev": [
+     "C:forge|synth|02#06",
+     "C:forge|synth|02#08"
+    ]
+   },
+   {
+    "zh": "旗下 Eldritch Tactical Solutions（ETS）是超自然私人军事公司，被前员工指控犯战争罪。",
+    "ev": [
+     "V:newscaster_headline_65_newscaster",
+     "C:deadpack|haze|01#01"
+    ]
+   },
+   {
+    "zh": "环保署因灵能废料处置不当处罚过它。",
+    "ev": [
+     "V:newscaster_headline_77_newscaster"
+    ]
+   },
+   {
+    "zh": "Cadenza 岛曾由公司拥有主权，后成为第 50 州，公司还在打官司要收回。",
+    "ev": [
+     "V:newscaster_headline_78_newscaster",
+     "C:haze|forge|02#04"
+    ]
+   },
+   {
+    "zh": "麦金妮对喜欢这位老板的理由是：自大到敢扮神，但没自大到以为自己是神。",
+    "ev": [
+     "C:forge|mirage|03#02"
+    ]
+   },
+   {
+    "zh": "未发布的盖斯特视觉小说里，一条线是守誓者经血契转给马克西米利安。",
+    "ev": [
+     "N:oath::The blood contract has been signed and Oathkeeper is now bound to Fairfax."
+    ]
+   },
+   {
+    "zh": "米娜本要靠婚约嫁进这家，口袋说她爱的只是这个姓；她现在仍念叨自己本该是菲尔法克斯家的人。",
+    "ev": [
+     "V:vampirebat_kill_synth_03_hero_3d",
+     "C:vampirebat|synth|02#03",
+     "C:vampirebat|synth|02#04"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "foh",
+  "en": "The Friends of Humanity",
+  "zh": "人类之友",
+  "what_zh": "霍桑法官的后人建立的极端政治组织，等于一个新版宗教审判庭，敌视超自然，公开集会反对美国援助异域。",
+  "wants_zh": "本身不参加仪式；它是薇妲和灰爪复仇的对象。源祖和隐王都拿灭掉霍桑血脉来劝薇妲，源祖也用霍桑党羽的血债劝灰爪。",
+  "leader": [
+   {
+    "who": "npc:hathorne",
+    "ev": [
+     "V:newscaster_headline_36_newscaster"
+    ]
+   }
+  ],
+  "members": [
+   {
+    "who": "npc:hathorne",
+    "status": "leader",
+    "role_zh": "现任头面人物，争议演说家，仪式后要到哥伦比亚学院演讲",
+    "ev": [
+     "V:newscaster_headline_36_newscaster",
+     "V:newscaster_headline_54_newscaster",
+     "C:dynamo|hornet|03#03"
+    ]
+   },
+   {
+    "who": "npc:new_hathorne_brother",
+    "status": "former",
+    "role_zh": "约翰·霍桑的兄弟，在快艇上被薇妲打死",
+    "ev": [
+     "C:astro|hornet|01#02"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "hornet",
+    "type": "enemy",
+    "zh": "薇妲一个人对它开战，要连根铲除。",
+    "ev": [
+     "L:hornet::Waging a one ghost war against \"The Friends of Humanity\"",
+     "V:hornet_select_04_hero_3d"
+    ]
+   },
+   {
+    "to": "orion",
+    "type": "enemy",
+    "zh": "灰爪认定是它害了自己一家，已经在追杀成员。",
+    "ev": [
+     "V:orion_select_02_hero_3d",
+     "C:krill|orion|01#01",
+     "V:patron_female_ally_orion_start_04_announcer"
+    ]
+   },
+   {
+    "to": "fencer",
+    "type": "enemy",
+    "zh": "阿波罗提起灰爪在波士顿把集会的人锁进楼里放火（灰爪没认）。",
+    "ev": [
+     "C:fencer|orion|03#03",
+     "C:fencer|orion|03#04"
+    ]
+   },
+   {
+    "to": "krill",
+    "type": "enemy",
+    "zh": "莫克双雄当面感谢灰爪给它添堵。",
+    "ev": [
+     "C:krill|orion|01#03",
+     "C:krill|hornet|02#01"
+    ]
+   },
+   {
+    "to": "nano",
+    "type": "know",
+    "zh": "没人肯出钱雇杀手对付它的成员，因为薇妲迟早免费杀掉。",
+    "ev": [
+     "C:nano|hornet|01#03"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "资料没有写徽记，wiki 图片里也没有。",
+   "colors_zh": "资料没写。",
+   "motifs_zh": [
+    "霍桑这个姓",
+    "集会与安全屋",
+    "波士顿集会的大火",
+    "快艇",
+    "高能步枪弹"
+   ],
+   "wiki_files": []
+  },
+  "facts": [
+   {
+    "zh": "游行集会口号是要求美国停止援助异域。",
+    "ev": [
+     "V:newscaster_headline_64_newscaster"
+    ]
+   },
+   {
+    "zh": "霍桑遇过刺杀，纽约演讲前安保引发担忧。",
+    "ev": [
+     "V:newscaster_headline_54_newscaster"
+    ]
+   },
+   {
+    "zh": "薇妲说不少霍桑后人婚后改了姓。",
+    "ev": [
+     "C:unicorn|hornet|02#04"
+    ]
+   },
+   {
+    "zh": "岚梦劝薇妲收手：杀了霍桑会让这帮人更来劲。",
+    "ev": [
+     "C:haze|hornet|03#05"
+    ]
+   },
+   {
+    "zh": "薇妲生前在塞勒姆审巫中被约翰·霍桑所害，这是整个恩怨的源头。",
+    "ev": [
+     "L:hornet::A victim of John Hathorne during the Salem Witch Trials"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mendoza_syndicate",
+  "en": "The Mendoza Syndicate",
+  "zh": "门多萨集团",
+  "what_zh": "盘踞东哈勒姆的犯罪集团，欺压居民，青藤花了 18 年把它拆掉，赶走了门多萨。门多萨本人还在别处活动（下注、派打手、雇人）。",
+  "wants_zh": "本身不参加仪式。隐王对青藤说门多萨早晚会拿阿若悠一家开刀。",
+  "leader": [
+   {
+    "who": "npc:mendoza",
+    "ev": [
+     "C:tengu|krill|01#01",
+     "V:newscaster_headline_60_newscaster"
+    ]
+   }
+  ],
+  "members": [
+   {
+    "who": "npc:mendoza",
+    "status": "leader",
+    "role_zh": "头目，被青藤赶出东哈勒姆",
+    "ev": [
+     "C:tengu|krill|01#01",
+     "V:patron_male_ally_tengu_start_04_announcer"
+    ]
+   },
+   {
+    "who": "viper",
+    "status": "former",
+    "role_zh": "替门多萨杀过人，定了 13 项罪；蝰邪说现在不替他干了，但台词又有『门多萨向你问好』",
+    "ev": [
+     "C:viper|tengu|02#02",
+     "C:viper|tengu|02#03",
+     "V:viper_kill_wraith_02_hero_3d"
+    ]
+   },
+   {
+    "who": "inferno",
+    "status": "former",
+    "role_zh": "很久以前给门多萨干活，后来不干了",
+    "ev": [
+     "C:lash|inferno|02#01",
+     "C:lash|inferno|02#02",
+     "V:inferno_kill_viper_03_hero_3d"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "tengu",
+    "type": "enemy",
+    "zh": "青藤把它拆了，门多萨怕她。",
+    "ev": [
+     "L:tengu::dismantle the Mendoza Syndicate and free Spanish Harlem",
+     "C:yamato|tengu|01#01"
+    ]
+   },
+   {
+    "to": "arroyos",
+    "type": "enemy",
+    "zh": "欺负过阿若悠一家，现在仍是威胁。",
+    "ev": [
+     "L:tengu::the people attacking them were called",
+     "V:patron_male_ally_tengu_start_04_announcer"
+    ]
+   },
+   {
+    "to": "krill",
+    "type": "work",
+    "zh": "莫克双雄的老主顾。",
+    "ev": [
+     "C:tengu|krill|01#03"
+    ]
+   },
+   {
+    "to": "lash",
+    "type": "enemy",
+    "zh": "门多萨最恨的人里劳什仅次于青藤。",
+    "ev": [
+     "C:tengu|lash|01#03"
+    ]
+   },
+   {
+    "to": "wraith",
+    "type": "know",
+    "zh": "灵魅欣赏让门多萨难受的人，也因为听他的话押注赔过钱。",
+    "ev": [
+     "C:tengu|wraith|01#03",
+     "C:lash|wraith|01#01",
+     "C:lash|wraith|01#03"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "资料没有写徽记。",
+   "colors_zh": "资料没写。",
+   "motifs_zh": [
+    "被赶出东哈勒姆",
+    "熊坑赌拳",
+    "打手"
+   ],
+   "wiki_files": []
+  },
+  "facts": [
+   {
+    "zh": "事务所被青藤整垮，报纸追问它是否真的完了。",
+    "ev": [
+     "V:newscaster_headline_60_newscaster"
+    ]
+   },
+   {
+    "zh": "蝰邪说现在门多萨连自己的活都没几件。",
+    "ev": [
+     "C:viper|inferno|03#02"
+    ]
+   },
+   {
+    "zh": "鼠王提醒青藤：没杀掉门多萨，他在伺机反扑。",
+    "ev": [
+     "C:ratking|tengu|03#03"
+    ]
+   },
+   {
+    "zh": "蝰邪说过想用守护神的愿望捅青藤，或绑架阿若悠一家把她引出来。",
+    "ev": [
+     "C:viper|inferno|03#06",
+     "C:viper|inferno|03#08"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "arroyos",
+  "en": "The Arroyos",
+  "zh": "阿若悠一家",
+  "what_zh": "住在东哈勒姆的一家人。石像鬼青藤活过来后救了他们，被收留当自家人。卡洛斯是一年级老师，正在竞选市长。",
+  "wants_zh": "不参加仪式。青藤想让他们过得更好、保证他们的安全，并支持卡洛斯竞选。",
+  "leader": [
+   {
+    "who": "npc:carlos",
+    "ev": [
+     "C:tengu|hornet|02#02"
+    ]
+   }
+  ],
+  "members": [
+   {
+    "who": "tengu",
+    "status": "member",
+    "role_zh": "收养进门的石像鬼，名字由索菲亚取",
+    "ev": [
+     "L:tengu::The family were called The Arroyo's.",
+     "L:tengu::I'm going to call you Ivy."
+    ]
+   },
+   {
+    "who": "npc:carlos",
+    "status": "leader",
+    "role_zh": "卡洛斯，父亲（父亲身份见 wiki），一年级老师，竞选市长",
+    "ev": [
+     "C:tengu|hornet|02#04",
+     "C:tengu|ghost|03#03"
+    ]
+   },
+   {
+    "who": "npc:new_maria",
+    "status": "member",
+    "role_zh": "玛丽亚，母亲",
+    "ev": [
+     "V:tengu_kill_priest_02_hero_3d",
+     "V:tengu_kill_doorman_04_hero_3d"
+    ]
+   },
+   {
+    "who": "npc:sophia",
+    "status": "member",
+    "role_zh": "索菲亚，女儿，哥伦比亚学院学生、奇能的学生，暗地给灵魅打工",
+    "ev": [
+     "L:tengu::The little one, Sophia.",
+     "C:dynamo|tengu|01#02",
+     "C:viper|tengu|03#05"
+    ]
+   },
+   {
+    "who": "npc:new_manny",
+    "status": "member",
+    "role_zh": "曼尼，儿子，开尔文冒险故事的忠实读者",
+    "ev": [
+     "C:tengu|kelvin|02#03",
+     "V:tengu_kill_bookworm_01_hero_3d"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "mendoza_syndicate",
+    "type": "enemy",
+    "zh": "被它欺负过，现在还怕报复。",
+    "ev": [
+     "V:patron_male_ally_tengu_start_04_announcer"
+    ]
+   },
+   {
+    "to": "wraith",
+    "type": "work",
+    "zh": "索菲亚瞒着家里在灵魅的赌场当帮手。",
+    "ev": [
+     "N:ivy::She's not playing, she's just helping with my books.",
+     "C:viper|tengu|03#05"
+    ]
+   },
+   {
+    "to": "dynamo",
+    "type": "know",
+    "zh": "索菲亚上他的课，常在课上打瞌睡。",
+    "ev": [
+     "C:dynamo|tengu|02#03"
+    ]
+   },
+   {
+    "to": "inferno",
+    "type": "ally",
+    "zh": "炽焱说会投卡洛斯一票。",
+    "ev": [
+     "V:inferno_kill_tengu_02_hero_3d"
+    ]
+   },
+   {
+    "to": "ghost",
+    "type": "ally",
+    "zh": "活下来的话她给卡洛斯开支票。",
+    "ev": [
+     "C:tengu|ghost|03#06"
+    ]
+   },
+   {
+    "to": "punkgoat",
+    "type": "enemy",
+    "zh": "比利认为卡洛斯拿青藤当竞选广告牌。",
+    "ev": [
+     "C:punkgoat|tengu|01#01",
+     "C:punkgoat|tengu|01#03"
+    ]
+   },
+   {
+    "to": "doorman",
+    "type": "know",
+    "zh": "门侍说五年内阿若悠家会有一人死去。",
+    "ev": [
+     "V:doorman_power4_on_tengu_ability_3d"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "没有家族标志，也没有专属官方图。",
+   "colors_zh": "资料没写。",
+   "motifs_zh": [
+    "Mofongo（莫丰戈）之夜",
+    "索菲亚教的数到四",
+    "卡洛斯的口头禅（皱眉比微笑费劲）",
+    "竞选传单"
+   ],
+   "wiki_files": []
+  },
+  "facts": [
+   {
+    "zh": "卡洛斯常说皱眉用的肌肉比微笑多。",
+    "ev": [
+     "C:tengu|hornet|02#02"
+    ]
+   },
+   {
+    "zh": "18 年前青藤救下他们，索菲亚给她起了名字。",
+    "ev": [
+     "L:tengu::18 years have passed since the day the Arroyo's took Ivy home"
+    ]
+   },
+   {
+    "zh": "青藤离不开他们，所以婉拒了开尔文的远征邀请。",
+    "ev": [
+     "C:tengu|kelvin|01#02"
+    ]
+   },
+   {
+    "zh": "卡洛斯要竞选市长，青藤有一条剧情线是上街替他拉票。",
+    "ev": [
+     "N:ivy::I believe in Carlos Arroyo",
+     "V:inferno_kill_tengu_02_hero_3d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "seventh_moon",
+  "en": "Seventh Moon",
+  "zh": "第七月",
+  "what_zh": "原本是日本的犯罪家族组织，由香织和哥哥大和共掌；政变中哥哥舍命让她逃到美国，她顶了哥哥的名字在纽约重建。",
+  "wants_zh": "大和（香织）想靠仪式让第七月强到能掌控纽约，替哥哥实现梦想。",
+  "leader": [
+   {
+    "who": "yamato",
+    "ev": [
+     "V:patron_female_ally_yamato_start_04_announcer"
+    ]
+   }
+  ],
+  "members": [
+   {
+    "who": "yamato",
+    "status": "leader",
+    "role_zh": "现任首领，用的是亡兄的名字",
+    "ev": [
+     "V:patron_male_ally_yamato_start_05_announcer",
+     "V:patron_female_ally_yamato_start_04_announcer",
+     "L:yamato::セブンスムーン"
+    ]
+   },
+   {
+    "who": "npc:yamato_bro",
+    "status": "former",
+    "role_zh": "哥哥，曾与她平起平坐共掌组织，为护她而死",
+    "ev": [
+     "L:yamato::大和は花桜梨を",
+     "V:patron_female_ally_yamato_start_01_announcer"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "osic",
+    "type": "enemy",
+    "zh": "OSIC 在盯着，组织做大就可能下暗杀令。",
+    "ev": [
+     "C:yamato|haze|03#04",
+     "C:yamato|haze|01#02"
+    ]
+   },
+   {
+    "to": "wraith",
+    "type": "rival",
+    "zh": "灵魅想合作，大和说不需要她的友谊，是她需要自己。",
+    "ev": [
+     "C:yamato|wraith|02#03",
+     "C:yamato|wraith|02#04"
+    ]
+   },
+   {
+    "to": "tengu",
+    "type": "rival",
+    "zh": "青藤警告别打东哈勒姆的主意。",
+    "ev": [
+     "C:yamato|tengu|03#01"
+    ]
+   },
+   {
+    "to": "krill",
+    "type": "rival",
+    "zh": "要莫克双雄给她办事，对方拒绝，她直接威胁。",
+    "ev": [
+     "C:yamato|krill|01#01",
+     "C:yamato|krill|01#06"
+    ]
+   },
+   {
+    "to": "viper",
+    "type": "know",
+    "zh": "蝰邪想进帮，大和宁可切腹也不收。",
+    "ev": [
+     "V:viper_kill_yamato_04_hero_3d"
+    ]
+   },
+   {
+    "to": "punkgoat",
+    "type": "know",
+    "zh": "比利说第七月会把灵魅的饭碗抢走。",
+    "ev": [
+     "C:punkgoat|wraith|01#03"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "资料没有写徽记，wiki 图片里也没有组织标志。",
+   "colors_zh": "资料没写。",
+   "motifs_zh": [
+    "月（组织名）",
+    "大和的刀",
+    "影子变身（亡兄之力）",
+    "日语台词"
+   ],
+   "wiki_files": []
+  },
+  "facts": [
+   {
+    "zh": "老家那边还有人在追杀她。",
+    "ev": [
+     "V:patron_male_ally_yamato_start_03_announcer"
+    ]
+   },
+   {
+    "zh": "她对外经常被叫作大和，真名香织，隐王这边喊过她真名。",
+    "ev": [
+     "V:patron_male_ally_yamato_start_05_announcer"
+    ]
+   },
+   {
+    "zh": "组织现在小到 OSIC 还不值得花资源对付。",
+    "ev": [
+     "C:yamato|haze|03#02"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "paradox_org",
+  "en": "The Paradox Organization",
+  "zh": "悖论组织",
+  "what_zh": "一群盗贼组成的行会，专偷最碰不得的目标，偷来的东西放进快闪博物馆展出。成员戴面具、穿统一大衣，名字一律叫悖论。",
+  "wants_zh": "出战的悖论想凭这次行动让同伴认可、坐上更高的位置（隐王的说法是让他们知道她配领导）。",
+  "leader": [],
+  "members": [
+   {
+    "who": "chrono",
+    "status": "member",
+    "role_zh": "出战的那位成员，为加入放弃了原名",
+    "ev": [
+     "L:chrono::each member of Paradox dons a mask and takes on the organization's name",
+     "V:chrono_select_06_hero_3d"
+    ]
+   },
+   {
+    "who": "npc:new_paradox_art",
+    "status": "member",
+    "role_zh": "偷画那位悖论（无独立名字），专偷艺术品的同伴，她说他是个混蛋但手艺最好",
+    "ev": [
+     "C:artist|chrono|03#02",
+     "C:artist|chrono|03#04"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "baxter",
+    "type": "enemy",
+    "zh": "有成员偷过协会被抓，她想要灰爪带路进庄园。",
+    "ev": [
+     "C:orion|chrono|02#03"
+    ]
+   },
+   {
+    "to": "atlas",
+    "type": "enemy",
+    "zh": "警告亚伯兰别再查组织的事。",
+    "ev": [
+     "C:atlas|chrono|02#05"
+    ]
+   },
+   {
+    "to": "kelvin",
+    "type": "rival",
+    "zh": "本打算在仪式期间偷开尔文家。",
+    "ev": [
+     "C:kelvin|chrono|01#03"
+    ]
+   },
+   {
+    "to": "ghost",
+    "type": "enemy",
+    "zh": "盖斯特夫人看过博物馆，嫌俗套。",
+    "ev": [
+     "C:ghost|chrono|02#03"
+    ]
+   },
+   {
+    "to": "fairfax",
+    "type": "enemy",
+    "zh": "握有菲尔法克斯的黑料，要拿去展出。",
+    "ev": [
+     "C:chrono|wraith|03#04"
+    ]
+   },
+   {
+    "to": "artist",
+    "type": "ally",
+    "zh": "阿紫是展览粉丝，看过三次。",
+    "ev": [
+     "C:artist|chrono|02#01"
+    ]
+   },
+   {
+    "to": "tengu",
+    "type": "enemy",
+    "zh": "青藤不愿和盗贼行会的人合作。",
+    "ev": [
+     "C:tengu|chrono|02#03"
+    ]
+   },
+   {
+    "to": "krill",
+    "type": "enemy",
+    "zh": "莫克双雄听说有人要劫悖论博物馆就劝他别去。",
+    "ev": [
+     "C:krill|chrono|01#01",
+     "C:krill|chrono|01#03"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "wiki 有一张悖论成员合影；成员的共同标志是面具和大衣。",
+   "colors_zh": "资料没写。",
+   "motifs_zh": [
+    "面具",
+    "统一大衣",
+    "快闪博物馆",
+    "根特祭坛画、阿努比斯之书、荷马胸像",
+    "长老会（Paradox Council）"
+   ],
+   "wiki_files": [
+    "Paradox_portrait.png",
+    "Paradox.png",
+    "Paradox_Render.png",
+    "Paradox_card.png",
+    "Paradox_concept_art.png",
+    "Paradox_select_background.png"
+   ]
+  },
+  "facts": [
+   {
+    "zh": "组织有个理事会（Paradox Council）。",
+    "ev": [
+     "V:chrono_ping_post_game_01_ping_2d",
+     "V:doorman_power4_on_chrono_short_ability_3d"
+    ]
+   },
+   {
+    "zh": "成员独立行事，偷什么看个人兴趣和难度，不接委托。",
+    "ev": [
+     "L:chrono::constructing elaborate heists that target the most untouchable"
+    ]
+   },
+   {
+    "zh": "它号称能偷到任何人的东西，戴面具是为了被看见时好认，被招进去的人本来偷东西就不会被抓。",
+    "ev": [
+     "C:artist|chrono|01#06"
+    ]
+   },
+   {
+    "zh": "盖斯特夫人要讨回丈夫的一幅画，悖论承认早就偷过她，让她自己去找。",
+    "ev": [
+     "C:ghost|chrono|01#01",
+     "C:ghost|chrono|01#06"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tunnel_rats",
+  "en": "The Tunnel Rats",
+  "zh": "地道暗鼠",
+  "what_zh": "靠地下隧道网在各行政区之间倒腾黑市货物的团伙。谁拿隧道搞私仇，莫克双雄就上门收拾。",
+  "wants_zh": "团体没有表态。莫克双雄靠客户赚钱，仪式后还答应按更高价给柒挖新隧道。",
+  "leader": [],
+  "members": [
+   {
+    "who": "krill",
+    "status": "member",
+    "role_zh": "打手兼门面",
+    "ev": [
+     "L:krill::Mo and Krill are members of The Tunnel Rats",
+     "V:krill_select_10_hero_3d"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "gigawatt",
+    "type": "pact",
+    "zh": "柒未经允许住进旧地铁隧道；后来谈成加价替他开新隧道。",
+    "ev": [
+     "C:gigawatt|krill|01#03",
+     "C:gigawatt|krill|02#06"
+    ]
+   },
+   {
+    "to": "mendoza_syndicate",
+    "type": "work",
+    "zh": "门多萨当过他们的好客户。",
+    "ev": [
+     "C:tengu|krill|01#03"
+    ]
+   },
+   {
+    "to": "seventh_moon",
+    "type": "rival",
+    "zh": "大和要他们听命，被拒。",
+    "ev": [
+     "C:yamato|krill|01#02"
+    ]
+   },
+   {
+    "to": "tengu",
+    "type": "know",
+    "zh": "青藤问为什么帮坏人，答：坏人钱最多。",
+    "ev": [
+     "C:tengu|krill|02#03",
+     "C:tengu|krill|02#04"
+    ]
+   },
+   {
+    "to": "shiv",
+    "type": "know",
+    "zh": "希弗说让他们待在隧道里更安全。",
+    "ev": [
+     "V:shiv_kill_krill_02_hero_3d"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "资料没有写徽记。",
+   "colors_zh": "资料没写。",
+   "motifs_zh": [
+    "地下隧道网",
+    "地铁",
+    "克里尔的地板梦（拼花地板）",
+    "发霉的被子"
+   ],
+   "wiki_files": [
+    "Subway_tunnel.png"
+   ]
+  },
+  "facts": [
+   {
+    "zh": "团体帮各区之间做非法买卖，规矩是别糟蹋他们的好客。",
+    "ev": [
+     "L:krill::help facilitate illicit trade and commerce between the boroughs"
+    ]
+   },
+   {
+    "zh": "柒躲联邦探员时住在他们的隧道里。",
+    "ev": [
+     "C:unicorn|gigawatt|01#02",
+     "C:unicorn|gigawatt|01#03"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ratannia",
+  "en": "Ratannia",
+  "zh": "拉塔尼亚",
+  "what_zh": "鼠王计划在长岛建立的老鼠国。鼠王是纽约地下鼠穴的统治者，手下号称几百万鼠民。美国政府并不承认。",
+  "wants_zh": "鼠王想召守护神帮自己拿下长岛、建立拉塔尼亚、处决不走的人类；隐王和源祖都用长岛许诺他。",
+  "leader": [
+   {
+    "who": "ratking",
+    "ev": [
+     "L:ratking::The cryptid ruler of the New York Warrens"
+    ]
+   }
+  ],
+  "members": [
+   {
+    "who": "ratking",
+    "status": "leader",
+    "role_zh": "鼠王（使者喊他 Louis）",
+    "ev": [
+     "L:ratking::Declare Long Island as the new sovereign nation of Ratannia",
+     "V:patron_male_ally_ratking_start_03_announcer"
+    ]
+   },
+   {
+    "who": "npc:ronnie",
+    "status": "member",
+    "role_zh": "狂犬罗尼，子民之一，『礼物』是狂犬病",
+    "ev": [
+     "V:ratking_use_power1_49_ability_3d",
+     "C:ratking|familiar|01#01"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "haze",
+    "type": "enemy",
+    "zh": "岚梦提醒他：政府什么时候想收拾他，他的王朝就什么时候完。",
+    "ev": [
+     "C:ratking|haze|01#04"
+    ]
+   },
+   {
+    "to": "fairfax",
+    "type": "enemy",
+    "zh": "视其为死敌，丹尼却递名片卖军火。",
+    "ev": [
+     "V:ratking_kill_forge_02_hero_3d",
+     "C:deadpack|ratking|03#03"
+    ]
+   },
+   {
+    "to": "gigawatt",
+    "type": "rival",
+    "zh": "柒认为政府不会把岛让给本土敌人。",
+    "ev": [
+     "C:ratking|gigawatt|01#03"
+    ]
+   },
+   {
+    "to": "punkgoat",
+    "type": "ally",
+    "zh": "比利可以来参观，但不许置业。",
+    "ev": [
+     "C:ratking|punkgoat|01#04",
+     "C:ratking|punkgoat|01#05"
+    ]
+   },
+   {
+    "to": "chessmaster",
+    "type": "ally",
+    "zh": "所罗门答应教鼠王下棋。",
+    "ev": [
+     "C:chessmaster|ratking|01#03",
+     "C:chessmaster|ratking|01#07"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "wiki 有一面拉塔尼亚国旗，另有破损版。",
+   "colors_zh": "资料没写旗面图案和颜色，需看图确认。",
+   "motifs_zh": [
+    "拉塔尼亚旗",
+    "王冠",
+    "长岛",
+    "拾荒拼凑的枪",
+    "成群小鼠"
+   ],
+   "wiki_files": [
+    "Ratannia_flag.png",
+    "Ratannia_flag_torn.png",
+    "Rat_King_Render.png",
+    "Rat_King_Minion.webp",
+    "Vote_RatKing.png",
+    "Rat_King_Thank_You_Voting_Poster.png"
+   ]
+  },
+  "facts": [
+   {
+    "zh": "三步计划：拿下长岛，宣布建国，处决不走的人类。",
+    "ev": [
+     "L:ratking::Execute every human that refuses to leave this new rat utopia"
+    ]
+   },
+   {
+    "zh": "鼠王声称要带三百万朋友一起对付政府。",
+    "ev": [
+     "C:ratking|gigawatt|01#04"
+    ]
+   },
+   {
+    "zh": "鼠王厌恶灭虫车，老鼠叫它人类行刑队。",
+    "ev": [
+     "L:ratking::pest control vans"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "venators",
+  "en": "The Venators of St. Benedict",
+  "zh": "圣本笃诛邪者",
+  "what_zh": "梵蒂冈认可的猎魔修会，人数很少（不到二十多人），被派到超自然掠食者多的地方，观察、辨认、清除。",
+  "wants_zh": "诛邪者受梵蒂冈派遣进仪式，目标是阻止邪恶；两位守护神各自用对方的威胁来劝他。",
+  "leader": [],
+  "members": [
+   {
+    "who": "priest",
+    "status": "member",
+    "role_zh": "神父罗克（Rourke），修会里最狠的一个",
+    "ev": [
+     "L:priest::The Venators of St. Benedict are a Vatican-sanctioned order",
+     "V:priest_select_05_hero_3d",
+     "C:priest|doorman|01#01"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "vampires",
+    "type": "hunt",
+    "zh": "血族是重点猎物，米娜叫他们别碰血族国。",
+    "ev": [
+     "V:vampirebat_kill_priest_05_hero_3d",
+     "C:drifter|priest|01#01"
+    ]
+   },
+   {
+    "to": "drifter",
+    "type": "hunt",
+    "zh": "诛邪者发誓仪式后用木桩钉死他。",
+    "ev": [
+     "C:drifter|priest|01#01",
+     "C:drifter|priest|02#02"
+    ]
+   },
+   {
+    "to": "atlas",
+    "type": "enemy",
+    "zh": "认为那本宝书是邪物、该交出来。",
+    "ev": [
+     "C:priest|atlas|01#01",
+     "V:priest_kill_atlas_04_hero_3d"
+    ]
+   },
+   {
+    "to": "ghost",
+    "type": "enemy",
+    "zh": "知道她和守誓者的事，说仪式后要砍她手臂；她用贿赂挡过梵蒂冈派他。",
+    "ev": [
+     "C:priest|ghost|02#01",
+     "C:priest|ghost|01#04"
+    ]
+   },
+   {
+    "to": "baxter",
+    "type": "ally",
+    "zh": "互相敬重、偶有分歧。",
+    "ev": [
+     "C:priest|orion|02#01",
+     "V:priest_kill_orion_04_hero_3d"
+    ]
+   },
+   {
+    "to": "tengu",
+    "type": "know",
+    "zh": "青藤习惯向诛邪者告解。",
+    "ev": [
+     "C:priest|tengu|02#01"
+    ]
+   },
+   {
+    "to": "osic",
+    "type": "know",
+    "zh": "和 OSIC 的马洛是朋友。",
+    "ev": [
+     "C:priest|haze|01#04"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "资料没写修会徽记；诛邪者本人身上有十字：防弹背心肩带上的十字、十字形弩。",
+   "colors_zh": "资料没写。",
+   "motifs_zh": [
+    "十字弩（刻着 Sancta Sagitta）",
+    "香炉",
+    "木桩",
+    "紫色封皮书",
+    "念珠",
+    "梵蒂冈"
+   ],
+   "wiki_files": [
+    "Venator.png",
+    "Venator_Render.png",
+    "Venator_card.png",
+    "Venator's_Censer.png",
+    "Venator_select_background.png",
+    "Venator_Thank_You_Poster.png"
+   ]
+  },
+  "facts": [
+   {
+    "zh": "进入修会靠另一位诛邪者挑选，过程类似封圣，而且总有人要死。",
+    "ev": [
+     "C:priest|tengu|03#04",
+     "C:priest|tengu|03#06"
+    ]
+   },
+   {
+    "zh": "修会有修女。",
+    "ev": [
+     "C:priest|lash|01#02"
+    ]
+   },
+   {
+    "zh": "出猎前要做 carnifex 仪式。",
+    "ev": [
+     "C:priest|viscous|02#02",
+     "C:priest|viscous|02#04"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vampires",
+  "en": "Vampire Nation / North American Baronies",
+  "zh": "血族",
+  "what_zh": "吸血鬼自己的社会，按男爵领分地盘，有子爵和长老，讲头衔和老规矩。纽约男爵领的子爵是西蒙·帕多纳。",
+  "wants_zh": "米娜想拿到纽约子爵之位。游荡者图杀个痛快，仪式奖励只是附带。",
+  "leader": [
+   {
+    "who": "npc:pardoner",
+    "ev": [
+     "V:shiv_kill_vampirebat_02_hero_3d",
+     "C:drifter|vampirebat|02#03"
+    ]
+   }
+  ],
+  "members": [
+   {
+    "who": "npc:pardoner",
+    "status": "leader",
+    "role_zh": "纽约子爵（米娜要取代的人）",
+    "ev": [
+     "V:shiv_kill_vampirebat_02_hero_3d",
+     "C:drifter|vampirebat|02#04",
+     "C:vampirebat|orion|01#01"
+    ]
+   },
+   {
+    "who": "vampirebat",
+    "status": "member",
+    "role_zh": "刚被转化的新血，血族社会最底层",
+    "ev": [
+     "L:vampirebat::Now a fledgling vampire",
+     "V:vampirebat_select_05_hero_3d"
+    ]
+   },
+   {
+    "who": "drifter",
+    "status": "target",
+    "role_zh": "古老的吸血鬼，蔑视规矩，各男爵领要处决他",
+    "ev": [
+     "L:drifter::marked man all over the North American Baronies"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "venators",
+    "type": "enemy",
+    "zh": "梵蒂冈的猎手。",
+    "ev": [
+     "V:vampirebat_kill_priest_05_hero_3d"
+    ]
+   },
+   {
+    "to": "osic",
+    "type": "know",
+    "zh": "米娜说血族是受保护物种；岚梦说杀了米娜或游荡者，子爵就欠 OSIC 人情。",
+    "ev": [
+     "V:vampirebat_kill_haze_03_hero_3d",
+     "V:haze_kill_drifter_04_hero_3d"
+    ]
+   },
+   {
+    "to": "orion",
+    "type": "know",
+    "zh": "灰爪劝米娜别夺位，别搅乱整个纽约男爵领。",
+    "ev": [
+     "C:vampirebat|orion|01#01",
+     "C:vampirebat|orion|01#03"
+    ]
+   },
+   {
+    "to": "drifter",
+    "type": "hunt",
+    "zh": "子爵和长老要处决他。",
+    "ev": [
+     "L:drifter::Viscounts and Elders cry for his execution"
+    ]
+   },
+   {
+    "to": "fairfax",
+    "type": "know",
+    "zh": "米娜原本要靠婚事嫁进菲尔法克斯家。",
+    "ev": [
+     "V:vampirebat_kill_synth_03_hero_3d",
+     "L:vampirebat::an arranged marriage"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "资料没写血族徽记。可用的官方图是藏身处里一幅红眼男子肖像，手腕符号和游荡者一样（含义未定）。",
+   "colors_zh": "资料没写。",
+   "motifs_zh": [
+    "血族沙龙与羽管键琴",
+    "子爵头衔",
+    "男爵领",
+    "猎杀令（米娜说当上子爵后解除对游荡者的这项处置）",
+    "游荡者手上的符号"
+   ],
+   "wiki_files": [
+    "Hideout_Portrait_Vampire.png",
+    "Drifter_alchemy_symbols.png"
+   ]
+  },
+  "facts": [
+   {
+    "zh": "血族沙龙不能缺席，缺席就是冒犯。",
+    "ev": [
+     "C:vampirebat|bebop|02#04"
+    ]
+   },
+   {
+    "zh": "游荡者称血族国是庞氏骗局。",
+    "ev": [
+     "V:drifter_kill_vampirebat_04_hero_3d"
+    ]
+   },
+   {
+    "zh": "米娜父母花了一小笔财富才找到愿意转化她的吸血鬼。",
+    "ev": [
+     "L:vampirebat::It took a small fortune"
+    ]
+   },
+   {
+    "zh": "米娜当上子爵后答应解除对游荡者的猎杀令。",
+    "ev": [
+     "C:drifter|vampirebat|01#01"
+    ]
+   },
+   {
+    "zh": "游荡者嫌纽约长老软弱。",
+    "ev": [
+     "V:drifter_select_06_hero_3d"
+    ]
+   }
+  ]
+ }
+]

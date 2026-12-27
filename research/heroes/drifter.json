@@ -1,0 +1,1077 @@
+{
+ "code": "drifter",
+ "real_name": null,
+ "identity_zh": "四处游荡的古老血族，被同族通缉的连环杀手",
+ "life": [
+  {
+   "zh": "活了很多代人的古老血族，没有名字。他说名字是留给想被记住的人用的，自己用不着。",
+   "ev": [
+    "L:drifter::the nameless monstrosity known as The Drifter has been preying on the living for generations",
+    "V:drifter_select_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "以前也混过权力场，穿蕾丝，说漂亮话，后来看透了，认定追逐权力是个陷阱。",
+   "ev": [
+    "C:drifter|gigawatt|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "公开蔑视血族的法则和头衔，北美各地的子爵和长老都喊着要处死他，他照样我行我素。",
+   "ev": [
+    "L:drifter::has naked contempt for vampiric laws and tradition",
+    "L:drifter::while Viscounts and Elders cry for his execution"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "奇物商人叫他“路易斯安那来的”，他应该和那一带有渊源。",
+   "ev": [
+    "V:shopkeeper_hotdog_t4_drifter_01_shopkeeper"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "和灰爪缠斗多年，两人在俄克拉何马有过一段灰爪不愿提的旧事。",
+   "ev": [
+    "C:drifter|orion|02#02",
+    "V:drifter_kill_orion_02_hero_3d",
+    "V:drifter_kill_orion_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "有过一个搭档希弗，两人一起犯下不少人命，西尔芙没能拦住。希弗后来脱身，进了拜克斯特协会。",
+   "ev": [
+    "C:drifter|shiv|03#01",
+    "C:werewolf|drifter|01#04",
+    "V:shiv_kill_drifter_03_hero_3d",
+    "V:doorman_power4_on_werewolf_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "上次来曼哈顿是一代人以前。这次回来另有目的，说有个老朋友要见，不是为了守护神。",
+   "ev": [
+    "V:drifter_select_07_hero_3d",
+    "V:drifter_unselect_04_hero_3d",
+    "V:drifter_unselect_05_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "在俄克拉何马城出了名。在那边坐过牢的蝰邪说，那里的人拿他当传说里的恶鬼。",
+   "ev": [
+    "C:drifter|viper|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "折磨杰弗里斯一家，前后已经三代人，他管这叫爱好。",
+   "ev": [
+    "C:drifter|nano|02#01",
+    "C:drifter|nano|02#02",
+    "C:drifter|nano|02#03",
+    "C:drifter|nano|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "杀过不止一个来讨伐他的诛邪者。",
+   "ev": [
+    "C:drifter|priest|01#04",
+    "V:drifter_kill_priest_01_hero_3d",
+    "V:drifter_kill_priest_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "外套是从死人身上来的：看上谁的衣服就问杀了谁弄来的，悖论说白送他一件，他说这样不算数。",
+   "ev": [
+    "C:drifter|atlas|01#03",
+    "C:drifter|chrono|02#05",
+    "C:drifter|chrono|02#07",
+    "C:drifter|vampirebat|03#04"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "来参加仪式之前刚杀了一个人，说是热身。",
+   "ev": [
+    "C:familiar|drifter|02#02",
+    "C:familiar|drifter|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "喝过独角兽的血。赛凌提出以后主动给他血，换自己一条命，他被说动了。",
+   "ev": [
+    "C:unicorn|drifter|02#02",
+    "C:unicorn|drifter|02#05",
+    "C:unicorn|drifter|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "灰爪问孙辈是不是他杀的，他不认，说要是他干的，会绑住灰爪让他看着。",
+   "ev": [
+    "C:drifter|orion|01#01",
+    "C:drifter|orion|01#02"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "不图愿望。他说这种事白干都乐意，守护神的赏赐只是添头，他要的是杀戮本身。来纽约另有目的，要见一个老朋友，没说是谁。",
+  "ev": [
+   "V:drifter_select_05_hero_3d",
+   "C:werewolf|drifter|02#02",
+   "V:drifter_unselect_04_hero_3d",
+   "V:drifter_unselect_05_hero_3d",
+   "V:drifter_ping_post_game_01_ping_2d"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "慢条斯理，客客气气，以折磨人为乐。讨厌虚伪和头衔，爱爵士乐，爱别人的外套。",
+  "ev": [
+   "V:drifter_upgrade_power4_10_hero_3d",
+   "C:unicorn|drifter|01#03",
+   "C:punkgoat|drifter|02#04",
+   "C:drifter|synth|03#04"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "vampires",
+   "role_zh": "不守规矩的古老血族，北美各男爵领都在通缉",
+   "status": "target",
+   "ev": [
+    "L:drifter::made him a marked man all over the North American Baronies",
+    "C:drifter|vampirebat|01#01"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "orion",
+   "score": -2,
+   "weight": 5,
+   "zh": "斗了多年的老对手，直呼其名卫斯理，专拿他的痛处取乐。说自己等着杀他等了很久，也承认他撑得够久。",
+   "ev": [
+    "C:drifter|orion|01#02",
+    "C:drifter|orion|02#02",
+    "V:drifter_kill_orion_02_hero_3d",
+    "V:drifter_kill_orion_04_hero_3d",
+    "V:drifter_kill_orion_05_hero_3d",
+    "V:drifter_bespoke_ability_line_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": -1,
+   "weight": 5,
+   "zh": "对旧搭档大失所望，说协会把他养软了，像给自己戴了嘴套。看见他放狠话反而高兴，觉得从前那个希弗还在。",
+   "ev": [
+    "C:drifter|shiv|02#01",
+    "C:drifter|shiv|03#03",
+    "V:drifter_kill_shiv_01_hero_3d",
+    "V:drifter_kill_shiv_02_hero_3d",
+    "V:drifter_kill_shiv_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": -2,
+   "weight": 5,
+   "zh": "叫她跳楼价赏金猎人、镇上的酒鬼，说换个日子早把她的心掏出来了。拿两人同队的事逗她玩。",
+   "ev": [
+    "C:werewolf|drifter|01#01",
+    "C:werewolf|drifter|01#03",
+    "C:werewolf|drifter|03#03",
+    "V:drifter_kill_werewolf_04_hero_3d",
+    "V:drifter_kill_werewolf_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -2,
+   "weight": 4,
+   "zh": "冲着她手臂里的守誓者来的。提醒她封印撑不了多久，要她放了守誓者。",
+   "ev": [
+    "C:drifter|ghost|01#03",
+    "C:drifter|ghost|03#01",
+    "V:drifter_kill_ghost_02_hero_3d",
+    "V:drifter_kill_ghost_04_hero_3d",
+    "V:drifter_kill_ghost_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -2,
+   "weight": 4,
+   "zh": "诛邪者他杀过不少，不觉得这个有什么特别，说事后要慢慢收拾他。",
+   "ev": [
+    "C:drifter|priest|01#02",
+    "C:drifter|priest|01#04",
+    "C:drifter|priest|03#05",
+    "V:drifter_kill_priest_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -1,
+   "weight": 4,
+   "zh": "认识的老对头。叫她协会二队，笑她如今装狠，说杀灰爪的朋友总是件乐事。",
+   "ev": [
+    "C:drifter|nano|01#01",
+    "C:drifter|nano|01#05",
+    "V:drifter_kill_nano_01_hero_3d",
+    "V:drifter_kill_nano_02_hero_3d",
+    "V:drifter_kill_nano_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": -2,
+   "weight": 4,
+   "zh": "故意激他，说那沙拉不信任他，又问打碎他的瓶子会怎样，约好仪式后再算账。",
+   "ev": [
+    "C:drifter|mirage|01#03",
+    "C:drifter|mirage|01#07",
+    "C:drifter|mirage|01#09",
+    "C:drifter|mirage|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 3,
+   "zh": "夸她聪明，也被她的定制外套说动。但打心底瞧不起文明血族，背后说她不配当血族，当不上子爵。",
+   "ev": [
+    "C:drifter|vampirebat|01#04",
+    "C:drifter|vampirebat|03#08",
+    "V:drifter_ally_vampirebat_killed_in_lane_01_hero_3d",
+    "V:drifter_kill_vampirebat_02_hero_3d",
+    "V:drifter_kill_vampirebat_03_hero_3d",
+    "V:drifter_kill_vampirebat_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 1,
+   "weight": 3,
+   "zh": "喜欢马戏班的人不装。本来打算事后喝干她，被她的提议说动。",
+   "ev": [
+    "C:unicorn|drifter|01#03",
+    "C:unicorn|drifter|02#02",
+    "C:unicorn|drifter|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 0,
+   "weight": 3,
+   "zh": "劝她别再找游吟杀手，一旦被盯上，她就会成为对方的爱好。认得她那把枪的来历，击倒后又说想去她老家马库姆逛逛。",
+   "ev": [
+    "C:drifter|astro|01#05",
+    "C:drifter|astro|01#07",
+    "C:drifter|astro|03#05",
+    "V:drifter_kill_astro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -1,
+   "weight": 3,
+   "zh": "说自己从前跟他一样，劝他权力是陷阱。本盼着遇上对手，结果觉得他还太像个人。",
+   "ev": [
+    "C:drifter|gigawatt|01#01",
+    "C:drifter|gigawatt|01#03",
+    "C:drifter|gigawatt|02#01",
+    "V:drifter_kill_gigawatt_01_hero_3d",
+    "V:drifter_kill_gigawatt_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": -1,
+   "weight": 3,
+   "zh": "威胁要拆了他的酒店，反被警告，愣住问他到底是什么人。",
+   "ev": [
+    "C:drifter|doorman|02#01",
+    "C:drifter|doorman|02#05",
+    "V:drifter_kill_doorman_04_hero_3d",
+    "V:drifter_kill_doorman_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": -1,
+   "weight": 3,
+   "zh": "打听他妻子的名字，再拿玛拉的命吓唬他。",
+   "ev": [
+    "C:drifter|dynamo|01#03",
+    "C:drifter|dynamo|01#07",
+    "V:drifter_kill_dynamo_02_hero_3d",
+    "V:drifter_kill_dynamo_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": -1,
+   "weight": 3,
+   "zh": "瞧不上 OSIC，但欣赏她直来直去，劝她承认自己就爱杀人。",
+   "ev": [
+    "C:drifter|haze|02#03",
+    "C:drifter|haze|03#03",
+    "V:drifter_kill_haze_03_hero_3d",
+    "V:drifter_kill_haze_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": -1,
+   "weight": 3,
+   "zh": "嘴上捧她是传奇，转头说她在自己眼里活不了多久，找不到她时拿阿若悠一家要挟。",
+   "ev": [
+    "C:drifter|tengu|01#03",
+    "C:drifter|tengu|02#02",
+    "V:drifter_bespoke_ability_line_13_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": -1,
+   "weight": 3,
+   "zh": "他好心请自己去废车场吃饭，孤猎却盘算着去见雪莉小姐，话里全是杀意。",
+   "ev": [
+    "C:drifter|bebop|01#04",
+    "V:drifter_kill_bebop_03_hero_3d",
+    "V:drifter_kill_bebop_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 1,
+   "weight": 2,
+   "zh": "欣赏她杀人的志气，觉得还能杀得更广。得知她不挑手法，又有点失望。",
+   "ev": [
+    "C:drifter|hornet|01#01",
+    "C:drifter|hornet|01#03",
+    "C:drifter|hornet|02#03",
+    "V:drifter_kill_hornet_01_hero_3d",
+    "V:drifter_kill_hornet_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -1,
+   "weight": 2,
+   "zh": "她把自己当偶像，他当面客气，背后觉得她可悲。",
+   "ev": [
+    "C:drifter|viper|03#04",
+    "V:drifter_kill_viper_01_hero_3d",
+    "V:drifter_kill_viper_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 1,
+   "weight": 2,
+   "zh": "劝他别纠结过去，说过去是陷阱，将来是幻想。对有没有杀过他身上某一块，老实说记不清了。",
+   "ev": [
+    "C:drifter|frank|01#02",
+    "C:drifter|frank|02#03",
+    "V:drifter_kill_frank_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": 0,
+   "weight": 2,
+   "zh": "相中了悖论组织的制服外套，问她有没有哪个朋友丢了也无所谓。",
+   "ev": [
+    "C:drifter|chrono|02#01",
+    "C:drifter|chrono|02#05",
+    "V:drifter_kill_chrono_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 0,
+   "weight": 2,
+   "zh": "认得出 TA 外套的牌子，也闻得出上面的血。断定 TA 杀过一次就会上瘾。",
+   "ev": [
+    "C:drifter|synth|01#03",
+    "C:drifter|synth|02#01",
+    "C:drifter|synth|03#01",
+    "V:drifter_kill_synth_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 1,
+   "weight": 2,
+   "zh": "答应让这孩子跟着自己，说能教他不少东西。",
+   "ev": [
+    "C:familiar|drifter|03#04",
+    "V:drifter_kill_familiar_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 2,
+   "zh": "见多了这种富家少爷，说他是装成狮子的家猫。",
+   "ev": [
+    "C:fencer|drifter|02#03",
+    "C:fencer|drifter|03#01",
+    "C:fencer|drifter|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 0,
+   "weight": 2,
+   "zh": "觉得他是被驯成家猫的狮子，可惜了。忌惮他的火，庆幸是同队。",
+   "ev": [
+    "C:drifter|inferno|01#01",
+    "C:drifter|inferno|03#04",
+    "V:drifter_kill_inferno_01_hero_3d",
+    "V:drifter_kill_inferno_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 1,
+   "weight": 2,
+   "zh": "她编了个血族被木桩钉死的故事，他听得高兴，放过了她。",
+   "ev": [
+    "C:drifter|bookworm|01#07",
+    "C:drifter|bookworm|03#04",
+    "V:drifter_kill_bookworm_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 2,
+   "zh": "把他当菜看，琢磨他算羊还是算人，嫌他老在抱怨。",
+   "ev": [
+    "C:punkgoat|drifter|03#01",
+    "C:punkgoat|drifter|03#03",
+    "V:drifter_kill_punkgoat_02_hero_3d",
+    "V:drifter_kill_punkgoat_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 0,
+   "weight": 2,
+   "zh": "把他们当同类，说一个按住一个打死，怎么看都是捕食者。",
+   "ev": [
+    "C:drifter|krill|01#01",
+    "C:drifter|krill|01#03",
+    "C:drifter|krill|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 0,
+   "weight": 2,
+   "zh": "听说她的巫妖导师喜欢自己，说对方有品位。对她本人，只当是个借来力量的孩子。",
+   "ev": [
+    "C:necro|drifter|01#02",
+    "C:necro|drifter|03#03",
+    "V:drifter_kill_necro_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": 0,
+   "weight": 2,
+   "zh": "她拒绝跟他赌杀人数，理由说得头头是道，他听了还道谢。",
+   "ev": [
+    "C:drifter|wraith|01#03",
+    "C:drifter|wraith|01#05",
+    "V:drifter_kill_wraith_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": -1,
+   "weight": 1,
+   "zh": "拿他的不情愿当乐子。",
+   "ev": [
+    "C:drifter|kelvin|02#03",
+    "C:drifter|kelvin|03#02",
+    "V:drifter_kill_kelvin_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": 1,
+   "weight": 1,
+   "zh": "喜欢他的外套，听说是买的很扫兴。觉得他耐打，好玩。",
+   "ev": [
+    "C:drifter|atlas|01#01",
+    "C:drifter|atlas|01#05",
+    "V:drifter_kill_atlas_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 0,
+   "weight": 1,
+   "zh": "好奇聪明人的血是什么味道，还特意澄清没有别的意思。",
+   "ev": [
+    "C:drifter|forge|01#01",
+    "C:drifter|forge|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -1,
+   "weight": 1,
+   "zh": "这种自大的人他杀过几百个。",
+   "ev": [
+    "C:drifter|lash|02#03",
+    "V:drifter_kill_lash_01_hero_3d",
+    "V:drifter_kill_lash_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": -1,
+   "weight": 1,
+   "zh": "问他是不是在威胁自己，说他注定当烈士，当不了英雄。",
+   "ev": [
+    "C:drifter|warden|01#02",
+    "V:drifter_kill_warden_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 0,
+   "weight": 1,
+   "zh": "对他想交朋友敷衍了事，搞不懂深海的东西。",
+   "ev": [
+    "C:drifter|viscous|01#06",
+    "C:drifter|viscous|03#02",
+    "V:drifter_kill_viscous_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": 1,
+   "weight": 1,
+   "zh": "觉得她有潜力，刀不错。",
+   "ev": [
+    "C:yamato|drifter|01#02",
+    "V:drifter_kill_yamato_02_hero_3d",
+    "V:drifter_kill_yamato_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": 0,
+   "weight": 1,
+   "zh": "嫌已经死了的人杀起来没意思。",
+   "ev": [
+    "V:drifter_kill_magician_02_hero_3d",
+    "V:drifter_kill_magician_05_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "orion",
+   "b": "drifter",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 5,
+   "zh": "灰爪追猎他多年没能得手，他以折磨灰爪为乐。灰爪怀疑过孙辈死在他手里，当面说要杀了他。",
+   "ev": [
+    "C:drifter|orion|01#01",
+    "C:drifter|orion|01#02",
+    "C:drifter|orion|01#03",
+    "C:drifter|orion|02#02",
+    "V:drifter_kill_nano_05_hero_3d",
+    "V:drifter_kill_orion_05_hero_3d",
+    "V:orion_kill_drifter_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "drifter",
+   "b": "shiv",
+   "type": "use",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "带着希弗一起杀人，把他捏在手心里。希弗投了协会，孤猎嫌他被养软了，不再是条汉子。",
+   "ev": [
+    "V:shiv_kill_drifter_03_hero_3d",
+    "C:drifter|shiv|02#01",
+    "C:drifter|shiv|01#05",
+    "V:drifter_kill_shiv_03_hero_3d",
+    "V:drifter_kill_shiv_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:vampires",
+   "b": "drifter",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "他不守血族的规矩，北美各地的子爵和长老都要处死他。",
+   "ev": [
+    "L:drifter::This refusal to toe the line has made him a marked man all over the North American Baronies"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:pardoner",
+   "b": "drifter",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "纽约子爵，下令血族对付他，这道令叫猎杀令。孤猎却直呼子爵的名字西蒙，说两人之间有段好笑的往事。",
+   "ev": [
+    "C:drifter|vampirebat|01#01",
+    "C:drifter|vampirebat|02#03",
+    "C:drifter|vampirebat|02#04",
+    "C:drifter|vampirebat|02#05",
+    "V:baba_kill_drifter_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "drifter",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "当年没能拦住他和希弗，死了很多人。她一心要杀了他，说仪式结束就见分晓。",
+   "ev": [
+    "C:werewolf|drifter|01#04",
+    "V:werewolf_kill_drifter_02_hero_3d",
+    "V:werewolf_kill_drifter_05_hero_3d",
+    "V:doorman_power4_on_werewolf_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:baxter",
+   "b": "drifter",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "协会一直没能干掉他。西尔芙和卡厉可击倒他时都拿这件事说嘴。",
+   "ev": [
+    "V:werewolf_kill_drifter_02_hero_3d",
+    "V:nano_kill_drifter_01_hero_3d",
+    "V:nano_kill_drifter_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "drifter",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "诛邪者说仪式一完就往他心口钉木桩，他说等不及了。",
+   "ev": [
+    "C:drifter|priest|01#01",
+    "C:drifter|priest|02#02",
+    "C:drifter|priest|02#03",
+    "V:priest_kill_drifter_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "drifter",
+   "b": "org:venators",
+   "type": "kill",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "来讨伐他的诛邪者一个接一个死在他手里，他问梵蒂冈什么时候才肯放弃。",
+   "ev": [
+    "V:drifter_kill_priest_01_hero_3d",
+    "V:drifter_kill_priest_02_hero_3d",
+    "V:drifter_kill_priest_04_hero_3d",
+    "C:drifter|priest|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "drifter",
+   "b": "npc:oathkeeper",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "认识很久的老交情。守誓者托盖斯特夫人带话“回头见”，他听了大笑，也想放它出来。",
+   "ev": [
+    "C:drifter|ghost|01#01",
+    "C:drifter|ghost|01#05",
+    "C:drifter|ghost|02#01",
+    "C:drifter|ghost|02#03",
+    "C:drifter|ghost|02#04",
+    "V:drifter_kill_ghost_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "drifter",
+   "b": "ghost",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "他要放走守誓者，她死死压着不让。封印越来越弱，他当面提醒她该害怕。",
+   "ev": [
+    "C:drifter|ghost|03#01",
+    "C:drifter|ghost|03#05",
+    "V:drifter_kill_ghost_02_hero_3d",
+    "V:ghost_kill_drifter_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "drifter",
+   "b": "npc:new_jeffries",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "缠着这一家折磨了三代人，纯粹为了好玩。",
+   "ev": [
+    "C:drifter|nano|02#01",
+    "C:drifter|nano|02#02",
+    "C:drifter|nano|02#03",
+    "C:drifter|nano|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "drifter",
+   "b": "nano",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "老相识。她还在协会时就跟他打过交道，如今同队也互相放话，她说今天先不动他。",
+   "ev": [
+    "C:drifter|nano|01#01",
+    "C:drifter|nano|01#05",
+    "C:drifter|nano|01#06",
+    "V:drifter_kill_nano_01_hero_3d",
+    "V:drifter_kill_nano_02_hero_3d",
+    "V:nano_kill_drifter_01_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "drifter",
+   "b": "mirage",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "从那沙拉吵到瓶子，两边都放了杀人的话，说好仪式之后接着打。",
+   "ev": [
+    "C:drifter|mirage|01#07",
+    "C:drifter|mirage|01#08",
+    "C:drifter|mirage|01#09",
+    "C:drifter|mirage|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "vampirebat",
+   "b": "drifter",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "米娜答应当上子爵就撤掉对他的猎杀令，再给他做一件定制外套，他都接受了。",
+   "ev": [
+    "C:drifter|vampirebat|01#01",
+    "C:drifter|vampirebat|01#02",
+    "C:drifter|vampirebat|03#07",
+    "C:drifter|vampirebat|03#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "unicorn",
+   "b": "drifter",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "赛凌提出以后随时给他血，换他不杀自己。他说这话很有道理。",
+   "ev": [
+    "C:unicorn|drifter|02#03",
+    "C:unicorn|drifter|02#05",
+    "C:unicorn|drifter|02#06"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "drifter",
+   "b": "npc:shelly",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "比波普请他去废车场吃饭，他听说了雪莉小姐，说等不及要见她。",
+   "ev": [
+    "C:drifter|bebop|01#03",
+    "C:drifter|bebop|01#04",
+    "V:drifter_kill_bebop_04_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "drifter",
+   "b": "npc:marla",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "从奇能嘴里套出妻子的名字，扬言她很快会去陪丈夫。",
+   "ev": [
+    "C:drifter|dynamo|01#04",
+    "C:drifter|dynamo|01#07",
+    "V:drifter_kill_dynamo_02_hero_3d",
+    "V:drifter_kill_dynamo_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "drifter",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "他威胁门侍不好好干活就掀了巴隆妮斯，门侍回敬：敢踏进酒店一步，就结束他的永生。",
+   "ev": [
+    "C:drifter|doorman|02#01",
+    "C:drifter|doorman|02#04",
+    "V:doorman_power4_on_drifter_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "drifter",
+   "b": "npc:troubadour",
+   "type": "rival",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "只听过名声，从没见过面。同是连环杀手，他说游吟杀手比不上自己。",
+   "ev": [
+    "V:drifter_select_02_hero_3d",
+    "C:drifter|inferno|02#06",
+    "V:drifter_kill_astro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "viper",
+   "b": "drifter",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "她在俄克拉何马城坐过牢，知道他在那边是个传说，能跟他一起杀人兴奋得不行。",
+   "ev": [
+    "C:drifter|viper|01#01",
+    "C:drifter|viper|01#03"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "pardoner",
+   "en": "Viscount Simon Pardoner",
+   "zh": "西蒙·帕多纳子爵",
+   "who_zh": "纽约血族的子爵，下令对付孤猎。孤猎对他直呼其名，说有段往事要讲。",
+   "ev": [
+    "C:drifter|vampirebat|02#03",
+    "C:drifter|vampirebat|02#04",
+    "C:drifter|vampirebat|02#05",
+    "V:shiv_kill_vampirebat_02_hero_3d"
+   ]
+  },
+  {
+   "id": "oathkeeper",
+   "en": "Oathkeeper",
+   "zh": "守誓者",
+   "who_zh": "封在盖斯特夫人手臂里的灵体，孤猎的老朋友，他想放它自由。",
+   "ev": [
+    "C:drifter|ghost|01#04",
+    "C:drifter|ghost|01#05",
+    "V:drifter_kill_ghost_04_hero_3d"
+   ]
+  },
+  {
+   "id": "new_jeffries",
+   "en": "The Jeffries family",
+   "zh": "杰弗里斯一家",
+   "who_zh": "被孤猎折磨了三代人的家族。除了卡厉可问起的这一句，没有更多资料。",
+   "ev": [
+    "C:drifter|nano|02#01",
+    "C:drifter|nano|02#03"
+   ]
+  },
+  {
+   "id": "troubadour",
+   "en": "The Troubadour",
+   "zh": "游吟杀手",
+   "who_zh": "另一个出名的连环杀手，孤猎常被拿来和他比，也被误认成他。",
+   "ev": [
+    "C:drifter|inferno|02#01",
+    "C:drifter|inferno|02#06",
+    "V:drifter_select_02_hero_3d"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:drifter_select_01_hero_3d",
+   "zh": "名字对我没什么用。想被人记住的人才需要名字。我？我就像重力，像时间……你怕它，又躲不开。我就在这儿。"
+  },
+  {
+   "ev": "V:drifter_select_05_hero_3d",
+   "zh": "说实话，这活儿白干我都乐意。守护神的赏赐，添头罢了。"
+  },
+  {
+   "ev": "V:drifter_upgrade_power4_05_hero_3d",
+   "zh": "他们会先听见我吹口哨，然后就死了。"
+  },
+  {
+   "ev": "V:drifter_upgrade_power4_10_hero_3d",
+   "zh": "恐惧这东西，得腌一会儿才入味。"
+  },
+  {
+   "ev": "C:drifter|orion|01#02",
+   "zh": "卫斯理，我要是想杀你的孙子孙女，咱俩都清楚，我会把你绑起来，让你看着。"
+  },
+  {
+   "ev": "C:drifter|frank|02#03",
+   "zh": "不，你不需要。你要知道的是自己现在在哪儿。过去是陷阱，将来是幻想。活着就好，维克多，那样你会快活些。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "口哨：悬停时先冒出一串飘动的音符，停半拍，周围的名牌依次变暗，只剩他的红眼睛亮着。",
+   "ev": [
+    "V:drifter_upgrade_power4_05_hero_3d",
+    "V:drifter_upgrade_power4_03_hero_3d",
+    "V:patron_female_ally_drifter_killing_streak_02_announcer"
+   ]
+  },
+  {
+   "zh": "外套架：名牌旁挂一排不同主人的外套，每件都有血迹，悬停时多一件。悖论组织那件挂在最前面，衣架还空着。",
+   "ev": [
+    "C:drifter|chrono|02#05",
+    "C:drifter|atlas|01#03",
+    "C:drifter|synth|03#01"
+   ]
+  },
+  {
+   "zh": "血族悬赏令贴在名牌一角，标题猎杀令，盖着血族的章，边上被他画了个笑脸。",
+   "ev": [
+    "C:drifter|vampirebat|01#01",
+    "C:drifter|vampirebat|01#03"
+   ]
+  },
+  {
+   "zh": "血迹追踪：悬停时地面显出一条血脚印，沿着关系线爬向目标的名牌，伴着心跳似的明暗。",
+   "ev": [
+    "V:drifter_use_power3_05_ability_3d",
+    "V:drifter_upgrade_power3_09_hero_3d"
+   ]
+  },
+  {
+   "zh": "沾满血的大手从名牌下沿扒上来，手背有几个手绘符号。含义官方没解释，只当纹样用。",
+   "ev": [
+    "V:drifter_upgrade_power1_02_hero_3d",
+    "V:viscous_kill_drifter_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "姓名栏故意留白，只有一道刮痕，悬停才显出“孤猎”两个字。",
+   "ev": [
+    "V:drifter_select_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "爵士彩蛋：老唱片转一圈，配他那句杀人要像爵士，得凭当下的感觉。",
+   "ev": [
+    "V:drifter_unselect_10_hero_3d",
+    "C:punkgoat|drifter|02#04"
+   ]
+  },
+  {
+   "zh": "路易斯安那小点心：一盘撒糖粉的贝涅饼，糖粉上印着血指印。",
+   "ev": [
+    "V:shopkeeper_hotdog_t4_drifter_04_shopkeeper",
+    "V:shopkeeper_hotdog_t4_drifter_01_shopkeeper"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 说他吹的是摇篮曲 Hush, Little Baby。官方字幕里只写了灵瓮问要不要“吹个小曲”时吹的是三只瞎老鼠（V:spirit_jar_holder_stalls_drifter_05_idol），他本人吹什么曲子没有文字依据。",
+  "wiki 由 New Amsterdam 推断他 1665 年前就在世。原句说的是“新阿姆斯特丹的长老们”，是在称呼纽约血族的上层，不能当成他的年龄证据。",
+  "wiki 说他怕火。他的原话是“不是我的最爱”，“庆幸你和我同队”，是炽焱替他总结成怕。",
+  "wiki 说他认识传奇枪手 Doc Holliday。原文只有“我知道那是谁的枪”（C:drifter|astro|03#05），官方文本没有写出 Doc 这个名字，也没说两人见过。",
+  "wiki 说猎杀他的有拜克斯特协会。成立，但依据是西尔芙和卡厉可的击杀台词，加上灰爪的旧怨，没有协会现在仍在行动的说法。"
+ ],
+ "open_questions": [
+  "他来纽约要见的“老朋友”是谁没说。他用“朋友”叫过守誓者和希弗，灰爪也是旧相识，都有可能。",
+  "他和子爵西蒙之间“好笑的故事”是什么，他说以后再讲。",
+  "猎杀令没有官方解释，看语境是子爵发布的猎杀令，中文名暂译“猎杀令”。",
+  "俄克拉何马发生过什么，只知道灰爪耿耿于怀，以及他在俄克拉何马城很有名。两件事是不是同一桩没有说明。",
+  "灰爪的家人不是他杀的：这是他自己的说法，官方暗示的方向是人类之友，但没有定论。",
+  "他和希弗怎么认识、带着希弗干过哪些事，都没有细节。",
+  "门侍说“很高兴又见到你”，像是早就见过他，他却问门侍是什么人。",
+  "杰弗里斯一家是什么人、为什么盯上他们，没有资料。"
+ ]
+}

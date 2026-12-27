@@ -1,0 +1,9 @@
+import './css/plate.css'; import './css/stage.css'; import './css/ui.css';
+import { Stage } from './app/stage.js'; import { UI } from './app/ui.js'; import { rng } from './core/geom.js';
+// 撕纸边：给面板用的一小段锯齿，平铺
+const r = rng('tear'), v = ['M0 0'], h = ['M0 10']; for (let y = 0; y <= 600; y += 14) v.push(`L${(3 + r() * 8).toFixed(1)} ${y}`); v.push('L0 600Z'); for (let x = 0; x <= 500; x += 13) h.push(`L${x} ${(1 + r() * 6).toFixed(1)}`); h.push('L500 10Z'); const uri = s => `url("data:image/svg+xml,${encodeURIComponent(s)}")`; const st = document.documentElement.style; v[1] = 'L7 0'; v[v.length - 2] = 'L7 600'; st.setProperty('--tear', uri(`<svg xmlns="http://www.w3.org/2000/svg" width="12" height="600"><path fill="#E9DCC5" d="${v.join('')}"/></svg>`)); st.setProperty('--tearx', uri(`<svg xmlns="http://www.w3.org/2000/svg" width="500" height="10"><path fill="#E9DCC5" d="${h.join('')}"/></svg>`));
+let ui; const S = window.STAGE = new Stage(document.querySelector('#stage'), { pick: id => ui.pick(id), pickLine: e => ui.go('e/' + e.id), pickOrg: o => ui.go('o/' + o), blank: () => { if (ui.side) ui.closeSide(); else if (ui.panel && ui.phone) ui.open(null); S.out(); }, focus: id => ui?.caption(id), line: e => ui && !S.lock && !S.focus && ui.caption(null, e), view: () => { if (ui) ui.capEl.hidden = true; } });
+ui = window.UI = new UI(S);
+// 打开时只读首页那份小字体（src/css/fonts.css）；画面出来以后趁空闲把面板用的全套字体一份份备好，第一次开面板不用等
+const idle = window.requestIdleCallback ? f => requestIdleCallback(f, { timeout: 1500 }) : f => setTimeout(f, 120); const wants = ['900 16px "Zh Black UI"', '900 16px "Zh Serif UI"', '500 16px "Zh Serif UI"', '600 16px Oracle', '500 16px Oracle']; const warm = () => { const f = wants.shift(); if (f) document.fonts.load(f, '人a').catch(() => {}).then(() => idle(warm)); };
+addEventListener('load', () => setTimeout(() => idle(warm), 400));

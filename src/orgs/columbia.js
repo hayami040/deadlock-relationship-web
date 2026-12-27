@@ -1,0 +1,20 @@
+// 哥伦比亚学院：架在三脚架上的黑板，画着奇能那颗濒死恒星的轨道图（讲堂和黑板，N:oath）。绳子是一道粉笔线，抽出时粉笔头在前头走；离开的人那半截被擦掉。
+const TAU = Math.PI * 2, h1 = n => { const s = Math.sin(n * 127.1) * 43758.5453; return s - Math.floor(s); };
+const upto = (p, k, n) => { const e = Math.min(1, k) * (n - 1), i = Math.floor(e), f = e - i, o = p.slice(0, i + 1); if (f > .01 && p[i + 1]) o.push([p[i][0] + (p[i + 1][0] - p[i][0]) * f, p[i][1] + (p[i + 1][1] - p[i][1]) * f]); return o; };
+const dir = (p, i) => { const a = p[Math.max(0, i - 1)], b = p[Math.min(p.length - 1, i + 1)], l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1; return [(b[0] - a[0]) / l, (b[1] - a[1]) / l]; };
+const run = (g, q, off) => { g.beginPath(); q.forEach((a, i) => { let x = a[0], y = a[1]; if (off) { const [u, v] = dir(q, i), o = off(i); x -= v * o; y += u * o; } i ? g.lineTo(x, y) : g.moveTo(x, y); }); };
+const ink = (g, w, c) => { g.lineWidth = w; g.strokeStyle = c; g.stroke(); };
+const spot = (g, p, i, f) => { const a = p[i]; if (!a) return; const [u, v] = dir(p, i); g.save(); g.translate(a[0], a[1]); g.rotate(Math.atan2(v, u)); f(); g.restore(); };
+// 断开的绳子分成两截；其余状态整根
+const parts = (p, s) => { const q = upto(p, s.k, s.n); if (s.status !== 'former') return [q]; const m = Math.round(s.n * .5); return [q.slice(0, m), q.slice(m + 6)].filter(a => a.length > 1); };
+const lock = (g, p, s, c) => { if (s.status !== 'prisoner' || s.k < .55) return; const a = p[Math.round((s.n - 1) * .5)]; g.save(); g.translate(a[0], a[1]); g.lineWidth = 9; g.strokeStyle = '#120f0e'; g.beginPath(); g.arc(0, -8, 9, Math.PI, 0); g.stroke(); g.lineWidth = 5; g.strokeStyle = '#D9CBAA'; g.stroke(); g.fillStyle = '#120f0e'; g.fillRect(-17, -9, 34, 28); g.fillStyle = c; g.fillRect(-13, -5, 26, 20); g.fillStyle = '#120f0e'; g.fillRect(-2.5, 0, 5, 10); g.restore(); };
+export default {
+  color: '#A9D3EC',
+  emblem: `<path d="M36 78L18 113L30 116L50 80ZM84 78L102 113L90 116L70 80ZM54 80H66V110H54Z" fill="#D9CBAA" stroke="#120f0e" stroke-width="5" stroke-linejoin="round"/><path d="M8 14L111 8L113 84L6 88Z" fill="#D9CBAA" stroke="#120f0e" stroke-width="5" stroke-linejoin="round"/><path d="M17 22L103 17L104 73L16 77Z" fill="#20344a"/><path d="M16 77L104 73" stroke="#120f0e" stroke-width="3"/><ellipse cx="60" cy="47" rx="35" ry="12" transform="rotate(-24 60 47)" fill="none" stroke="#A9D3EC" stroke-width="4.500"/><ellipse cx="60" cy="47" rx="35" ry="12" transform="rotate(24 60 47)" fill="none" stroke="#A9D3EC" stroke-width="4.500"/><path d="M60 24L65.500 40L82 47L65.500 54L60 70L54.500 54L38 47L54.500 40Z" fill="#F6EBD0" stroke="#20344a" stroke-width="3"/><path d="M80 79L98 78L98 84L80 85Z" fill="#F6EBD0"/>`,
+  cord(g, p, s) { const thin = s.status === 'client' || s.status === 'ally', w = thin ? .62 : s.status === 'leader' ? 1.2 : 1, L = parts(p, s); g.lineCap = 'round'; g.lineJoin = 'round';
+    L.forEach((q, a) => { const off = a === 1; run(g, q); ink(g, 17 * w, off ? 'rgba(150,185,205,.2)' : 'rgba(15,22,30,.78)'); if (off) { for (const o of [-4, 3]) { run(g, q.slice(2), i => o + h1(i) * 3); ink(g, 2, 'rgba(169,211,236,.42)'); } return; }
+      run(g, q, i => (h1(i + 3) - .5) * 2.6); ink(g, 7 * w, '#A9D3EC'); run(g, q, i => (h1(i + 40) - .5) * 5); g.setLineDash([3, 8, 1, 6]); ink(g, 2.4, '#3d5b72'); g.setLineDash([]);
+      if (!thin) { g.beginPath(); for (let i = 6; i < q.length - 3; i += 9) { const [x, y] = q[i]; g.moveTo(x + 9, y); g.arc(x, y, 9, 0, TAU); } g.fillStyle = '#16232f'; g.fill(); ink(g, 3.6, '#F6EBD0'); } });
+    const q = L[L.length - 1], e = q[q.length - 1]; if (s.k < .98) { spot(g, q, q.length - 1, () => { g.fillStyle = '#120f0e'; g.fillRect(-2, -7, 26, 14); g.fillStyle = '#F6EBD0'; g.fillRect(0, -4.5, 21, 9); }); return; }
+    if (s.status === 'target') { const a = p[s.n - 5]; g.beginPath(); g.arc(a[0], a[1], 21, .3, TAU + .1); g.moveTo(a[0] - 12, a[1] - 12); g.lineTo(a[0] + 12, a[1] + 12); g.moveTo(a[0] + 12, a[1] - 12); g.lineTo(a[0] - 12, a[1] + 12); ink(g, 11, '#120f0e'); ink(g, 5.5, '#E8604A'); } lock(g, p, s, '#A9D3EC'); },
+};

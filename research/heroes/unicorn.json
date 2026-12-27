@@ -1,0 +1,1263 @@
+{
+ "code": "unicorn",
+ "real_name": null,
+ "identity_zh": "康尼岛杂耍班的台柱子，一只真的独角兽",
+ "life": [
+  {
+   "zh": "她是一只独角兽，从小到大都活在暗处。公开身份会招来想锯角的偷猎者。",
+   "ev": [
+    "L:unicorn::have poachers looking to saw off her horn?",
+    "V:unicorn_select_10_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "她选了最显眼的藏法：进康尼岛杂耍班，让观众以为头上的角是道具。",
+   "ev": [
+    "L:unicorn::most folk would assume her appearance was just part of an act"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "几年下来，“耀眼的赛凌”成了康尼岛最受欢迎的节目之一。",
+   "ev": [
+    "L:unicorn::\"The Dazzling Celeste\" has grown into one of the more popular attractions on Coney"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "她在班里有了一群自己选的家人：美人鱼珂露芭、木头人莱尼、鸡翅侠和铁德。每天愿意起床，就是因为他们。",
+   "ev": [
+    "L:unicorn::the found family she's made at work",
+    "L:unicorn::Blockhead Lenny."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "莱尼不听劝，打欠条赌钱，最后卖掉部分灵魂还债。债主看来就是灵魅。",
+   "ev": [
+    "L:unicorn::sold part of their soul in order to cover a gambling debt",
+    "C:unicorn|atlas|01#03",
+    "C:unicorn|atlas|01#04",
+    "C:unicorn|wraith|02#02",
+    "V:doorman_power4_on_unicorn_ability_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "赛凌明知道会在守护神面前暴露力量，还是走出来参加仪式，要把灵魂赎回来。",
+   "ev": [
+    "L:unicorn::do whatever it takes to get it back",
+    "L:unicorn::Is revealing her power to The Patrons a risk? Yes."
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "周末一晚上要玩四回命，手头还排着三场日场、五场夜场，外加一场离婚老爸包下来哄孩子的专场。",
+   "ev": [
+    "C:unicorn|atlas|03#02",
+    "V:unicorn_unselect_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "表演事故不断：喷火节目惹来朱莉娅·麦克隆斯基的官司，扔光球砸出太多脑震荡，只好撤掉。旁边街上甚至新开了一家急诊所。",
+   "ev": [
+    "V:unicorn_upgrade_power1_10_hero_3d",
+    "V:unicorn_upgrade_power3_10_hero_3d",
+    "C:artist|unicorn|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "还练出一手本事：劝受伤的观众别告她。",
+   "ev": [
+    "V:unicorn_select_11_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "守着一片藏起来的林地，也不肯告诉外人世上还有没有别的独角兽。",
+   "ev": [
+    "C:baba|unicorn|01#01",
+    "C:baba|unicorn|01#02",
+    "C:unicorn|kelvin|01#03",
+    "C:unicorn|kelvin|01#04",
+    "C:unicorn|kelvin|01#06"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "到处给杂耍班拉人：西尔芙、薇妲、炽焱都收到过邀请。",
+   "ev": [
+    "C:unicorn|werewolf|01#01",
+    "C:unicorn|werewolf|01#03",
+    "C:unicorn|hornet|02#01",
+    "V:unicorn_kill_inferno_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "跟孤猎讨价还价，用以后随时供血换自己一条命。",
+   "ev": [
+    "C:unicorn|drifter|02#03",
+    "C:unicorn|drifter|02#05",
+    "C:unicorn|drifter|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "给自己留了后手：仪式要是输了，就让悖论去把灵魂偷回来。",
+   "ev": [
+    "C:unicorn|chrono|01#01",
+    "C:unicorn|chrono|01#06"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "莱尼为还赌债卖掉了部分灵魂，她要借仪式赎回来。同时她也受够了躲藏，想让人看看自己到底是谁。",
+  "ev": [
+   "L:unicorn::do whatever it takes to get it back",
+   "C:baba|unicorn|01#02",
+   "C:unicorn|orion|03#02",
+   "V:unicorn_select_03_hero_3d",
+   "V:unicorn_select_10_hero_3d"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "热心嘴快，见谁都能聊，爱夸人也爱回嘴。不喜欢伤人，为了朋友会硬着头皮上。",
+  "ev": [
+   "V:unicorn_kill_anyhero_06_hero_3d",
+   "V:unicorn_kill_anyhero_10_hero_3d",
+   "C:unicorn|haze|01#05",
+   "C:unicorn|haze|03#02"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "coney",
+   "role_zh": "当家艺人“耀眼的赛凌”",
+   "status": "employee",
+   "ev": [
+    "L:unicorn::hide in plain sight at a Coney Island Side Show",
+    "V:unicorn_select_01_hero_3d"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "atlas",
+   "score": 2,
+   "weight": 4,
+   "zh": "熟人，也是朋友。莱尼的事亚伯兰一清二楚，见面先问莱尼怎么样。她连自己逛文艺复兴集市都跟他说过，转头就后悔了。",
+   "ev": [
+    "C:unicorn|atlas|01#01",
+    "C:unicorn|atlas|01#02",
+    "C:unicorn|atlas|01#03",
+    "C:unicorn|atlas|01#04",
+    "C:unicorn|atlas|01#05",
+    "C:unicorn|atlas|01#06",
+    "C:unicorn|atlas|02#05",
+    "C:unicorn|atlas|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 2,
+   "weight": 4,
+   "zh": "管他叫阿焱，是杂耍班的老朋友。请他下周末来跟“小伙子们”打个招呼，也惦记汉克的酒吧。真打起来会先道歉。",
+   "ev": [
+    "C:unicorn|inferno|02#01",
+    "C:unicorn|inferno|02#02",
+    "C:unicorn|inferno|02#03",
+    "C:unicorn|inferno|03#01",
+    "C:unicorn|inferno|03#02",
+    "V:unicorn_enemy_inferno_killed_mid_ult_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 2,
+   "weight": 4,
+   "zh": "喜欢这两位，喊莫的本名Maurice。觉得他们这种异类本该抱团，动了手会说“我还是爱你们的，对不起”。",
+   "ev": [
+    "V:unicorn_kill_krill_01_hero_3d",
+    "V:unicorn_kill_krill_02_hero_3d",
+    "V:unicorn_kill_krill_03_hero_3d",
+    "V:unicorn_kill_krill_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 0,
+   "weight": 4,
+   "zh": "知道口袋本名艾伦，也知道TA一直躲在下水道，由莫克双雄照顾。劝TA别露面，说这一出来什么都会变，但不肯替莫当保姆。",
+   "ev": [
+    "C:unicorn|synth|01#01",
+    "C:unicorn|synth|01#03",
+    "C:unicorn|synth|01#05",
+    "C:unicorn|synth|01#07",
+    "C:unicorn|synth|03#02",
+    "C:unicorn|synth|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chessmaster",
+   "score": 2,
+   "weight": 4,
+   "zh": "叫他Sol，老熟人，铁德已经把莱尼的事告诉他了。看见他在场就安心，约好仪式后一起吃披萨。",
+   "ev": [
+    "C:chessmaster|unicorn|01#01",
+    "C:chessmaster|unicorn|01#03",
+    "C:chessmaster|unicorn|01#05",
+    "C:chessmaster|unicorn|03#01",
+    "C:chessmaster|unicorn|03#04",
+    "C:chessmaster|unicorn|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -1,
+   "weight": 4,
+   "zh": "莱尼的赌债就欠在灵魅那儿。她知道灵魅事先劝过莱尼，可还是呛了一句“你钱都拿到了，管这些干吗”。抛开对方朝她朋友开枪这点，她承认灵魅挺有魅力。",
+   "ev": [
+    "C:unicorn|wraith|01#01",
+    "C:unicorn|wraith|01#02",
+    "C:unicorn|wraith|02#02",
+    "V:unicorn_kill_wraith_02_hero_3d",
+    "V:unicorn_kill_wraith_05_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "lash",
+   "score": -2,
+   "weight": 4,
+   "zh": "劳什跟她搭三次话，她回了三个“不”。劳什在熊坑揍过莱尼，这笔账她一直记着。杂耍班里偏偏有好几个劳什的铁杆粉丝。",
+   "ev": [
+    "C:unicorn|lash|01#01",
+    "C:unicorn|lash|01#02",
+    "C:unicorn|lash|01#03",
+    "C:unicorn|lash|01#04",
+    "C:unicorn|lash|01#05",
+    "C:unicorn|lash|01#06",
+    "V:unicorn_kill_lash_02_hero_3d",
+    "C:unicorn|bebop|01#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "baba",
+   "score": 1,
+   "weight": 4,
+   "zh": "婆婆知道那片“林地”，问她是不是为了保护它才来，她说林地还藏得好好的，这回是为了莱尼。两人说话像老相识。",
+   "ev": [
+    "C:baba|unicorn|01#01",
+    "C:baba|unicorn|01#02",
+    "C:baba|unicorn|01#03",
+    "C:baba|unicorn|01#04",
+    "C:baba|unicorn|03#01",
+    "C:baba|unicorn|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -2,
+   "weight": 4,
+   "zh": "知道孤猎打算仪式后杀她喝血，当面跟他谈条件：留她一命，想尝鲜随时来，还省得被她烧掉半张脸。背后骂他是疯子。",
+   "ev": [
+    "C:unicorn|drifter|02#01",
+    "C:unicorn|drifter|02#02",
+    "C:unicorn|drifter|02#03",
+    "C:unicorn|drifter|02#05",
+    "C:unicorn|drifter|02#06",
+    "V:unicorn_kill_drifter_02_hero_3d",
+    "V:unicorn_kill_drifter_03_hero_3d",
+    "V:unicorn_kill_drifter_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -2,
+   "weight": 4,
+   "zh": "卡厉可一开口就说有人愿意花大价钱买她的角，她请对方别跟自己说话。她认定卡厉可还会再来杀她，却又忍不住喜欢对方那副高贵腔调。",
+   "ev": [
+    "C:unicorn|nano|01#01",
+    "C:unicorn|nano|01#02",
+    "V:unicorn_kill_nano_02_hero_3d",
+    "V:unicorn_kill_nano_03_hero_3d",
+    "V:unicorn_kill_nano_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": 0,
+   "weight": 4,
+   "zh": "烦透了老有人来偷她的角，把这笔账算在悖论那伙人头上。但又问悖论，万一仪式失败能不能帮她把莱尼的灵魂偷回来，对方满口答应。",
+   "ev": [
+    "V:unicorn_kill_chrono_03_hero_3d",
+    "V:unicorn_kill_chrono_04_hero_3d",
+    "C:unicorn|chrono|01#01",
+    "C:unicorn|chrono|01#03",
+    "C:unicorn|chrono|01#04",
+    "C:unicorn|chrono|01#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -1,
+   "weight": 3,
+   "zh": "蝰邪找她当姐妹共侍一夫、去杂耍班躲风头，她都没答应。蝰邪欠着莱尼的钱，还说莱尼没了就少一笔债，这话她听着不舒服。",
+   "ev": [
+    "C:unicorn|viper|01#01",
+    "C:unicorn|viper|01#04",
+    "C:unicorn|viper|02#03",
+    "C:unicorn|viper|02#04",
+    "C:unicorn|viper|03#01",
+    "C:unicorn|viper|03#06",
+    "V:unicorn_kill_viper_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": 1,
+   "weight": 3,
+   "zh": "想拉西尔芙来杂耍班顶替退休的上一任狼人，还约了仪式后一起去酒吧。背后说她真是一团糟。",
+   "ev": [
+    "C:unicorn|werewolf|01#01",
+    "C:unicorn|werewolf|01#03",
+    "C:unicorn|werewolf|02#01",
+    "C:unicorn|werewolf|02#03",
+    "C:unicorn|werewolf|02#05",
+    "V:unicorn_kill_werewolf_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 2,
+   "weight": 3,
+   "zh": "心疼雷姆，把自己是独角兽的秘密告诉了雷姆，还说找不到回家的路可以先住她那儿。",
+   "ev": [
+    "C:familiar|unicorn|02#06",
+    "C:familiar|unicorn|03#01",
+    "C:familiar|unicorn|03#03",
+    "V:unicorn_kill_familiar_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ratking",
+   "score": 0,
+   "weight": 3,
+   "zh": "觉得都是被排挤的人，本该站在一起。明白他的火气从哪来，但不能接受他要杀那么多人，还担心他回头对康尼岛下手。",
+   "ev": [
+    "V:unicorn_kill_ratking_01_hero_3d",
+    "V:unicorn_kill_ratking_02_hero_3d",
+    "V:unicorn_kill_ratking_03_hero_3d",
+    "V:unicorn_kill_ratking_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": -1,
+   "weight": 3,
+   "zh": "劝她别再杀人，说能帮她在杂耍班找份差事，还说杀光姓霍桑的人算不上目标，只是执念。薇妲说她不懂痛苦，她当场顶了回去。",
+   "ev": [
+    "C:unicorn|hornet|01#01",
+    "C:unicorn|hornet|01#02",
+    "C:unicorn|hornet|01#03",
+    "C:unicorn|hornet|02#01",
+    "C:unicorn|hornet|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -2,
+   "weight": 3,
+   "zh": "说自己不该帮他。被他嘲笑躲在杂耍班，就回敬他住在地道里。看见他屠场的样子是真害怕，盼着他被重新关起来。",
+   "ev": [
+    "C:unicorn|gigawatt|01#01",
+    "C:unicorn|gigawatt|01#02",
+    "C:unicorn|gigawatt|02#01",
+    "V:unicorn_kill_gigawatt_03_hero_3d",
+    "V:unicorn_kill_gigawatt_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 2,
+   "weight": 3,
+   "zh": "很不愿意跟青藤打，觉得她不该站在那一边。认识阿若悠一家，说下次他们来康尼岛就请吃棉花糖赔罪。",
+   "ev": [
+    "V:unicorn_kill_tengu_02_hero_3d",
+    "V:unicorn_kill_tengu_03_hero_3d",
+    "V:unicorn_kill_tengu_04_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "bebop",
+   "score": 1,
+   "weight": 3,
+   "zh": "说能弄到免费票，请他带雪莉小姐来看表演。真打倒了他会替雪莉小姐难过，说他是个好儿子。",
+   "ev": [
+    "C:unicorn|bebop|03#01",
+    "C:unicorn|bebop|03#03",
+    "V:unicorn_kill_bebop_04_hero_3d",
+    "V:unicorn_kill_bebop_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": -2,
+   "weight": 3,
+   "zh": "当面装傻，管灰爪叫“加里”逗他。私下话很重：你毁了很多人的生活，回不了头了。",
+   "ev": [
+    "C:unicorn|shiv|01#01",
+    "C:unicorn|shiv|01#03",
+    "V:unicorn_kill_shiv_02_hero_3d",
+    "V:unicorn_kill_shiv_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 0,
+   "weight": 3,
+   "zh": "喜欢岚梦的领带和眼神，夸得很直接。可她最不想的就是被OSIC盯上。",
+   "ev": [
+    "C:unicorn|haze|01#01",
+    "C:unicorn|haze|01#05",
+    "V:unicorn_kill_haze_02_hero_3d",
+    "V:unicorn_kill_haze_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得教授是少数正常人，乐意跟他一队。劝他说，师母更在乎他平安，不在乎他有没有原来的身体。",
+   "ev": [
+    "C:unicorn|dynamo|02#01",
+    "C:unicorn|dynamo|03#01",
+    "C:unicorn|dynamo|03#03",
+    "V:unicorn_kill_dynamo_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 1,
+   "weight": 2,
+   "zh": "爱逗哈雷黛，夸她“快要失控的警察”那股劲儿有范，暗示该请自己喝一杯。也直说她在纽约算不上执法的。",
+   "ev": [
+    "C:unicorn|astro|01#01",
+    "C:unicorn|astro|01#03",
+    "V:unicorn_kill_astro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -1,
+   "weight": 2,
+   "zh": "被说像刚从马戏团下班，她就笑他那身教士袍不像能扯开跳舞的款。想听他讲故事，但不明白梵蒂冈为什么找上自己。",
+   "ev": [
+    "C:unicorn|priest|01#05",
+    "C:unicorn|priest|01#06",
+    "C:unicorn|priest|02#04",
+    "C:unicorn|priest|03#01",
+    "C:unicorn|priest|03#03",
+    "V:unicorn_kill_priest_02_hero_3d",
+    "V:unicorn_kill_priest_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -1,
+   "weight": 2,
+   "zh": "盖斯特夫人叫她“马戏团怪胎”，她当场回嘴。觉得对方漂亮又邪恶，头发和项链都好看。",
+   "ev": [
+    "C:unicorn|ghost|01#01",
+    "C:unicorn|ghost|01#02",
+    "V:unicorn_kill_ghost_01_hero_3d",
+    "V:unicorn_kill_ghost_02_hero_3d",
+    "V:unicorn_kill_ghost_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nurse",
+   "score": -2,
+   "weight": 2,
+   "zh": "被亥芮护士连珠炮似的数落，直接让她闭嘴。觉得这人瘆得慌，一点童心都没有。",
+   "ev": [
+    "C:nurse|unicorn|01#03",
+    "C:nurse|unicorn|01#04",
+    "C:nurse|unicorn|01#06",
+    "C:nurse|unicorn|03#01",
+    "C:nurse|unicorn|03#03",
+    "C:nurse|unicorn|03#05",
+    "V:unicorn_kill_nurse_01_hero_3d",
+    "V:unicorn_kill_nurse_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 2,
+   "zh": "在文艺复兴集市见过米娜那身哥特装扮，想夸，话都没说完。讨厌她对人的态度，还是喜欢她的裙子。",
+   "ev": [
+    "C:unicorn|vampirebat|01#01",
+    "C:unicorn|vampirebat|01#03",
+    "C:unicorn|vampirebat|01#05",
+    "V:unicorn_kill_vampirebat_01_hero_3d",
+    "V:unicorn_kill_vampirebat_03_hero_3d",
+    "V:unicorn_kill_vampirebat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得阿紫有点酷，有点害羞，要是换个场合多半能做朋友，也说她需要一群自己选的家人。",
+   "ev": [
+    "C:artist|unicorn|02#01",
+    "C:artist|unicorn|02#03",
+    "C:artist|unicorn|02#05",
+    "V:unicorn_kill_artist_01_hero_3d",
+    "V:unicorn_kill_artist_02_hero_3d",
+    "V:unicorn_kill_artist_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得佩吉可爱得不行，想抱抱她，也觉得她根本应付不了这种场面。",
+   "ev": [
+    "V:unicorn_kill_bookworm_01_hero_3d",
+    "V:unicorn_kill_bookworm_02_hero_3d",
+    "V:unicorn_kill_bookworm_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 0,
+   "weight": 2,
+   "zh": "跟格瑞墓一路拌嘴，问她想不想离家去马戏团。觉得这姑娘陷得太深，把她打倒是为她好。",
+   "ev": [
+    "C:unicorn|necro|01#03",
+    "C:unicorn|necro|01#04",
+    "C:unicorn|necro|01#05",
+    "C:unicorn|necro|02#01",
+    "C:unicorn|necro|02#02",
+    "V:unicorn_kill_necro_04_hero_3d",
+    "V:unicorn_kill_necro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 2,
+   "zh": "本来以为他和别的布莱克莫学生不一样，听他说自己比别人强，立刻收回。觉得他活得太紧。",
+   "ev": [
+    "C:unicorn|fencer|02#01",
+    "C:unicorn|fencer|02#02",
+    "C:unicorn|fencer|02#03",
+    "C:unicorn|fencer|03#01",
+    "C:unicorn|fencer|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": -1,
+   "weight": 2,
+   "zh": "信不过菲尔法克斯实业，不敢想麦金妮会拿自己做什么实验。",
+   "ev": [
+    "V:unicorn_kill_forge_02_hero_3d",
+    "V:unicorn_kill_forge_03_hero_3d",
+    "V:unicorn_kill_forge_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 0,
+   "weight": 2,
+   "zh": "互相开玩笑：他说她五颜六色，她说他像个伤心的老头，他认了。不懂在曼哈顿为什么要用弓。",
+   "ev": [
+    "C:unicorn|orion|01#01",
+    "C:unicorn|orion|01#02",
+    "C:unicorn|orion|01#03",
+    "C:unicorn|orion|03#01",
+    "C:unicorn|orion|03#02",
+    "V:unicorn_kill_orion_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "deadpack",
+   "score": 1,
+   "weight": 2,
+   "zh": "佩服他会抢聚光灯，觉得他天生该干杂耍，当门口揽客的也合适。",
+   "ev": [
+    "V:unicorn_kill_deadpack_02_hero_3d",
+    "V:unicorn_kill_deadpack_04_hero_3d",
+    "V:unicorn_kill_deadpack_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得魔液人很好，打完架可以事后补偿，他会原谅自己。",
+   "ev": [
+    "V:unicorn_kill_viscous_01_hero_3d",
+    "V:unicorn_kill_viscous_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 0,
+   "weight": 2,
+   "zh": "他追问还有没有别的独角兽，她一个字不肯说。愿意跟他配合把人关进冰穹里打。",
+   "ev": [
+    "C:unicorn|kelvin|01#03",
+    "C:unicorn|kelvin|01#04",
+    "C:unicorn|kelvin|01#06",
+    "C:unicorn|kelvin|03#01",
+    "C:unicorn|kelvin|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌比利是个只会抱怨的废柴，让他找点爱好。",
+   "ev": [
+    "V:unicorn_kill_punkgoat_01_hero_3d",
+    "V:unicorn_kill_punkgoat_02_hero_3d",
+    "V:unicorn_kill_punkgoat_03_hero_3d",
+    "V:unicorn_kill_punkgoat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": -1,
+   "weight": 2,
+   "zh": "看不出他到底是什么东西，只确定他不是普通门童。",
+   "ev": [
+    "V:unicorn_kill_doorman_03_hero_3d",
+    "V:unicorn_kill_doorman_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": -1,
+   "weight": 1,
+   "zh": "提醒他们自己是独角兽，不是兔子，还说这两位谁也别嫌谁。",
+   "ev": [
+    "V:unicorn_kill_magician_03_hero_3d",
+    "V:unicorn_kill_magician_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 0,
+   "weight": 1,
+   "zh": "嫌他太较真、老朝人扔圣甲虫，也答应他来康尼岛就送票。",
+   "ev": [
+    "V:unicorn_kill_mirage_02_hero_3d",
+    "V:unicorn_kill_mirage_03_hero_3d",
+    "V:unicorn_kill_mirage_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": -1,
+   "weight": 1,
+   "zh": "说他是自己见过最紧绷的一具尸体，笑一下又不会死。",
+   "ev": [
+    "V:unicorn_kill_frank_02_hero_3d",
+    "V:unicorn_kill_frank_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": 0,
+   "weight": 1,
+   "zh": "觉得招惹第七月大概不是什么好主意。",
+   "ev": [
+    "V:unicorn_kill_yamato_01_hero_3d",
+    "V:unicorn_kill_yamato_02_hero_3d",
+    "V:unicorn_kill_yamato_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": 0,
+   "weight": 1,
+   "zh": "有点怕他，能完整地走开就谢天谢地，料定他会回来报仇。",
+   "ev": [
+    "V:unicorn_kill_warden_03_hero_3d",
+    "V:unicorn_kill_warden_04_hero_3d",
+    "V:unicorn_kill_warden_05_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "npc:lenny",
+   "b": "unicorn",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "康尼岛上自己选的家人。莱尼为还赌债卖掉了部分灵魂，赛凌参加仪式就是要把它赎回来。",
+   "ev": [
+    "L:unicorn::sold part of their soul in order to cover a gambling debt",
+    "V:doorman_power4_on_unicorn_ability_3d",
+    "C:unicorn|drifter|03#02",
+    "V:unicorn_use_power4_22_ult_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:keruba",
+   "b": "unicorn",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "杂耍班的同事，赛凌自己选的家人之一。",
+   "ev": [
+    "L:unicorn::Keruba the Mermaid.",
+    "L:unicorn::These were her people."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:chickenwing",
+   "b": "unicorn",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "杂耍班的同事，赛凌自己选的家人之一。",
+   "ev": [
+    "L:unicorn::Chickenwing.",
+    "L:unicorn::These were her people."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:ted",
+   "b": "unicorn",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "杂耍班的同事，赛凌自己选的家人之一。他觉得赛凌为这事参加仪式很蠢，但还是把消息告诉了所罗门。",
+   "ev": [
+    "L:unicorn::Ted.",
+    "L:unicorn::These were her people.",
+    "C:unicorn|wraith|03#01",
+    "C:unicorn|wraith|03#02",
+    "C:chessmaster|unicorn|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "wraith",
+   "b": "npc:lenny",
+   "type": "pact",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "莱尼在灵魅那儿打欠条赌钱，还不上，只好卖灵魂填窟窿。灵魅收到了钱，也说自己事先劝过他。",
+   "ev": [
+    "C:unicorn|atlas|01#03",
+    "C:unicorn|wraith|01#01",
+    "C:unicorn|wraith|02#02",
+    "C:unicorn|wraith|02#03",
+    "V:wraith_kill_unicorn_03_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "unicorn",
+   "b": "wraith",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "一个是债主，一个替欠债的人出头。灵魅劝赛凌别给莱尼背锅，又希望她能帮到莱尼。",
+   "ev": [
+    "C:unicorn|wraith|01#01",
+    "C:unicorn|wraith|01#03",
+    "C:unicorn|wraith|02#01",
+    "C:unicorn|wraith|02#02",
+    "C:unicorn|wraith|02#03",
+    "V:wraith_kill_unicorn_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "unicorn",
+   "b": "lash",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "劳什在熊坑揍过莱尼，赛凌还记着这笔账，对他一句好话没有，劳什却当没事一样来打招呼。",
+   "ev": [
+    "V:unicorn_kill_lash_02_hero_3d",
+    "C:unicorn|lash|01#01",
+    "C:unicorn|lash|01#02",
+    "C:unicorn|lash|01#03",
+    "C:unicorn|lash|01#06"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "lash",
+   "b": "npc:lenny",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "莱尼在熊坑吃过劳什的亏。劳什却说莱尼当初该来找他帮忙。",
+   "ev": [
+    "V:unicorn_kill_lash_02_hero_3d",
+    "V:lash_kill_unicorn_03_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "viper",
+   "b": "npc:lenny",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "蝰邪欠莱尼的钱，说莱尼要是没了，自己就少一个债主。",
+   "ev": [
+    "C:unicorn|viper|02#01",
+    "C:unicorn|viper|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "atlas",
+   "b": "unicorn",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "老朋友。亚伯兰知道莱尼的麻烦，还怪赛凌没来找他帮忙。",
+   "ev": [
+    "C:unicorn|atlas|01#01",
+    "C:unicorn|atlas|01#05",
+    "C:unicorn|atlas|01#06",
+    "V:atlas_kill_unicorn_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "unicorn",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "炽焱跟杂耍班的人都熟，听说莱尼陷进去了，说“咱们帮这小子一把”。两人都是为了朋友才来的。",
+   "ev": [
+    "C:unicorn|inferno|01#01",
+    "C:unicorn|inferno|01#03",
+    "C:unicorn|inferno|01#05",
+    "C:unicorn|inferno|02#02",
+    "V:inferno_kill_unicorn_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "unicorn",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "同是躲着人过日子的异类，彼此有感情。打倒对方后，赛凌说还是爱他们，克瑞尔对莫说这也是没办法，还说会想念她。",
+   "ev": [
+    "V:unicorn_kill_krill_02_hero_3d",
+    "V:unicorn_kill_krill_03_hero_3d",
+    "V:krill_kill_unicorn_04_hero_3d",
+    "V:krill_kill_unicorn_05_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "chessmaster",
+   "b": "unicorn",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "熟到互叫Sol和Celeste。所罗门听铁德说了莱尼的事就来帮忙，仪式后还要一起吃披萨。",
+   "ev": [
+    "C:chessmaster|unicorn|01#01",
+    "C:chessmaster|unicorn|01#02",
+    "C:chessmaster|unicorn|01#03",
+    "C:chessmaster|unicorn|01#04",
+    "C:chessmaster|unicorn|01#05",
+    "C:chessmaster|unicorn|03#01",
+    "C:chessmaster|unicorn|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "synth",
+   "b": "unicorn",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "赛凌早就知道口袋的真名和藏身处，反对TA出来见父亲。口袋以为她是莫派来看孩子的。",
+   "ev": [
+    "C:unicorn|synth|01#01",
+    "C:unicorn|synth|01#03",
+    "C:unicorn|synth|01#04",
+    "C:unicorn|synth|01#05",
+    "C:unicorn|synth|03#01",
+    "C:unicorn|synth|03#03",
+    "C:unicorn|synth|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "unicorn",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "婆婆知道赛凌要守护的那片隐秘林地，也清楚莱尼的老毛病。",
+   "ev": [
+    "C:baba|unicorn|01#01",
+    "C:baba|unicorn|01#02",
+    "C:baba|unicorn|01#03",
+    "C:baba|unicorn|01#04",
+    "V:baba_kill_unicorn_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "drifter",
+   "b": "unicorn",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "孤猎尝过独角兽的血，打算仪式后杀了她再喝一次。赛凌提出活着供血，他承认这话有道理。",
+   "ev": [
+    "C:unicorn|drifter|02#02",
+    "C:unicorn|drifter|02#03",
+    "C:unicorn|drifter|02#05",
+    "C:unicorn|drifter|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "nano",
+   "b": "unicorn",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "卡厉可知道有人出高价收她的角，赛凌认定卡厉可会一直惦记着取她的命。",
+   "ev": [
+    "C:unicorn|nano|01#01",
+    "V:unicorn_kill_nano_03_hero_3d",
+    "V:unicorn_kill_nano_05_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "org:paradox_org",
+   "b": "unicorn",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "赛凌说受够了那帮人老想偷她的角，这话是打倒悖论时说的，指的应该就是悖论组织。",
+   "ev": [
+    "V:unicorn_kill_chrono_03_hero_3d",
+    "V:unicorn_kill_chrono_04_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "unicorn",
+   "b": "chrono",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "说好了：要是仪式输了，悖论去把莱尼的灵魂偷回来，图的是没干过、够新鲜。",
+   "ev": [
+    "C:unicorn|chrono|01#01",
+    "C:unicorn|chrono|01#04",
+    "C:unicorn|chrono|01#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "unicorn",
+   "b": "werewolf",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "赛凌想招西尔芙进杂耍班，没成。约好仪式后一起去酒吧，这回西尔芙没拒绝。",
+   "ev": [
+    "C:unicorn|werewolf|01#01",
+    "C:unicorn|werewolf|01#04",
+    "C:unicorn|werewolf|02#01",
+    "C:unicorn|werewolf|02#02",
+    "C:unicorn|werewolf|02#03",
+    "C:unicorn|werewolf|02#04",
+    "C:unicorn|werewolf|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "unicorn",
+   "b": "familiar",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "赛凌把自己的秘密告诉雷姆，还答应收留雷姆，直到找到回家的路。",
+   "ev": [
+    "C:familiar|unicorn|02#06",
+    "C:familiar|unicorn|03#01",
+    "C:familiar|unicorn|03#03",
+    "C:familiar|unicorn|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "tengu",
+   "b": "unicorn",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "互有好感，都不想和对方动手。青藤打倒她后还盼着能继续做朋友。",
+   "ev": [
+    "V:unicorn_kill_tengu_02_hero_3d",
+    "V:unicorn_kill_tengu_04_hero_3d",
+    "V:tengu_kill_unicorn_03_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "unicorn",
+   "b": "ratking",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "赛凌说异类该抱团，鼠王却骂她是叛徒，说她能混进普通人里，没资格谈当怪胎。",
+   "ev": [
+    "V:unicorn_kill_ratking_01_hero_3d",
+    "V:unicorn_kill_ratking_04_hero_3d",
+    "V:ratking_kill_unicorn_01_hero_3d",
+    "V:ratking_kill_unicorn_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:coney",
+   "b": "unicorn",
+   "type": "work",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "康尼岛最受欢迎的节目之一，艺名“耀眼的赛凌”。舞台既是工作，也是她最好的掩护。",
+   "ev": [
+    "L:unicorn::hide in plain sight at a Coney Island Side Show",
+    "L:unicorn::has grown into one of the more popular attractions on Coney"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "lenny",
+   "en": "Blockhead Lenny",
+   "zh": "木头人莱尼",
+   "who_zh": "赛凌的家人和同事，会扔飞刀，在熊坑被劳什揍过。欠下赌债，卖了部分灵魂。熟人都说“莱尼就是莱尼”，改不了。",
+   "ev": [
+    "L:unicorn::Blockhead Lenny.",
+    "V:unicorn_ally_haze_interrupt_with_finesse_02_hero_3d",
+    "V:unicorn_kill_lash_02_hero_3d",
+    "C:chessmaster|unicorn|01#04"
+   ]
+  },
+  {
+   "id": "keruba",
+   "en": "Keruba the Mermaid",
+   "zh": "美人鱼珂露芭",
+   "who_zh": "赛凌的家人和同事，杂耍班的美人鱼。官方文本只提到名号。",
+   "ev": [
+    "L:unicorn::Keruba the Mermaid."
+   ]
+  },
+  {
+   "id": "chickenwing",
+   "en": "Chickenwing",
+   "zh": "鸡翅侠",
+   "who_zh": "赛凌的家人和同事。官方文本只提到名字。",
+   "ev": [
+    "L:unicorn::Chickenwing."
+   ]
+  },
+  {
+   "id": "ted",
+   "en": "Ted",
+   "zh": "铁德",
+   "who_zh": "赛凌的家人和同事，灵魅和所罗门都认识他。他觉得赛凌参加仪式是犯傻，也是他把莱尼的事告诉了所罗门。",
+   "ev": [
+    "L:unicorn::Ted.",
+    "C:unicorn|wraith|03#01",
+    "C:unicorn|wraith|03#02",
+    "C:unicorn|wraith|03#05",
+    "C:chessmaster|unicorn|01#03"
+   ]
+  },
+  {
+   "id": "new_dutch",
+   "en": "Dutch",
+   "zh": "达奇",
+   "who_zh": "赛凌要灵魅把达奇的欠条一笔勾销。只在这一句台词里出现，身份不明。",
+   "ev": [
+    "V:unicorn_kill_wraith_02_hero_3d"
+   ]
+  },
+  {
+   "id": "new_julia_mcclomsky",
+   "en": "Julia McClomsky",
+   "zh": "朱莉娅·麦克隆斯基",
+   "who_zh": "告过赛凌的人。赛凌原本在孩子生日会上用喷火压轴，被她告到停演。",
+   "ev": [
+    "V:unicorn_upgrade_power1_10_hero_3d"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:unicorn_select_06_hero_3d",
+   "zh": "泽西恶魔跑去喜剧俱乐部讲段子，大伙儿也就信了。我说我是独角兽，人人都当我是天下第一号江湖骗子。"
+  },
+  {
+   "ev": "V:unicorn_select_08_hero_3d",
+   "zh": "康尼岛安全，舒服。可那地方已经装不下我了，总不能光因为害怕就一直待着。"
+  },
+  {
+   "ev": "V:unicorn_select_11_hero_3d",
+   "zh": "我可不是只会一招的小马驹，我有四招呢。要是算上劝受伤观众别告我，那就是五招。"
+  },
+  {
+   "ev": "V:unicorn_upgrade_power4_07_hero_3d",
+   "zh": "这下看谁还敢说我头上的角是拿胶水粘的。"
+  },
+  {
+   "ev": "V:unicorn_ping_use_ability4_03_ping_2d",
+   "zh": "谁想看点独角兽的狠活？"
+  },
+  {
+   "ev": "V:unicorn_use_power4_22_ult_3d",
+   "zh": "我不会让你失望的，莱尼……"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "名牌做成康尼岛杂耍班的老海报，写着“耀眼的赛凌”，四周一圈灯泡，悬停时依次亮起。",
+   "ev": [
+    "L:unicorn::\"The Dazzling Celeste\""
+   ]
+  },
+  {
+   "zh": "角的根部画一小瓶胶水和一个问号，悬停时胶水瓶掉下去，角亮起来，回应“角是粘的”这个老笑话。",
+   "ev": [
+    "V:unicorn_upgrade_power4_07_hero_3d",
+    "C:unicorn|fencer|01#04"
+   ]
+  },
+  {
+   "zh": "点一下弹出一颗亮片球，在相邻名牌之间来回弹，弹过的地方留一层亮片，过一会儿才掉光。",
+   "ev": [
+    "C:unicorn|bebop|02#02",
+    "V:unicorn_upgrade_power3_04_hero_3d"
+   ]
+  },
+  {
+   "zh": "旋转着火的指挥棒，悬停时转起来拖出彩色火光。灰爪说那不过是根棒子，她说它着火了。",
+   "ev": [
+    "C:unicorn|orion|02#02",
+    "C:unicorn|orion|02#03",
+    "V:unicorn_upgrade_power1_04_hero_3d"
+   ]
+  },
+  {
+   "zh": "四块小节目牌挂在名牌下面：美人鱼尾巴、插着飞刀的木头桩、鸡翅、写着Ted的牌子。莱尼那块缺了一角，悬停时发出微光。",
+   "ev": [
+    "L:unicorn::Keruba the Mermaid.",
+    "L:unicorn::Blockhead Lenny.",
+    "L:unicorn::Chickenwing.",
+    "L:unicorn::Ted.",
+    "V:unicorn_ally_haze_interrupt_with_finesse_02_hero_3d"
+   ]
+  },
+  {
+   "zh": "角落一张折起来的传票，翻开是朱莉娅·麦克隆斯基的官司，旁边有一格灭火器。",
+   "ev": [
+    "V:unicorn_upgrade_power1_10_hero_3d",
+    "V:unicorn_upgrade_power1_09_hero_3d"
+   ]
+  },
+  {
+   "zh": "一张给比波普和雪莉小姐留的免费票，悬停时从名牌边上滑出半截。",
+   "ev": [
+    "C:unicorn|bebop|03#01"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki说赛凌和灵魅都劝过莱尼别卖灵魂。官方台词里，亚伯兰说的是“他就不该打欠条”，赛凌接着说“我劝过他”，劝的是赌债。灵魅只说“我劝过你朋友”，没说劝的是哪件事。",
+  "wiki把“欠灵魅的债”写成定论。官方台词没有一句直说莱尼欠灵魅，是由灵魅收到了钱、灵魅说生意归生意推出来的，档案里标为implied。",
+  "wiki收录莫克双雄和赛凌的一段对话（“你不必一辈子躲在马戏团里”“你在嘲笑我”），本地语音数据里没有，未采用。"
+ ],
+ "open_questions": [
+  "莱尼把部分灵魂卖给了谁，官方没说。",
+  "达奇是谁不清楚。赛凌只在打倒灵魅时提过一次达奇的欠条。",
+  "那片林地在哪、里面有没有别的独角兽，她一概不说。阿波罗、米娜、阿紫和她的对话在数据里缺了对方或她自己的台词，只能看到半边。",
+  "赛凌的角、人形外貌是本相还是伪装，官方没有交代。",
+  "赛凌和莫克双雄到底多熟不确定：她说爱他们，克瑞尔却说“换一辈子她会是我们的朋友”。"
+ ]
+}

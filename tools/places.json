@@ -1,0 +1,639 @@
+{
+ "fairfax": {
+  "src": "references/official-site/raw/DBpQ9yXW.avif",
+  "size": [
+   760,
+   620
+  ],
+  "cols": [
+   "#14100c",
+   "#3a2814",
+   "#7a5420",
+   "#c08a35"
+  ],
+  "gamma": 0.95
+ },
+ "bearpit": {
+  "src": "references/official-site/raw/BLt99nxp.avif",
+  "size": [
+   760,
+   620
+  ],
+  "cols": [
+   "#140c0a",
+   "#3b1a12",
+   "#74331d",
+   "#b2552b"
+  ],
+  "gamma": 0.8
+ },
+ "hells": {
+  "src": "references/official-site/raw/qyQCE9lP.avif",
+  "size": [
+   520,
+   620
+  ],
+  "cols": [
+   "#130f10",
+   "#3a2224",
+   "#74423a",
+   "#b4715a"
+  ],
+  "gamma": 1.1,
+  "at": [
+   0.45,
+   0.5
+  ]
+ },
+ "abrams": {
+  "src": "research/raw/vn_abrams_office.png",
+  "size": [
+   520,
+   620
+  ],
+  "cols": [
+   "#0b1118",
+   "#1b2c3f",
+   "#36536c",
+   "#7393a6"
+  ],
+  "gamma": 0.9
+ },
+ "baroness": {
+  "src": "references/org-art/baroness_broadway.png",
+  "size": [
+   1000,
+   640
+  ],
+  "cols": [
+   "#160c0c",
+   "#451b19",
+   "#86382a",
+   "#d08b46"
+  ],
+  "gamma": 0.85,
+  "at": [
+   0.5,
+   0.22
+  ]
+ },
+ "museum": {
+  "src": "references/official-site/raw/C_Ncpcq4.avif",
+  "size": [
+   520,
+   620
+  ],
+  "cols": [
+   "#120b14",
+   "#3a1739",
+   "#7a2858",
+   "#c75582"
+  ],
+  "gamma": 1.0
+ },
+ "columbia": {
+  "src": "references/pd-photos/columbia_1.jpg",
+  "size": [
+   520,
+   620
+  ],
+  "cols": [
+   "#0c1218",
+   "#20344a",
+   "#43627c",
+   "#93abb5"
+  ],
+  "gamma": 1.05,
+  "crop": [
+   0.08,
+   0.12,
+   0.92,
+   0.86
+  ]
+ },
+ "geist": {
+  "src": "references/official-site/raw/C6a-gbY2.avif",
+  "size": [
+   800,
+   700
+  ],
+  "cols": [
+   "#08130f",
+   "#12362a",
+   "#2b6a4f",
+   "#74a888"
+  ],
+  "gamma": 0.9
+ },
+ "moon": {
+  "src": "references/official-site/raw/B-WTuO-g.avif",
+  "size": [
+   520,
+   620
+  ],
+  "cols": [
+   "#120a0c",
+   "#3f1319",
+   "#7f2428",
+   "#c4483d"
+  ],
+  "gamma": 1.0
+ },
+ "soho": {
+  "src": "references/official-site/raw/D6DLwqza.avif",
+  "size": [
+   760,
+   620
+  ],
+  "cols": [
+   "#0c120d",
+   "#22372a",
+   "#4b6c4a",
+   "#9aa566"
+  ],
+  "gamma": 0.95
+ },
+ "jezebels": {
+  "src": "references/org-art/jezebels_vn.png",
+  "size": [
+   520,
+   620
+  ],
+  "cols": [
+   "#110b16",
+   "#35193d",
+   "#6f2d62",
+   "#c25a6a"
+  ],
+  "gamma": 0.85,
+  "at": [
+   0.62,
+   0.5
+  ]
+ },
+ "blueline": {
+  "src": "references/official-site/raw/OcwXoor-.avif",
+  "size": [
+   520,
+   560
+  ],
+  "cols": [
+   "#0a1118",
+   "#16324a",
+   "#2f6487",
+   "#7fb4cf"
+  ],
+  "gamma": 1.1,
+  "at": [
+   0.2,
+   0.5
+  ]
+ },
+ "park": {
+  "src": "references/official-site/raw/Obs4YegQ.avif",
+  "size": [
+   960,
+   640
+  ],
+  "cols": [
+   "#091210",
+   "#183429",
+   "#36634a",
+   "#83a577"
+  ],
+  "gamma": 0.85
+ },
+ "harlem": {
+  "src": "references/official-site/raw/D25AuuAv.avif",
+  "size": [
+   560,
+   760
+  ],
+  "cols": [
+   "#0b1214",
+   "#1d383b",
+   "#3f6a62",
+   "#c38a55"
+  ],
+  "gamma": 0.8
+ },
+ "chinatown": {
+  "src": "references/official-site/raw/Bf5xosi7.avif",
+  "size": [
+   820,
+   680
+  ],
+  "cols": [
+   "#130909",
+   "#4a1210",
+   "#93231b",
+   "#e0673a"
+  ],
+  "gamma": 0.85
+ },
+ "morgue": {
+  "src": "references/official-site/raw/DBLPSOHE.avif",
+  "size": [
+   520,
+   620
+  ],
+  "cols": [
+   "#0b110f",
+   "#22332c",
+   "#4a665a",
+   "#a3b99c"
+  ],
+  "gamma": 0.8
+ },
+ "osic": {
+  "src": "references/org-art/osic_door.png",
+  "size": [
+   520,
+   640
+  ],
+  "cols": [
+   "#121110",
+   "#34302a",
+   "#6d6351",
+   "#b9a77f"
+  ],
+  "gamma": 0.9
+ },
+ "sewer": {
+  "src": "references/official-site/raw/oOjt-dY7.avif",
+  "size": [
+   1240,
+   640
+  ],
+  "cols": [
+   "#0e0b09",
+   "#2a1f17",
+   "#54402c",
+   "#93754b"
+  ],
+  "gamma": 0.8
+ },
+ "tunnel": {
+  "src": "references/org-art/subway_tunnel.png",
+  "size": [
+   900,
+   520
+  ],
+  "cols": [
+   "#0e0b09",
+   "#2a2219",
+   "#57492f",
+   "#a18b52"
+  ],
+  "gamma": 0.9
+ },
+ "theater": {
+  "src": "references/official-site/raw/Bg2pS02z.avif",
+  "size": [
+   520,
+   620
+  ],
+  "cols": [
+   "#14090b",
+   "#481016",
+   "#8c2024",
+   "#d9803f"
+  ],
+  "gamma": 0.8
+ },
+ "salon": {
+  "src": "references/pd-photos/salon_2.jpg",
+  "size": [
+   520,
+   620
+  ],
+  "cols": [
+   "#10080c",
+   "#3a0f1e",
+   "#731b34",
+   "#b9566a"
+  ],
+  "gamma": 1.5,
+  "crop": [
+   0.14,
+   0.13,
+   0.86,
+   0.84
+  ]
+ },
+ "blackmore": {
+  "src": "references/pd-photos/blackmore_3.jpg",
+  "size": [
+   860,
+   680
+  ],
+  "cols": [
+   "#0f110a",
+   "#2c321a",
+   "#5c6a2b",
+   "#a9b35a"
+  ],
+  "gamma": 1.35,
+  "crop": [
+   0.07,
+   0.05,
+   0.94,
+   0.86
+  ]
+ },
+ "marblehill": {
+  "src": "references/pd-photos/marblehill_2.jpg",
+  "size": [
+   620,
+   640
+  ],
+  "cols": [
+   "#10110f",
+   "#343a35",
+   "#6f7a6c",
+   "#c2c4ab"
+  ],
+  "gamma": 1,
+  "crop": [
+   0.1,
+   0.02,
+   0.95,
+   1
+  ]
+ },
+ "arctic": {
+  "src": "references/pd-photos/arctic_2.jpg",
+  "size": [
+   860,
+   640
+  ],
+  "cols": [
+   "#0d1a22",
+   "#2b5060",
+   "#78a5af",
+   "#d8e4dc"
+  ],
+  "gamma": 1.25,
+  "crop": [
+   0.02,
+   0.0,
+   0.98,
+   0.95
+  ]
+ },
+ "hunters": {
+  "src": "references/pd-photos/palisades_1.jpg",
+  "size": [
+   1160,
+   640
+  ],
+  "cols": [
+   "#0f0e0b",
+   "#2a2a1e",
+   "#565439",
+   "#98895a"
+  ],
+  "gamma": 0.8,
+  "crop": [
+   0.28,
+   0.04,
+   0.92,
+   0.4
+  ]
+ },
+ "road": {
+  "src": "references/official-site/raw/D02EZPSw.avif",
+  "size": [
+   760,
+   640
+  ],
+  "cols": [
+   "#0c0e10",
+   "#23292e",
+   "#4a5250",
+   "#8f8a68"
+  ],
+  "gamma": 0.75
+ },
+ "chapel": {
+  "src": "references/official-site/raw/D02EZPSw.avif",
+  "crop": [
+   0.12,
+   0,
+   0.62,
+   1
+  ],
+  "size": [
+   520,
+   640
+  ],
+  "cols": [
+   "#0f0a14",
+   "#2f1c40",
+   "#5e3a70",
+   "#b08a9a"
+  ],
+  "gamma": 0.75
+ },
+ "coney": {
+  "src": "references/pd-photos/coney_1.jpg",
+  "size": [
+   900,
+   660
+  ],
+  "cols": [
+   "#0c1418",
+   "#1f4a55",
+   "#c46a34",
+   "#f0c469"
+  ],
+  "gamma": 0.8,
+  "crop": [
+   0.0,
+   0.0,
+   1,
+   0.92
+  ]
+ },
+ "scrapyard": {
+  "src": "references/pd-photos/scrapyard_3.jpg",
+  "size": [
+   900,
+   640
+  ],
+  "cols": [
+   "#120e0b",
+   "#3b2417",
+   "#7a4526",
+   "#bf7b43"
+  ],
+  "gamma": 1,
+  "crop": [
+   0.03,
+   0.05,
+   0.97,
+   0.95
+  ]
+ },
+ "rikers": {
+  "src": "references/pd-photos/rikers_1.jpg",
+  "size": [
+   640,
+   700
+  ],
+  "cols": [
+   "#0f100b",
+   "#2f3420",
+   "#626a38",
+   "#a9a766"
+  ],
+  "gamma": 1.1,
+  "crop": [
+   0.05,
+   0.12,
+   0.95,
+   0.98
+  ]
+ },
+ "exile": {
+  "src": "references/official-site/raw/BYrZmMSf.avif",
+  "size": [
+   560,
+   420
+  ],
+  "cols": [
+   "#100c0b",
+   "#322421",
+   "#66463a",
+   "#a87a5a"
+  ],
+  "gamma": 0.9
+ },
+ "dock": {
+  "src": "references/official-site/raw/BYrZmMSf.avif",
+  "size": [
+   760,
+   460
+  ],
+  "cols": [
+   "#0e0f10",
+   "#2c2a28",
+   "#5e5245",
+   "#aa9068"
+  ],
+  "gamma": 0.9
+ },
+ "times": {
+  "src": "references/official-site/raw/Co41Gl1-.avif",
+  "size": [
+   620,
+   520
+  ],
+  "cols": [
+   "#0d1014",
+   "#253446",
+   "#7a5a40",
+   "#e0a050"
+  ],
+  "gamma": 0.9
+ },
+ "oracle": {
+  "src": "references/org-art/oracle_building.png",
+  "size": [
+   460,
+   520
+  ],
+  "cols": [
+   "#0b1016",
+   "#1f3347",
+   "#4d6a7c",
+   "#d8bf83"
+  ],
+  "gamma": 0.9
+ },
+ "stock": {
+  "src": "references/official-site/raw/DDznmYVN.avif",
+  "size": [
+   560,
+   460
+  ],
+  "cols": [
+   "#100e09",
+   "#3a3018",
+   "#7e6a32",
+   "#d3bb6d"
+  ],
+  "gamma": 0.9
+ },
+ "umbria": {
+  "src": "references/official-site/raw/Chpz73qx.avif",
+  "size": [
+   620,
+   460
+  ],
+  "cols": [
+   "#07110d",
+   "#113a27",
+   "#25744a",
+   "#7fc08a"
+  ],
+  "gamma": 0.8
+ },
+ "plaza": {
+  "src": "references/official-site/raw/CzbQTbX0.avif",
+  "size": [
+   520,
+   460
+  ],
+  "cols": [
+   "#0f0c14",
+   "#2e2442",
+   "#6d4a86",
+   "#caa0b8"
+  ],
+  "gamma": 0.9
+ },
+ "lot": {
+  "src": "references/official-site/raw/Bb_LNR-B.avif",
+  "size": [
+   620,
+   420
+  ],
+  "cols": [
+   "#0b0f08",
+   "#26341a",
+   "#577a2c",
+   "#b3cf5f"
+  ],
+  "gamma": 0.8
+ },
+ "sky": {
+  "src": "references/map/maelstrom_cursed_apple.png",
+  "size": [
+   2400,
+   1200
+  ],
+  "cols": [
+   "#0b0d10",
+   "#1c222a",
+   "#3a4148",
+   "#6b6a62"
+  ],
+  "gamma": 0.8
+ },
+ "maelstrom": {
+  "src": "references/map/maelstrom.png",
+  "size": [
+   720,
+   658
+  ],
+  "cols": [
+   "#06100d",
+   "#123528",
+   "#2a8a63",
+   "#a8efc4"
+  ],
+  "gamma": 0.8,
+  "ang": 20
+ }
+}

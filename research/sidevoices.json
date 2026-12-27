@@ -1,0 +1,2261 @@
+{
+ "inferno": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_inferno_ability_3d",
+    "zh": "炽焱，您可是毁过不少人的一生。您当真以为，保住汉克的酒吧就能抵掉您造过的孽？",
+    "tells_zh": "过去害过很多人，现在想靠救下汉克的酒吧赎罪。"
+   },
+   {
+    "ev": "V:doorman_power4_on_inferno_short_ability_3d",
+    "zh": "您以为过去已经甩在身后了，可它终究会要了您的命。",
+    "tells_zh": "过去的事还没了结。"
+   }
+  ],
+  "urn": [],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_inferno_02_shopkeeper",
+    "zh": "阿焱，你费这么大劲，汉克可得领情啊。",
+    "tells_zh": "外号阿焱；他在为汉克奔忙。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_inferno_01_shopkeeper",
+    "zh": "阿焱，回头耶洗别台球厅见？",
+    "tells_zh": "和奇物商人是能约着喝一杯的熟人。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_inferno_start_03_announcer",
+    "zh": "炽焱，你那段荒唐的年少时光，恰好教会了你怎么在仪式里活下来。",
+    "tells_zh": "年轻时走过歪路。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_inferno_start_01_announcer",
+    "zh": "你不只是你的过去，炽焱。做过的事抹不掉，但这一回你可以去建造，而不是毁掉。召唤她吧。",
+    "tells_zh": "他想要的是从破坏转为建设。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_seasonal_inferno_unlock_01_seasonal_unlock",
+    "zh": "耶洗别台球厅那位人见人爱的酒保，摘下软呢帽，换上了圣诞帽。",
+    "tells_zh": "本职是耶洗别台球厅的酒保。"
+   }
+  ]
+ },
+ "gigawatt": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_gigawatt_short_ability_3d",
+    "zh": "柒，您的野心已经害死您一次了，怎么就是不长记性呢？",
+    "tells_zh": "曾经死过一回，祸根是野心。"
+   },
+   {
+    "ev": "V:doorman_power4_on_gigawatt_ability_3d",
+    "zh": "我本想劝您几句，可我知道您不会听。祝您如愿，柒，但愿到头来，您付的代价都值得。",
+    "tells_zh": "为追求的东西付过大代价。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_gigawatt_01_idol",
+    "zh": "看到假释人员努力回报社会，真叫人欣慰。改造果然有用！",
+    "tells_zh": "灵瓮把他当成服过刑的人。"
+   },
+   {
+    "ev": "V:spirit_jar_holder_stalls_gigawatt_02_idol",
+    "zh": "我总觉得，您当初进去可不是因为邮件诈骗。",
+    "tells_zh": "坐牢的罪名远比诈骗重。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_gigawatt_04_shopkeeper",
+    "zh": "回头警察来问，你没来过，我也绝对什么都没卖给你。",
+    "tells_zh": "是个见不得光的通缉人物。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_gigawatt_start_03_announcer",
+    "zh": "你逃出了永寂黑渊，杀了折磨你的人。可这还不够。完成仪式吧，柒，到隐王的宫廷里来。",
+    "tells_zh": "从永寂黑渊越狱，并杀了折磨他的人。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_gigawatt_start_05_announcer",
+    "zh": "起初，你的天命被人夺走。后来，你的爱人又想把它偷去自己用。如今有源祖相助，它终于能归你了。",
+    "tells_zh": "爱人曾背叛他，想抢走本该属于他的东西。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_headline_67_newscaster",
+    "zh": "都说永寂黑渊固若金汤，可传闻有个危险囚犯逃了出去，是真的吗？《纽约神谕报》展开调查。",
+    "tells_zh": "播报没有点名；隐王使者则点明柒是从那里逃出来的。"
+   }
+  ]
+ },
+ "hornet": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_hornet_short_ability_3d",
+    "zh": "您没法一枪打穿仇恨，薇妲。赢的会是霍桑。",
+    "tells_zh": "仇家是霍桑。"
+   },
+   {
+    "ev": "V:doorman_power4_on_hornet_ability_3d",
+    "zh": "薇妲，您手上有多少条人命了？它们可压着您？若是，请歇一歇，洗去这恼人的愧疚。若不是，就好好回味您的成果吧。",
+    "tells_zh": "杀人无数。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_hornet_05_idol",
+    "zh": "您看着像个老灵魂。一个……暴力到极点的老灵魂。",
+    "tells_zh": "年纪远比外表大。"
+   },
+   {
+    "ev": "V:spirit_jar_holder_stalls_hornet_04_idol",
+    "zh": "我越来越担心，自己要被卷进一场政治暗杀了。",
+    "tells_zh": "她要杀的目标是政界人物。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_hornet_01_shopkeeper",
+    "zh": "要是来找复仇的家伙事儿，非这件不可。",
+    "tells_zh": ""
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_hornet_start_02_announcer",
+    "zh": "完成仪式，薇妲，霍桑的血脉就会从这个世界上彻底消失。",
+    "tells_zh": "想让霍桑一族断子绝孙。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_hornet_start_05_announcer",
+    "zh": "塞勒姆那次，有18个灵魂和你一同上路。今天，你会讨回公道。",
+    "tells_zh": "塞勒姆事件中连她在内不止一人丧命。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_headline_54_newscaster",
+    "zh": "约翰·霍桑遇刺未遂，这位争议演说家即将在纽约露面，安保问题引人担忧。",
+    "tells_zh": "有人对霍桑动过手；播报没说凶手是谁。"
+   },
+   {
+    "ev": "V:newscaster_headline_36_newscaster",
+    "zh": "政坛煽动者？还是新宗教裁判所的缔造者？请读我们对约翰·霍桑的独家专访，自己判断。",
+    "tells_zh": "她的仇家现在是公开活动的政治人物。"
+   }
+  ]
+ },
+ "ghost": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_ghost_short_ability_3d",
+    "zh": "您手臂上那道结界撑不了一辈子，盖斯特。守誓者会来找您的。",
+    "tells_zh": "靠手臂上的结界压着守誓者。"
+   },
+   {
+    "ev": "V:doorman_power4_on_ghost_ability_3d",
+    "zh": "盖斯特夫人，我这儿有一间上好的双人房。您和守誓者在巴隆妮斯一定住得舒心。",
+    "tells_zh": "她和守誓者分不开，一身两个住客。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_ghost_01_idol",
+    "zh": "哎呀，您那道结界快顶不住了。",
+    "tells_zh": "结界正在失效。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_ghost_03_shopkeeper",
+    "zh": "您胳膊上那把锁看着有点锈了，回头最好找人瞧瞧。",
+    "tells_zh": "束缚的锁已经老化。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_ghost_03_shopkeeper",
+    "zh": "那您给守誓者送圣诞礼物吗？还是多宰一个流浪汉就算了？",
+    "tells_zh": "坊间知道守誓者靠人命喂养。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_ghost_02_shopkeeper",
+    "zh": "这是买给您孙辈的圣诞礼物？",
+    "tells_zh": "老板默认她是有孙辈的人。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_ghost_start_03_announcer",
+    "zh": "吉安娜·盖斯特夫人，最后一次借用守誓者的力量，完成仪式。唯有如此，你才能找到你要的安宁。",
+    "tells_zh": "本名吉安娜；想从守誓者手里解脱。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_ghost_start_04_announcer",
+    "zh": "盖斯特，你的美貌不必凋零。是时候完成仪式了。",
+    "tells_zh": "放不下青春容貌。"
+   },
+   {
+    "ev": "V:patron_female_ally_ghost_start_01_announcer",
+    "zh": "守誓者饿了，盖斯特，源祖可以帮你喂饱它。",
+    "tells_zh": "守誓者要靠进食安抚。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_headline_69_newscaster",
+    "zh": "现代艺术博物馆宣布，将为已故德国画家约翰·盖斯特的作品办一场特展。",
+    "tells_zh": "亡夫是德国画家，作品进了大馆。"
+   }
+  ]
+ },
+ "atlas": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_atlas_ability_3d",
+    "zh": "那本宝书是副扛不起的担子，探长。何不躺下歇歇，享受巴隆妮斯能给您的一切？",
+    "tells_zh": "他背着宝书，是个负担。"
+   },
+   {
+    "ev": "V:doorman_power4_on_atlas_short_ability_3d",
+    "zh": "那本宝书会把您一起拖下去，亚伯兰，这是躲不掉的。",
+    "tells_zh": "宝书最终可能毁了他。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_atlas_02_idol",
+    "zh": "亚伯兰，您的心思在抱着我呢，还是在您那本宝书上？",
+    "tells_zh": "走哪儿都惦记着书。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_atlas_03_shopkeeper",
+    "zh": "你手上那本书，不打算卖吧？",
+    "tells_zh": "宝书在黑市上是值钱货。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_atlas_01_shopkeeper",
+    "zh": "这看着可不像你捧的是狄更斯啊，亚伯兰。",
+    "tells_zh": "随身那本书一看就不是寻常读物。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_atlas_start_04_announcer",
+    "zh": "你不轻易信人，亚伯兰。但记住，完成仪式，隐王一定还你这个人情。",
+    "tells_zh": "他很难相信别人。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_atlas_start_01_announcer",
+    "zh": "亚伯兰探长，只有源祖能替你卸下宝书。召唤她，重获自由。",
+    "tells_zh": "他想摆脱宝书。"
+   }
+  ],
+  "news": []
+ },
+ "wraith": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_wraith_ability_3d",
+    "zh": "您是个好赌的女人，对吧，灵魅？我赌您没那个耐性听我把话说完。您这会儿八成在嗤笑“听了又没好处”，可您还是好奇。说不定这风险值得一搏呢，说不定棍子那头真挂着根胡萝卜。就算命正一点点从身上流走，您也还在琢磨这是不是个圈套，是不是在话里套话考您，只要撑到底就有金山银山等着。没有。嗯，也可能有，这正是圈套的一部分。说不定是我急着拖时间，得让您在获得无边力量之前打退堂鼓。您还活着吗？我还能接着聊。您真有意思。",
+    "tells_zh": "嗜赌，明知可能是圈套也忍不住听下去。"
+   },
+   {
+    "ev": "V:doorman_power4_on_wraith_short_ability_3d",
+    "zh": "您的雄心就要摔个粉碎了，灵魅。赢的永远是庄家。",
+    "tells_zh": "她的野心押在赌上。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_wraith_02_idol",
+    "zh": "谢谢您送我这一程，不过别指望这能让您的博彩牌照批得快一点。",
+    "tells_zh": "她正在申请博彩牌照。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_wraith_03_shopkeeper",
+    "zh": "同是烂赌鬼，祝你好运。",
+    "tells_zh": "奇物商人自己也是赌徒。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_wraith_02_shopkeeper",
+    "zh": "给你买通的那些警察都发了节日红包吧？",
+    "tells_zh": "手下养着警察。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_wraith_start_01_announcer",
+    "zh": "你一边想让人怕你，一边又想让人爱你。今天，两样都归你。",
+    "tells_zh": "既要敬畏也要人爱。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_wraith_start_03_announcer",
+    "zh": "你表面镇定，心里清楚四面墙正在合拢，一手建起的东西岌岌可危。完成仪式，源祖保你基业不倒。",
+    "tells_zh": "她的生意正受到威胁。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_seasonal_wraith_unlock_01_seasonal_unlock",
+    "zh": "灵魅戴圣诞帽，是打赌输了，还是真有节日兴致？",
+    "tells_zh": "公众都知道她爱打赌。"
+   }
+  ]
+ },
+ "forge": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_forge_short_ability_3d",
+    "zh": "麦金妮，您的造物害死了数以百万计的人。您就是个怪物。",
+    "tells_zh": "她的发明造成过极大伤亡。"
+   },
+   {
+    "ev": "V:doorman_power4_on_forge_ability_3d",
+    "zh": "追求卓越是场马拉松。您已经甩开对手好几里，可前头还有好几里要跑。所以请花点时间歇歇、养养精神吧，菲尔法克斯实业明天还在那儿。今天给自己留点时间。",
+    "tells_zh": "她在菲尔法克斯实业拼命工作。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_forge_02_idol",
+    "zh": "我就直说了：给我造辆车吧。",
+    "tells_zh": "公认的造物高手。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_forge_04_shopkeeper",
+    "zh": "菲尔法克斯实业发的工资，欢迎随时到我这儿花。",
+    "tells_zh": "受雇于菲尔法克斯实业。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_forge_start_02_announcer",
+    "zh": "你把大半辈子给了菲尔法克斯实业，今天，为自己做一件事吧。",
+    "tells_zh": "一直在替公司卖命。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_forge_start_03_announcer",
+    "zh": "菲尔法克斯实业在糟蹋你的才华，麦金妮。你值得更好的，源祖能给你。",
+    "tells_zh": "在公司不得志。"
+   },
+   {
+    "ev": "V:patron_female_ally_forge_start_04_announcer",
+    "zh": "麦吉。人们评判你，是因为他们没有眼界。源祖懂你。召唤她吧。",
+    "tells_zh": "她受过别人非议。"
+   }
+  ],
+  "news": []
+ },
+ "chrono": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_chrono_short_ability_3d",
+    "zh": "等您当众惨败，悖论议会会怎么想呢？",
+    "tells_zh": "她背后有个悖论议会在看着。"
+   },
+   {
+    "ev": "V:doorman_power4_on_chrono_ability_3d",
+    "zh": "我知道您在打什么主意，悖论。可惜巴隆妮斯没有小摆件给您顺回去当纪念，只有一段难忘的回忆。",
+    "tells_zh": "爱顺手拿走纪念品。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_chrono_03_idol",
+    "zh": "先说一声，你们有个同伙绑过我一回，市政女巫团可不太高兴。所以麻烦您快点送到。",
+    "tells_zh": "悖论组织的成员打过灵瓮的主意。"
+   },
+   {
+    "ev": "V:spirit_jar_holder_stalls_chrono_04_idol",
+    "zh": "您经手过多少古董？我感觉自己跟都灵裹尸布只隔着六层关系了。",
+    "tells_zh": "经手过大量古物。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_chrono_01_shopkeeper",
+    "zh": "是他们不长眼，非要招惹你。",
+    "tells_zh": ""
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_chrono_start_01_announcer",
+    "zh": "召唤隐王，悖论组织的其他人就会明白你为什么配当头儿。",
+    "tells_zh": "想争组织里的领导地位。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_chrono_start_04_announcer",
+    "zh": "你想要同僚的认可，悖论？那就偷走隐王的王冠，做个传奇。",
+    "tells_zh": "渴望被同行认可。"
+   }
+  ],
+  "news": []
+ },
+ "dynamo": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_dynamo_ability_3d",
+    "zh": "教授，有只小鸟告诉我，您的纪念日快到了。真好。我很乐意请您和夫人一同享受巴隆妮斯的款待。",
+    "tells_zh": "已婚，纪念日将近。"
+   },
+   {
+    "ev": "V:doorman_power4_on_dynamo_short_ability_3d",
+    "zh": "教授，对自己诚实点吧。您的身体永远拿不回来了。",
+    "tells_zh": "他失去了原本的身体，一直想找回。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_dynamo_03_idol",
+    "zh": "我表亲在哥伦比亚学院当碎纸员，说不定你们共过事？",
+    "tells_zh": "在哥伦比亚学院任职。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_dynamo_03_shopkeeper",
+    "zh": "行，规矩是这样吧？我卖你枪，你把我家孩子弄进大学？",
+    "tells_zh": "他是能在招生上说上话的教授。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_dynamo_02_shopkeeper",
+    "zh": "昨晚看见您跟玛拉唱圣诞颂歌，真不错啊教授。",
+    "tells_zh": "和妻子玛拉感情很好。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_dynamo_start_03_announcer",
+    "zh": "想再次摸到玛拉的手吗，教授？那就召唤隐王。",
+    "tells_zh": "没有血肉之躯，碰不到妻子。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_dynamo_start_03_announcer",
+    "zh": "你妻子想拥抱的是血肉，不是钢铁。别辜负她，也别辜负自己。完成仪式。",
+    "tells_zh": "现在的身体是钢铁外壳。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_headline_16_newscaster",
+    "zh": "请读我们对奇能教授的独家专访，听他谈星际大门、日食，以及没有身体的日子是什么滋味。",
+    "tells_zh": "是公开的学术名人，研究星际大门。"
+   }
+  ]
+ },
+ "kelvin": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_kelvin_ability_3d",
+    "zh": "您背着沉重的愧疚：有些事您知道自己干过，更可怕的是那些您忘掉的。可在巴隆妮斯，您不必再想埃特里克和那次探险。",
+    "tells_zh": "探险中出过可怕的事，他还丢了一部分记忆。"
+   },
+   {
+    "ev": "V:doorman_power4_on_kelvin_short_ability_3d",
+    "zh": "您嫌埃特里克野心太大而推开了他，自己却照样给野心当奴隶。",
+    "tells_zh": "和埃特里克因野心问题决裂。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_kelvin_05_idol",
+    "zh": "您一路上发现过那么多古物，我排第几？说实话就行。",
+    "tells_zh": "是个挖过很多文物的探险家。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_kelvin_02_shopkeeper",
+    "zh": "死灵我见得多了，可你，开尔文，你是个厚道人。",
+    "tells_zh": "已经是死灵之身，但人品好。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_kelvin_start_01_announcer",
+    "zh": "你的探险没有失败，它把你带到了这一刻。把开了头的事做完，召唤隐王。",
+    "tells_zh": "他认为那次探险是桩未竟之事。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_kelvin_start_04_announcer",
+    "zh": "别让你探险队的人白死。召唤源祖。",
+    "tells_zh": "探险队有队员丧命。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_seasonal_kelvin_unlock_01_seasonal_unlock",
+    "zh": "冰霜死灵暗地里是圣诞老人的手下？《纽约神谕报》正在调查。",
+    "tells_zh": "外人眼里他是冰霜死灵。"
+   }
+  ]
+ },
+ "haze": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_haze_short_ability_3d",
+    "zh": "接着管自己叫“睡魔”，别叫刽子手。叫久了，没准您自己就信了。",
+    "tells_zh": "睡魔作战队的活儿其实是处决人。"
+   },
+   {
+    "ev": "V:doorman_power4_on_haze_ability_3d",
+    "zh": "OSIC 有您真是福气，岚梦。您的敬业令人动容，可您也该休息休息。何不请一天带薪假，来巴隆妮斯坐坐？",
+    "tells_zh": "为 OSIC 工作，从不休假。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_haze_02_idol",
+    "zh": "我以前认识一个香炉，冒的烟跟您这个一样。可惜它发愿出家以后就断了联系。",
+    "tells_zh": ""
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_haze_03_shopkeeper",
+    "zh": "货真价实的梦境猎手到我这儿买东西，哥几个肯定不信。",
+    "tells_zh": "能潜进别人梦里杀人。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_haze_04_shopkeeper",
+    "zh": "OSIC 没在查我吧，岚梦？",
+    "tells_zh": "平头百姓怕 OSIC。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_haze_start_01_announcer",
+    "zh": "岚梦，你很快就得想清楚：召唤隐王是为了 OSIC，还是为了你自己。",
+    "tells_zh": "公事和私心在打架。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_haze_start_05_announcer",
+    "zh": "你不只是个杀手，也不是用完就扔的工具。完成仪式，让源祖帮你。",
+    "tells_zh": "担心自己只是组织的消耗品。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_headline_57_newscaster",
+    "zh": "玄冥力量安全和调查委员会在纽约开设新办事处。曼哈顿市民是更安心了，还是更担心了？",
+    "tells_zh": "她的机构刚进驻纽约。"
+   },
+   {
+    "ev": "V:newscaster_headline_17_newscaster",
+    "zh": "OSIC 向纽约市发出警告，建议市民在天象期间足不出户。",
+    "tells_zh": "OSIC 把这次天象当成公共危机。"
+   }
+  ]
+ },
+ "astro": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_astro_short_ability_3d",
+    "zh": "您在麦库姆没能拦住游吟杀手，到了纽约照样拦不住。",
+    "tells_zh": "在麦库姆让游吟杀手跑了。"
+   },
+   {
+    "ev": "V:doorman_power4_on_astro_ability_3d",
+    "zh": "您在麦库姆目睹的惨状，我只能想象。歇歇吧，哈雷黛，把伤痛留到明天。",
+    "tells_zh": "麦库姆的案子给她留下心理创伤。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_astro_05_idol",
+    "zh": "警长，恕我冒昧，您家里肯定有一块钉着黑白照片、拉满红线的软木板吧？一定有，那股执念像浪一样往外冒，真刺激！",
+    "tells_zh": "对案子着了魔。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_astro_01_shopkeeper",
+    "zh": "这个我乐意卖给你，反正你在纽约没有执法权。",
+    "tells_zh": "她是外地警长，在纽约管不着人。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_astro_02_shopkeeper",
+    "zh": "知道你是来追连环杀手的，不过有空也去看看火箭女郎歌舞团。",
+    "tells_zh": "来纽约为的就是追凶。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_astro_start_02_announcer",
+    "zh": "游吟杀手一直从你手里溜走，哈雷黛，隐王能让那个凶手得到应有的下场。",
+    "tells_zh": "想让游吟杀手偿命。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_astro_start_01_announcer",
+    "zh": "哈雷黛，你祖父的影子很长，可你仍能让他骄傲。召唤源祖，她会帮你讨回正义。",
+    "tells_zh": "活在祖父的名声之下。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_headline_45_newscaster",
+    "zh": "疑似连环杀手“游吟杀手”的一群乌鸦，今天有人看见它飞过香槟-厄巴纳上空。他是要飞往纽约吗？",
+    "tells_zh": "游吟杀手能化作鸦群，正朝纽约移动。"
+   }
+  ]
+ },
+ "bebop": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_bebop_short_ability_3d",
+    "zh": "要知道，比波普，雪莉小姐死的时候，就是因为您没护好她。",
+    "tells_zh": "最怕雪莉小姐死在自己手里这件事上。"
+   },
+   {
+    "ev": "V:doorman_power4_on_bebop_ability_3d",
+    "zh": "您花多少时间照顾雪莉小姐啊，比波普？过两种日子一定很累吧。也给自己留点时间。",
+    "tells_zh": "在照顾雪莉小姐，还过着双重生活。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_bebop_02_idol",
+    "zh": "瞧瞧咱俩，两个活过来的物件，过着尽职又冒险的日子！",
+    "tells_zh": "他是被赋予生命的造物。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_bebop_02_shopkeeper",
+    "zh": "雪莉小姐是个好人，你肯照应她，这事儿很难得。",
+    "tells_zh": "街坊认识雪莉小姐，看得见他的照顾。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_bebop_02_shopkeeper",
+    "zh": "上礼拜替雪莉小姐送饼干过来，多谢啊，好吃极了。",
+    "tells_zh": "雪莉小姐会做饼干，比波普帮她送。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_bebop_03_shopkeeper",
+    "zh": "我猜猜，给你当“圣诞神秘老人”送礼的是劳什吧。",
+    "tells_zh": "坊间知道他和劳什有来往。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_bebop_start_04_announcer",
+    "zh": "你是个好儿子，比波普，我知道你不会辜负造出你的人。",
+    "tells_zh": "把造他的雪莉当母亲看。"
+   },
+   {
+    "ev": "V:patron_male_ally_bebop_start_05_announcer",
+    "zh": "现代医学救不了雪莉小姐，比波普，但隐王可以。召唤他。",
+    "tells_zh": "雪莉得了医学治不好的病。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_bebop_start_04_announcer",
+    "zh": "是时候为你珍视的人一搏了。召唤源祖，救雪莉·费舍尔一命。",
+    "tells_zh": "参加仪式是为了给雪莉续命。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_seasonal_bebop_unlock_01_seasonal_unlock",
+    "zh": "今天的暖心故事：比波普，一个头戴可爱圣诞帽、不服输的废铁魔像。",
+    "tells_zh": "他是废铁拼成的魔像。"
+   }
+  ]
+ },
+ "nano": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_nano_short_ability_3d",
+    "zh": "往好处想，卡厉可，等您的身子烂掉了，我会替您照顾猫的。",
+    "tells_zh": "最放在心上的是她的猫。"
+   },
+   {
+    "ev": "V:doorman_power4_on_nano_ability_3d",
+    "zh": "我看透您了，卡厉可。您的心是冷的，但还没死，有一部分您没能把过去埋掉。现在改主意还不晚。留下坐会儿吧，巴隆妮斯自有办法抚平心里的风浪。",
+    "tells_zh": "她有放不下的过去。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_nano_03_idol",
+    "zh": "您为什么退出拜克斯特协会？是因为领导层，对吧……",
+    "tells_zh": "前拜克斯特协会成员。"
+   },
+   {
+    "ev": "V:spirit_jar_holder_stalls_nano_04_idol",
+    "zh": "我知道您是谁。不过放心，我什么都不说，我还想保个全尸。",
+    "tells_zh": "以杀人闻名。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_nano_03_shopkeeper",
+    "zh": "血钱也是钱，只不过带故事。",
+    "tells_zh": "靠杀人挣钱。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_nano_03_shopkeeper",
+    "zh": "你真该给 Ava 穿件外套，卡厉可，当个负责任的猫妈。",
+    "tells_zh": "猫叫 Ava。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_nano_start_02_announcer",
+    "zh": "你的过去早晚会追上你，卡厉可。可只要完成仪式，隐王能拦住它。",
+    "tells_zh": "有旧账会找上门。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_nano_start_04_announcer",
+    "zh": "他们说你背弃拜克斯特协会，骂你是犹大。可源祖永远不会审判你。",
+    "tells_zh": "离开协会后被当作叛徒。"
+   }
+  ],
+  "news": []
+ },
+ "orion": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_orion_ability_3d",
+    "zh": "卫斯理，您一辈子都在保护别人，到头来却护不住您的儿子、儿媳和孙辈。您总忙着出差，总觉得回家时家人还会在，您错过了他们多少时光。是啊，他们的命是被人夺走的，可让他们没有父亲的人，是您。干得好。",
+    "tells_zh": "全家遇害，他自责常年缺席。"
+   },
+   {
+    "ev": "V:doorman_power4_on_orion_short_ability_3d",
+    "zh": "灰爪，您救不了家人，也救不了自己。",
+    "tells_zh": "家人已经没能救回来。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_orion_02_idol",
+    "zh": "您那位会飞的同伴就不能送我一程吗？我就随口一说……",
+    "tells_zh": "身边带着一只会飞的伙伴。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_orion_01_shopkeeper",
+    "zh": "节日对你今年一定很难熬，灰爪，节哀。",
+    "tells_zh": "惨事就发生在这一年之内。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_orion_04_shopkeeper",
+    "zh": "灰爪，就让我当你这场人生复仇巡演的周边摊主吧。打比方的。也不是打比方。",
+    "tells_zh": "他来纽约是一路复仇。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_orion_start_04_announcer",
+    "zh": "杀害你儿子一家的那些怪物，你就快找到了。完成仪式就行。",
+    "tells_zh": "仍在追查灭门凶手。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_orion_start_04_announcer",
+    "zh": "霍桑的信徒要为他们的罪行付出代价。咱们一起，让他们受想象不到的苦。",
+    "tells_zh": "源祖使者把账算在霍桑的信徒头上。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_seasonal_orion_unlock_01_seasonal_unlock",
+    "zh": "灰爪今年节日打算送人一份“命案”大礼？本报消息来源称：是的。",
+    "tells_zh": "连报纸都知道他要杀人。"
+   }
+  ]
+ },
+ "krill": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_krill_01_ability_3d",
+    "zh": "Maurice，Krill 就是个累赘，是他那些小算盘害得您像个通缉犯一样躲在泥里。可您不普通，您很出众。甩开他，亲眼看看。",
+    "tells_zh": "两人躲躲藏藏，靠 Krill 出主意。"
+   },
+   {
+    "ev": "V:doorman_power4_on_krill_02_ability_3d",
+    "zh": "Krill，您的才智在黑暗里都发光，到了太阳底下该多耀眼。为什么要屈就 Maurice 的水准？您这份死心塌地害您错过了多少机会。",
+    "tells_zh": "Krill 自恃聪明，却对搭档死忠。"
+   },
+   {
+    "ev": "V:doorman_power4_on_krill_02_short_ability_3d",
+    "zh": "Krill，Maurice 要是从没认识您，日子会好过得多。",
+    "tells_zh": "戳的是 Krill 怕拖累搭档。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_krill_02_idol",
+    "zh": "把我送到比拿去销赃值钱多了。",
+    "tells_zh": "两人干销赃的勾当。"
+   },
+   {
+    "ev": "V:spirit_jar_holder_stalls_krill_05_idol",
+    "zh": "我知道你们是两位，但这活儿按一份付钱。",
+    "tells_zh": ""
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_krill_01_shopkeeper",
+    "zh": "Mo，你这帅呆了的鼹鼠混蛋，过来抱一个！",
+    "tells_zh": "Mo 是只鼹鼠，和老板交情好。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_krill_03_shopkeeper",
+    "zh": "你俩一股下水道味儿，可你俩的钱闻着像天堂。",
+    "tells_zh": "住在下水道。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_krill_start_03_announcer",
+    "zh": "二位，社会也许不领你们的情，隐王领。完成仪式，让纽约知道你们的分量。",
+    "tells_zh": "想要社会的承认。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_krill_start_05_announcer",
+    "zh": "全世界都不看好你们俩，可你们不光熬过来了，还混得风生水起。",
+    "tells_zh": "从底层一路硬撑过来。"
+   }
+  ],
+  "news": []
+ },
+ "shiv": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_shiv_ability_3d",
+    "zh": "您不属于拜克斯特协会，希弗，您心里清楚。不过巴隆妮斯永远给您留着位置。",
+    "tells_zh": "在协会里没有归属感。"
+   },
+   {
+    "ev": "V:doorman_power4_on_shiv_short_ability_3d",
+    "zh": "拜克斯特协会会对您反目的，希弗，只是时间问题。",
+    "tells_zh": "他怕协会翻脸。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_shiv_02_idol",
+    "zh": "您知道怎样能向拜克斯特协会的朋友证明自己吗？把我送到，而且要快。",
+    "tells_zh": "还在向协会证明自己。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_shiv_01_shopkeeper",
+    "zh": "这是你头一个不用跑路的节日吧？",
+    "tells_zh": "过去是在逃人员。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_shiv_02_shopkeeper",
+    "zh": "拜克斯特协会让新人值节假日的班，是吧？",
+    "tells_zh": "他是协会的新人。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_shiv_start_04_announcer",
+    "zh": "有人怀疑你洗心革面是不是真的，可隐王对你的信心从没动摇。",
+    "tells_zh": "改邪归正，但旁人不信。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_shiv_start_04_announcer",
+    "zh": "你在拜克斯特协会找到了新家，现在又怕他们对你下手。完成仪式，源祖保证这事永远不会发生。",
+    "tells_zh": "把协会当家，又怕被清理。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_seasonal_shiv_unlock_01_seasonal_unlock",
+    "zh": "有个帅得要命的家伙戴着圣诞帽在中城扔飞刀。是希弗吗？是的，就是希弗。",
+    "tells_zh": ""
+   }
+  ]
+ },
+ "tengu": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_tengu_ability_3d",
+    "zh": "青藤，您是个好人，我无意在这儿折磨您。只告诉您一件事：五年后，阿若悠家会有一个人死去，而您什么也拦不住。",
+    "tells_zh": "阿若悠一家是她的命门；门侍预言五年后其中一人会死。"
+   },
+   {
+    "ev": "V:doorman_power4_on_tengu_short_ability_3d",
+    "zh": "您在我这儿耗着，谁在替阿若悠一家防着门多萨呢？",
+    "tells_zh": "门多萨集团仍威胁着那一家。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_tengu_05_idol",
+    "zh": "现在您可以当“拯救我每周截稿日的恩人”了。",
+    "tells_zh": ""
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_tengu_02_shopkeeper",
+    "zh": "自打你端掉门多萨集团，就没见你买过这种狠家伙了。",
+    "tells_zh": "她亲手打掉了门多萨集团。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_tengu_02_shopkeeper",
+    "zh": "这礼物是给阿若悠家的，还是给自己的？",
+    "tells_zh": "和阿若悠一家亲如家人。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_tengu_start_04_announcer",
+    "zh": "门多萨迟早会冲阿若悠一家下手，好让你难受。保护他们，青藤，召唤隐王。",
+    "tells_zh": "敌人会拿她在乎的人开刀。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_tengu_start_01_announcer",
+    "zh": "你迷了路，青藤，没了方向。可我看得到你心愿背后的东西，看得到你真正需要什么。",
+    "tells_zh": "她眼下没有方向。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_headline_60_newscaster",
+    "zh": "门多萨集团也许被赶出了西语哈莱姆，可他们的犯罪帝国真的完了吗？",
+    "tells_zh": "门多萨势力是否清干净还是未知数。"
+   },
+   {
+    "ev": "V:newscaster_seasonal_tengu_unlock_01_seasonal_unlock",
+    "zh": "西语哈莱姆的救星继续融化着纽约人的心，这回是穿着节日装束执行义警正义。",
+    "tells_zh": "公认的西语哈莱姆救星。"
+   }
+  ]
+ },
+ "warden": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_warden_ability_3d",
+    "zh": "您想要什么呢，沃督？被剥夺的童年我还不回来，但您在这儿能过得快活。只要您选择留下。",
+    "tells_zh": "从小没有童年。"
+   },
+   {
+    "ev": "V:doorman_power4_on_warden_short_ability_3d",
+    "zh": "您算不上人，您是个替爹妈收拾败局的战争人偶。",
+    "tells_zh": "被父母当武器培养，替他们弥补失败。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_warden_03_idol",
+    "zh": "多谢您从那不健康的执念里抽空，帮纽约市一把。",
+    "tells_zh": "有一个放不下的执念。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_warden_03_shopkeeper",
+    "zh": "义警和公务员之间的那条线，我可不好评判。",
+    "tells_zh": "行事游走在执法和私刑之间。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_warden_start_02_announcer",
+    "zh": "你从出生起就被锻造成一件武器，可为了什么呢？",
+    "tells_zh": "生来就被当武器培养。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_warden_start_05_announcer",
+    "zh": "我知道你恨源祖，沃督。可今天她不是你的敌人，她是通往彻底消灭隐王的那条路。",
+    "tells_zh": "恨源祖，但更想毁掉隐王。"
+   }
+  ],
+  "news": []
+ },
+ "yamato": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_yamato_ability_3d",
+    "zh": "您哥哥为救您而死，您拿什么交代？流亡在一个连您真名都懒得学的国家，守着一个大不如前的组织。放弃吧，香织。哦抱歉，忘了，现在叫大和了。",
+    "tells_zh": "本名香织，顶替亡兄之名，流亡美国。"
+   },
+   {
+    "ev": "V:doorman_power4_on_yamato_short_ability_3d",
+    "zh": "您要告慰哥哥，只剩一个办法：扑到他的刀上去。",
+    "tells_zh": "心里放不下哥哥的死。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_yamato_03_idol",
+    "zh": "您知道吗，在美国，冷场的时候一般得寒暄两句。您要是愿意可以试试。",
+    "tells_zh": ""
+   }
+  ],
+  "dealer": [],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_yamato_start_05_announcer",
+    "zh": "香织。你沿用兄长之名是在纪念他，让他的梦想成真，才是更大的告慰。完成仪式，看看你们俩共同梦想的成功。",
+    "tells_zh": "要替哥哥实现梦想。"
+   },
+   {
+    "ev": "V:patron_male_ally_yamato_start_03_announcer",
+    "zh": "故国还有敌人在追杀你。完成仪式之后，只有傻子才敢跟第七月作对。",
+    "tells_zh": "在故国仍被追杀。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_yamato_start_04_announcer",
+    "zh": "在你的带领下，第七月能掌控整个纽约。",
+    "tells_zh": "第七月由她领导，野心在纽约。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_seasonal_yamato_unlock_01_seasonal_unlock",
+    "zh": "突发新闻：有人看见大和戴着圣诞帽。不知为何，这让她比平时更吓人了。",
+    "tells_zh": "报纸上出了名的吓人。"
+   }
+  ]
+ },
+ "lash": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_lash_short_ability_3d",
+    "zh": "哎呀，一个做着大人物美梦的码头装卸工。",
+    "tells_zh": "出身是码头装卸工。"
+   },
+   {
+    "ev": "V:doorman_power4_on_lash_ability_3d",
+    "zh": "劳什啊劳什，您最近可太淘气了。我该拿您怎么办呢。",
+    "tells_zh": ""
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_lash_04_idol",
+    "zh": "您敢把我带去熊坑试试！",
+    "tells_zh": "常混熊坑地下格斗场。"
+   },
+   {
+    "ev": "V:spirit_jar_holder_stalls_lash_02_idol",
+    "zh": "于是我就由一位当代那喀索斯运送。尽量别照镜子，我还想准时到。",
+    "tells_zh": "自恋出了名。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_lash_01_shopkeeper",
+    "zh": "哟，这不是凯尔特人队的活招牌嘛。",
+    "tells_zh": "是凯尔特人队的死忠。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_lash_02_shopkeeper",
+    "zh": "这是打黑拳用的，还是单纯找乐子搞破坏？",
+    "tells_zh": "打地下拳赛。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_lash_start_01_announcer",
+    "zh": "你精心营造着一副形象，劳什，可只有我知道你到底是什么人。",
+    "tells_zh": "张狂的外表是装出来的。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_lash_start_05_announcer",
+    "zh": "我知道你心里渴望什么，劳什，你离它只差一点。召唤源祖，让梦想成真。",
+    "tells_zh": "心底另有渴望，使者没说是什么。"
+   }
+  ],
+  "news": []
+ },
+ "viscous": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_viscous_short_ability_3d",
+    "zh": "人类不懂深海的难处，是因为他们根本不在乎深海的难处。",
+    "tells_zh": "深海的困境没人关心。"
+   },
+   {
+    "ev": "V:doorman_power4_on_viscous_ability_3d",
+    "zh": "我想巴隆妮斯很像“The Cube”：一个温暖的避难所，让您尝到湮灭拥抱您的美妙滋味。",
+    "tells_zh": "门侍拿 The Cube 作比。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_viscous_01_idol",
+    "zh": "您一定就是大家说的那位深海来使了。",
+    "tells_zh": "是深海派来的使者。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_viscous_03_shopkeeper",
+    "zh": "不知道一个会走路的鱼缸哪来这么多钱，不过我乐得收下。",
+    "tells_zh": ""
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_viscous_start_03_announcer",
+    "zh": "陆上人不明白你一旦失败，等着他们的是何等恐怖。你会完成仪式，和隐王一起杀掉恶魔。",
+    "tells_zh": "要消灭深海里的恶魔。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_viscous_start_05_announcer",
+    "zh": "恶魔正冲着你的族人来，魔液。但咱们联手，能救下深海秘境。",
+    "tells_zh": "族人正受恶魔威胁。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_seasonal_viscous_unlock_01_seasonal_unlock",
+    "zh": "一坨把节日气氛演绎到位的黏液，迷住了全纽约。",
+    "tells_zh": ""
+   }
+  ]
+ },
+ "synth": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_synth_ability_3d",
+    "zh": "艾伦，爸爸妈妈很爱您，盼着您回……哈哈，抱歉，我试过了，实在绷不住。您没有家。",
+    "tells_zh": "和父母断了，无家可归。"
+   },
+   {
+    "ev": "V:doorman_power4_on_synth_short_ability_3d",
+    "zh": "您怎么就不能照家里人的意思死掉呢？大家都省事多了。",
+    "tells_zh": "家人曾想让 TA 死。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_synth_01_idol",
+    "zh": "您现在就得分个主次：我，还是那只箱子。",
+    "tells_zh": "随身带着一只箱子。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_synth_01_shopkeeper",
+    "zh": "你爹的钱，欢迎随时到我这儿花。",
+    "tells_zh": "菲尔法克斯家的子女。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_synth_03_shopkeeper",
+    "zh": "这是给见你爹时备着的吧，懂了。",
+    "tells_zh": "要和父亲正面对上。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_synth_start_01_announcer",
+    "zh": "你熬过了很多事，口袋。可要拦住你父亲，你需要超乎想象的力量。",
+    "tells_zh": "目标是阻止父亲。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_synth_start_06_announcer",
+    "zh": "你想阻止你父亲，口袋。这世上尽是不敢帮你的软骨头，可源祖能帮，也愿意帮。",
+    "tells_zh": "没人敢帮 TA 对抗父亲。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_headline_78_newscaster",
+    "zh": "最高法院将在下一庭期裁决《菲尔法克斯公平税法》案。我国第50个州是留在联邦，还是由菲尔法克斯实业收回对 Cadenza 岛的主权？",
+    "tells_zh": "家族企业大到能争一个州的主权。"
+   },
+   {
+    "ev": "V:newscaster_headline_61_newscaster",
+    "zh": "本报记者艾莉·金凯德独家专访神秘学巨头马克西米利安·菲尔法克斯，听他谈家庭、伊克斯亚战争和超自然的未来。",
+    "tells_zh": "菲尔法克斯家的掌门公开谈“家庭”。"
+   }
+  ]
+ },
+ "mirage": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_mirage_ability_3d",
+    "zh": "怀俄明的事不急，蜃景。您要是想护住那沙拉，全世界没有比巴隆妮斯更安全的地方。",
+    "tells_zh": "任务是保护那沙拉。"
+   },
+   {
+    "ev": "V:doorman_power4_on_mirage_short_ability_3d",
+    "zh": "怀俄明是场白日梦，蜃景，镇尼没指望了。",
+    "tells_zh": "想给镇尼在怀俄明安家。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_mirage_03_idol",
+    "zh": "瞧瞧您，两手各攥一件魔法容器，一点都不带慌的。",
+    "tells_zh": ""
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_mirage_02_shopkeeper",
+    "zh": "你这保镖当得是真够格，蜃景。",
+    "tells_zh": "身份是保镖。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_mirage_01_shopkeeper",
+    "zh": "回头打算带那沙拉去滑冰吗？",
+    "tells_zh": "和那沙拉走得近，连老板都会打听。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_mirage_start_02_announcer",
+    "zh": "你把一辈子都献给了差事。也许该想想自己要什么了。",
+    "tells_zh": "一直为别人活。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_mirage_start_05_announcer",
+    "zh": "那沙拉身处险境，连你也救不了她，源祖可以。",
+    "tells_zh": "那沙拉处境危险。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_headline_51_newscaster",
+    "zh": "镇尼大使那沙拉·迪昂抵达纽约，谈判仍在继续。可美国政府卖掉怀俄明，真的合适吗？",
+    "tells_zh": "镇尼正和美国政府谈买下怀俄明。"
+   }
+  ]
+ },
+ "viper": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_viper_short_ability_3d",
+    "zh": "何必费口舌挖苦您呢，反正您早晚死于肝衰竭。",
+    "tells_zh": "酗酒伤肝。"
+   },
+   {
+    "ev": "V:doorman_power4_on_viper_ability_3d",
+    "zh": "我见过您跌跌撞撞走过曼哈顿时偷瞄巴隆妮斯，琢磨着要是自己配得上它，日子会是什么样。蝰邪，我来告诉您，您配。留下吧。",
+    "tells_zh": "一直觉得自己不配过好日子。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_viper_03_idol",
+    "zh": "我要是最后落到哪条后巷的黑市换肾摊上，马上把你供出去。",
+    "tells_zh": ""
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_viper_04_shopkeeper",
+    "zh": "瞧瞧，这是谁又越狱了。",
+    "tells_zh": "不止一次越狱。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_viper_02_shopkeeper",
+    "zh": "希望你在槲寄生下面逮到劳什，而他没去申请禁制令。",
+    "tells_zh": "对劳什纠缠不放。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_viper_03_shopkeeper",
+    "zh": "小窍门，Vee：往你的牢房私酿里撒点肉豆蔻，喝着就像过圣诞。",
+    "tells_zh": "喝过监狱里的土酒。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_viper_start_03_announcer",
+    "zh": "你一辈子都被人说成废物，可你我都知道，你注定不止于此。",
+    "tells_zh": "一直被当成失败者。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_viper_start_01_announcer",
+    "zh": "你从一个阴影溜到另一个阴影，渴望着总也抓不住的安稳。完成仪式，你会找到它。",
+    "tells_zh": "想要的是安稳日子。"
+   }
+  ],
+  "news": []
+ },
+ "magician": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_magician_ability_3d",
+    "zh": "你们相爱过，可爱已经变成了怨恨和嫉妒。你们不需要离婚，需要的是独处时光。何不住进我们的蜜月套房？",
+    "tells_zh": "两人是一对闹离婚的夫妻。"
+   },
+   {
+    "ev": "V:doorman_power4_on_magician_short_ability_3d",
+    "zh": "你们会永生永世绑在一起。",
+    "tells_zh": "戳他们最怕分不开。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_magician_02_idol",
+    "zh": "多谢二位把拌嘴憋在肚子里。",
+    "tells_zh": "两个人时常吵架。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_magician_04_shopkeeper",
+    "zh": "你俩得去做做咨询。再配把枪。",
+    "tells_zh": "夫妻矛盾闹得很凶。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_magician_03_shopkeeper",
+    "zh": "节日快乐，Sinclair。也祝你节日快乐。不知道你俩是不是都听得见，我两头都说到。",
+    "tells_zh": "两个灵魂挤在一副身体里。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_magician_start_04_announcer",
+    "zh": "完成仪式，Sinclair，把你年少时干的蠢事一笔勾销。",
+    "tells_zh": "落到这步是年轻时犯的错。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_magician_start_04_announcer",
+    "zh": "亨利。莎瓦娜。你们得先放下鸡毛蒜皮的争吵，才能摆脱彼此。",
+    "tells_zh": "两人本名亨利和莎瓦娜。"
+   }
+  ],
+  "news": []
+ },
+ "vampirebat": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_vampirebat_ability_3d",
+    "zh": "米娜啊米娜，刺客的子弹偷走了您的前程，换给您一个永葆青春的承诺，结果如何咱们都清楚。您是个刚学玩牌的孩子，对手已经玩了几百年，您注定要输。",
+    "tells_zh": "遭刺客枪击后成了血族，在老血族面前是新手。"
+   },
+   {
+    "ev": "V:doorman_power4_on_vampirebat_short_ability_3d",
+    "zh": "您什么都不是，米娜。子爵的位子没您的份。",
+    "tells_zh": "目标是当子爵。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_vampirebat_02_idol",
+    "zh": "别人怎么说我不管，您时装周上的设计真叫人眼前一亮。",
+    "tells_zh": "是时装设计师。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_vampirebat_05_shopkeeper",
+    "zh": "米娜，你人品也许不行，可你是个好主顾。",
+    "tells_zh": ""
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_vampirebat_04_shopkeeper",
+    "zh": "这是送给子爵的？",
+    "tells_zh": "和子爵有往来。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_vampirebat_start_02_announcer",
+    "zh": "血族永远不会让你这样的人当纽约子爵。可只要召唤隐王，他能给你这个头衔。",
+    "tells_zh": "受血族排挤。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_vampirebat_start_05_announcer",
+    "zh": "等你完成仪式，艾伦会明白自己错得多离谱，其他血族也会明白你的分量。",
+    "tells_zh": "想让艾伦（口袋）认识到自己错看了她。"
+   }
+  ],
+  "news": []
+ },
+ "drifter": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_drifter_ability_3d",
+    "zh": "您的心跳得快了，这是到了陌生地界。您慢慢会发现，在这儿您不是什么猎手，只是沿着走廊乱窜的害虫。过不了多久，您就会尝到几百年没尝过的滋味：害怕。",
+    "tells_zh": "活了几百年的猎食者。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_drifter_05_idol",
+    "zh": "要我边跑边吹个小曲儿吗？（吹起《三只瞎老鼠》）",
+    "tells_zh": "招牌习惯是吹口哨。"
+   },
+   {
+    "ev": "V:spirit_jar_holder_stalls_drifter_02_idol",
+    "zh": "西蒙知道您在这儿吗？我可不想让市政女巫团惹上子爵。",
+    "tells_zh": "行踪和西蒙子爵有牵扯。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_drifter_01_shopkeeper",
+    "zh": "你们路易斯安那的小子可真会找乐子。",
+    "tells_zh": "来自路易斯安那。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_drifter_02_shopkeeper",
+    "zh": "我听见你刚才吹口哨了……那个……真有节日气氛。",
+    "tells_zh": "他的口哨让人发毛。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_drifter_start_04_announcer",
+    "zh": "欢迎回纽约，孤猎，我们可想死你了。",
+    "tells_zh": "他以前在纽约待过。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_drifter_start_02_announcer",
+    "zh": "尽情享受这场屠杀吧，孤猎，这是我送你的礼物。我只要你召唤源祖。",
+    "tells_zh": "来仪式图的是杀个痛快。"
+   }
+  ],
+  "news": []
+ },
+ "priest": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_priest_ability_3d",
+    "zh": "您知道吗，Rourke，总有一天您会真信了自己卖给别人的那套传奇，到那天您会惨叫着死去。",
+    "tells_zh": "他向外人兜售的传奇掺了水；门侍叫他 Rourke，两边使者叫他 Quinn 神父。"
+   },
+   {
+    "ev": "V:doorman_power4_on_priest_short_ability_3d",
+    "zh": "我知道您抱着必死之心而来，诛邪者。很好。因为您会死。",
+    "tells_zh": "做好了送命的准备。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_priest_05_idol",
+    "zh": "我知道这要求有点高，但能不能别怒气冲冲地跑。",
+    "tells_zh": "脾气火爆。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_priest_01_shopkeeper",
+    "zh": "但愿这位不教主日学。",
+    "tells_zh": ""
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_priest_03_shopkeeper",
+    "zh": "上帝是会保佑，可老天爷有时也得有人搭把手。",
+    "tells_zh": ""
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_priest_start_01_announcer",
+    "zh": "Quinn 神父，我知道你对隐王没有好感。可源祖是个暴君，咱们联手，把这座城从她手里解救出来。",
+    "tells_zh": "姓 Quinn，本来对隐王有敌意。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_priest_start_02_announcer",
+    "zh": "Quinn 神父，我知道你在怀疑这条路对不对。它是对的。隐王威胁着我们所有人。",
+    "tells_zh": "他对走这条路心存疑虑。"
+   }
+  ],
+  "news": []
+ },
+ "frank": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_frank_short_ability_3d",
+    "zh": "您不是为什么伟大使命造出来的，不过是某个科学家一时兴起，为了满足自大罢了。",
+    "tells_zh": "是被科学家造出来的。"
+   },
+   {
+    "ev": "V:doorman_power4_on_frank_ability_3d",
+    "zh": "维克多，您找答案找得好苦，它们却总躲着您。歇一会儿吧，您过去的谜团明天还在。",
+    "tells_zh": "不清楚自己的过去。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_frank_04_idol",
+    "zh": "不知您自己看不看得见，您背后好像有道缝线松了。",
+    "tells_zh": "身体是缝起来的。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_frank_04_shopkeeper",
+    "zh": "有个死不了的回头客真好。",
+    "tells_zh": "他死不了。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_frank_02_shopkeeper",
+    "zh": "走之前清点一下，身体零件别落下。",
+    "tells_zh": "身体部件可能掉下来。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_frank_start_03_announcer",
+    "zh": "你照镜子看见的是谁，维克多？是自己，还是个陌生人？你从哪儿结束，他又从哪儿开始？",
+    "tells_zh": "身体里还有另一个人的部分。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_frank_start_02_announcer",
+    "zh": "你的心智寄居在陌生人们的身体里。但不必一直如此。",
+    "tells_zh": "身体由多个陌生人拼成。"
+   }
+  ],
+  "news": []
+ },
+ "bookworm": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_bookworm_ability_3d",
+    "zh": "佩吉，您现在是我这只柴郡猫面前的爱丽丝了。请尽情做您的刘易斯·卡罗尔梦吧，巴隆妮斯有的是奇景。",
+    "tells_zh": "爱读书，把经历当故事。"
+   },
+   {
+    "ev": "V:doorman_power4_on_bookworm_short_ability_3d",
+    "zh": "您不是自己故事里的主角，只是我故事里的一条脚注。",
+    "tells_zh": "怕自己当不了主角。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_bookworm_04_idol",
+    "zh": "能近距离看书魔法师干活，太激动了。",
+    "tells_zh": "施的是书本魔法。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_bookworm_03_shopkeeper",
+    "zh": "你弟有你这么个姐姐，是他福气。",
+    "tells_zh": "有个弟弟。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_bookworm_02_shopkeeper",
+    "zh": "我猜你弟过节不回来吧？",
+    "tells_zh": "弟弟过节不在家。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_bookworm_05_shopkeeper",
+    "zh": "别告诉你爸这是我卖给你的，行不？",
+    "tells_zh": "奇物商人认识她父亲。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_bookworm_start_01_alt_announcer",
+    "zh": "你弟弟有麻烦了，佩吉。你的文字救不了他，今天你的行动可以。",
+    "tells_zh": "参加仪式是为了救弟弟。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_bookworm_start_03_announcer",
+    "zh": "你读过那么多故事，佩吉，今天轮到你自己写了。完成仪式，为你和家人写出新的未来。",
+    "tells_zh": "想让全家复原。"
+   }
+  ],
+  "news": []
+ },
+ "doorman": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_doorman_ability_3d",
+    "zh": "现实在您周围扭曲变形。这怎么可能？是巴隆妮斯背叛了忠心的仆人？还是一个初生的神在守护神面前疯了？",
+    "tells_zh": "门侍对自己念这句，自称初生的神。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_doorman_04_idol",
+    "zh": "我一定向巴隆妮斯的管理层转达我的表扬。",
+    "tells_zh": "他在巴隆妮斯有上级“管理层”。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_doorman_01_shopkeeper",
+    "zh": "老兄，能不能帮我和我那口子订个周日早午餐的位子？",
+    "tells_zh": "在外人眼里是酒店门房。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_doorman_start_01_announcer",
+    "zh": "门侍，王见到你回来会很高兴的。",
+    "tells_zh": "他和隐王早就认识。"
+   },
+   {
+    "ev": "V:patron_male_ally_doorman_start_05_announcer",
+    "zh": "你脱下那身行头混迹人间，如今该回到你本来的位置了。",
+    "tells_zh": "人类身份只是伪装。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_doorman_start_01_announcer",
+    "zh": "源祖很期待和你……重逢。",
+    "tells_zh": "和源祖也有旧事。"
+   }
+  ],
+  "news": []
+ },
+ "punkgoat": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_punkgoat_ability_3d",
+    "zh": "平时我会让您面对内心的魔鬼，可那得您有点真正的热情和追求。您没有。您只是一幅愤怒的漫画，一个以为讨厌什么就等于有意思的杠精。请回吧，您实在无聊透顶。",
+    "tells_zh": "门侍认为他的反叛只是姿态。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_punkgoat_02_idol",
+    "zh": "所以啊，William，看来上回聊完以后，您可真是把日子过明白了。",
+    "tells_zh": "灵瓮以前就认识他，本名 William。"
+   },
+   {
+    "ev": "V:spirit_jar_holder_stalls_punkgoat_05_idol",
+    "zh": "您这回是打算把活干完，还是照老样子半道撂挑子？",
+    "tells_zh": "老爱半途而废。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_punkgoat_04_shopkeeper",
+    "zh": "瞧，这位爷对某个模模糊糊的念头还挺有点信的。",
+    "tells_zh": "信念很空泛。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_punkgoat_01_shopkeeper",
+    "zh": "跟当权的斗，祝你好运，比利。",
+    "tells_zh": ""
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_punkgoat_start_01_announcer",
+    "zh": "比利。他们怕你，笑你，恨你。让他们付出代价，完成仪式。",
+    "tells_zh": "满腔怨气冲着看不起他的人。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_punkgoat_start_04_announcer",
+    "zh": "不公像野草一样爬满这座城，你清楚得很。和源祖一起，建一个新世界。",
+    "tells_zh": "想推翻现状。"
+   }
+  ],
+  "news": []
+ },
+ "necro": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_necro_ability_3d",
+    "zh": "格瑞墓小姐，您太缺一个像父母的人了，竟一头撞进巫妖的掌心。您知道这不对，知道自己控制不了她，知道再没人帮您会死，还盼着爸妈能及时发现。他们不会。",
+    "tells_zh": "跟着巫妖学艺，缺父母关注，有性命之忧。"
+   },
+   {
+    "ev": "V:doorman_power4_on_necro_short_ability_3d",
+    "zh": "您想帮助死者吗，格瑞墓小姐？这儿有好多需要您的，留下吧。",
+    "tells_zh": "以帮亡者为志。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_necro_04_idol",
+    "zh": "您就是那位替死人跑腿办事的姑娘吧？那可得说一声，您的工作大家都看在眼里。",
+    "tells_zh": "替亡者办事换人情。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_necro_01_shopkeeper",
+    "zh": "你这会儿不该在上课吗？逗你的，我才不管。",
+    "tells_zh": "还是个在读学生。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_necro_02_shopkeeper",
+    "zh": "你们布莱克莫的孩子玩得可真野。",
+    "tells_zh": "布莱克莫学院学生。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_necro_start_01_announcer",
+    "zh": "你对导师的忠心令人钦佩。用她教你的本事完成仪式。",
+    "tells_zh": "有一位女性导师。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_necro_start_05_announcer",
+    "zh": "很多灵魂欠你的情。完成仪式，源祖本人也会算进去。",
+    "tells_zh": "靠让亡灵欠人情做事。"
+   }
+  ],
+  "news": []
+ },
+ "fencer": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_fencer_ability_3d",
+    "zh": "阿波罗，您的家族招人恨到这个地步，伊克斯亚的小孩都唱着童谣编排您母亲被钉死在树上。这滋味如何？",
+    "tells_zh": "家族在伊克斯亚很招恨，连童谣都在唱他母亲被钉死在树上。"
+   },
+   {
+    "ev": "V:doorman_power4_on_fencer_short_ability_3d",
+    "zh": "阿波罗，这场仪式关系到的是这个位面，和伊克斯亚无关。别为了人类白白送命。",
+    "tells_zh": "为人类的事冒生命危险。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_fencer_05_idol",
+    "zh": "我只能想象您背着多大的必胜压力。要是连送个我这么简单的事都办砸了，多丢人啊，您父亲会怎么说？",
+    "tells_zh": "很怕让父亲失望。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_fencer_01_shopkeeper",
+    "zh": "多谢你花爸妈的钱。",
+    "tells_zh": "花的是家里的钱。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_fencer_04_shopkeeper",
+    "zh": "你长了张欠揍的脸，可你那钱包谁都喜欢。",
+    "tells_zh": ""
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_fencer_start_05_announcer",
+    "zh": "听我说，孩子，你注定超过你父亲，为整个伊克斯亚带来荣耀。",
+    "tells_zh": "想超越父亲。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_fencer_start_01_announcer",
+    "zh": "你父亲对你期望很高，而你会超出所有期望。",
+    "tells_zh": "背着父亲的期望。"
+   }
+  ],
+  "news": []
+ },
+ "deadpack": {
+  "doorman": [],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_deadpack_04_idol",
+    "zh": "不是我说您同事坏话，可我很确定麦吉·麦金妮嫉妒市政女巫团。",
+    "tells_zh": "和麦金妮是同事。"
+   },
+   {
+    "ev": "V:spirit_jar_holder_stalls_deadpack_05_idol",
+    "zh": "那您这喷气背包要多少灵魂才能开动？可以告诉我，归灵瓮搬运员保密条款管。",
+    "tells_zh": "背着靠灵魂驱动的喷气背包。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_deadpack_03_shopkeeper",
+    "zh": "瞧，纽约数一数二的推销员走了。",
+    "tells_zh": "本职是推销员。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_deadpack_05_shopkeeper",
+    "zh": "那你这是真打算用，还是来搞点商业间谍活动？",
+    "tells_zh": ""
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_deadpack_01_shopkeeper",
+    "zh": "菲尔法克斯的报销账户，本店永远欢迎。",
+    "tells_zh": "花的是菲尔法克斯的公款。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_deadpack_start_02_announcer",
+    "zh": "只有你能从身边那群毒蛇手里救下马克西米利安·菲尔法克斯。",
+    "tells_zh": "忠于马克西米利安，认为老板身边有内鬼。"
+   },
+   {
+    "ev": "V:patron_male_ally_deadpack_start_04_announcer",
+    "zh": "丹尼，你一直渴望弄明白恩主的心思。完成仪式，让你和他的联结即刻且永恒。",
+    "tells_zh": "想和马克西米利安心意相通。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_deadpack_start_03_announcer",
+    "zh": "在你的职责和忠诚之外，源祖看见了你压着的那份欲望。召唤她，让它如愿。",
+    "tells_zh": "有一份不敢说出口的欲望。"
+   },
+   {
+    "ev": "V:patron_female_ally_deadpack_start_05_announcer",
+    "zh": "你的声音不会再被压下去，你的话不会再被抹掉。召唤源祖，丹尼，从此不必害怕湮灭。",
+    "tells_zh": "经历过被抹杀和噤声。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_headline_65_newscaster",
+    "zh": "菲尔法克斯实业旗下的“奇异战术解决方案”公司遭前员工爆料，面临新指控。这些雇佣兵是否犯下战争罪？",
+    "tells_zh": "他效忠的公司丑闻缠身。"
+   },
+   {
+    "ev": "V:newscaster_headline_77_newscaster",
+    "zh": "环保署再次处罚菲尔法克斯实业，称其违规处置灵体废料不只是冒犯自然，更是威胁自然。",
+    "tells_zh": "他效忠的公司有污染劣迹。"
+   }
+  ]
+ },
+ "familiar": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_familiar_ability_3d",
+    "zh": "雷姆，您要是继续在曼哈顿街上晃，早晚会被摁在政府的台子上开膛研究。留在巴隆妮斯，我给您安全和舒适。",
+    "tells_zh": "怕被政府抓去做研究。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_familiar_03_idol",
+    "zh": "您没有嗜睡症吧？抱着我的时候打盹我可不答应。",
+    "tells_zh": "抱着枕头，总是犯困。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_familiar_01_shopkeeper",
+    "zh": "愿你找到回家的路，小家伙。",
+    "tells_zh": "迷路了，想回家。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_familiar_05_shopkeeper",
+    "zh": "别在我店里掉毛蜕皮。",
+    "tells_zh": ""
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_familiar_start_05_announcer",
+    "zh": "你家人想你了，雷姆。召唤隐王，就能再见到他们。",
+    "tells_zh": "想和家人团聚。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_familiar_start_01_announcer",
+    "zh": "你迷路了，雷姆，源祖能领你回家。召唤她吧。",
+    "tells_zh": "回不了家。"
+   }
+  ],
+  "news": []
+ },
+ "werewolf": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_werewolf_ability_3d",
+    "zh": "莉拉啊，像您这么可怜的人，我该从哪儿说起呢？是您亲手砌墙断送的友情？是奴役您的那些恶习？还是那个幻想：杀掉希弗和孤猎，就能补偿因为您不够强而没救下的人命？挑哪个好呢。",
+    "tells_zh": "酗酒、疏远朋友，想杀希弗和孤猎 弥补旧事。"
+   },
+   {
+    "ev": "V:doorman_power4_on_werewolf_short_ability_3d",
+    "zh": "跟您没什么好玩的，西尔芙，您早知道自己的心魔会赢。",
+    "tells_zh": "怕输给自己的心魔。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_werewolf_05_idol",
+    "zh": "老天保佑让我囫囵送到，我只是个公务员，不想死在一个也许喝醉了的狼人手里。",
+    "tells_zh": "是狼人，爱喝酒。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_werewolf_03_shopkeeper",
+    "zh": "看来你这回是偏重“死活不论”里的那个“死”啊。",
+    "tells_zh": "职业是赏金猎人。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_werewolf_04_shopkeeper",
+    "zh": "顺便要点解宿醉的不？",
+    "tells_zh": "常宿醉。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_werewolf_start_02_announcer",
+    "zh": "西尔芙，你从来没给月亮当过奴隶，你也拒绝了源祖召你做她仆从。毁掉她，完成仪式，自由地活。",
+    "tells_zh": "拒绝过当源祖的仆从。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_werewolf_start_03_announcer",
+    "zh": "隐王会把你变成他的战争人偶，可源祖不是这种做派。为她而战，她会让你自由。",
+    "tells_zh": "两边都想收编她当武器。"
+   }
+  ],
+  "news": []
+ },
+ "unicorn": {
+  "doorman": [
+   {
+    "ev": "V:doorman_power4_on_unicorn_ability_3d",
+    "zh": "赛凌，您认的这个家注定要完。就算您现在救回莱尼的灵魂，您真以为下回方便的时候他不会再卖一次？",
+    "tells_zh": "要救出卖过灵魂的莱尼。"
+   },
+   {
+    "ev": "V:doorman_power4_on_unicorn_short_ability_3d",
+    "zh": "莱尼没救了，赛凌，可您不必陪他受苦。",
+    "tells_zh": "放不下莱尼。"
+   }
+  ],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_unicorn_01_idol",
+    "zh": "哟，看看是谁从康尼岛大驾光临。",
+    "tells_zh": "来自康尼岛。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_unicorn_05_shopkeeper",
+    "zh": "杂耍班刚下班？",
+    "tells_zh": "在杂耍班演出。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_unicorn_04_shopkeeper",
+    "zh": "替我跟杂耍班那帮哥们儿问好。",
+    "tells_zh": ""
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_unicorn_start_03_announcer",
+    "zh": "除了最亲近的几个人，你对谁都藏着真实身份。不必如此。召唤隐王，迎来一个新世界，让你能站在她身边。",
+    "tells_zh": "对外隐瞒自己的真面目；原文的“她”在隐王这句里指谁不明。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_unicorn_start_03_announcer",
+    "zh": "你认的那个家活在社会边缘。你骗自己说就喜欢这样，咱们都知道实情。",
+    "tells_zh": "想让这个家过上体面日子。"
+   }
+  ],
+  "news": []
+ },
+ "ratking": {
+  "doorman": [],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_ratking_02_idol",
+    "zh": "您这鼠王是世袭的，还是打下来的？",
+    "tells_zh": ""
+   },
+   {
+    "ev": "V:spirit_jar_holder_stalls_ratking_03_idol",
+    "zh": "几年前市政女巫团想把你们一网打尽，是我说了“不行，老鼠也该有活路”。总之，您可别吃我。",
+    "tells_zh": "市政女巫团动过灭鼠的念头（灵瓮自称劝住了）。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_ratking_02_shopkeeper",
+    "zh": "但愿我刚才没给一场起义递家伙。",
+    "tells_zh": "老板担心他要造反。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_ratking_03_shopkeeper",
+    "zh": "我去过长岛，换您管只会更好。",
+    "tells_zh": "目标是拿下长岛。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_ratking_start_05_announcer",
+    "zh": "准备好了吗，路易？隐王会把你受过的轻蔑，化作你统治的神授之权。",
+    "tells_zh": "名叫路易，受尽轻视，想称王。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_ratking_start_03_announcer",
+    "zh": "千百年来人类屠杀、唾弃鼠族。召唤源祖，给你的子民一块谁也夺不走的家园。",
+    "tells_zh": "要给老鼠争一个家园。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_headline_49_newscaster",
+    "zh": "纽约人指望魔法解决鼠患，可惜只让老鼠更厉害了。",
+    "tells_zh": "纽约的老鼠因魔法变强。"
+   },
+   {
+    "ev": "V:newscaster_seasonal_headline_21_newscaster",
+    "zh": "官方证实：上周点灯仪式的那场灾祸，是一只巨鼠啃了接线盒造成的。",
+    "tells_zh": "播报没点名是不是鼠王本人。"
+   }
+  ]
+ },
+ "chessmaster": {
+  "doorman": [],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_chessmaster_04_idol",
+    "zh": "您都离开中央公园了，局势一定比我想的还糟。",
+    "tells_zh": "平时守在中央公园。"
+   },
+   {
+    "ev": "V:spirit_jar_holder_stalls_chessmaster_03_idol",
+    "zh": "由一个跟我一样热爱纽约的人运送，感觉真好。",
+    "tells_zh": "深爱纽约。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_chessmaster_04_shopkeeper",
+    "zh": "上礼拜的建议多谢啊 Sol，我跟我那口子好多了。",
+    "tells_zh": "街坊常找他出主意。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_chessmaster_05_shopkeeper",
+    "zh": "你是个好人，所罗门，可别死在外头。",
+    "tells_zh": ""
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_chessmaster_start_04_announcer",
+    "zh": "你救不了全世界，所罗门。但有隐王相助，你能救下所有你在乎的人。",
+    "tells_zh": "一心想护住身边人。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_chessmaster_start_04_announcer",
+    "zh": "你的头脑磨得像剃刀一样锋利。召唤源祖，从此不必害怕衰老让它变钝。",
+    "tells_zh": "怕老了脑子不灵。"
+   }
+  ],
+  "news": []
+ },
+ "artist": {
+  "doorman": [],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_artist_03_idol",
+    "zh": "您可别是打算把我偷去当艺术作业交了，想拿个优，我可不陪您演。",
+    "tells_zh": ""
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_artist_03_shopkeeper",
+    "zh": "孩子想上艺校，当爹的该怎么办？除了让他死心之外，有啥建议？",
+    "tells_zh": ""
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_artist_02_shopkeeper",
+    "zh": "走之前给签个名呗？你要是活下来还出了名，没准值点钱。",
+    "tells_zh": "是个还没出名的年轻画家。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_artist_start_05_announcer",
+    "zh": "你在跟自己打仗，怀疑自己的选择、才华和价值。可隐王看得见你不肯承认的东西：你很了不起。",
+    "tells_zh": "严重自我怀疑。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_artist_start_02_announcer",
+    "zh": "你离开家人是对的，阿紫。你要成长，有源祖就够了。",
+    "tells_zh": "离家出走。"
+   },
+   {
+    "ev": "V:patron_female_ally_artist_start_01_announcer",
+    "zh": "源祖很快会领你走进那些从前把你拒之门外的殿堂。",
+    "tells_zh": "被艺术圈拒之门外。"
+   }
+  ],
+  "news": []
+ },
+ "nurse": {
+  "doorman": [],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_nurse_05_idol",
+    "zh": "夫人，您身上的幽影都快溢出来了，真是了不起。不过有个请求，别把我装进您的包里，那包……呃……吓人。",
+    "tells_zh": "身上带着浓重的幽影，包很邪门。"
+   },
+   {
+    "ev": "V:spirit_jar_holder_stalls_nurse_03_idol",
+    "zh": "多谢您查房捎上我，保证不添麻烦。",
+    "tells_zh": ""
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_nurse_02_shopkeeper",
+    "zh": "都三年了，我家小崽子再没被附过身。真不知道怎么谢你。",
+    "tells_zh": "治好过老板孩子的附身。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_nurse_05_shopkeeper",
+    "zh": "下回能把包搁门外吗？瘆得我慌。",
+    "tells_zh": "她的包让人害怕。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_nurse_start_04_announcer",
+    "zh": "你这一行有人败给了魔法和疯病。召唤隐王，你永远不会落到那步田地。",
+    "tells_zh": "同行有人发疯，这是她的隐忧。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_nurse_start_04_announcer",
+    "zh": "他们的痛苦你感同身受，几乎承受不住。让源祖替你卸下这担子吧。",
+    "tells_zh": "能感受病人的痛苦。"
+   }
+  ],
+  "news": []
+ },
+ "baba": {
+  "doorman": [],
+  "urn": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_baba_04_idol",
+    "zh": "今天让我想起当年莱昂内尔·麦克拉斯基想联络守护神那回，那主意可真够馊的。",
+    "tells_zh": "灵瓮拿往事跟她闲聊。"
+   },
+   {
+    "ev": "V:spirit_jar_holder_stalls_baba_01_idol",
+    "zh": "能被一个跟我一样讨厌游客的人看见，真好。",
+    "tells_zh": "讨厌游客。"
+   }
+  ],
+  "dealer": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_baba_04_shopkeeper",
+    "zh": "我塞了一小瓶威士忌进去，别告诉西尔芙。",
+    "tells_zh": "和西尔芙相识，老板瞒着她递酒。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_baba_05_shopkeeper",
+    "zh": "尼克斯队比赛见，婆婆。",
+    "tells_zh": "是尼克斯队球迷。"
+   }
+  ],
+  "hidden_king": [
+   {
+    "ev": "V:patron_male_ally_baba_start_05_announcer",
+    "zh": "苏荷女巫团正在凋零。完成仪式，让它重获生机。",
+    "tells_zh": "想救衰落的苏荷女巫团。"
+   }
+  ],
+  "archmother": [
+   {
+    "ev": "V:patron_female_ally_baba_start_01_announcer",
+    "zh": "你怕自己会把自己忘了，婆婆。源祖不会让那种事发生。",
+    "tells_zh": "怕自己忘了自己是谁。"
+   },
+   {
+    "ev": "V:patron_female_ally_baba_start_02_announcer",
+    "zh": "这一刻你等了五十年。这场仪式本就该由你完成。",
+    "tells_zh": "为仪式等了五十年。"
+   }
+  ],
+  "news": [
+   {
+    "ev": "V:newscaster_headline_19_newscaster",
+    "zh": "掷骰游戏 Bunko：聚会消遣，还是仪式道具？苏荷女巫团表示：两者都有点。",
+    "tells_zh": "播报没点名婆婆，说的是她的女巫团。"
+   }
+  ]
+ }
+}

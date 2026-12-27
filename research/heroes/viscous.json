@@ -1,0 +1,1107 @@
+{
+  "code": "viscous",
+  "real_name": null,
+  "identity_zh": "驾驶黏液身体上岸求援的通灵海葵",
+  "life": [
+    {
+      "zh": "本来是深海里一只通灵海葵，家在百慕大三角底下，那里有一座星际大门。",
+      "ev": [
+        "L:viscous::it was a shadowline nexus deep underneath the Atlantic Ocean",
+        "L:viscous::One of those inhabitants, a psychic sea anemone, wants to do something about it."
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "从那座门里跑出来的东西以前大多无害，比如尼斯湖水怪。后来出现了只被叫作“恶魔”的捕食者，开始屠杀海里的居民。",
+      "ev": [
+        "L:viscous::the things that escaped this astral gate were benign (like Nessie), but now something dark and predatory known only as The Adversary hunts the seas",
+        "C:atlas|viscous|03#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "别的海洋居民都吓坏了，他决定做点什么，用灵质召唤出一具黏液身体，好在陆地上走动。",
+      "ev": [
+        "L:viscous::ocean denizens are scared to death",
+        "L:viscous::Summoning an ectoplasmic goo body to traverse the surface",
+        "V:viscous_select_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "来到纽约，第一次有了胳膊和腿。同类多半觉得腿很吓人，他倒挺喜欢。",
+      "ev": [
+        "V:viscous_select_03_hero_3d",
+        "V:viscous_happy_02_hero_3d",
+        "V:viscous_kill_anyhero_07_hero_3d",
+        "C:inferno|viscous|03#01",
+        "C:inferno|viscous|03#02"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "以深海代表的身份参加仪式，希望有人把深海的问题当回事，可惜这身黏液让人很难严肃起来。",
+      "ev": [
+        "V:viscous_select_08_hero_3d",
+        "V:viscous_select_04_hero_3d",
+        "V:viscous_unselect_09_hero_3d"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "deeds": [
+    {
+      "zh": "把“立方”免费给任何需要的人用，难过、受伤或者单纯想待着都行，见谁都推荐。",
+      "ev": [
+        "C:deadpack|viscous|01#04",
+        "C:orion|viscous|01#03",
+        "C:hornet|viscous|01#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "到处打听和讲述恶魔的事，亚伯兰、劳什、柒、诛邪者、奇能都听他说过，自己也还在查。",
+      "ev": [
+        "C:atlas|viscous|03#05",
+        "C:lash|viscous|01#02",
+        "C:gigawatt|viscous|03#04",
+        "C:priest|viscous|03#04",
+        "C:dynamo|viscous|03#02",
+        "V:viscous_unselect_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "给自己找后路：万一召唤不成，就带着灰爪的弓去求拜克斯特协会。",
+      "ev": [
+        "C:orion|viscous|02#03",
+        "C:orion|viscous|02#06",
+        "C:orion|viscous|02#07"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "发现自己挺擅长打架，也挺喜欢，说没想到揍陌生人这么痛快。",
+      "ev": [
+        "V:viscous_melee_kill_03_hero_3d",
+        "V:viscous_kill_anyhero_06_hero_3d",
+        "V:viscous_killstreak_mid_03_hero_announcer"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "忙里偷闲当游客：看路人、想看《南太平洋》、要去长岛探险，还打算去“水族馆”那座监狱解放同胞。",
+      "ev": [
+        "C:inferno|viscous|02#02",
+        "V:viscous_unselect_06_hero_3d",
+        "V:viscous_unselect_11_hero_3d",
+        "V:viscous_unselect_10_hero_3d"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "motive": {
+    "zh": "召唤守护神除掉恶魔，让深海重新安全。他认为恶魔迟早会厌倦深海、上岸来找人类，所以这不只是海里的事。",
+    "ev": [
+      "L:viscous::Viscous is desperately trying to summon the Patrons in order to keep The Deep safe",
+      "C:dynamo|viscous|03#02",
+      "C:gigawatt|viscous|03#04",
+      "V:viscous_ping_pre_game_05_ping_2d",
+      "V:viscous_ping_pre_game_06_ping_2d"
+    ],
+    "certainty": "stated"
+  },
+  "personality": {
+    "zh": "天真、直肠子，把话都按字面理解，见谁都想交朋友。一说到恶魔就很严肃。",
+    "ev": [
+      "C:atlas|viscous|01#03",
+      "C:dynamo|viscous|01#04",
+      "C:kelvin|viscous|01#05",
+      "C:priest|viscous|03#04"
+    ]
+  },
+  "affiliations": [
+    {
+      "org": "the_deep",
+      "role_zh": "深海居民，自称代表深海的诉求",
+      "status": "member",
+      "ev": [
+        "L:viscous::One of those inhabitants, a psychic sea anemone",
+        "V:viscous_select_08_hero_3d"
+      ]
+    }
+  ],
+  "stances": [
+    {
+      "to": "atlas",
+      "score": 2,
+      "weight": 2,
+      "zh": "一个用黏液揍人，一个用拳头揍人，魔液当场宣布两人是一家人了。知道他是侦探，还拿恶魔的身份当“最喜欢的谜案”讲给他听。",
+      "ev": [
+        "C:atlas|viscous|02#02",
+        "C:atlas|viscous|02#03",
+        "C:atlas|viscous|02#04",
+        "C:atlas|viscous|03#01",
+        "C:atlas|viscous|03#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "fencer",
+      "score": 1,
+      "weight": 2,
+      "zh": "觉得他很时髦。把阿波罗的客套话当成邀请，硬是争取到去他父亲晚宴的机会，高兴得不行。",
+      "ev": [
+        "C:fencer|viscous|01#01",
+        "C:fencer|viscous|01#05",
+        "C:fencer|viscous|01#06",
+        "C:fencer|viscous|01#07",
+        "V:viscous_kill_fencer_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "baba",
+      "score": 0,
+      "weight": 3,
+      "zh": "愿意当个球让婆婆推着走，一起对付恶魔。想坐她的长椅被拒绝了，打倒她后嘀咕老人家很凶，也不喜欢鸽子。",
+      "ev": [
+        "C:baba|viscous|01#02",
+        "C:baba|viscous|01#03",
+        "C:baba|viscous|01#04",
+        "C:baba|viscous|02#01",
+        "C:baba|viscous|02#05",
+        "V:viscous_kill_baba_01_hero_3d",
+        "V:viscous_kill_baba_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "bebop",
+      "score": 3,
+      "weight": 3,
+      "zh": "惦记生病的雪莉小姐，问她会不会喜欢待在立方里。比波普请他仪式后来家里做客吃饼干，他高兴地宣布交到朋友了。",
+      "ev": [
+        "C:bebop|viscous|01#01",
+        "C:bebop|viscous|01#03",
+        "C:bebop|viscous|01#05",
+        "C:bebop|viscous|01#06",
+        "C:bebop|viscous|01#07"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "deadpack",
+      "score": 0,
+      "weight": 2,
+      "zh": "丹尼的话没留在文本里，只听得到魔液回答立方谁需要都免费、什么叫采矿权。他说丹尼爱菲尔法克斯实业就像自己爱立方。",
+      "ev": [
+        "C:deadpack|viscous|01#04",
+        "C:deadpack|viscous|02#02",
+        "C:deadpack|viscous|02#04",
+        "V:viscous_kill_deadpack_03_hero_3d",
+        "V:viscous_kill_deadpack_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "drifter",
+      "score": 0,
+      "weight": 2,
+      "zh": "知道他喝人血，还是认真推理出“我没有血，所以我们能做朋友”。觉得他多泡泡立方就会少杀点人，但也怕他的笑和口哨。",
+      "ev": [
+        "C:drifter|viscous|01#01",
+        "C:drifter|viscous|01#05",
+        "C:drifter|viscous|03#01",
+        "C:drifter|viscous|03#03",
+        "V:viscous_kill_drifter_04_hero_3d",
+        "V:viscous_kill_drifter_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "dynamo",
+      "score": 2,
+      "weight": 3,
+      "zh": "同情他的身体被星际大门毁掉。弄懂“pick your brain”是提问而不是捅脸后，答应仪式后陪他聊，还警告他恶魔迟早会上岸。",
+      "ev": [
+        "C:dynamo|viscous|01#04",
+        "C:dynamo|viscous|01#05",
+        "C:dynamo|viscous|01#06",
+        "C:dynamo|viscous|02#03",
+        "C:dynamo|viscous|03#02",
+        "V:viscous_ally_dynamo_clutch_heal_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "orion",
+      "score": 1,
+      "weight": 4,
+      "zh": "看出他难过，邀他进立方待会儿，还直说他这把年纪很脆弱。问他拜克斯特协会能不能帮忙对付恶魔，灰爪让他带上自己的弓去当信物。",
+      "ev": [
+        "C:orion|viscous|01#01",
+        "C:orion|viscous|01#03",
+        "C:orion|viscous|02#01",
+        "C:orion|viscous|02#03",
+        "C:orion|viscous|02#05",
+        "C:orion|viscous|02#06",
+        "C:orion|viscous|02#07",
+        "C:orion|viscous|03#01",
+        "C:orion|viscous|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "haze",
+      "score": 2,
+      "weight": 4,
+      "zh": "感谢她是少数把深海的麻烦当回事的人。她想在仪式后听他讲恶魔的情况，他觉得那时恶魔已经没了。",
+      "ev": [
+        "C:haze|viscous|01#01",
+        "C:haze|viscous|01#02",
+        "C:haze|viscous|01#03",
+        "C:haze|viscous|03#01",
+        "C:haze|viscous|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "astro",
+      "score": 2,
+      "weight": 2,
+      "zh": "喜欢她的帽子，约好赢了就能戴。问她复仇是不是像立方里一样暖和，既然不暖和也不好受，为什么还要一直待在里面。",
+      "ev": [
+        "C:astro|viscous|01#01",
+        "C:astro|viscous|01#03",
+        "C:astro|viscous|01#04",
+        "C:astro|viscous|03#03",
+        "C:astro|viscous|03#05",
+        "C:astro|viscous|03#07"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "inferno",
+      "score": 2,
+      "weight": 2,
+      "zh": "羡慕他穿得讲究，说自己也需要一条领带。听他劝告别和灵魅打牌，还担心拒绝人家不礼貌。",
+      "ev": [
+        "C:inferno|viscous|01#01",
+        "C:inferno|viscous|01#03",
+        "C:inferno|viscous|03#05",
+        "C:inferno|viscous|03#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "kelvin",
+      "score": 3,
+      "weight": 3,
+      "zh": "约好等开尔文去深海探险时由自己当向导，高兴地宣布交到朋友了。但坚持立方比冰穹好，这点不能让。",
+      "ev": [
+        "C:kelvin|viscous|01#01",
+        "C:kelvin|viscous|01#03",
+        "C:kelvin|viscous|01#04",
+        "C:kelvin|viscous|01#05",
+        "C:kelvin|viscous|01#06",
+        "C:kelvin|viscous|02#01",
+        "C:kelvin|viscous|02#03",
+        "C:kelvin|viscous|02#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "ghost",
+      "score": 0,
+      "weight": 2,
+      "zh": "夸她漂亮，说自己的颜色和她的手臂很配，单方面宣布两人是朋友，被她否认。打倒她时说她刻薄，说自己不喜欢她。",
+      "ev": [
+        "C:ghost|viscous|01#01",
+        "C:ghost|viscous|01#03",
+        "C:ghost|viscous|01#05",
+        "C:ghost|viscous|01#06",
+        "V:viscous_kill_ghost_01_hero_3d",
+        "V:viscous_kill_ghost_02_hero_3d",
+        "V:viscous_kill_ghost_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "lash",
+      "score": 0,
+      "weight": 2,
+      "zh": "问他既然讨厌人，为什么又那么想要人喝彩，问得劳什答不上来。答应当他在拳台边治伤的助手，但承认打他很解气。",
+      "ev": [
+        "C:lash|viscous|02#01",
+        "C:lash|viscous|02#03",
+        "C:lash|viscous|03#01",
+        "C:lash|viscous|03#04",
+        "V:viscous_kill_lash_01_hero_3d",
+        "V:viscous_kill_lash_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "krill",
+      "score": 1,
+      "weight": 2,
+      "zh": "猜莫抱起来一定很舒服，希望他们以后能做朋友。",
+      "ev": [
+        "C:krill|viscous|01#02",
+        "V:viscous_kill_krill_04_hero_3d",
+        "V:viscous_kill_krill_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "nurse",
+      "score": 0,
+      "weight": 2,
+      "zh": "问她是真护士还是去化装舞会，坚称立方就是比她的医术强。打倒她后说陆地上的护士不太友善。",
+      "ev": [
+        "C:nurse|viscous|02#01",
+        "C:nurse|viscous|03#02",
+        "C:nurse|viscous|03#04",
+        "V:viscous_kill_nurse_02_hero_3d",
+        "V:viscous_kill_nurse_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "ratking",
+      "score": 2,
+      "weight": 3,
+      "zh": "没想到老鼠这么好抱。鼠王告诉他人类很糟糕，他说从没人跟他讲过。鼠王觉得他像自己的子民，愿意罩着他。",
+      "ev": [
+        "C:ratking|viscous|02#01",
+        "C:ratking|viscous|02#04",
+        "C:ratking|viscous|02#05",
+        "C:ratking|viscous|03#05",
+        "C:ratking|viscous|03#06",
+        "C:ratking|viscous|03#07"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "gigawatt",
+      "score": -1,
+      "weight": 2,
+      "zh": "会主动打招呼聊天，也把恶魔的事告诉了他。但知道他被关过地牢、判过死刑，说他是坏人，在自己这边时才算“好的那种可怕”。",
+      "ev": [
+        "C:gigawatt|viscous|01#01",
+        "C:gigawatt|viscous|01#03",
+        "C:gigawatt|viscous|03#04",
+        "V:viscous_ally_gigawatt_multi_kill_ult_02_hero_3d",
+        "V:viscous_ally_gigawatt_multi_kill_ult_03_hero_3d",
+        "V:viscous_kill_gigawatt_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "chessmaster",
+      "score": 2,
+      "weight": 4,
+      "zh": "惊喜地发现他也知道恶魔，而且正是为此和自己并肩作战。听他讲完什么叫勇敢，马上认定自己很勇敢。",
+      "ev": [
+        "C:chessmaster|viscous|01#03",
+        "C:chessmaster|viscous|01#04",
+        "C:chessmaster|viscous|02#01",
+        "C:chessmaster|viscous|02#02",
+        "C:chessmaster|viscous|02#03",
+        "V:viscous_kill_chessmaster_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "priest",
+      "score": 0,
+      "weight": 3,
+      "zh": "答应只要诛邪者今天没死，就把恶魔的事全告诉他。觉得陆地上的神父都怪怪的，也不太快乐。",
+      "ev": [
+        "C:priest|viscous|03#04",
+        "C:priest|viscous|03#05",
+        "C:priest|viscous|03#06",
+        "V:viscous_kill_priest_02_hero_3d",
+        "V:viscous_kill_priest_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "hornet",
+      "score": 1,
+      "weight": 2,
+      "zh": "看出她很生气，劝她进立方，说没人会在立方里生气。觉得她当鬼太年轻了。",
+      "ev": [
+        "C:hornet|viscous|01#01",
+        "C:hornet|viscous|01#03",
+        "C:hornet|viscous|01#05",
+        "C:hornet|viscous|03#01"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "artist",
+      "score": 2,
+      "weight": 2,
+      "zh": "喜欢她的墨水，还说起自己有个会喷墨的朋友巴里。听说她想拿他的黏液作画，开心自己要变成一幅画了。",
+      "ev": [
+        "C:artist|viscous|02#01",
+        "C:artist|viscous|02#03",
+        "C:artist|viscous|02#05",
+        "C:artist|viscous|03#03",
+        "C:artist|viscous|03#04",
+        "V:viscous_kill_artist_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "viper",
+      "score": 1,
+      "weight": 3,
+      "zh": "求她给自己起个蛇的外号叫“响尾蛇”，她答应了。但也看得出她绿得不善，劝她别再抢劫。",
+      "ev": [
+        "C:viper|viscous|02#05",
+        "C:viper|viscous|02#06",
+        "V:viscous_kill_viper_01_hero_3d",
+        "V:viscous_kill_viper_02_hero_3d",
+        "V:viscous_kill_viper_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "punkgoat",
+      "score": 0,
+      "weight": 1,
+      "zh": "奇怪他是不是一直都在生气，觉得他进立方待待会好些。",
+      "ev": [
+        "V:viscous_kill_punkgoat_03_hero_3d",
+        "V:viscous_kill_punkgoat_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "nano",
+      "score": 1,
+      "weight": 1,
+      "zh": "不怎么聊她本人，只反复说喜欢她的猫。",
+      "ev": [
+        "V:viscous_ally_nano_pass_on_zipline_01_hero_3d",
+        "V:viscous_kill_nano_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "unicorn",
+      "score": 1,
+      "weight": 1,
+      "zh": "觉得她很漂亮，喜欢她的头发，看起来是个快乐的人。",
+      "ev": [
+        "V:viscous_kill_unicorn_02_hero_3d",
+        "V:viscous_kill_unicorn_03_hero_3d",
+        "V:viscous_kill_unicorn_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "necro",
+      "score": 0,
+      "weight": 1,
+      "zh": "怕她那只手，觉得召唤死人不是什么好主意。",
+      "ev": [
+        "V:viscous_kill_necro_03_hero_3d",
+        "V:viscous_kill_necro_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "tengu",
+      "score": 1,
+      "weight": 1,
+      "zh": "觉得她人不错，配合得也好。看她飞走时，忽然懂了别人看他化成黏液是什么心情。",
+      "ev": [
+        "V:viscous_kill_tengu_01_hero_3d",
+        "V:viscous_ally_tengu_take_objective_with_teather_03_hero_3d",
+        "V:viscous_enemy_tengu_flies_away_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "forge",
+      "score": -1,
+      "weight": 2,
+      "zh": "被她治疗时说要做一辈子朋友，成了对手就说她是道德有亏的科学家，说菲尔法克斯实业不雇好人。",
+      "ev": [
+        "V:viscous_ally_forge_clutch_heal_03_hero_3d",
+        "V:viscous_kill_forge_02_hero_3d",
+        "V:viscous_kill_forge_03_hero_3d",
+        "V:viscous_kill_forge_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "vampirebat",
+      "score": 0,
+      "weight": 1,
+      "zh": "笑她咬错了对象，自己没有血，只有黏液。",
+      "ev": [
+        "V:viscous_kill_vampirebat_01_hero_3d",
+        "V:viscous_kill_vampirebat_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "mirage",
+      "score": 1,
+      "weight": 2,
+      "zh": "说自己对镇尼没意见，只是深海的麻烦更要紧。觉得他是好人，当保镖水平一般，应该多笑笑。",
+      "ev": [
+        "V:viscous_kill_mirage_01_hero_3d",
+        "V:viscous_kill_mirage_04_hero_3d",
+        "V:viscous_kill_mirage_05_hero_3d",
+        "V:viscous_ally_mirage_pass_on_zipline_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "bookworm",
+      "score": 2,
+      "weight": 1,
+      "zh": "喜欢她的绿毛衣，希望她哪天念个不会伤到自己的故事，以后做朋友。",
+      "ev": [
+        "V:viscous_kill_bookworm_01_hero_3d",
+        "V:viscous_kill_bookworm_02_hero_3d",
+        "V:viscous_kill_bookworm_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "chrono",
+      "score": 0,
+      "weight": 1,
+      "zh": "觉得她神秘又聪明。",
+      "ev": [
+        "V:viscous_ally_chrono_pass_on_zipline_01_hero_3d",
+        "V:viscous_kill_chrono_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "synth",
+      "score": 2,
+      "weight": 2,
+      "zh": "觉得两人本该站在一边，看到TA眼神难过，打完还问能不能继续做朋友。",
+      "ev": [
+        "V:viscous_kill_synth_02_hero_3d",
+        "V:viscous_kill_synth_03_hero_3d",
+        "V:viscous_kill_synth_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "familiar",
+      "score": 2,
+      "weight": 1,
+      "zh": "想和雷姆做朋友，打算回头用立方赔罪，还谢谢他陪自己打枕头仗。",
+      "ev": [
+        "V:viscous_kill_familiar_03_hero_3d",
+        "V:viscous_kill_familiar_04_hero_3d",
+        "V:viscous_kill_familiar_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "shiv",
+      "score": -1,
+      "weight": 2,
+      "zh": "同队时夸他时髦、头发好看。敌对时想不通拜克斯特协会为什么要猎杀自己。",
+      "ev": [
+        "V:viscous_kill_shiv_02_hero_3d",
+        "V:viscous_kill_shiv_03_hero_3d",
+        "V:viscous_ally_shiv_multikill_03_hero_3d",
+        "V:viscous_ally_shiv_pass_on_zipline_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "werewolf",
+      "score": -1,
+      "weight": 1,
+      "zh": "本来盼着狼人会友善点，结果觉得她想吃了自己。",
+      "ev": [
+        "V:viscous_kill_werewolf_01_hero_3d",
+        "V:viscous_kill_werewolf_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "magician",
+      "score": 0,
+      "weight": 1,
+      "zh": "从他们俩身上得出结论：婚姻好像很难。",
+      "ev": [
+        "V:viscous_kill_magician_01_hero_3d",
+        "V:viscous_kill_magician_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "doorman",
+      "score": -1,
+      "weight": 2,
+      "zh": "很怕他，觉得他像是会和恶魔做朋友的那种人，也不想住他的酒店，还怀疑他根本不是看门的。",
+      "ev": [
+        "V:viscous_kill_doorman_02_hero_3d",
+        "V:viscous_kill_doorman_03_hero_3d",
+        "V:viscous_kill_doorman_04_hero_3d",
+        "V:viscous_kill_doorman_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "frank",
+      "score": 1,
+      "weight": 1,
+      "zh": "觉得他太悲伤了，生活里需要立方，希望哪天能逗他开心。",
+      "ev": [
+        "V:viscous_kill_frank_03_hero_3d",
+        "V:viscous_kill_frank_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "warden",
+      "score": 0,
+      "weight": 1,
+      "zh": "被他的气势吓到，庆幸不用跟他打，觉得他该多笑笑。",
+      "ev": [
+        "V:viscous_ally_warden_big_ult_02_hero_3d",
+        "V:viscous_ally_warden_big_ult_03_hero_3d",
+        "V:viscous_kill_warden_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "wraith",
+      "score": 0,
+      "weight": 1,
+      "zh": "知道她混黑帮，但喜欢她的帽子，帮上忙时会得意地邀功。",
+      "ev": [
+        "V:viscous_ally_wraith_pass_on_zipline_01_hero_3d",
+        "V:viscous_ally_wraith_kill_in_lift_02_hero_3d",
+        "V:viscous_kill_wraith_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "yamato",
+      "score": 0,
+      "weight": 1,
+      "zh": "同队时觉得她很酷，敌对时说她是黑帮头子，还想捅自己和朋友。",
+      "ev": [
+        "V:viscous_ally_yamato_kills_with_hook_03_hero_3d",
+        "V:viscous_kill_yamato_01_hero_3d",
+        "V:viscous_kill_yamato_03_hero_3d"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "ties": [
+    {
+      "a": "viscous",
+      "b": "npc:adversary",
+      "type": "enemy",
+      "dir": "a>b",
+      "weight": 5,
+      "zh": "魔液上岸的全部理由。恶魔在海里到处猎杀，魔液要召唤守护神除掉它，不惜一切代价，认为它吃完深海就会来吃陆地。",
+      "ev": [
+        "L:viscous::something dark and predatory known only as The Adversary hunts the seas",
+        "C:gigawatt|viscous|03#04",
+        "C:dynamo|viscous|03#02",
+        "V:viscous_ping_pre_game_06_ping_2d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "npc:adversary",
+      "b": "org:the_deep",
+      "type": "kill",
+      "dir": "a>b",
+      "weight": 5,
+      "zh": "恶魔正在屠杀深海的居民，没人知道它是谁、为什么这么做。",
+      "ev": [
+        "C:atlas|viscous|03#05",
+        "L:viscous::ocean denizens are scared to death"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viscous",
+      "b": "orion",
+      "type": "ally",
+      "dir": "both",
+      "weight": 4,
+      "zh": "魔液担心召唤失败，想请拜克斯特协会对付恶魔。灰爪叹了口气，让他到时候带上自己的弓去，协会会听他说话。",
+      "ev": [
+        "C:orion|viscous|02#01",
+        "C:orion|viscous|02#03",
+        "C:orion|viscous|02#06",
+        "C:orion|viscous|02#07"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viscous",
+      "b": "haze",
+      "type": "ally",
+      "dir": "both",
+      "weight": 4,
+      "zh": "岚梦认真对待深海的麻烦，说那迟早会变成陆地的麻烦。她要魔液在仪式后把恶魔的情况讲清楚，好让OSIC有所准备。",
+      "ev": [
+        "C:haze|viscous|01#01",
+        "C:haze|viscous|01#03",
+        "C:haze|viscous|03#01",
+        "C:haze|viscous|03#02",
+        "C:haze|viscous|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viscous",
+      "b": "chessmaster",
+      "type": "ally",
+      "dir": "both",
+      "weight": 4,
+      "zh": "所罗门早就知道恶魔，说它对所有人都是威胁，今天就是为这个才站在魔液这边。",
+      "ev": [
+        "C:chessmaster|viscous|02#01",
+        "C:chessmaster|viscous|02#02",
+        "C:chessmaster|viscous|02#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viscous",
+      "b": "kelvin",
+      "type": "friend",
+      "dir": "both",
+      "weight": 3,
+      "zh": "开尔文想去深海探险，魔液要当他的向导，开尔文说这是荣幸，也认了这个朋友。",
+      "ev": [
+        "C:kelvin|viscous|01#02",
+        "C:kelvin|viscous|01#03",
+        "C:kelvin|viscous|01#04",
+        "C:kelvin|viscous|01#05",
+        "C:kelvin|viscous|01#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viscous",
+      "b": "bebop",
+      "type": "friend",
+      "dir": "both",
+      "weight": 3,
+      "zh": "魔液关心雪莉小姐的病，比波普请他仪式后来家里打招呼，说会烤饼干。",
+      "ev": [
+        "C:bebop|viscous|01#01",
+        "C:bebop|viscous|01#03",
+        "C:bebop|viscous|01#05",
+        "C:bebop|viscous|01#06",
+        "C:bebop|viscous|01#07"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viscous",
+      "b": "npc:shelly",
+      "type": "know",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "魔液还没见过雪莉小姐，只听说她人好又生着病，想让她试试立方。比波普已经邀他仪式后去看她。",
+      "ev": [
+        "C:bebop|viscous|01#01",
+        "C:bebop|viscous|01#03",
+        "C:bebop|viscous|01#05",
+        "C:bebop|viscous|01#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viscous",
+      "b": "priest",
+      "type": "pact",
+      "dir": "both",
+      "weight": 3,
+      "zh": "诛邪者想多了解恶魔，魔液说只要他今天不死，就全告诉他。",
+      "ev": [
+        "C:priest|viscous|03#04",
+        "C:priest|viscous|03#05",
+        "C:priest|viscous|03#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viscous",
+      "b": "baba",
+      "type": "ally",
+      "dir": "both",
+      "weight": 3,
+      "zh": "婆婆知道他从深海远道而来，提议今天一起往前推一把对付恶魔。成了对手时也提醒他，这样可拦不住恶魔。",
+      "ev": [
+        "C:baba|viscous|01#01",
+        "C:baba|viscous|01#02",
+        "C:baba|viscous|01#03",
+        "V:baba_kill_viscous_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "ratking",
+      "b": "viscous",
+      "type": "ally",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "鼠王说魔液很像自己的子民，让他跟紧点，自己会护着他。",
+      "ev": [
+        "C:ratking|viscous|03#05",
+        "C:ratking|viscous|03#07"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viscous",
+      "b": "dynamo",
+      "type": "know",
+      "dir": "both",
+      "weight": 3,
+      "zh": "约好仪式后让奇能好好问他一堆问题。",
+      "ev": [
+        "C:dynamo|viscous|01#03",
+        "C:dynamo|viscous|01#05",
+        "C:dynamo|viscous|01#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viper",
+      "b": "viscous",
+      "type": "use",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "蝰邪当面说这个月做件好事，不占他便宜。背后却说他不懂事，被坑了以后也照样会信她。",
+      "ev": [
+        "C:viper|viscous|01#03",
+        "V:viper_kill_viscous_02_hero_3d",
+        "V:viper_kill_viscous_03_hero_3d"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "nurse",
+      "b": "viscous",
+      "type": "use",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "亥芮护士看上了立方的疗效，想研究它，还想收魔液当实习生，可惜没让自己这边先拉拢到他。",
+      "ev": [
+        "V:nurse_ally_viscous_clutch_cube_01_hero_3d",
+        "V:nurse_kill_viscous_01_hero_3d",
+        "V:nurse_kill_viscous_04_hero_3d",
+        "V:nurse_kill_viscous_05_hero_3d"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "deadpack",
+      "b": "viscous",
+      "type": "use",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "从魔液的回答看，丹尼跟他谈过立方要不要钱，还提到了采矿权。丹尼嘴上说菲尔法克斯实业关心深海，但得往后排。",
+      "ev": [
+        "C:deadpack|viscous|01#04",
+        "C:deadpack|viscous|02#04",
+        "V:deadpack_kill_viscous_01_hero_3d"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "org:osic",
+      "b": "viscous",
+      "type": "know",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "岚梦打倒他时说，OSIC居然还担心过他这一类。看来OSIC早就留意着深海生物。",
+      "ev": [
+        "V:haze_kill_viscous_05_hero_3d",
+        "C:haze|viscous|01#03"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "org:baxter",
+      "b": "viscous",
+      "type": "hunt",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "打倒希弗时，魔液委屈地问拜克斯特协会为什么要猎杀他。协会专猎怪物，可他还指望他们帮忙对付恶魔。",
+      "ev": [
+        "V:viscous_kill_shiv_02_hero_3d",
+        "C:orion|viscous|02#01",
+        "C:orion|viscous|02#02",
+        "C:orion|viscous|02#03"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "viscous",
+      "b": "npc:new_barry",
+      "type": "friend",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "魔液在海里的朋友，一只会喷墨的头足类动物。",
+      "ev": [
+        "C:artist|viscous|02#03",
+        "C:artist|viscous|02#05"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "adversary",
+      "en": "The Adversary",
+      "zh": "恶魔",
+      "who_zh": "在海里猎杀居民的神秘捕食者，来历和身份都不清楚。魔液上岸就是为了阻止它，所罗门、岚梦、婆婆也知道它。",
+      "ev": [
+        "L:viscous::something dark and predatory known only as The Adversary",
+        "C:atlas|viscous|03#05",
+        "C:chessmaster|viscous|02#01",
+        "C:chessmaster|viscous|02#03",
+        "C:haze|viscous|01#01",
+        "V:baba_kill_viscous_02_hero_3d"
+      ]
+    },
+    {
+      "id": "shelly",
+      "en": "Miss Shelly",
+      "zh": "雪莉小姐",
+      "who_zh": "比波普的制造者，正生着病。魔液想请她进立方，比波普邀他仪式后来看她。",
+      "ev": [
+        "C:bebop|viscous|01#01",
+        "C:bebop|viscous|01#03",
+        "C:bebop|viscous|01#05",
+        "C:bebop|viscous|01#06"
+      ]
+    },
+    {
+      "id": "new_barry",
+      "en": "Barry",
+      "zh": "巴里",
+      "who_zh": "魔液的朋友，会喷墨的头足类动物。看到阿紫的墨水他就想起了巴里。",
+      "ev": [
+        "C:artist|viscous|02#03",
+        "C:artist|viscous|02#05"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "ev": "V:viscous_select_05_hero_3d",
+      "zh": "我不是一坨黏液。我只是在驾驶一坨黏液……"
+    },
+    {
+      "ev": "V:viscous_select_04_hero_3d",
+      "zh": "我本来指望这身行头能让大家认真看待深海的问题。好像不太管用。"
+    },
+    {
+      "ev": "V:viscous_upgrade_power4_12_hero_3d",
+      "zh": "立方是用来治疗的。球是用来杀人的。"
+    },
+    {
+      "ev": "C:astro|viscous|03#07",
+      "zh": "那你为什么还想一直待在里面？"
+    },
+    {
+      "ev": "V:viscous_unselect_10_hero_3d",
+      "zh": "我要去把我的兄弟们从那座叫“水族馆”的监狱里救出来。"
+    },
+    {
+      "ev": "V:viscous_ping_post_game_06_ping_2d",
+      "zh": "欢迎你们都来深海做客，不过你们大概会淹死。"
+    }
+  ],
+  "plate_ideas": [
+    {
+      "zh": "名牌边缘是会往下滴的半透明绿黏液，中间飘着一只小小的海葵，触手轻轻摆，提醒大家他才是驾驶员。",
+      "ev": [
+        "L:viscous::a psychic sea anemone",
+        "V:viscous_select_05_hero_3d"
+      ]
+    },
+    {
+      "zh": "悬停时名牌整个冻进一块绿色立方，和他有关系的人名牌也轮流被罩一下，罩住的那张会放松地晃一晃。",
+      "ev": [
+        "C:deadpack|viscous|01#04",
+        "V:viscous_upgrade_power2_02_hero_3d"
+      ]
+    },
+    {
+      "zh": "点一下名牌，他缩成一颗绿球在附近滚一圈再弹回来，留下一条慢慢变淡的黏液印。",
+      "ev": [
+        "V:viscous_use_power4_11_ult_3d",
+        "V:viscous_upgrade_power4_12_hero_3d"
+      ]
+    },
+    {
+      "zh": "名牌下方有一小滩绿水，光标停久了会伸出一只黏液拳头，朝光标轻轻来一下，说是深海式握手。",
+      "ev": [
+        "V:viscous_upgrade_power3_15_hero_3d",
+        "V:viscous_upgrade_power3_18_hero_3d"
+      ]
+    },
+    {
+      "zh": "他不识字，所以名牌上的VISCOUS有一个字母写反，像照着描的。",
+      "ev": [
+        "C:atlas|viscous|03#07"
+      ]
+    },
+    {
+      "zh": "名牌顶上偶尔出现哈雷黛的警长帽，歪戴着，对应两人赢了就借他戴的约定。",
+      "ev": [
+        "C:astro|viscous|01#01",
+        "C:astro|viscous|01#03",
+        "C:astro|viscous|01#04"
+      ]
+    },
+    {
+      "zh": "角落里躲着头足类朋友巴里，悬停时喷一小团墨，把旁边的字糊掉一秒。",
+      "ev": [
+        "C:artist|viscous|02#03",
+        "C:artist|viscous|02#05"
+      ]
+    },
+    {
+      "zh": "牌子上别一张《南太平洋》的戏票和一张水族馆的游客地图，地图上画了越狱路线。",
+      "ev": [
+        "V:viscous_unselect_06_hero_3d",
+        "V:viscous_unselect_10_hero_3d"
+      ]
+    }
+  ],
+  "wiki_conflicts": [
+    "wiki说他还想去史泰登岛、新泽西和锡考克斯，那是同一句长岛台词的备用录音，本地官方文本里只有长岛这一版。",
+    "wiki说卡厉可对他的服装原理感兴趣，本地文本里同编号的台词是“Don't swallow the goo, Ava.”，没有这句。",
+    "wiki提到旧版守护神台词把他说成“错误”和“可憎之物”、说他想青史留名，这些在本地官方文本里都没有，没有采用。"
+  ],
+  "open_questions": [
+    "恶魔到底是什么、为什么屠杀深海居民，没有答案。魔液有时用he，有时用it。",
+    "恶魔应该是从深海那座星际大门出来的，背景的写法是这个意思，但没有明说。",
+    "魔液说门侍像是会和恶魔做朋友的人，这只是他的感觉。门侍有一句对未上线英雄Fathom说的台词提到恶魔掌控着深海（V:doorman_power4_on_slork_ability_3d），能看出他了解情况，看不出两人有往来。",
+    "拜克斯特协会是不是真在猎杀他不清楚，只有他自己打倒希弗时的一句疑问。",
+    "有一小批台词口气狂妄，比如“他们会记住魔液这个名字”，奇能说他自大狂妄，沃督说“你不是谁的王”。和现在天真的形象不搭，wiki认为是旧版背景留下的，这里没有采用。",
+    "和丹尼、亥芮护士的对话在官方文本里只剩魔液一方，对方原话不知道，采矿权那条是从魔液的反问推出来的。",
+    "背景里的官方中文把水面以上译成“海面上”，按英文是在陆地上活动。"
+  ]
+}

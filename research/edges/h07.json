@@ -1,0 +1,1096 @@
+[
+ {
+  "id": "chrono|krill",
+  "a": "chrono",
+  "b": "krill",
+  "tier": 1,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "木乃伊头骨案",
+  "tag_ab": "给图纸的同行",
+  "tag_ba": "偷头骨的行家",
+  "story_zh": "莫克双雄给过悖论一份图纸，她靠它弄到一颗伊克斯亚人的木乃伊头骨，早已脱手，现在大概到了布拉格。她又听说他们想偷悖论的博物馆，认真警告别动手，克里尔只回了句“知道了”。",
+  "view_ab": {
+   "score": 1,
+   "zh": "挺喜欢这两位，图纸也好用，但悖论的博物馆不许碰"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "佩服她手脚快、脑子灵，还会打听下一票；对她的警告不松口"
+  },
+  "quotes": [
+   {
+    "ev": "C:krill|chrono|02#01",
+    "zh": "对了，谢谢你们的图纸。"
+   },
+   {
+    "ev": "C:krill|chrono|02#02",
+    "zh": "那我是不是可以认为，有一颗伊克斯亚人的木乃伊头骨在你手上？"
+   },
+   {
+    "ev": "C:krill|chrono|01#06",
+    "zh": "你的关切，我们记下了。"
+   }
+  ],
+  "note": "头骨是她本人经手，可以写“她”。偷博物馆只是她听来的传闻，莫克双雄没承认也没否认，所以没写成既定计划。"
+ },
+ {
+  "id": "krill|ratking",
+  "a": "krill",
+  "b": "ratking",
+  "tier": 1,
+  "type": "rival",
+  "dir": "both",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "地下谁说了算",
+  "tag_ab": "想收编的鼠王",
+  "tag_ba": "不肯归顺的俩",
+  "story_zh": "都在纽约地底下讨生活。照鼠王的说法，他给过莫克双雄机会，让他们认他当王、替他干活，两人没领情。他说早知道会闹到这一步，打倒他们时骂了句活该。",
+  "view_ab": null,
+  "view_ba": {
+   "score": -2,
+   "zh": "给过机会还不认我这个王，活该；论本事他们也比不上我"
+  },
+  "quotes": [
+   {
+    "ev": "V:ratking_kill_krill_02_hero_3d",
+    "zh": "你们俩早该认我当王的。"
+   },
+   {
+    "ev": "V:ratking_kill_krill_04_hero_3d",
+    "zh": "替我干活的机会，我给过你们了。"
+   }
+  ],
+  "note": "全是鼠王单方面的说法，莫克双雄对他只有一句阵亡播报，所以 view_ab 为 null。地道暗鼠和鼠群有没有组织上的关系，没有证据，没写。"
+ },
+ {
+  "id": "krill|unicorn",
+  "a": "krill",
+  "b": "unicorn",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": true,
+  "also": "know",
+  "branch": null,
+  "title_zh": "异类该抱团",
+  "tag_ab": "本该是朋友",
+  "tag_ba": "地下的自己人",
+  "story_zh": "赛凌早就认识这对地下搭档，叫得出莫的本名，也知道口袋在他们那儿过得不错。她觉得他们这种异类本该互相照应，动了手还说爱他们。克里尔也惋惜，安慰莫说这是不得已。",
+  "view_ab": {
+   "score": 1,
+   "zh": "换一种活法会是朋友，打倒她以后说会想念她"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "还是爱这两个家伙，动了手会难受很久"
+  },
+  "quotes": [
+   {
+    "ev": "V:unicorn_kill_krill_03_hero_3d",
+    "zh": "莫，咱们这样的人本来该抱成一团的。"
+   },
+   {
+    "ev": "V:krill_kill_unicorn_02_hero_3d",
+    "zh": "换一辈子，她会是我们的朋友。"
+   }
+  ],
+  "note": "两边热度不一样：赛凌说“还是爱你们”，克里尔说的是“换一辈子会是朋友”，等于还没到朋友。早就相熟是从称呼和语气推出来的，怎么认识的没交代，所以 1 档加 implied。"
+ },
+ {
+  "id": "chessmaster|krill",
+  "a": "chessmaster",
+  "b": "krill",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": true,
+  "also": "know",
+  "branch": null,
+  "title_zh": "棋桌上的交情",
+  "tag_ab": "棋友",
+  "tag_ba": "下棋那位",
+  "story_zh": "所罗门跟莫克双雄中的一位下过棋，下得很开心。仪式把他们分到两边，他恨守护神拿他们对打，说今天是敌人，明天就一切如常。",
+  "view_ab": {
+   "score": 2,
+   "zh": "喜欢跟他下棋，恨守护神逼他们当对手，打完还是老样子"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:chessmaster_kill_krill_03_hero_3d",
+    "zh": "可惜了……我挺喜欢跟他下棋的。"
+   },
+   {
+    "ev": "V:chessmaster_kill_krill_04_hero_3d",
+    "zh": "今天我们是敌人，到了明天，一切又会好起来。"
+   }
+  ],
+  "note": "只有所罗门这边有话，“他”是莫还是克里尔没说。莫克双雄对他只有一句阵亡播报，叫他 the Chess Guy，标签就用了这个叫法。"
+ },
+ {
+  "id": "krill|mirage",
+  "a": "krill",
+  "b": "mirage",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "仪式后再谈的活",
+  "tag_ab": "大使的保镖",
+  "tag_ba": "有门路的鼹鼠",
+  "story_zh": "蜃景听说莫克双雄门路广，约他们仪式后细谈：有人在怀俄明的事上和那沙拉意见不合。克里尔猜是另一个镇尼，蜃景没接话。他也防着他们打那沙拉容器的主意，克里尔说自己还不想死。",
+  "view_ab": {
+   "score": 1,
+   "zh": "夸他胡子漂亮，对那沙拉的容器有兴趣，但没胆子偷"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "找稀罕门路就得靠他们，人也有趣，就是看不懂他们是什么"
+  },
+  "quotes": [
+   {
+    "ev": "C:krill|mirage|02#03",
+    "zh": "仪式结束后我们得谈谈。有个人在怀俄明的事上……看法不同，那沙拉有些担心。"
+   },
+   {
+    "ev": "C:krill|mirage|01#04",
+    "zh": "没有。实不相瞒，我还不想找死。"
+   }
+  ],
+  "note": "档案写“请他们处理一个人”，原文只说仪式后要谈，没说要做什么，莫克双雄也没正式接下，措辞已收住。"
+ },
+ {
+  "id": "bookworm|krill",
+  "a": "bookworm",
+  "b": "krill",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": "know",
+  "branch": null,
+  "title_zh": "没办成的读书会",
+  "tag_ab": "想交的朋友",
+  "tag_ba": "没成的书友",
+  "story_zh": "克里尔说过要和佩吉办读书会，一直没办起来。他喜欢这姑娘，打倒她以后打算送本书赔罪。佩吉也很想跟他们做朋友，说这一对就像带枪的《柳林风声》。",
+  "view_ab": {
+   "score": 1,
+   "zh": "想跟他们做朋友，觉得这俩再怎么输也还有彼此"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "喜欢她，没喜欢到不杀她，但会有点过意不去"
+  },
+  "quotes": [
+   {
+    "ev": "V:krill_kill_bookworm_04_hero_3d",
+    "zh": "可惜啊佩吉，咱们那个读书会一直没办起来。"
+   },
+   {
+    "ev": "V:bookworm_kill_krill_02_hero_3d",
+    "zh": "我想跟他们做朋友。"
+   }
+  ],
+  "note": "佩吉档案写“两边说过要办读书会”，其实只有克里尔提过。佩吉的“想做朋友”说明还没到熟朋友的程度。"
+ },
+ {
+  "id": "artist|krill",
+  "a": "artist",
+  "b": "krill",
+  "tier": 2,
+  "type": "pact",
+  "dir": "a>b",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "借陶轮",
+  "tag_ab": "想学陶的鼹鼠",
+  "tag_ba": "有陶轮的画家",
+  "story_zh": "莫最近迷上了做陶，两人来问阿紫有没有陶轮。她先开玩笑问是不是要拿去作案，发现人家是认真的，赶紧道歉，说自己有一台，最后满口答应。",
+  "view_ab": {
+   "score": 2,
+   "zh": "觉得这对搭档特别棒，又危险又毛茸茸，乐意帮忙"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:artist|krill|01#04",
+    "zh": "这是要拿去干一票，还是你们真的特别想做烟灰缸？"
+   },
+   {
+    "ev": "C:artist|krill|01#06",
+    "zh": "我靠，你们是认真的，太对不起了。有，我有一台陶轮。"
+   }
+  ],
+  "note": "莫克双雄那半边台词缺失，借陶轮是从阿紫的回答推出来的；莫在学做陶另有 C:inferno|krill|02#02 佐证。她最后说的“当然”到底答应了什么，看不到问句。"
+ },
+ {
+  "id": "doorman|krill",
+  "a": "doorman",
+  "b": "krill",
+  "tier": 2,
+  "type": "work",
+  "dir": "a>b",
+  "implied": false,
+  "also": "pact",
+  "branch": null,
+  "title_zh": "戴帽不穿马甲",
+  "tag_ab": "酒店外包人手",
+  "tag_ba": "雇我们的门童",
+  "story_zh": "门侍想长期雇莫克双雄应付酒店客人的特殊要求，讨价还价后成交：帽子要戴，马甲不穿。打起来他却拿话挑拨，劝两人互相抛弃，克里尔很生气，对莫说自己绝不会背叛他。",
+  "view_ab": {
+   "score": 1,
+   "zh": "欣赏克里尔的头脑，觉得他住下水道当小贼太屈才"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "谢他禁了西尔芙的早午餐，差事也谈成了，但恨他挑拨兄弟俩"
+  },
+  "quotes": [
+   {
+    "ev": "C:doorman|krill|03#06",
+    "zh": "好吧，帽子可以留。但马甲不穿。"
+   },
+   {
+    "ev": "C:doorman|krill|03#07",
+    "zh": "成交。"
+   },
+   {
+    "ev": "V:krill_kill_doorman_04_hero_3d",
+    "zh": "他想挑拨我们俩，这就是代价。"
+   }
+  ],
+  "note": "两边档案一个写雇佣、一个写交易，谈的是长期聘用（on retainer），定为 work、门侍是雇主，第二层写 pact。"
+ },
+ {
+  "id": "frank|tengu",
+  "a": "frank",
+  "b": "tengu",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "仪式后吃热狗",
+  "tag_ab": "石像鬼搭档",
+  "tag_ba": "浑身疼的伙伴",
+  "story_zh": "一个拿尸块拼成，一个原本是石头。维克多问青藤知不知道是谁造了她，她说不在乎，遇到阿若悠一家才算活过来。青藤惦记他浑身疼，问他仪式后晚饭怎么打算，他愣了愣说：吃个热狗？",
+  "view_ab": {
+   "score": 2,
+   "zh": "配合得不错，难得不用一个人干活"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "看他日子难过，想约饭，当对手也答应仪式后帮他"
+  },
+  "quotes": [
+   {
+    "ev": "C:frank|tengu|03#03",
+    "zh": "我说的是晚饭。"
+   },
+   {
+    "ev": "C:frank|tengu|03#04",
+    "zh": "哦。不知道，吃个热狗？"
+   },
+   {
+    "ev": "V:tengu_kill_frank_03_hero_3d",
+    "zh": "仪式之后我会帮你的，维克多，但现在我得拦住你。"
+   }
+  ],
+  "note": "维克多那句热狗算不算答应赴约，原文留白，故没写“约好了”。"
+ },
+ {
+  "id": "necro|tengu",
+  "a": "necro",
+  "b": "tengu",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "替亡魂道谢",
+  "tag_ab": "亡魂的恩人",
+  "tag_ba": "替死者传话的",
+  "story_zh": "罗梅罗夫妇死在门多萨的打手手里，青藤后来抓到了凶手。格瑞墓替亡魂道谢，她起初不信，毕竟人已经没了。格瑞墓说：他们知道不是你的错。青藤夸她帮人，又对她手里那只巫妖的手很不放心。",
+  "view_ab": {
+   "score": 1,
+   "zh": "觉得她人好，跟她动手会过意不去，希望能在同一边"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "替死者传话是好事，但那丫头在碰吓人的东西"
+  },
+  "quotes": [
+   {
+    "ev": "C:necro|tengu|03#05",
+    "zh": "他们知道那不是你的错。你抓到了凶手，他们很感激。"
+   },
+   {
+    "ev": "V:tengu_kill_necro_04_hero_3d",
+    "zh": "那姑娘在碰很吓人的东西。"
+   }
+  ],
+  "note": "两人之前不认识，是当场传话，给 2 档。"
+ },
+ {
+  "id": "bookworm|tengu",
+  "a": "bookworm",
+  "b": "tengu",
+  "tier": 2,
+  "type": "admire",
+  "dir": "a>b",
+  "implied": false,
+  "also": "friend",
+  "branch": null,
+  "title_zh": "故事会上的救星",
+  "tag_ab": "哈莱姆的救星",
+  "tag_ba": "讲故事的佩吉",
+  "story_zh": "青藤带家里的曼尼去听过佩吉讲故事，觉得她人很好，还想打完以后一起办读书会。佩吉把青藤当英雄，两人打起来时，她的第一反应是：难道我才是坏人？",
+  "view_ab": {
+   "score": 2,
+   "zh": "能跟东哈勒姆的救星过招都不敢相信，输赢都觉得她了不起"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "故事讲得好，人也好，对她动手心里过意不去"
+  },
+  "quotes": [
+   {
+    "ev": "V:bookworm_kill_tengu_04_hero_3d",
+    "zh": "天哪，青藤为什么在打我？难道我是坏人？"
+   },
+   {
+    "ev": "V:tengu_kill_bookworm_01_hero_3d",
+    "zh": "我带曼尼去听故事会那回，她人多好啊。"
+   }
+  ],
+  "note": "一边写 friend、一边写 know。佩吉的崇拜最鲜明，主类型定 admire，朋友放第二层。过去只有听故事会这一面之缘，留在 2 档。"
+ },
+ {
+  "id": "priest|tengu",
+  "a": "priest",
+  "b": "tengu",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "听过一次告解",
+  "tag_ab": "来告解的义警",
+  "tag_ba": "听告解的神父",
+  "story_zh": "青藤找诛邪者做过告解，当义警攒下的事太多，一说就说了很久。他不介意，还说和她并肩作战是荣幸。站到对面时，他为动手道歉，她则不敢让阿若悠一家知道自己打了神父。",
+  "view_ab": {
+   "score": 2,
+   "zh": "高尚的生灵，和她并肩是荣幸，可惜她站错了边"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "谢他耐心听完告解，就是纳闷神父怎么带这么多武器"
+  },
+  "quotes": [
+   {
+    "ev": "C:priest|tengu|02#01",
+    "zh": "谢谢你刚才听我告解。抱歉说得有点久，替天行道这种事攒起来真不少。"
+   },
+   {
+    "ev": "V:tengu_kill_priest_01_hero_3d",
+    "zh": "呃，这事我大概不该告诉阿若悠一家……"
+   }
+  ],
+  "note": "过去只有仪式前那一次告解，留在 2 档。"
+ },
+ {
+  "id": "doorman|tengu",
+  "a": "doorman",
+  "b": "tengu",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "五年后的噩耗",
+  "tag_ab": "好心的石像鬼",
+  "tag_ba": "报噩耗的门童",
+  "story_zh": "青藤客气地问过能不能替卡洛斯在酒店办筹款会，门侍说竞选不行，社区事务可以谈。把她关进酒店时，他却说自己无意折磨她，只告诉她一件事：五年后阿若悠家会死一个人，她怎么做都拦不住。",
+  "view_ab": {
+   "score": 1,
+   "zh": "心地善良的好人，乐意请她来酒店，又怕她干得不开心"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "对他客客气气，动过手才确定这不是普通门童"
+  },
+  "quotes": [
+   {
+    "ev": "V:doorman_power4_on_tengu_ability_3d",
+    "zh": "青藤，你是个好人，我无意在这里折磨你。只告诉你一件事：五年后，阿若悠家会有一个人死去，你怎么做都拦不住。"
+   },
+   {
+    "ev": "V:tengu_kill_doorman_03_hero_3d",
+    "zh": "我敢肯定，这不是个普通门童。"
+   }
+  ],
+  "note": "预言出自大招台词，真假无从核对，青藤没有回应。原文是 in five years，档案写成“五年内”，改为“五年后”。"
+ },
+ {
+  "id": "punkgoat|tengu",
+  "a": "punkgoat",
+  "b": "tengu",
+  "tier": 2,
+  "type": "rival",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "为卡洛斯吵架",
+  "tag_ab": "竞选活广告",
+  "tag_ba": "愤怒的羊头",
+  "story_zh": "比利当面叫青藤“卡洛斯竞选市长的活广告牌”，说卡洛斯拿她抬高东哈勒姆的房价，现在又靠她进市长官邸。青藤不信，说自己相信卡洛斯。一起拿下目标后，比利承认她没想的那么糟。",
+  "view_ab": {
+   "score": -1,
+   "zh": "卡洛斯的棋子，“救星”全是炒作；合作过才说她没那么糟"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "火气太大，不该把自己的问题怪到全世界头上"
+  },
+  "quotes": [
+   {
+    "ev": "C:punkgoat|tengu|01#03",
+    "zh": "这位小姐，他利用你抬高东哈勒姆的房价，现在又利用你住进市长官邸。"
+   },
+   {
+    "ev": "C:punkgoat|tengu|01#02",
+    "zh": "我相信卡洛斯。"
+   },
+   {
+    "ev": "V:punkgoat_ally_tengu_take_objective_with_teather_03_hero_3d",
+    "zh": "青藤，你没我想的那么糟。"
+   }
+  ],
+  "note": "档案用 scorn，十四种里没有。够不上仇敌，定 rival。卡洛斯利用她是比利的说法，不是事实。"
+ },
+ {
+  "id": "tengu|unicorn",
+  "a": "tengu",
+  "b": "unicorn",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": true,
+  "also": "know",
+  "branch": null,
+  "title_zh": "棉花糖赔罪",
+  "tag_ab": "康尼岛大明星",
+  "tag_ba": "不愿打的朋友",
+  "story_zh": "两人都不想和对方动手。赛凌打倒青藤后，打算等阿若悠一家下次来康尼岛时请他们吃免费棉花糖赔罪；青藤打倒赛凌后，还盼着能继续做朋友。",
+  "view_ab": {
+   "score": 2,
+   "zh": "酷得不行，真希望能跟她站一边，打完还想做朋友"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "讨厌跟她打，想不通她怎么会帮那边"
+  },
+  "quotes": [
+   {
+    "ev": "V:unicorn_kill_tengu_02_hero_3d",
+    "zh": "下次阿若悠一家来康尼岛，我请他们免费吃棉花糖，他们就会把这事忘光。"
+   },
+   {
+    "ev": "V:tengu_kill_unicorn_03_hero_3d",
+    "zh": "希望我们还能做朋友……"
+   }
+  ],
+  "note": "没有开局对话，全靠击杀台词。以前熟到什么程度没说，所以 implied。"
+ },
+ {
+  "id": "chrono|necro",
+  "a": "chrono",
+  "b": "necro",
+  "tier": 1,
+  "type": "hunt",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "巫妖之手",
+  "tag_ab": "拿巫妖手的人",
+  "tag_ba": "盯上断手的贼",
+  "story_zh": "悖论先礼后兵，告诉格瑞墓组织会派人来拿那只巫妖之手，格瑞墓说来的人会后悔。悖论自己也放话非拿到不可，还拉她合伙挖死人的秘密，被一口回绝。偏偏格瑞墓以前挺爱逛悖论的快闪展。",
+  "view_ab": {
+   "score": 0,
+   "zh": "那只手势在必得；人嘛，当死灵法师的居然这么无聊"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "逛过她们的展，很想喜欢她，可她老让人喜欢不起来"
+  },
+  "quotes": [
+   {
+    "ev": "C:necro|chrono|02#01",
+    "zh": "出于礼貌跟你说一声，悖论会有人来拿那只手。"
+   },
+   {
+    "ev": "C:necro|chrono|02#02",
+    "zh": "那悖论的那个人会后悔走这一趟。"
+   },
+   {
+    "ev": "V:chrono_kill_necro_01_hero_3d",
+    "zh": "那只巫妖的手我拿定了，不管用什么办法。"
+   }
+  ],
+  "note": "预告时说的是组织里“有人”，不一定是她；她本人想要那只手，另有击杀台词佐证，所以箭头仍从她出发。"
+ },
+ {
+  "id": "chrono|mirage",
+  "a": "chrono",
+  "b": "mirage",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": "hunt",
+  "branch": null,
+  "title_zh": "那沙拉的瓶子",
+  "tag_ab": "抱瓶子的保镖",
+  "tag_ba": "打瓶子主意的",
+  "story_zh": "悖论想把装着那沙拉的瓶子摆进自家博物馆，开价是交出镇尼就放蜃景走。蜃景说那沙拉绝不会进她们的博物馆，镇尼不拆掉悖论不罢休。就算做队友，他也先摸摸钱包还在不在。",
+  "view_ab": {
+   "score": -1,
+   "zh": "瓶子好看，人太死板，讲荣誉会送命"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "镇尼的敌人就是我的敌人，合作时承认她机灵，但得看好钱包"
+  },
+  "quotes": [
+   {
+    "ev": "V:chrono_kill_mirage_01_hero_3d",
+    "zh": "那只瓶子摆进悖论博物馆，一定漂亮极了。"
+   },
+   {
+    "ev": "V:mirage_kill_chrono_01_hero_3d",
+    "zh": "那沙拉不会落进你们的博物馆，悖论。"
+   }
+  ],
+  "note": "两人没有开局对话，全部来自击杀和队友台词。蜃景说要拆掉的是悖论这个组织。"
+ },
+ {
+  "id": "chrono|priest",
+  "a": "chrono",
+  "b": "priest",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": "hunt",
+  "branch": null,
+  "title_zh": "不肯还的赃物",
+  "tag_ab": "追赃的神父",
+  "tag_ba": "偷过我们的贼",
+  "story_zh": "诛邪者当面要悖论把偷走的东西还回来，她一口回绝，说再问多少遍也一样。她早料到会有人派他来追自己。他骂悖论是贼窝，她说那是一家人，还说原以为诛邪者会懂，真可悲。",
+  "view_ab": {
+   "score": -2,
+   "zh": "甩不掉的追兵；本以为他懂什么叫一家人，结果不懂"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "一窝贼里的一个，杀了她，同门会请我喝酒"
+  },
+  "quotes": [
+   {
+    "ev": "C:priest|chrono|01#03",
+    "zh": "把你从我们这儿偷走的东西还回来。"
+   },
+   {
+    "ev": "C:priest|chrono|01#06",
+    "zh": "不用再问了，答案不会变。"
+   },
+   {
+    "ev": "V:chrono_kill_priest_01_hero_3d",
+    "zh": "我还在想，他们什么时候会派你来追我。"
+   }
+  ],
+  "note": "偷的是什么没说；动手的是她本人还是组织里别的“悖论”也分不清，标签和正文都没写死。"
+ },
+ {
+  "id": "chrono|doorman",
+  "a": "chrono",
+  "b": "doorman",
+  "tier": 1,
+  "type": "rival",
+  "dir": "both",
+  "implied": false,
+  "also": "hunt",
+  "branch": null,
+  "title_zh": "巴隆妮斯的门槛",
+  "tag_ab": "守门的聪明人",
+  "tag_ba": "惦记酒店的贼",
+  "story_zh": "悖论认定巴隆妮斯酒店藏着秘密，一直想进去查清楚，门侍一直把她挡在外面。他说酒廊的杯垫都不会让她拿走一个，更别提完成仪式。她放话：你不可能永远拦着我。",
+  "view_ab": {
+   "score": 0,
+   "zh": "承认他聪明，但酒店的秘密迟早要弄到手"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "当贼防着，觉得她没自己以为的一半聪明"
+  },
+  "quotes": [
+   {
+    "ev": "V:chrono_kill_doorman_03_hero_3d",
+    "zh": "你不可能永远把我挡在巴隆妮斯门外，门侍。"
+   },
+   {
+    "ev": "V:doorman_kill_chrono_04_hero_3d",
+    "zh": "酒廊的杯垫我都不会让你拿走一个，你凭什么觉得我会让你完成仪式？"
+   }
+  ],
+  "note": "全靠击杀台词，但双方说的是同一件正在进行的事，给 1 档。"
+ },
+ {
+  "id": "chrono|unicorn",
+  "a": "chrono",
+  "b": "unicorn",
+  "tier": 1,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": "hunt",
+  "branch": null,
+  "title_zh": "偷回灵魂的约定",
+  "tag_ab": "当飞贼的料子",
+  "tag_ba": "能偷回魂的贼",
+  "story_zh": "赛凌烦透了悖论那伙人老来偷她的角，却还是问悖论：万一仪式搞砸了，能不能替她把一个人的灵魂偷回来？悖论没干过这种事，正因为新鲜，答应帮忙。悖论看过她的演出，还想拉她入行当飞贼。",
+  "view_ab": {
+   "score": 2,
+   "zh": "演出看得入迷，身手是做飞贼的料，就是亮片太多"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "烦他们偷角烦得要命，可要偷回灵魂，只能先问她"
+  },
+  "quotes": [
+   {
+    "ev": "C:unicorn|chrono|01#01",
+    "zh": "嘿，悖论，要是这事搞砸了，你能不能替我把一个人的灵魂偷回来？"
+   },
+   {
+    "ev": "C:unicorn|chrono|01#06",
+    "zh": "真要全搞砸了，我很乐意帮忙……哪怕只图个新鲜。"
+   },
+   {
+    "ev": "V:unicorn_kill_chrono_04_hero_3d",
+    "zh": "那帮混蛋老想偷我的角，我真是受够了。"
+   }
+  ],
+  "note": "对话只说“某人的灵魂”，结合赛凌背景是杂耍班里卖掉部分灵魂的同伴（莱尼），正文没点名。偷角的是“那帮混蛋”，分不清有没有她本人。但赛凌也当面叫她“这辈子能不能有一回别来烦我”（V:unicorn_kill_chrono_03_hero_3d），说明早有过节，所以给 1 档。"
+ },
+ {
+  "id": "artist|chrono",
+  "a": "artist",
+  "b": "chrono",
+  "tier": 2,
+  "type": "admire",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "悖论展铁杆粉",
+  "tag_ab": "崇拜的大盗",
+  "tag_ba": "三刷展的粉丝",
+  "story_zh": "阿紫看过三次悖论博物馆，盼着自己的画有一天也值得被偷。悖论答应仪式后让她提前看看下一场快闪展，还说等她出了名，组织里专偷艺术品的那位多半会来抢她。",
+  "view_ab": {
+   "score": 2,
+   "zh": "酷毙了，巴不得自己的画被她偷走"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "对粉丝很大方，觉得她再练练也许值得一偷"
+  },
+  "quotes": [
+   {
+    "ev": "C:artist|chrono|02#01",
+    "zh": "悖论博物馆我去过三次，太绝了。"
+   },
+   {
+    "ev": "C:artist|chrono|02#06",
+    "zh": "为了粉丝，什么都好说。"
+   },
+   {
+    "ev": "V:artist_kill_chrono_01_hero_3d",
+    "zh": "说不定打完这场，我的画就值得偷了……"
+   }
+  ],
+  "note": "她说自己不懂艺术，偷画的是组织里另一位也叫悖论的男成员，所以标签没写“偷画的”。"
+ },
+ {
+  "id": "chessmaster|chrono",
+  "a": "chessmaster",
+  "b": "chrono",
+  "tier": 2,
+  "type": "rival",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "带赌注的棋局",
+  "tag_ab": "手艺好的大盗",
+  "tag_ba": "问题多的棋手",
+  "story_zh": "悖论约所罗门仪式后下一盘，还想加点赌注，具体的说好回头再谈。所罗门欣赏她的手艺，说彼此没过节，只是她挡了路。悖论嫌他问题太多，问他是不是带着窃听器。",
+  "view_ab": {
+   "score": 1,
+   "zh": "欣赏她的手艺，也承认她聪明，但她骗不过我"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "想跟他赌一盘，嫌他问东问西，还一脸得意"
+  },
+  "quotes": [
+   {
+    "ev": "C:chessmaster|chrono|03#01",
+    "zh": "仪式结束后，我想跟你下盘棋。"
+   },
+   {
+    "ev": "C:chessmaster|chrono|03#03",
+    "zh": "要不要加点彩头？"
+   },
+   {
+    "ev": "V:chessmaster_kill_chrono_02_hero_3d",
+    "zh": "我欣赏你的手艺，但不能让你拦住我。"
+   }
+  ],
+  "note": "开局对话缺所罗门那半边，他答没答应看不到，只写她约了、之后再谈。"
+ },
+ {
+  "id": "baba|chrono",
+  "a": "baba",
+  "b": "chrono",
+  "tier": 2,
+  "type": "admire",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "别偷到我头上",
+  "tag_ab": "会捣蛋的大盗",
+  "tag_ba": "惹不起的婆婆",
+  "story_zh": "婆婆说自己是悖论这帮人的忠实粉丝，世界需要有人捣捣蛋，但敢偷到她头上就弄死你，还一字一顿说了第二遍。悖论表示收到。真打赢了，她又惦记上婆婆的长椅。",
+  "view_ab": {
+   "score": 1,
+   "zh": "喜欢这帮人捣蛋，打起来又骂她不过是个小偷"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "聊得来，警告听进去了，长椅还是想搬走"
+  },
+  "quotes": [
+   {
+    "ev": "C:baba|chrono|01#03",
+    "zh": "世界需要有人捣捣蛋。不过话说在前头，你敢偷我，我就弄死你。"
+   },
+   {
+    "ev": "C:baba|chrono|01#06",
+    "zh": "收到。"
+   },
+   {
+    "ev": "V:chrono_kill_baba_03_hero_3d",
+    "zh": "哦，不把那张长椅弄到手，我是不会走的。"
+   }
+  ],
+  "note": "婆婆喜欢的是“你们这帮人”，指组织。"
+ },
+ {
+  "id": "chrono|fencer",
+  "a": "chrono",
+  "b": "fencer",
+  "tier": 2,
+  "type": "hunt",
+  "dir": "a>b",
+  "implied": true,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "离我父亲远点",
+  "tag_ab": "王室小少爷",
+  "tag_ba": "休想靠近的贼",
+  "story_zh": "悖论半开玩笑地提条件：今天救你一命，你就引见你父亲，要不就带我参观家族庄园。阿波罗说她这辈子别想靠近他父亲二十英里以内，睡觉的地方五十英里。请他看展他也不去，说不跟小偷讲话。",
+  "view_ab": {
+   "score": -1,
+   "zh": "逗王室的人最有意思，背地里骂他是布莱克莫的混球"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "一个自以为是革命家的小贼，绝不能让她接近我家"
+  },
+  "quotes": [
+   {
+    "ev": "C:fencer|chrono|02#01",
+    "zh": "等我今天救了你的命，把我引见给你父亲，就算是道谢了。"
+   },
+   {
+    "ev": "C:fencer|chrono|02#02",
+    "zh": "你这辈子都别想靠近我父亲二十英里以内。"
+   }
+  ],
+  "note": "档案用 scorn，十四种里没有。她反复打听他父亲和庄园，像在踩点，但从没明说要偷，所以 hunt 加 implied。也可以改成 enemy、b>a。"
+ },
+ {
+  "id": "doorman|mirage",
+  "a": "doorman",
+  "b": "mirage",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": "pact",
+  "branch": null,
+  "title_zh": "巴隆妮斯的住客",
+  "tag_ab": "忠心的住客",
+  "tag_ba": "提行李的门童",
+  "story_zh": "蜃景护送那沙拉来纽约，两人就住在巴隆妮斯，门侍替那沙拉搬过行李。他敬重蜃景的忠心，主动承诺：万一蜃景今天战死，他会照顾好那沙拉大使，送她去任何要去的地方。",
+  "view_ab": {
+   "score": 1,
+   "zh": "对职责的忠诚令人敬佩，真不愿意对客人下手"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "住得很愉快，搬行李时他和气多了，成了敌人有点失望"
+  },
+  "quotes": [
+   {
+    "ev": "C:doorman|mirage|03#03",
+    "zh": "请放心，若你今天以身殉职，我会妥善照顾那沙拉大使，送她去任何她要去的地方。"
+   },
+   {
+    "ev": "V:mirage_kill_doorman_02_hero_3d",
+    "zh": "他搬那沙拉的行李时，看着可和气多了。"
+   }
+  ],
+  "note": "三段对话都缺蜃景的回答，承诺是门侍单方面提出的，没写成双方约定。敌对时门侍的大招台词会说怀俄明是白日梦、镇尼没救了。"
+ },
+ {
+  "id": "bookworm|mirage",
+  "a": "bookworm",
+  "b": "mirage",
+  "tier": 2,
+  "type": "love",
+  "dir": "a>b",
+  "implied": false,
+  "also": "admire",
+  "branch": null,
+  "title_zh": "言情小说男主角",
+  "tag_ab": "梦中情人",
+  "tag_ba": "捧书的好姑娘",
+  "story_zh": "蜃景认出佩吉抱着的亚瑟王故事集，随口夸了几句，佩吉脱口说你太完美了，赶紧改口成祝你好运。她又拐弯打听他和那沙拉是不是一对，他老实回答：只是工作关系。",
+  "view_ab": {
+   "score": 2,
+   "zh": "从言情小说里走出来的人，想带他逛纽约又不敢开口"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "心地善良，那沙拉会觉得她有趣，对她动手要先道歉"
+  },
+  "quotes": [
+   {
+    "ev": "C:bookworm|mirage|01#04",
+    "zh": "天哪，你太完美了。"
+   },
+   {
+    "ev": "C:bookworm|mirage|01#05",
+    "zh": "真抱歉，我没听清，你说什么？"
+   },
+   {
+    "ev": "V:bookworm_ally_mirage_pass_on_zipline_01_hero_3d",
+    "zh": "那男人就是从天底下所有言情小说里走出来的。"
+   }
+  ],
+  "note": "档案写 admire。她打听对方有没有对象、想带他逛纽约，更像单恋，改为 love、a>b，admire 放第二层。"
+ },
+ {
+  "id": "fencer|mirage",
+  "a": "fencer",
+  "b": "mirage",
+  "tier": 2,
+  "type": "admire",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "王储与大使保镖",
+  "tag_ab": "正派的保镖",
+  "tag_ba": "没出师的王储",
+  "story_zh": "蜃景一眼认出阿波罗是伊克斯亚王储，阿波罗也知道他的雇主是谁，托他向那沙拉转达父亲的问候，还说那沙拉有他是福气。真动了手，蜃景担心这会坏了伊克斯亚和镇尼的关系。",
+  "view_ab": {
+   "score": 2,
+   "zh": "正派人，打得也好，那沙拉有他是福气"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "将来会是了不起的剑客，但还有很多要学"
+  },
+  "quotes": [
+   {
+    "ev": "C:fencer|mirage|03#03",
+    "zh": "那沙拉有你这样的人效力，是她的福气。"
+   },
+   {
+    "ev": "V:mirage_kill_fencer_05_hero_3d",
+    "zh": "假以时日，你会成为了不起的剑客，阿波罗，但不是今天。"
+   }
+  ],
+  "note": "两人以前没见过，阿波罗也没见过那沙拉本人（V:fencer_kill_mirage_02_hero_3d），有交情的是他父亲。"
+ },
+ {
+  "id": "nano|wraith",
+  "a": "nano",
+  "b": "wraith",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": true,
+  "also": "know",
+  "branch": null,
+  "title_zh": "没说破的约定",
+  "tag_ab": "本能做朋友的",
+  "tag_ba": "毁约的杀手",
+  "story_zh": "灵魅以为和卡厉可早有约定，杀她时怪她不讲同行的规矩。约定的内容谁也没说。卡厉可那边只觉得可惜，说原本盼着能交个朋友，两人在一起一定很好玩。",
+  "view_ab": {
+   "score": 1,
+   "zh": "本来能玩到一块儿去，走到动手这步真可惜"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "说好了却来对付我，同行的情面算是没了；猫倒是可爱"
+  },
+  "quotes": [
+   {
+    "ev": "V:wraith_kill_nano_03_hero_3d",
+    "zh": "卡厉可，我以为我们说好了的。"
+   },
+   {
+    "ev": "V:nano_kill_wraith_02_hero_3d",
+    "zh": "我还盼着我们能做朋友呢……"
+   }
+  ],
+  "note": "只有灵魅提过约定，可能是旧约，也可能只是这场仪式里的默契，所以给 2 档、implied。"
+ },
+ {
+  "id": "nano|unicorn",
+  "a": "nano",
+  "b": "unicorn",
+  "tier": 2,
+  "type": "hunt",
+  "dir": "a>b",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "值大钱的角",
+  "tag_ab": "值钱的独角兽",
+  "tag_ba": "惦记角的杀手",
+  "story_zh": "卡厉可一开口就说认识人肯出大价钱买赛凌的角，赛凌请她别再跟自己说话。问起工作，卡厉可说是收钱杀人。赛凌认定她还会来杀自己，却又忍不住喜欢她那副高贵腔调。",
+  "view_ab": {
+   "score": -1,
+   "zh": "满身亮片，俗得要命；那只角倒是能卖大价钱"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "别想拿走我的角，离我远点；可她说话真的好高级"
+  },
+  "quotes": [
+   {
+    "ev": "C:unicorn|nano|01#01",
+    "zh": "我认识一些人，愿意花大价钱买你那只角。"
+   },
+   {
+    "ev": "V:unicorn_kill_nano_03_hero_3d",
+    "zh": "你别想拿走我的角，卡厉可。"
+   },
+   {
+    "ev": "V:unicorn_kill_nano_02_hero_3d",
+    "zh": "我知道她想杀我，可她说话太高级了，我还挺吃这套。"
+   }
+  ],
+  "note": "卡厉可只说有人肯买，没说自己接了单。“她想杀我”是仪式里交手后说的，不能当成以前行刺过。两人是当天才互相介绍的。权重从 4 降到 2 档。"
+ },
+ {
+  "id": "chessmaster|nano",
+  "a": "chessmaster",
+  "b": "nano",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "失望的老相识",
+  "tag_ab": "变了的老相识",
+  "tag_ba": "下棋的老相识",
+  "story_zh": "所罗门以前就认识卡厉可。他说很高兴她回家了，也直说对她失望：当初就不该离开拜克斯特协会，还问她怎么变成了这样，提醒她世界不是围着她转的。",
+  "view_ab": {
+   "score": -1,
+   "zh": "高兴她回来，又痛心她变了，不该离开协会"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:chessmaster|nano|02#04",
+    "zh": "哦，我不是在评判你，我是在表示失望。"
+   },
+   {
+    "ev": "V:chessmaster_kill_nano_03_hero_3d",
+    "zh": "你当初就不该离开拜克斯特协会。"
+   }
+  ],
+  "note": "卡厉可那半边全部缺失，旧识是从所罗门的话推出来的，所以 view_ba 改为 null。没有台词说所罗门是协会成员，“回家”指哪儿也不清楚。"
+ },
+ {
+  "id": "inferno|wraith",
+  "a": "inferno",
+  "b": "wraith",
+  "tier": 1,
+  "type": "work",
+  "dir": "both",
+  "implied": false,
+  "also": "know",
+  "branch": null,
+  "title_zh": "旧日同伙",
+  "tag_ab": "想拉我回去的",
+  "tag_ba": "洗手的老搭档",
+  "story_zh": "炽焱还在道上混时跟灵魅一起做过事，后来洗手去酒吧当了酒保。灵魅总想把他拉回来，笑他那份正经工作无聊，说他明明想她。他嘴上说不想，私下跟莫克双雄承认：躲着她，是怕自己真会答应。",
+  "view_ab": {
+   "score": 0,
+   "zh": "知道她想拉我回去，怕自己听进去，只好躲远点；你管不着我"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "他天生就该干这行，嘴硬而已，心里肯定想我"
+  },
+  "quotes": [
+   {
+    "ev": "V:wraith_ally_inferno_burns_down_objective_01_hero_3d",
+    "zh": "又能一起干活，感觉不错吧？"
+   },
+   {
+    "ev": "C:inferno|krill|01#04",
+    "zh": "我知道她想拉我回去。我怕的是自己会听她的。"
+   },
+   {
+    "ev": "C:inferno|wraith|03#05",
+    "zh": "这句话多练练，下次你再说，我也许就信了。"
+   }
+  ],
+  "note": "具体一起做过什么没交代，当年谁听谁的也没说，所以 work 用 both。他说周五牌局见（V:inferno_kill_wraith_02_hero_3d），和莫克双雄说好久没在牌局见他略有出入，正文没提牌局。"
+ }
+]

@@ -1,0 +1,903 @@
+{
+  "code": "hornet",
+  "real_name": null,
+  "identity_zh": "塞勒姆审巫案的冤魂，追杀霍桑后人的狙击手",
+  "life": [
+    {
+      "zh": "塞勒姆审巫案时她还是个孩子，被诬告和鬼魂来往，落到法官约翰·霍桑手里。",
+      "ev": [
+        "L:hornet::A victim of John Hathorne during the Salem Witch Trials",
+        "V:hornet_select_06_hero_3d",
+        "C:necro|hornet|01#01",
+        "C:punkgoat|hornet|01#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "她被判死刑，是绞死的。使者说在塞勒姆还有 18 个人和她一起丧命。",
+      "ev": [
+        "C:necro|hornet|02#04",
+        "C:priest|hornet|02#02",
+        "V:patron_female_ally_hornet_start_05_announcer"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "死了两百来年，第一次异度涡旋把她的魂魄带回人间，从那时起她就在纽约。",
+      "ev": [
+        "L:hornet::brought back to the mortal plane during the first Maelstrom",
+        "C:kelvin|hornet|03#03",
+        "C:atlas|hornet|03#02"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "刚回来时很迷茫，最难的不是新技术，是语言变了。后来她把复仇当成自己存在的意义。",
+      "ev": [
+        "C:kelvin|hornet|03#05",
+        "V:hornet_select_07_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "发现霍桑的后代建了“人类之友”，专门敌视超自然生灵，于是一个人向他们开战。",
+      "ev": [
+        "L:hornet::Waging a one ghost war against \"The Friends of Humanity\"",
+        "L:hornet::a neo inquisition formed by Hathorne's descendants"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "和同样在追杀人类之友的灰爪走到一起，对他的感情像对父亲。",
+      "ev": [
+        "C:bebop|hornet|02#04",
+        "C:orion|hornet|03#01",
+        "C:priest|hornet|03#05"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "deeds": [
+    {
+      "zh": "有计划地清除霍桑一族，连婚后改了姓的也一个个查出来。",
+      "ev": [
+        "C:punkgoat|hornet|01#03",
+        "C:unicorn|hornet|02#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "霍桑的兄弟大白天在快艇上喝酒，被她一枪打死。",
+      "ev": [
+        "C:astro|hornet|01#02"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "用大口径步枪爆头，杀了好几个霍桑和人类之友的同伙，事情上了报纸。",
+      "ev": [
+        "C:bebop|hornet|02#03",
+        "C:bebop|hornet|02#05",
+        "C:bebop|hornet|02#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "嘲讽比利时举例：在五个街区外，一枪打中波士顿马拉松大部队里的人。听着像是她干过的事。",
+      "ev": [
+        "C:punkgoat|hornet|03#02"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "zh": "打听到霍桑要去哥伦比亚学院演讲，对奇能说仪式要是失败，会再来找他谈。",
+      "ev": [
+        "C:dynamo|hornet|03#03",
+        "C:dynamo|hornet|03#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "杀的人多到没人再出钱雇杀手对付人类之友，等她免费动手就行，卡厉可来抱怨过。",
+      "ev": [
+        "C:nano|hornet|01#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "名声传到了伊克斯亚，那边叫她 Hasha Vogali，意思是“死亡的低语”。",
+      "ev": [
+        "C:fencer|hornet|03#03",
+        "C:fencer|hornet|03#05"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "motive": {
+    "zh": "借守护神的力量杀光约翰·霍桑的血脉，铲除人类之友，替塞勒姆的冤死者讨债。她也说过，没有守护神她照样会杀霍桑。",
+    "ev": [
+      "V:hornet_select_04_hero_3d",
+      "V:hornet_select_05_hero_3d",
+      "V:hornet_ping_pre_game_05_ping_2d",
+      "V:hornet_ping_pre_game_06_ping_2d",
+      "V:hornet_unselect_03_hero_3d",
+      "C:ghost|hornet|01#02"
+    ],
+    "certainty": "stated"
+  },
+  "personality": {
+    "zh": "冷，直，不留情面。不信法律，不信宽恕，只对灰爪露出柔软的一面。",
+    "ev": [
+      "V:hornet_select_02_hero_3d",
+      "C:astro|hornet|03#04",
+      "C:orion|hornet|03#01"
+    ]
+  },
+  "affiliations": [],
+  "stances": [
+    {
+      "to": "orion",
+      "score": 3,
+      "weight": 5,
+      "zh": "她在世上最亲的人。说如果有他这样的父亲，自己当年不会死。想到仪式后可能见不到他，会难过。",
+      "ev": [
+        "C:orion|hornet|02#03",
+        "C:orion|hornet|03#01",
+        "C:orion|hornet|03#03",
+        "C:priest|hornet|03#05",
+        "V:hornet_ally_orion_killed_in_lane_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "astro",
+      "score": -1,
+      "weight": 4,
+      "zh": "不信执法的人。当着警长的面认了一桩命案，哈雷黛说要抓她，她说仪式完了尽管来试。",
+      "ev": [
+        "C:astro|hornet|01#02",
+        "C:astro|hornet|01#06",
+        "C:astro|hornet|03#02",
+        "C:astro|hornet|03#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "haze",
+      "score": -2,
+      "weight": 3,
+      "zh": "拒绝加入 OSIC，说官方批准的杀人她受够了，还当面叫岚梦狂热分子。",
+      "ev": [
+        "C:haze|hornet|01#02",
+        "C:haze|hornet|02#03",
+        "V:hornet_kill_haze_02_hero_3d",
+        "V:hornet_kill_haze_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "priest",
+      "score": -1,
+      "weight": 3,
+      "zh": "听灰爪说两人其实很像，她不信，认为他和当年绞死自己的人是一路货色。击倒他时倒说过敬重他。",
+      "ev": [
+        "C:priest|hornet|02#03",
+        "C:priest|hornet|03#05",
+        "V:hornet_kill_priest_01_hero_3d",
+        "V:hornet_kill_priest_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "drifter",
+      "score": -2,
+      "weight": 3,
+      "zh": "嫌他病态。对上他时说要让他还账，击倒后说这是替灰爪做的。",
+      "ev": [
+        "C:drifter|hornet|02#02",
+        "V:hornet_kill_drifter_03_hero_3d",
+        "V:hornet_kill_drifter_04_hero_3d",
+        "V:hornet_kill_drifter_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "ghost",
+      "score": -2,
+      "weight": 3,
+      "zh": "气不过：自己因为被当成这种人而死，真怪物却风光到今天。",
+      "ev": [
+        "C:ghost|hornet|01#02",
+        "C:ghost|hornet|02#01",
+        "V:hornet_kill_ghost_03_hero_3d",
+        "V:hornet_kill_ghost_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "nano",
+      "score": 0,
+      "weight": 3,
+      "zh": "拒绝给她留生意。但转告她灰爪一直高看她，说失望和敬重可以并存。击倒她后会给 Ava 找个家。",
+      "ev": [
+        "C:nano|hornet|01#04",
+        "C:nano|hornet|02#03",
+        "C:nano|hornet|02#05",
+        "V:hornet_kill_nano_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "dynamo",
+      "score": 0,
+      "weight": 3,
+      "zh": "不愿被当成展品。知道霍桑要去他任教的学院演讲后，盯上了他这条线。",
+      "ev": [
+        "C:dynamo|hornet|02#02",
+        "C:dynamo|hornet|03#03",
+        "C:dynamo|hornet|03#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "punkgoat",
+      "score": -2,
+      "weight": 3,
+      "zh": "嫌他只会嚷嚷不做事。她在真刀真枪地拆一个极端组织，他只是在台上喊。",
+      "ev": [
+        "C:punkgoat|hornet|01#01",
+        "C:punkgoat|hornet|01#03",
+        "V:hornet_kill_punkgoat_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "tengu",
+      "score": 0,
+      "weight": 3,
+      "zh": "先说清两人不是朋友，再警告她太天真，迟早害到在乎的人。击倒她时劝她回去守住那个家。",
+      "ev": [
+        "C:tengu|hornet|01#04",
+        "C:tengu|hornet|03#04",
+        "V:hornet_kill_tengu_03_hero_3d",
+        "V:hornet_kill_tengu_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "kelvin",
+      "score": 0,
+      "weight": 3,
+      "zh": "同是死而复生的人，会问他适不适应。但他说她只是嗜杀，她回一句你没经历过，轮不到你说。",
+      "ev": [
+        "C:kelvin|hornet|03#01",
+        "C:kelvin|hornet|03#07",
+        "C:kelvin|hornet|02#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "shiv",
+      "score": -1,
+      "weight": 2,
+      "zh": "想不通灰爪看中他什么，觉得该挑个更好的学生。",
+      "ev": [
+        "V:hornet_kill_shiv_01_hero_3d",
+        "V:hornet_kill_shiv_02_hero_3d",
+        "V:hornet_kill_shiv_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "unicorn",
+      "score": -1,
+      "weight": 2,
+      "zh": "受不了没吃过苦的人劝她开心点，也不想改行去表演。",
+      "ev": [
+        "C:unicorn|hornet|01#02",
+        "C:unicorn|hornet|02#02",
+        "C:unicorn|hornet|03#01",
+        "V:hornet_kill_unicorn_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "necro",
+      "score": 0,
+      "weight": 2,
+      "zh": "自己因为被诬告通灵而死，如今有人大摇大摆带着巫妖的手，心里不是滋味。问她敢不敢把人锁进着火的楼里，听她说不敢，就说那你帮不了我。",
+      "ev": [
+        "C:necro|hornet|01#01",
+        "C:necro|hornet|01#03",
+        "C:necro|hornet|03#02",
+        "C:necro|hornet|03#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "gigawatt",
+      "score": -1,
+      "weight": 2,
+      "zh": "不许他把两人都说成国家的受害者。认同有人该死，但认为他必须被拦住。",
+      "ev": [
+        "C:gigawatt|hornet|01#02",
+        "C:gigawatt|hornet|02#02",
+        "V:hornet_kill_gigawatt_01_hero_3d",
+        "V:hornet_kill_gigawatt_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "fencer",
+      "score": -1,
+      "weight": 2,
+      "zh": "他称赞她的战争又嫌手段不光彩，她反问伊克斯亚人怎么替霍桑说话。",
+      "ev": [
+        "C:fencer|hornet|02#02",
+        "V:hornet_kill_fencer_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "bebop",
+      "score": 1,
+      "weight": 2,
+      "zh": "乐意和他同队，这样就不会被他从天上钩下来。击倒他后会向雪莉小姐道歉。",
+      "ev": [
+        "C:bebop|hornet|01#01",
+        "C:bebop|hornet|01#03",
+        "V:hornet_kill_bebop_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "wraith",
+      "score": -1,
+      "weight": 2,
+      "zh": "她来拉自己当职业杀手，薇妲没兴趣，也看不惯她把这一切当赌局。",
+      "ev": [
+        "C:hornet|wraith|01#06",
+        "V:hornet_kill_wraith_01_hero_3d",
+        "V:hornet_kill_wraith_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "viscous",
+      "score": 1,
+      "weight": 2,
+      "zh": "对他难得有耐心，被邀请进方块时答应“晚点”。击倒他差点觉得过意不去。",
+      "ev": [
+        "C:hornet|viscous|01#04",
+        "C:hornet|viscous|01#06",
+        "V:hornet_kill_viscous_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "lash",
+      "score": -1,
+      "weight": 2,
+      "zh": "早听说他是头讨厌的猪，巴不得离他远点。发现他挺识相，还夸了一句。",
+      "ev": [
+        "C:lash|hornet|03#04",
+        "C:lash|hornet|03#06",
+        "C:lash|hornet|01#05",
+        "V:hornet_kill_lash_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "vampirebat",
+      "score": -1,
+      "weight": 2,
+      "zh": "同队时还算客气，对上了就骂她是被惯坏的小鬼。",
+      "ev": [
+        "C:vampirebat|hornet|03#01",
+        "V:hornet_kill_vampirebat_01_hero_3d",
+        "V:hornet_kill_vampirebat_02_hero_3d",
+        "V:hornet_kill_vampirebat_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "viper",
+      "score": -1,
+      "weight": 2,
+      "zh": "觉得她没有半点怜悯心，活像本能提着枪在走路。",
+      "ev": [
+        "V:hornet_kill_viper_01_hero_3d",
+        "V:hornet_kill_viper_02_hero_3d",
+        "V:hornet_kill_viper_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "inferno",
+      "score": 1,
+      "weight": 2,
+      "zh": "不想跟他套近乎，嫌他还活着不懂自己。但知道他是为朋友来的，认他是好人。",
+      "ev": [
+        "C:inferno|hornet|02#02",
+        "V:hornet_kill_inferno_02_hero_3d",
+        "V:hornet_kill_inferno_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "warden",
+      "score": 1,
+      "weight": 2,
+      "zh": "不会让他拦住自己，但敬他有信念、死得有骨气。",
+      "ev": [
+        "V:hornet_kill_warden_03_hero_3d",
+        "V:hornet_kill_warden_04_hero_3d",
+        "V:hornet_kill_warden_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "doorman",
+      "score": -1,
+      "weight": 2,
+      "zh": "不吃他那套心理把戏，说他不是神。",
+      "ev": [
+        "V:hornet_kill_doorman_04_hero_3d",
+        "V:hornet_kill_doorman_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "synth",
+      "score": -1,
+      "weight": 2,
+      "zh": "嫌 TA 爱诉苦，叫 TA 长大点。",
+      "ev": [
+        "V:hornet_kill_synth_01_hero_3d",
+        "V:hornet_kill_synth_02_hero_3d",
+        "V:hornet_kill_synth_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "frank",
+      "score": 1,
+      "weight": 2,
+      "zh": "懂他的痛，告诉他这种痛不会消失，祝他改天找到答案。",
+      "ev": [
+        "V:hornet_kill_frank_01_hero_3d",
+        "V:hornet_kill_frank_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "mirage",
+      "score": 0,
+      "weight": 2,
+      "zh": "镇尼的难处和她无关，但承认他是有信念的人。",
+      "ev": [
+        "V:hornet_kill_mirage_02_hero_3d",
+        "V:hornet_kill_mirage_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "forge",
+      "score": 0,
+      "weight": 2,
+      "zh": "承认她聪明，只是再聪明也挡不住子弹。",
+      "ev": [
+        "V:hornet_kill_forge_03_hero_3d",
+        "V:hornet_kill_forge_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "atlas",
+      "score": 0,
+      "weight": 1,
+      "zh": "能安心搭档，被问起来纽约的感受，说美好和可怕各占一半。",
+      "ev": [
+        "C:atlas|hornet|02#02",
+        "C:atlas|hornet|03#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "krill",
+      "score": 0,
+      "weight": 1,
+      "zh": "配合干脆，觉得这对搭档的友情挺可爱。",
+      "ev": [
+        "C:krill|hornet|01#02",
+        "V:hornet_kill_krill_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "bookworm",
+      "score": 0,
+      "weight": 1,
+      "zh": "不爱看奇幻故事，觉得她待在图书馆更安全。",
+      "ev": [
+        "V:hornet_kill_bookworm_01_hero_3d",
+        "V:hornet_kill_bookworm_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "familiar",
+      "score": 0,
+      "weight": 1,
+      "zh": "可爱归可爱，照样当成威胁。",
+      "ev": [
+        "V:hornet_kill_familiar_01_hero_3d",
+        "V:hornet_kill_familiar_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "werewolf",
+      "score": 0,
+      "weight": 1,
+      "zh": "怕她搅局，也知道她回来肯定要报复。",
+      "ev": [
+        "V:hornet_kill_werewolf_03_hero_3d",
+        "V:hornet_kill_werewolf_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "magician",
+      "score": -1,
+      "weight": 1,
+      "zh": "没空管两人的内斗，但说他们要是齐心会是个威胁。",
+      "ev": [
+        "V:hornet_kill_magician_02_hero_3d",
+        "V:hornet_kill_magician_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "chrono",
+      "score": -1,
+      "weight": 1,
+      "zh": "不许她毁了自己复仇的机会。",
+      "ev": [
+        "V:hornet_kill_chrono_04_hero_3d",
+        "V:hornet_kill_chrono_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "yamato",
+      "score": -1,
+      "weight": 1,
+      "zh": "第七月的名头吓不到她。",
+      "ev": [
+        "V:hornet_kill_yamato_04_hero_3d",
+        "V:hornet_kill_yamato_05_hero_3d"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "ties": [
+    {
+      "a": "npc:new_hathorne_judge",
+      "b": "hornet",
+      "type": "kill",
+      "dir": "a>b",
+      "weight": 5,
+      "zh": "塞勒姆审巫案的法官，用手里的权把无辜女人送上刑场，薇妲是其中之一，死时还是孩子。",
+      "ev": [
+        "L:hornet::A victim of John Hathorne during the Salem Witch Trials",
+        "C:punkgoat|hornet|01#03",
+        "V:hornet_select_06_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "hornet",
+      "b": "npc:hathorne",
+      "type": "hunt",
+      "dir": "a>b",
+      "weight": 5,
+      "zh": "法官的同名后人，在公开场合演讲、上报纸的风云人物。她的头号目标，至今没得手。",
+      "ev": [
+        "V:hornet_ping_pre_game_06_ping_2d",
+        "V:hornet_ping_post_game_03_ping_2d",
+        "V:hornet_kill_anyhero_05_hero_3d",
+        "C:dynamo|hornet|03#03",
+        "V:newscaster_headline_36_newscaster"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "hornet",
+      "b": "org:foh",
+      "type": "enemy",
+      "dir": "a>b",
+      "weight": 5,
+      "zh": "霍桑后人建的组织，敌视超自然生灵。她一个鬼魂单枪匹马跟整个组织打，说要让它从世上消失。",
+      "ev": [
+        "L:hornet::Waging a one ghost war against \"The Friends of Humanity\"",
+        "V:hornet_select_04_hero_3d",
+        "C:haze|hornet|03#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "hornet",
+      "b": "orion",
+      "type": "ally",
+      "dir": "both",
+      "weight": 5,
+      "zh": "一起追杀人类之友的战友。她把他当成自己本该有的父亲，他把她当朋友，说会替她报仇。",
+      "ev": [
+        "C:orion|hornet|01#01",
+        "C:orion|hornet|03#01",
+        "C:bebop|hornet|02#04",
+        "V:orion_kill_hornet_04_hero_3d",
+        "V:orion_ally_hornet_killed_in_lane_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "hornet",
+      "b": "npc:new_hathorne_brother",
+      "type": "kill",
+      "dir": "a>b",
+      "weight": 4,
+      "zh": "在快艇上大白天喝酒时被她远距离射杀。",
+      "ev": [
+        "C:astro|hornet|01#02"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "astro",
+      "b": "hornet",
+      "type": "hunt",
+      "dir": "a>b",
+      "weight": 4,
+      "zh": "听她亲口认了命案，哈雷黛说必须逮捕她。两人把这笔账留到仪式之后。",
+      "ev": [
+        "C:astro|hornet|01#02",
+        "C:astro|hornet|01#05",
+        "C:astro|hornet|01#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "hornet",
+      "b": "drifter",
+      "type": "enemy",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "孤猎是灰爪多年的死敌，她把这笔账也算在自己头上，说要替灰爪讨回来。",
+      "ev": [
+        "V:hornet_kill_drifter_03_hero_3d",
+        "V:hornet_kill_drifter_04_hero_3d",
+        "V:hornet_kill_drifter_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "hornet",
+      "b": "priest",
+      "type": "enemy",
+      "dir": "both",
+      "weight": 3,
+      "zh": "他专猎害人的超自然生灵，猜得到她干过什么。她把他看成绞死自己的那类人。两人只是暂时同队。",
+      "ev": [
+        "C:priest|hornet|01#04",
+        "C:priest|hornet|01#05",
+        "C:priest|hornet|02#03",
+        "V:hornet_kill_priest_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "haze",
+      "b": "hornet",
+      "type": "enemy",
+      "dir": "both",
+      "weight": 3,
+      "zh": "岚梦招揽过她，被一口拒绝，也劝过她收手，说杀了霍桑只会让他变成烈士。对上时叫她国内恐怖分子，她则叫岚梦政府杀手。",
+      "ev": [
+        "C:haze|hornet|01#02",
+        "C:haze|hornet|03#05",
+        "V:haze_kill_hornet_03_hero_3d",
+        "V:hornet_kill_haze_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "hornet",
+      "b": "ghost",
+      "type": "scorn",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "她因莫须有的罪名死去，盖斯特夫人却是货真价实的怪物，还活得光鲜，她咽不下这口气。",
+      "ev": [
+        "C:ghost|hornet|02#01",
+        "V:hornet_kill_ghost_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "hornet",
+      "b": "dynamo",
+      "type": "use",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "霍桑要到奇能任教的学院演讲。她说仪式失败的话会再找他，听着是要借他接近霍桑。",
+      "ev": [
+        "C:dynamo|hornet|03#01",
+        "C:dynamo|hornet|03#03",
+        "C:dynamo|hornet|03#05"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "nano",
+      "b": "hornet",
+      "type": "rival",
+      "dir": "both",
+      "weight": 3,
+      "zh": "薇妲免费杀人类之友，断了杀手们的财路。卡厉可请她留几个，她一口回绝。",
+      "ev": [
+        "C:nano|hornet|01#03",
+        "C:nano|hornet|01#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "hornet",
+      "b": "punkgoat",
+      "type": "scorn",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "看不起他只喊口号，说自己才是真在动手改变世道的人。",
+      "ev": [
+        "C:punkgoat|hornet|01#01",
+        "C:punkgoat|hornet|01#03",
+        "V:hornet_kill_punkgoat_01_hero_3d"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "new_hathorne_judge",
+      "en": "John Hathorne (Salem judge)",
+      "zh": "约翰·霍桑法官",
+      "who_zh": "塞勒姆审巫案的法官，害死薇妲的人。和现代那位同名，是两个人。",
+      "ev": [
+        "L:hornet::A victim of John Hathorne during the Salem Witch Trials",
+        "C:punkgoat|hornet|01#03"
+      ]
+    },
+    {
+      "id": "hathorne",
+      "en": "John Hathorne",
+      "zh": "约翰·霍桑",
+      "who_zh": "法官的后人，人类之友的代表人物，有争议的演说家，躲过一次刺杀，即将来纽约露面。薇妲和灰爪都要他的命。",
+      "ev": [
+        "V:newscaster_headline_36_newscaster",
+        "V:newscaster_headline_54_newscaster",
+        "C:dynamo|hornet|03#03",
+        "V:hornet_ping_pre_game_06_ping_2d",
+        "V:orion_select_02_hero_3d"
+      ]
+    },
+    {
+      "id": "new_hathorne_brother",
+      "en": "Hathorne's brother",
+      "zh": "霍桑的兄弟",
+      "who_zh": "没有名字，大白天在快艇上喝酒时被薇妲射杀。",
+      "ev": [
+        "C:astro|hornet|01#02"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "ev": "V:hornet_select_06_hero_3d",
+      "zh": "他们冤判我的时候，我还是个孩子……手里什么都没有，什么都做不了。可死了以后，我成了他们最怕的东西，还不止。"
+    },
+    {
+      "ev": "V:hornet_select_07_hero_3d",
+      "zh": "我不是女巫。女巫是人，有想要的，有盼头。我只剩复仇，还有死也散不掉的意志，要把它做完。"
+    },
+    {
+      "ev": "V:hornet_select_02_hero_3d",
+      "zh": "正义不过是幻想，给那些没有决心复仇的人准备的。"
+    },
+    {
+      "ev": "C:haze|hornet|03#08",
+      "zh": "我已经死了，岚梦。我有的是时间。"
+    },
+    {
+      "ev": "C:orion|hornet|03#01",
+      "zh": "卫斯理，我就是……就是想让你知道，要是我有你这样的父亲，我想我不会死。"
+    },
+    {
+      "ev": "C:unicorn|hornet|02#04",
+      "zh": "你说得倒轻松。他们好多人结了婚就改姓了。"
+    }
+  ],
+  "plate_ideas": [
+    {
+      "zh": "一张画满叉的合影：霍桑一族的老照片，悬停时一个接一个被红叉划掉，只剩正中那张脸没划。",
+      "ev": [
+        "C:lash|hornet|03#05"
+      ]
+    },
+    {
+      "zh": "狙击镜准星沿着关系线慢慢扫，最后停在约翰·霍桑的名牌上。",
+      "ev": [
+        "V:hornet_ping_use_ability4_02_ping_2d",
+        "V:hornet_use_power4_07_ult_3d"
+      ]
+    },
+    {
+      "zh": "渡鸦停在名牌上沿，悬停时扑翅飞起一群，掉几根羽毛。",
+      "ev": [
+        "V:hornet_upgrade_power3_01_hero_3d",
+        "V:hornet_upgrade_power3_09_hero_3d",
+        "V:hornet_use_power3_10_ability_3d"
+      ]
+    },
+    {
+      "zh": "名牌整块飘离底面，下摆露出一双光脚，永远不沾地。全城的人都叫她穿鞋。",
+      "ev": [
+        "C:atlas|hornet|01#01",
+        "V:astro_kill_hornet_03_hero_3d",
+        "V:spirit_jar_holder_stalls_hornet_01_idol",
+        "V:familiar_kill_hornet_02_hero_3d"
+      ]
+    },
+    {
+      "zh": "木桩钉进名牌四角，铁链绷紧，像把纸钉在绞架上。",
+      "ev": [
+        "V:hornet_use_power1_02_ability_3d",
+        "V:hornet_upgrade_power1_03_hero_3d"
+      ]
+    },
+    {
+      "zh": "背景暗纹是 18 道小刻痕，悬停时逐个亮成冷蓝色，代表塞勒姆一同死去的 18 人。",
+      "ev": [
+        "V:patron_female_ally_hornet_start_05_announcer"
+      ]
+    },
+    {
+      "zh": "伊克斯亚的称呼 Hasha Vogali 以极淡的字浮在边缘，旁边译作“死亡的低语”。",
+      "ev": [
+        "C:fencer|hornet|03#03",
+        "C:fencer|hornet|03#05"
+      ]
+    },
+    {
+      "zh": "眼睛发白光、黑泪往下淌，悬停时泪痕延长一小截。取自官方头像。",
+      "ev": [
+        "V:artist_portrait_hornet_01_ability_3d"
+      ]
+    }
+  ],
+  "wiki_conflicts": [
+    "她是绞死的，不是烧死的。依据是诛邪者的“hung you”（C:priest|hornet|02#02），她没有反驳。技能台词“They'll die at the stake”是拿木桩技能玩双关，不能当成火刑的证据。",
+    "历史上的霍桑法官和现在的霍桑同名。wiki 用“Jr.”区分，那是 wiki 自己加的，官方没有这个写法。现代这位是法官后人，是由“霍桑的血脉”“后代创建人类之友”等说法合起来得出的。",
+    "wiki 写她在波士顿马拉松上杀过人，官方只有她拿来挖苦比利的一句举例，不算实锤。",
+    "wiki 写她打算在哥伦比亚学院刺杀霍桑。原文只有“仪式失败的话，我们之后再谈”，刺杀是合理推断。",
+    "wiki 说她讨厌米娜。击杀台词确实很冲，但两人同队的三段对话都客气。"
+  ],
+  "open_questions": [
+    "新闻里提到有人行刺约翰·霍桑未遂，没说是谁干的，可能是她，也可能是灰爪。",
+    "她问格瑞墓敢不敢把人锁进着火的楼里，和灰爪被怀疑的波士顿集会纵火很像，她有没有参与没有说明。",
+    "她提过手上还有一条线索要查（V:hornet_unselect_02_hero_3d），没有下文。",
+    "薇妲是不是本名：她说“这就是我的名字”（C:viper|hornet|01#04），没有别的名字或姓氏。",
+    "灰爪的儿子一家是不是人类之友杀的，官方只有强烈暗示，所以两人的仇人是否真的重合没有定论。",
+    "和莫克双雄有两段对话缺她自己的台词字幕。"
+  ]
+}

@@ -1,0 +1,2251 @@
+{
+ "heroes": {
+  "inferno": {
+   "home_zh": "在耶洗别台球厅当酒保；纽约出生长大，住处没说",
+   "home_en": "Jezebel's billiards hall",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:inferno::working at a bar with good live music",
+    "C:atlas|inferno|02#04",
+    "C:inferno|viscous|02#05"
+   ],
+   "note": "耶洗别在哪个街区官方没说",
+   "also": [
+    {
+     "zh": "31 号码头，那边干过活的人对他评价很差",
+     "ev": [
+      "V:necro_kill_inferno_04_hero_3d"
+     ]
+    }
+   ]
+  },
+  "gigawatt": {
+   "home_zh": "纽约的废弃地铁隧道（地道暗鼠的地盘）",
+   "home_en": "Abandoned subway tunnels",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:gigawatt::once he reached New York City",
+    "C:gigawatt|krill|01#01"
+   ],
+   "also": [
+    {
+     "zh": "永寂黑渊（以前的牢房，位置未说）",
+     "ev": [
+      "V:patron_male_ally_gigawatt_start_03_announcer"
+     ]
+    }
+   ],
+   "note": "官方没说现实里的具体区域"
+  },
+  "hornet": {
+   "home_zh": "第一次涡旋后一直在纽约，住处没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "L:hornet::brought back to the mortal plane during the first Maelstrom"
+   ],
+   "note": "依据：复活后向纽约的人类之友开战，官方没给住处；官方没说现实里的具体区域",
+   "also": [
+    {
+     "zh": "中央公园，比利嘲她光脚在那里走",
+     "ev": [
+      "C:punkgoat|hornet|01#02"
+     ]
+    },
+    {
+     "zh": "哥伦比亚学院，霍桑要去那里演讲",
+     "ev": [
+      "C:dynamo|hornet|03#03"
+     ]
+    }
+   ]
+  },
+  "ghost": {
+   "home_zh": "自家顶层公寓",
+   "home_en": "Penthouse",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "C:punkgoat|ghost|02#02"
+   ],
+   "note": "公寓在哪个街区官方没说",
+   "also": [
+    {
+     "zh": "耶洗别台球厅的熟客",
+     "ev": [
+      "N:oath::The usual please, Hank"
+     ]
+    },
+    {
+     "zh": "大都会博物馆",
+     "ev": [
+      "V:ghost_unselect_09_hero_3d"
+     ]
+    },
+    {
+     "zh": "悖论博物馆去年夏天看过展",
+     "ev": [
+      "C:ghost|chrono|02#01"
+     ]
+    }
+   ]
+  },
+  "atlas": {
+   "home_zh": "纽约的公寓和侦探事务所，街区没说",
+   "home_en": "Apartment and detective office in New York",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:atlas::fixture on the New York investigating scene",
+    "L:atlas::opened his office door",
+    "L:atlas::his home has been broken into"
+   ],
+   "also": [
+    {
+     "zh": "苏荷区的 Little Alexandria 书店，打听过宝书",
+     "ev": [
+      "C:bookworm|atlas|02#02"
+     ]
+    },
+    {
+     "zh": "耶洗别台球厅",
+     "ev": [
+      "V:atlas_kill_krill_01_hero_3d"
+     ]
+    }
+   ]
+  },
+  "wraith": {
+   "home_zh": "自己的赌场，地址没说",
+   "home_en": "Wraith's casino",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:wraith::cornerstone of the New York gambling scene",
+    "C:haze|wraith|01#02"
+   ],
+   "also": [
+    {
+     "zh": "放话下一步把生意开到西班牙哈莱姆（威胁，不是现状）",
+     "ev": [
+      "V:wraith_kill_tengu_03_hero_3d"
+     ]
+    }
+   ],
+   "note": "官方没说现实里的具体区域"
+  },
+  "forge": {
+   "home_zh": "菲尔法克斯实业军事研发部，公司和实验室位置没说",
+   "home_en": "Fairfax Industries Military R&D",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "note": "只知道在菲尔法克斯实业任职，地点没有任何说法",
+   "also": [
+    {
+     "zh": "自己的实验室（悖论老来偷）",
+     "ev": [
+      "V:forge_kill_chrono_02_hero_3d"
+     ]
+    }
+   ]
+  },
+  "chrono": {
+   "home_zh": "没有固定据点；玩笑里认过在苏格兰城堡抱高地牛",
+   "home_en": "A castle in Scotland",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "C:baba|chrono|03#01",
+    "C:baba|chrono|03#02"
+   ],
+   "note": "依据：婆婆问是不是在苏格兰城堡闲着，她接话说还抱高地牛；官方没说现实里的具体区域",
+   "also": [
+    {
+     "zh": "苏格兰的城堡（闲聊里接的话）",
+     "ev": [
+      "C:baba|chrono|03#01",
+      "C:baba|chrono|03#02"
+     ]
+    },
+    {
+     "zh": "快闪的悖论博物馆，没有固定地址",
+     "ev": [
+      "L:chrono::pop-up museums"
+     ]
+    }
+   ]
+  },
+  "dynamo": {
+   "home_zh": "哥伦比亚学院终身教授；家里住哪没说",
+   "home_en": "Columbia College",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "L:dynamo::A tenured professor at Columbia College"
+   ],
+   "note": "官方只说学院名，没说在哪个区；官方没说现实里的具体区域",
+   "also": [
+    {
+     "zh": "中央公园，当年裂缝出事的地方",
+     "ev": [
+      "L:dynamo::rift in space and time opened up in central park"
+     ]
+    },
+    {
+     "zh": "黑堡，几年前在那里和朱利安神父聊过",
+     "ev": [
+      "C:priest|dynamo|01#01"
+     ]
+    }
+   ]
+  },
+  "kelvin": {
+   "home_zh": "回到纽约，住处没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "C:kelvin|inferno|01#01"
+   ],
+   "note": "依据：和酒保熟，台词里人在纽约；官方没说现实里的具体区域",
+   "also": [
+    {
+     "zh": "耶洗别台球厅",
+     "ev": [
+      "V:kelvin_kill_inferno_02_hero_3d"
+     ]
+    },
+    {
+     "zh": "北极，远征出事处",
+     "ev": [
+      "C:lash|kelvin|02#02"
+     ]
+    }
+   ]
+  },
+  "haze": {
+   "home_zh": "OSIC 在纽约的新办公室；自己住哪没说",
+   "home_en": "OSIC New York office",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "V:newscaster_headline_57_newscaster",
+    "V:haze_kill_drifter_05_hero_3d"
+   ],
+   "note": "依据：她是 OSIC 探员，报纸说该机构刚在纽约设点；官方没说现实里的具体区域",
+   "also": [
+    {
+     "zh": "公园，婆婆见她带着孩子",
+     "ev": [
+      "C:baba|haze|02#01"
+     ]
+    }
+   ]
+  },
+  "astro": {
+   "home_zh": "地狱厨房最便宜的旅馆",
+   "home_en": "Cheapest hotel in Hell’s Kitchen",
+   "area": "Hell's Kitchen",
+   "certainty": "stated",
+   "ev": [
+    "C:doorman|astro|01#02"
+   ],
+   "also": [
+    {
+     "zh": "老家伊利诺伊州马库姆，当警长",
+     "ev": [
+      "V:astro_kill_familiar_01_hero_3d"
+     ]
+    },
+    {
+     "zh": "墨菲警监在纽约警局的办公室（视觉小说）",
+     "ev": [
+      "N:holliday::I'm here to speak with Captain Murphy"
+     ]
+    }
+   ]
+  },
+  "bebop": {
+   "home_zh": "和雪莉小姐的废品场",
+   "home_en": "Scrap yard",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "C:drifter|bebop|01#03",
+    "L:bebop::widowed junk yard attendant"
+   ],
+   "note": "废品场在哪个区官方没说；官方没说现实里的具体区域",
+   "also": [
+    {
+     "zh": "熊坑地下格斗场打拳",
+     "ev": [
+      "C:bebop|nano|02#01",
+      "L:bebop::to pay for her medicine"
+     ]
+    }
+   ]
+  },
+  "nano": {
+   "home_zh": "平时不住纽约，这次因私事回来；落脚处没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "note": "门侍问她是否只为仪式来纽约，平时住哪官方没说",
+   "also": [
+    {
+     "zh": "巴隆妮斯酒店，称它是曼哈顿最好的酒店",
+     "ev": [
+      "V:nano_kill_doorman_02_hero_3d"
+     ]
+    }
+   ]
+  },
+  "orion": {
+   "home_zh": "退休后和家人过日子，地点没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "also": [
+    {
+     "zh": "拜克斯特协会（国际猎魔组织，总部位置没说）",
+     "ev": [
+      "L:orion::founding member of \"The Baxter Society\""
+     ]
+    }
+   ]
+  },
+  "krill": {
+   "home_zh": "下水道和旧地道里的窝",
+   "home_en": "A hovel in the sewers",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "C:krill|hornet|03#02",
+    "C:werewolf|krill|03#01"
+   ],
+   "also": [
+    {
+     "zh": "各区之间的地下运货生意",
+     "ev": [
+      "L:krill::illicit trade and commerce between the boroughs"
+     ]
+    },
+    {
+     "zh": "耶洗别台球厅",
+     "ev": [
+      "C:inferno|krill|03#03"
+     ]
+    }
+   ],
+   "note": "官方没说现实里的具体区域"
+  },
+  "shiv": {
+   "home_zh": "在北美各地猎怪，住处没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "note": "只能确认仪式期间人在纽约",
+   "also": [
+    {
+     "zh": "节日头条：有人见他在中城扔飞刀",
+     "ev": [
+      "V:newscaster_seasonal_shiv_unlock_01_seasonal_unlock"
+     ]
+    }
+   ]
+  },
+  "tengu": {
+   "home_zh": "西班牙哈莱姆的阿若悠家",
+   "home_en": "The Arroyos’ home in Spanish Harlem",
+   "area": "Spanish Harlem",
+   "certainty": "stated",
+   "ev": [
+    "L:tengu::free Spanish Harlem from its grasp",
+    "L:tengu::Arroyo's took Ivy home",
+    "N:ivy::I have an amazing family, my neighborhood is safe"
+   ],
+   "also": []
+  },
+  "warden": {
+   "home_zh": "在纽约受训长大的世家后代，住处没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "L:warden::When the portal opened in Central Park",
+    "V:warden_select_02_hero_3d"
+   ],
+   "note": "依据：说家族曾没守住这座城；官方没说现实里的具体区域",
+   "also": []
+  },
+  "yamato": {
+   "home_zh": "逃到纽约重建第七月，据点位置没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:yamato::日本からアメリカへと",
+    "C:yamato|tengu|03#01",
+    "V:baba_kill_yamato_03_hero_3d"
+   ],
+   "also": [
+    {
+     "zh": "老家日本，仇人还在追杀",
+     "ev": [
+      "V:patron_male_ally_yamato_start_03_announcer"
+     ]
+    }
+   ],
+   "note": "官方没说现实里的具体区域"
+  },
+  "lash": {
+   "home_zh": "纽约的熊坑地下格斗场常客，住处没说",
+   "home_en": "Bear Pit",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "C:frank|lash|01#03"
+   ],
+   "note": "依据：他自称熊坑冠军；熊坑在哪个区没说；官方没说现实里的具体区域",
+   "also": [
+    {
+     "zh": "想去哥伦比亚学院开课",
+     "ev": [
+      "C:dynamo|lash|01#01"
+     ]
+    }
+   ]
+  },
+  "viscous": {
+   "home_zh": "深海秘境（百慕大三角海底）",
+   "home_en": "The Deep",
+   "area": "百慕大三角",
+   "certainty": "stated",
+   "ev": [
+    "L:viscous::Bermuda Triangle",
+    "V:patron_female_ally_viscous_start_01_announcer"
+   ],
+   "note": "来纽约后住哪官方没说",
+   "also": [
+    {
+     "zh": "想去长岛探险",
+     "ev": [
+      "V:viscous_unselect_11_hero_3d"
+     ]
+    }
+   ]
+  },
+  "synth": {
+   "home_zh": "和莫克双雄一起躲在下水道",
+   "home_en": "Sewers, with Mo & Krill",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "V:synth_kill_werewolf_02_hero_3d",
+    "L:synth::living in hiding for the past 5 years"
+   ],
+   "also": [
+    {
+     "zh": "以前读布莱克莫学院",
+     "ev": [
+      "C:fencer|synth|02#02"
+     ]
+    },
+    {
+     "zh": "小时候爱去康尼岛",
+     "ev": [
+      "V:synth_kill_unicorn_03_hero_3d"
+     ]
+    }
+   ],
+   "note": "官方没说现实里的具体区域"
+  },
+  "mirage": {
+   "home_zh": "和那沙拉住在巴隆妮斯酒店",
+   "home_en": "The Baroness Hotel",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "V:mirage_kill_doorman_01_hero_3d",
+    "V:mirage_kill_doorman_03_hero_3d"
+   ],
+   "also": [
+    {
+     "zh": "图书馆（只去看过这一处景点）",
+     "ev": [
+      "C:dynamo|mirage|03#02"
+     ]
+    }
+   ],
+   "map_zh": "百老汇线的巴隆妮斯酒店",
+   "note": "官方没说现实里的具体区域"
+  },
+  "viper": {
+   "home_zh": "没有固定住处，雷克斯岛监狱的常客",
+   "home_en": "Rikers",
+   "area": "Rikers Island",
+   "certainty": "implied",
+   "ev": [
+    "C:yamato|viper|03#01",
+    "L:viper::every major prison in the tri-state"
+   ],
+   "note": "依据：多次坐牢又越狱，此刻人在外面",
+   "also": [
+    {
+     "zh": "被耶洗别台球厅拉黑",
+     "ev": [
+      "V:inferno_kill_viper_02_hero_3d"
+     ]
+    },
+    {
+     "zh": "大西洋城",
+     "ev": [
+      "V:viper_kill_punkgoat_04_hero_3d"
+     ]
+    }
+   ]
+  },
+  "magician": {
+   "home_zh": "纽约小有名气的魔术搭档，住处没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "W:Sinclair__Lore::well-known in New York"
+   ],
+   "note": "只有 wiki 这一句；官方没说现实里的具体区域",
+   "also": []
+  },
+  "vampirebat": {
+   "home_zh": "纽约的富家女，住处没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "V:vampirebat_select_10_hero_3d"
+   ],
+   "also": [
+    {
+     "zh": "布莱克莫学院校友",
+     "ev": [
+      "L:vampirebat::elite education"
+     ]
+    },
+    {
+     "zh": "16 岁拿假证去过炽焱的酒吧",
+     "ev": [
+      "C:vampirebat|inferno|01#01"
+     ]
+    }
+   ],
+   "note": "官方没说现实里的具体区域"
+  },
+  "drifter": {
+   "home_zh": "隔了一代人回到曼哈顿，住处没说",
+   "home_en": "",
+   "area": "Manhattan",
+   "certainty": "implied",
+   "ev": [
+    "V:drifter_select_07_hero_3d"
+   ],
+   "also": [
+    {
+     "zh": "放话当晚要去时代广场“庆祝”",
+     "ev": [
+      "V:drifter_ping_post_game_05_ping_2d"
+     ]
+    },
+    {
+     "zh": "俄克拉何马，旧事发生地",
+     "ev": [
+      "C:drifter|orion|02#02"
+     ]
+    }
+   ]
+  },
+  "priest": {
+   "home_zh": "奉梵蒂冈之命派驻纽约，落脚处没说",
+   "home_en": "Dispatched to New York",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:priest::dispatched to New York",
+    "V:priest_select_03_hero_3d"
+   ],
+   "also": [
+    {
+     "zh": "梵蒂冈（所属教团的后台）",
+     "ev": [
+      "L:priest::Vatican-sanctioned"
+     ]
+    }
+   ],
+   "note": "官方没说现实里的具体区域"
+  },
+  "frank": {
+   "home_zh": "外地来的，在五个区里到处打听身世，住处没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:frank::searching the five boroughs"
+   ],
+   "also": [
+    {
+     "zh": "去过怀俄明",
+     "ev": [
+      "V:frank_kill_mirage_03_hero_3d"
+     ]
+    }
+   ],
+   "note": "官方没说现实里的具体区域"
+  },
+  "bookworm": {
+   "home_zh": "常回父母在苏荷的书店 Little Alexandria 帮忙",
+   "home_en": "Little Alexandria rare bookstore",
+   "area": "SoHo",
+   "certainty": "implied",
+   "ev": [
+    "C:bookworm|atlas|02#01",
+    "C:necro|bookworm|03#01"
+   ],
+   "note": "她自己住哪官方没说",
+   "also": [
+    {
+     "zh": "在各区图书馆讲故事谋生",
+     "ev": [
+      "L:bookworm::storyteller reading at libraries across the five boroughs"
+     ]
+    }
+   ]
+  },
+  "doorman": {
+   "home_zh": "巴隆妮斯酒店（上班的地方）",
+   "home_en": "The Baroness Hotel",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:doorman::Doorman of The Baroness Hotel",
+    "W:Baroness_Hotel::located on Broadway"
+   ],
+   "note": "位置“百老汇线旁”来自 wiki；官方没说现实里的具体区域",
+   "also": [],
+   "map_zh": "百老汇线"
+  },
+  "punkgoat": {
+   "home_zh": "土生土长的纽约街头混混，住处没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "V:tengu_kill_anyhero_02_hero_3d"
+   ],
+   "also": [
+    {
+     "zh": "要去中城闹暴动",
+     "ev": [
+      "V:punkgoat_unselect_02_hero_3d"
+     ]
+    },
+    {
+     "zh": "公园里和所罗门下棋输过钱",
+     "ev": [
+      "C:chessmaster|punkgoat|01#03"
+     ]
+    }
+   ],
+   "note": "官方没说现实里的具体区域"
+  },
+  "necro": {
+   "home_zh": "父母在中城的顶层公寓",
+   "home_en": "Parents’ penthouse in Midtown",
+   "area": "Midtown",
+   "certainty": "implied",
+   "ev": [
+    "C:unicorn|necro|02#02"
+   ],
+   "note": "是她父母的房子，她是在读高中生",
+   "also": [
+    {
+     "zh": "布莱克莫学院上学",
+     "ev": [
+      "L:necro::Blackmore Academy"
+     ]
+    },
+    {
+     "zh": "范科特兰公园墓地，挖出巫妖之手的地方",
+     "ev": [
+      "L:necro::Van Cortlandt Park"
+     ]
+    },
+    {
+     "zh": "要去三一教堂办事",
+     "ev": [
+      "V:necro_unselect_08_hero_3d"
+     ]
+    }
+   ]
+  },
+  "fencer": {
+   "home_zh": "在纽约的布莱克莫学院念书，住处没说",
+   "home_en": "Blackmore Academy",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:fencer::sent to New York for school",
+    "L:fencer::Blackmore Academy"
+   ],
+   "also": [
+    {
+     "zh": "老家北伊克斯亚",
+     "ev": [
+      "L:fencer::North Ixia"
+     ]
+    },
+    {
+     "zh": "称巴隆妮斯的早午餐是曼哈顿最好",
+     "ev": [
+      "V:fencer_kill_doorman_05_hero_3d"
+     ]
+    }
+   ],
+   "note": "官方没说现实里的具体区域"
+  },
+  "deadpack": {
+   "home_zh": "菲尔法克斯实业（代言人），位置没说",
+   "home_en": "Fairfax Industries",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "also": [
+    {
+     "zh": "自治过的 Cadenza 岛上有公司团建",
+     "ev": [
+      "V:deadpack_unselect_04_hero_3d"
+     ]
+    },
+    {
+     "zh": "要去长岛推销",
+     "ev": [
+      "V:deadpack_unselect_01_hero_3d"
+     ]
+    }
+   ]
+  },
+  "familiar": {
+   "home_zh": "从梦境流落到纽约，没有固定住处，在五个区里找回家路",
+   "home_en": "",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:familiar::stranded in the city that never sleeps",
+    "L:familiar::across the five boroughs"
+   ],
+   "also": [
+    {
+     "zh": "唐人街钟楼（他的小帮手能敲钟）",
+     "ev": [
+      "W:Rem::belltower in Chinatown"
+     ]
+    }
+   ],
+   "note": "官方没说现实里的具体区域"
+  },
+  "werewolf": {
+   "home_zh": "在纽约租房当赏金猎人，街区没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "V:werewolf_select_01_hero_3d",
+    "C:werewolf|gigawatt|01#02"
+   ],
+   "also": [
+    {
+     "zh": "口音来自阿巴拉契亚山区",
+     "ev": [
+      "C:werewolf|kelvin|03#01",
+      "C:werewolf|kelvin|03#02"
+     ]
+    }
+   ]
+  },
+  "unicorn": {
+   "home_zh": "康尼岛杂耍班",
+   "home_en": "Coney Island Side Show",
+   "area": "Coney Island",
+   "certainty": "stated",
+   "ev": [
+    "L:unicorn::Coney Island Side Show",
+    "V:unicorn_select_08_hero_3d"
+   ],
+   "also": []
+  },
+  "ratking": {
+   "home_zh": "纽约地下的老鼠聚居地沃伦斯",
+   "home_en": "The New York Warrens",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:ratking::New York Warrens"
+   ],
+   "also": [
+    {
+     "zh": "长岛是他要拿下的目标，不是住处",
+     "ev": [
+      "L:ratking::Long Island"
+     ]
+    }
+   ],
+   "note": "官方没说现实里的具体区域"
+  },
+  "chessmaster": {
+   "home_zh": "中央公园的棋摊",
+   "home_en": "Chess tables in Central Park",
+   "area": "Central Park",
+   "certainty": "stated",
+   "ev": [
+    "C:chessmaster|gigawatt|02#01",
+    "V:chessmaster_unselect_09_hero_3d"
+   ],
+   "also": []
+  },
+  "artist": {
+   "home_zh": "12 岁移民到纽约，拿全奖读美院；住处没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "L:artist::immigrated to The Cursed Apple",
+    "L:artist::full ride to art school"
+   ],
+   "also": [
+    {
+     "zh": "在公园写生",
+     "ev": [
+      "C:artist|chessmaster|02#01"
+     ]
+    },
+    {
+     "zh": "作品进过现代艺术博物馆学生展",
+     "ev": [
+      "L:artist::MOMA'S prestigious"
+     ]
+    }
+   ],
+   "note": "官方没说现实里的具体区域"
+  },
+  "nurse": {
+   "home_zh": "马布尔山附身科病房（工作地）",
+   "home_en": "Marble Hill Possession Ward",
+   "area": "Marble Hill",
+   "certainty": "stated",
+   "ev": [
+    "L:nurse::Marble Hill Possession Ward"
+   ],
+   "note": "是上班处，自己住哪没说",
+   "also": []
+  },
+  "baba": {
+   "home_zh": "整天守在中央公园长椅喂鸽子；家是一套租金管制公寓（街区没说）",
+   "home_en": "Central Park; a rent-controlled apartment",
+   "area": "Central Park",
+   "certainty": "stated",
+   "ev": [
+    "L:baba::Central Park Pigeon Lady",
+    "V:baba_select_04_hero_3d"
+   ],
+   "also": [
+    {
+     "zh": "苏荷女巫团",
+     "ev": [
+      "V:baba_unselect_02_hero_3d"
+     ]
+    }
+   ]
+  }
+ },
+ "npcs": {
+  "shelly": {
+   "home_zh": "废品场的家（和比波普同住）",
+   "home_en": "Scrap yard",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:bebop::widowed junk yard attendant",
+    "N:oath::isn't taking visitors"
+   ],
+   "note": "废品场在哪个区没说；官方没说现实里的具体区域",
+   "also": []
+  },
+  "johann_jr": {
+   "home_zh": "纽约的医生，诊所和住处没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "W:Johann_Geist_Jr.::born in New York"
+   ],
+   "also": [],
+   "note": "官方没说现实里的具体区域"
+  },
+  "oathkeeper": {
+   "home_zh": "封在盖斯特夫人的手臂里，跟着她走",
+   "home_en": "Bound in Lady Geist’s arm",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "V:doorman_power4_on_ghost_short_ability_3d",
+    "N:oath::Long ago, the Tome was used to conjure Oathkeeper"
+   ],
+   "note": "位置随盖斯特夫人；她的公寓街区没说",
+   "also": []
+  },
+  "johann": {
+   "home_zh": "已故德国画家；画作在现代艺术博物馆办专展",
+   "home_en": "",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "V:newscaster_headline_69_newscaster"
+   ],
+   "also": [
+    {
+     "zh": "现代艺术博物馆专展",
+     "ev": [
+      "V:newscaster_headline_69_newscaster"
+     ]
+    }
+   ],
+   "note": "官方没说现实里的具体区域"
+  },
+  "maximilian": {
+   "home_zh": "菲尔法克斯实业掌门，公司和住宅位置没说",
+   "home_en": "Fairfax Industries",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "also": [
+    {
+     "zh": "给纽约的孤儿院捐过钱",
+     "ev": [
+      "V:newscaster_seasonal_headline_04_newscaster"
+     ]
+    }
+   ]
+  },
+  "hank": {
+   "home_zh": "自己开的耶洗别台球厅",
+   "home_en": "Jezebel's",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "C:inferno|viscous|02#05"
+   ],
+   "note": "店的街区没说；wiki 说是旧教堂改建",
+   "also": []
+  },
+  "sophia": {
+   "home_zh": "西班牙哈莱姆的阿若悠家",
+   "home_en": "Arroyo home",
+   "area": "Spanish Harlem",
+   "certainty": "implied",
+   "ev": [
+    "L:tengu::The little one, Sophia",
+    "L:tengu::free Spanish Harlem"
+   ],
+   "note": "依据：她是阿若悠家的孩子",
+   "also": [
+    {
+     "zh": "哥伦比亚学院上课（奇能的学生）",
+     "ev": [
+      "C:dynamo|tengu|02#01"
+     ]
+    },
+    {
+     "zh": "在灵魅手下打工",
+     "ev": [
+      "C:viper|tengu|03#05"
+     ]
+    }
+   ]
+  },
+  "carlos": {
+   "home_zh": "西班牙哈莱姆",
+   "home_en": "Spanish Harlem",
+   "area": "Spanish Harlem",
+   "certainty": "implied",
+   "ev": [
+    "C:punkgoat|tengu|01#03",
+    "L:tengu::Arroyo's took Ivy home"
+   ],
+   "note": "依据：社区组织者，阿若悠一家之主",
+   "also": []
+  },
+  "mendoza": {
+   "home_zh": "被赶出西班牙哈莱姆，现在藏身处不明",
+   "home_en": "Driven out of Spanish Harlem",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "also": [
+    {
+     "zh": "原地盘：西班牙哈莱姆",
+     "ev": [
+      "V:newscaster_headline_60_newscaster"
+     ]
+    },
+    {
+     "zh": "视觉小说里发现他没离开纽约",
+     "ev": [
+      "N:ivy::He said he was going to leave New York"
+     ]
+    }
+   ]
+  },
+  "troubadour": {
+   "home_zh": "四处游荡，据信正往纽约去",
+   "home_en": "",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "L:astro::Troubadour is travelling to New York"
+   ],
+   "also": [
+    {
+     "zh": "在伊利诺伊州马库姆行凶",
+     "ev": [
+      "V:astro_kill_familiar_01_hero_3d",
+      "L:astro::Troubadour"
+     ]
+    }
+   ],
+   "note": "官方没说现实里的具体区域"
+  },
+  "murphy": {
+   "home_zh": "纽约警察局的办公室",
+   "home_en": "NYPD precinct",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "N:holliday::I'm here to speak with Captain Murphy"
+   ],
+   "note": "哪个分局没说；官方没说现实里的具体区域",
+   "also": []
+  },
+  "marlowe": {
+   "home_zh": "OSIC 纽约办公室",
+   "home_en": "OSIC New York office",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "N:holliday::Agent Marlowe, OSIC",
+    "V:newscaster_headline_57_newscaster"
+   ],
+   "also": [],
+   "note": "官方没说现实里的具体区域"
+  },
+  "lich": {
+   "home_zh": "一只断手，从范科特兰公园的铅盒里挖出来，现在跟着格瑞墓",
+   "home_en": "Lead-lined box in Van Cortlandt Park",
+   "area": "Van Cortlandt Park",
+   "certainty": "stated",
+   "ev": [
+    "L:necro::buried in Van Cortlandt Park",
+    "C:necro|krill|03#02"
+   ],
+   "note": "公园在 Bronx 是现实地理，官方只说公园名",
+   "also": []
+  },
+  "bryce": {
+   "home_zh": "被赶出家门后下落不明",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "note": "L 只说他被赶出苏荷这家人的家门",
+   "also": []
+  },
+  "hathorne": {
+   "home_zh": "要来纽约演讲（哥伦比亚学院），常住地没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "note": "只有来访，没有住处",
+   "also": [
+    {
+     "zh": "哥伦比亚学院的演讲",
+     "ev": [
+      "C:dynamo|hornet|03#03"
+     ]
+    }
+   ]
+  },
+  "talon_family": {
+   "home_zh": "死于自家房子的火灾，房子在哪没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "note": "官方没有任何地点说法",
+   "also": []
+  },
+  "marla": {
+   "home_zh": "和奇能的家，街区没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "L:dynamo::Columbia College",
+    "C:dynamo|chrono|02#03"
+   ],
+   "note": "依据：丈夫在哥伦比亚学院任教，两人一起逛展",
+   "also": []
+  },
+  "dion": {
+   "home_zh": "巴隆妮斯酒店（装在瓶子里，蜃景有时随身带）",
+   "home_en": "The Baroness Hotel",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "V:mirage_kill_doorman_03_hero_3d",
+    "V:newscaster_headline_51_newscaster"
+   ],
+   "note": "依据：蜃景说退房她会失望；官方没说现实里的具体区域",
+   "also": [],
+   "map_zh": "百老汇线的巴隆妮斯酒店"
+  },
+  "adversary": {
+   "home_zh": "深海秘境",
+   "home_en": "The Deep",
+   "area": "百慕大三角",
+   "certainty": "stated",
+   "ev": [
+    "V:patron_female_ally_viscous_start_05_announcer"
+   ],
+   "also": []
+  },
+  "yamato_bro": {
+   "home_zh": "已故，死于日本的叛乱",
+   "home_en": "",
+   "area": "日本",
+   "certainty": "stated",
+   "ev": [
+    "L:yamato::守るために命を落とし"
+   ],
+   "also": []
+  },
+  "lenny": {
+   "home_zh": "康尼岛杂耍班",
+   "home_en": "Coney Island Side Show",
+   "area": "Coney Island",
+   "certainty": "stated",
+   "ev": [
+    "L:unicorn::Blockhead Lenny"
+   ],
+   "also": [
+    {
+     "zh": "在熊坑挨过劳什的打",
+     "ev": [
+      "V:unicorn_kill_lash_02_hero_3d"
+     ]
+    }
+   ]
+  },
+  "coney_family": {
+   "home_zh": "康尼岛杂耍班",
+   "home_en": "Coney Island Side Show",
+   "area": "Coney Island",
+   "certainty": "stated",
+   "ev": [
+    "L:unicorn::Coney Island Side Show",
+    "L:unicorn::Blockhead Lenny"
+   ],
+   "also": []
+  },
+  "mikhail": {
+   "home_zh": "北伊克斯亚",
+   "home_en": "North Ixia",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:fencer::North Ixia"
+   ],
+   "also": [],
+   "map_zh": "北伊克斯亚（异域，纽约以外）",
+   "note": "官方没说现实里的具体区域"
+  },
+  "pardoner": {
+   "home_zh": "纽约血族子爵，宅邸没说",
+   "home_en": "Viscount of New York",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "V:shiv_kill_vampirebat_02_hero_3d",
+    "C:drifter|vampirebat|02#03"
+   ],
+   "note": "依据：他是纽约男爵领的子爵；官方没说现实里的具体区域",
+   "also": []
+  },
+  "mira": {
+   "home_zh": "多半是拜克斯特协会的人，在哪没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "note": "官方没有任何地点说法",
+   "also": []
+  },
+  "julian": {
+   "home_zh": "诛邪者的同僚，眼下被附身，人在哪没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "also": [
+    {
+     "zh": "几年前在黑堡和奇能聊过",
+     "ev": [
+      "C:priest|dynamo|01#01"
+     ]
+    }
+   ]
+  },
+  "ettrick": {
+   "home_zh": "开尔文回纽约后找不到他",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "note": "官方没有任何地点说法",
+   "also": []
+  },
+  "savannah": {
+   "home_zh": "已故，亡魂和亨利在一起上场",
+   "home_en": "",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "W:Sinclair__Lore::well-known in New York"
+   ],
+   "note": "同无双魔术师；官方没说现实里的具体区域",
+   "also": []
+  },
+  "tome": {
+   "home_zh": "在亚伯兰手上（事务所和公寓）",
+   "home_en": "With Detective Abrams",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:atlas::found The Tome sitting"
+   ],
+   "also": [],
+   "note": "官方没说现实里的具体区域"
+  },
+  "victor_creator": {
+   "home_zh": "创造者身份不明",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "note": "官方没有任何地点说法",
+   "also": []
+  },
+  "violet_parents": {
+   "home_zh": "和阿紫断联三年，人在哪没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "note": "官方没有任何地点说法",
+   "also": []
+  },
+  "warden_parents": {
+   "home_zh": "星际大门打开时住在纽约一带",
+   "home_en": "",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "L:warden::Warden's parents realized",
+    "V:warden_select_02_hero_3d"
+   ],
+   "note": "依据：沃督说家族没守住这座城；wiki 写明住纽约；官方没说现实里的具体区域",
+   "also": []
+  },
+  "volker": {
+   "home_zh": "派驻永寂黑渊（已死），地牢位置没说",
+   "home_en": "Lost Whisper",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "C:nurse|gigawatt|01#01",
+    "C:nurse|gigawatt|01#04",
+    "W:Lost_Whisper::was stationed to work in Lost Whisper"
+   ],
+   "note": "派驻地来自 wiki；现实位置没说；官方没说现实里的具体区域",
+   "also": []
+  },
+  "mildred": {
+   "home_zh": "婆婆的死对头，住哪没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "note": "官方没有任何地点说法",
+   "also": []
+  },
+  "kelvin_team": {
+   "home_zh": "死在北极",
+   "home_en": "The Arctic",
+   "area": "北极",
+   "certainty": "stated",
+   "ev": [
+    "V:vampirebat_kill_kelvin_05_hero_3d"
+   ],
+   "also": []
+  },
+  "dealer": {
+   "home_zh": "麦迪逊大道的奇物店",
+   "home_en": "Madison Avenue curio shop",
+   "area": "Madison Avenue",
+   "certainty": "implied",
+   "ev": [
+    "V:newscaster_headline_38_newscaster"
+   ],
+   "note": "依据：头条没点名，只说是麦迪逊大道奇物店主；wiki 认定是他",
+   "also": [
+    {
+     "zh": "对战里到处摆摊",
+     "ev": [
+      "V:shopkeeper_hotdog_buy_early_01_shopkeeper"
+     ]
+    }
+   ]
+  },
+  "urn": {
+   "home_zh": "市政巫政厅的差事，在街上等人搬运",
+   "home_en": "",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "V:spirit_jar_holder_stalls_ratking_03_idol"
+   ],
+   "note": "依据：台词里和市政巫政厅打交道；官方没说现实里的具体区域",
+   "also": []
+  },
+  "kinkaid": {
+   "home_zh": "《纽约神谕报》记者，华夫饼店交换线索（视觉小说）",
+   "home_en": "The New York Oracle",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "N:holliday::Deep Conversations At The Waffle House",
+    "V:newscaster_seasonal_headline_16_newscaster"
+   ],
+   "note": "报社身份见 wiki 和新闻播报；地点按华夫饼店支线推断；官方没说现实里的具体区域",
+   "also": []
+  },
+  "nick_tsai": {
+   "home_zh": "小时候在亥芮护士的病房当过病人，现在住哪没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "also": [
+    {
+     "zh": "马布尔山附身科病房（旧病人）",
+     "ev": [
+      "C:artist|nurse|01#07"
+     ]
+    }
+   ]
+  },
+  "molenzo": {
+   "home_zh": "现在住哪没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "note": "依据：这是旧事发生地",
+   "also": [
+    {
+     "zh": "长岛，被蝰邪捅的旧事发生地",
+     "ev": [
+      "V:viper_upgrade_power1_09_hero_3d"
+     ]
+    },
+    {
+     "zh": "坐过牢",
+     "ev": [
+      "C:yamato|viper|03#03"
+     ]
+    }
+   ]
+  },
+  "paige_parents": {
+   "home_zh": "苏荷的珍本书店 Little Alexandria",
+   "home_en": "Little Alexandria",
+   "area": "SoHo",
+   "certainty": "stated",
+   "ev": [
+    "C:bookworm|atlas|02#01"
+   ],
+   "also": []
+  },
+  "seven_lover": {
+   "home_zh": "柒的旧恋人，身份和去向都没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "note": "官方没有任何地点说法",
+   "also": []
+  },
+  "hidden_king": {
+   "home_zh": "地狱厨房一间钉死的公寓（宣传文案里的意象）；对战时他的基地像废弃工厂",
+   "home_en": "A boarded-up apartment in Hell’s Kitchen",
+   "area": "Hell's Kitchen",
+   "certainty": "implied",
+   "ev": [
+    "W:Hidden_King::boarded-up apartment in Hell’s Kitchen"
+   ],
+   "note": "出自官方更新页的宣传意象，经 wiki 转引，不是设定里的住址；他尚未降临",
+   "also": []
+  },
+  "archmother": {
+   "home_zh": "尚未降临；更新页把她和玻璃钢铁高楼连在一起，没点地名",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "also": [
+    {
+     "zh": "对战基地是一座新古典风的博物馆",
+     "ev": [
+      "W:Cursed_Apple::blue-themed museum"
+     ]
+    }
+   ]
+  }
+ },
+ "orgs": {
+  "osic": {
+   "home_zh": "纽约新设的办公室",
+   "home_en": "New York office",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "V:newscaster_headline_57_newscaster"
+   ],
+   "also": [],
+   "note": "官方没说现实里的具体区域"
+  },
+  "baxter": {
+   "home_zh": "国际猎魔组织，总部没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "also": [
+    {
+     "zh": "在北美各地办案",
+     "ev": [
+      "L:shiv::travels across North America"
+     ]
+    },
+    {
+     "zh": "处理过巴隆妮斯酒店的麻烦",
+     "ev": [
+      "C:doorman|orion|02#02"
+     ]
+    }
+   ]
+  },
+  "fairfax": {
+   "home_zh": "总部位置没说；纽约广场上立着公司雕像",
+   "home_en": "",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "also": [
+    {
+     "zh": "老厂区：约克线的 Old Fairfax Factories",
+     "ev": [
+      "S:cityneversleeps"
+     ]
+    },
+    {
+     "zh": "Plaza 街区的巨型雕像",
+     "ev": [
+      "W:Cursed_Apple::massive Fairfax Industries statue"
+     ]
+    },
+    {
+     "zh": "Cadenza 岛曾归公司所有",
+     "ev": [
+      "V:newscaster_headline_78_newscaster"
+     ]
+    }
+   ]
+  },
+  "foh": {
+   "home_zh": "宣布在纽约集会，总部没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "V:newscaster_headline_64_newscaster"
+   ],
+   "also": [],
+   "note": "官方没说现实里的具体区域"
+  },
+  "mendoza_syndicate": {
+   "home_zh": "原盘踞西班牙哈莱姆，已被赶走",
+   "home_en": "Spanish Harlem",
+   "area": "Spanish Harlem",
+   "certainty": "stated",
+   "ev": [
+    "V:newscaster_headline_60_newscaster"
+   ],
+   "also": []
+  },
+  "seventh_moon": {
+   "home_zh": "起家在日本，在纽约重建，据点没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:yamato::日本からアメリカへと",
+    "C:yamato|tengu|03#01"
+   ],
+   "also": [
+    {
+     "zh": "日本老家",
+     "ev": [
+      "L:yamato::日本"
+     ]
+    }
+   ],
+   "note": "官方没说现实里的具体区域"
+  },
+  "paradox_org": {
+   "home_zh": "没有固定地址，靠快闪博物馆露面",
+   "home_en": "Pop-up museums",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "also": [
+    {
+     "zh": "快闪博物馆",
+     "ev": [
+      "L:chrono::pop-up museums"
+     ]
+    }
+   ]
+  },
+  "tunnel_rats": {
+   "home_zh": "纽约各区之间的地下隧道网",
+   "home_en": "Tunnel network between the boroughs",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:krill::between the boroughs"
+   ],
+   "also": [],
+   "note": "官方没说现实里的具体区域"
+  },
+  "ratannia": {
+   "home_zh": "计划建在长岛，还没建成",
+   "home_en": "Long Island",
+   "area": "Long Island",
+   "certainty": "stated",
+   "ev": [
+    "V:ratking_select_08_hero_3d"
+   ],
+   "also": [
+    {
+     "zh": "现在的老鼠在沃伦斯",
+     "ev": [
+      "L:ratking::New York Warrens"
+     ]
+    }
+   ]
+  },
+  "coven": {
+   "home_zh": "市政机构，在苏荷开着流浪使魔收容所",
+   "home_en": "Shelter in SoHo",
+   "area": "SoHo",
+   "certainty": "stated",
+   "ev": [
+    "V:newscaster_seasonal_headline_22_newscaster"
+   ],
+   "note": "SoHo 是它的收容所；办公地没说",
+   "also": []
+  },
+  "soho_coven": {
+   "home_zh": "苏荷区",
+   "home_en": "SoHo",
+   "area": "SoHo",
+   "certainty": "stated",
+   "ev": [
+    "V:baba_unselect_02_hero_3d",
+    "C:baba|atlas|01#03"
+   ],
+   "also": []
+  },
+  "oracle": {
+   "home_zh": "纽约的报纸；游戏里大楼对着时代广场",
+   "home_en": "New York Oracle building",
+   "area": "Times Square",
+   "certainty": "implied",
+   "ev": [
+    "W:The_New_York_Oracle::facing Times Square"
+   ],
+   "note": "依据：wiki 对地图建筑的描述",
+   "also": []
+  },
+  "venators": {
+   "home_zh": "梵蒂冈认可的教团，外派各地",
+   "home_en": "Vatican",
+   "area": "梵蒂冈",
+   "certainty": "stated",
+   "ev": [
+    "L:priest::Vatican-sanctioned"
+   ],
+   "also": []
+  },
+  "vampires": {
+   "home_zh": "各男爵领；纽约由子爵管，长老们被称作“新阿姆斯特丹的长老”",
+   "home_en": "Elders of New Amsterdam",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "V:drifter_select_06_hero_3d",
+    "V:vampirebat_select_10_hero_3d"
+   ],
+   "also": [],
+   "note": "官方没说现实里的具体区域"
+  },
+  "ixia_north": {
+   "home_zh": "异域空间伊克斯亚北部",
+   "home_en": "North Ixia",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:fencer::North Ixia"
+   ],
+   "also": [],
+   "map_zh": "北伊克斯亚（异域，纽约以外）",
+   "note": "官方没说现实里的具体区域"
+  },
+  "ixia_south": {
+   "home_zh": "异域空间伊克斯亚南部，已并入美国",
+   "home_en": "South Ixia",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "V:newscaster_headline_63_newscaster"
+   ],
+   "also": [],
+   "map_zh": "南伊克斯亚（异域，纽约以外）",
+   "note": "官方没说现实里的具体区域"
+  },
+  "djinn": {
+   "home_zh": "想买下怀俄明一部分建国；使团在纽约谈判",
+   "home_en": "",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:mirage::Wyoming",
+    "V:newscaster_headline_51_newscaster"
+   ],
+   "also": [],
+   "note": "官方没说现实里的具体区域"
+  },
+  "blackmore": {
+   "home_zh": "纽约的贵族学校，多半在曼哈顿",
+   "home_en": "Blackmore Academy",
+   "area": "Manhattan",
+   "certainty": "implied",
+   "ev": [
+    "L:fencer::Blackmore Academy",
+    "V:krill_kill_fencer_04_hero_3d"
+   ],
+   "note": "依据：莫克双雄称它专出曼哈顿顶级自恋狂",
+   "also": []
+  },
+  "umbria": {
+   "home_zh": "格林威治线上的大学",
+   "home_en": "Umbria University",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "S:cityneversleeps"
+   ],
+   "note": "位置来自官方更新页导览；官方没说现实里的具体区域",
+   "also": [],
+   "map_zh": "格林威治线（绿）"
+  },
+  "columbia": {
+   "home_zh": "纽约的学院，校区位置没说",
+   "home_en": "Columbia College",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "L:dynamo::Columbia College"
+   ],
+   "also": [],
+   "note": "官方没说现实里的具体区域"
+  },
+  "baroness": {
+   "home_zh": "百老汇线旁的酒店",
+   "home_en": "The Baroness Hotel",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "W:Baroness_Hotel::located on Broadway"
+   ],
+   "note": "wiki 另说外形参照 Plaza Hotel，那是设计原型不是地址；官方没说现实里的具体区域",
+   "also": [],
+   "map_zh": "百老汇线"
+  },
+  "jezebels": {
+   "home_zh": "旧教堂改的台球厅兼酒吧，街区没说",
+   "home_en": "Jezebel's Billiards Hall",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "C:kelvin|inferno|01#01"
+   ],
+   "also": []
+  },
+  "coney": {
+   "home_zh": "康尼岛",
+   "home_en": "Coney Island",
+   "area": "Coney Island",
+   "certainty": "stated",
+   "ev": [
+    "L:unicorn::Coney Island Side Show"
+   ],
+   "also": []
+  },
+  "marblehill": {
+   "home_zh": "马布尔山",
+   "home_en": "Marble Hill",
+   "area": "Marble Hill",
+   "certainty": "stated",
+   "ev": [
+    "L:nurse::Marble Hill Possession Ward"
+   ],
+   "also": []
+  },
+  "bear_pit": {
+   "home_zh": "纽约的地下格斗场，位置没说",
+   "home_en": "Bear Pit",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "C:frank|lash|01#03"
+   ],
+   "note": "“在纽约”来自 wiki 和参赛者都在纽约；官方没说现实里的具体区域",
+   "also": []
+  },
+  "wraith_org": {
+   "home_zh": "纽约赌场，地址没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "stated",
+   "ev": [
+    "L:wraith::New York gambling scene"
+   ],
+   "also": [],
+   "note": "官方没说现实里的具体区域"
+  },
+  "nypd": {
+   "home_zh": "纽约市",
+   "home_en": "NYPD",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "N:holliday::I'm here to speak with Captain Murphy"
+   ],
+   "also": [],
+   "note": "官方没说现实里的具体区域"
+  },
+  "lost_whisper": {
+   "home_zh": "关押最危险术士的地牢，位置没说",
+   "home_en": "Lost Whisper",
+   "area": null,
+   "certainty": "unknown",
+   "ev": [],
+   "note": "常被认为和苏格兰场有关，但地点没有明说",
+   "also": []
+  },
+  "the_deep": {
+   "home_zh": "百慕大三角海底",
+   "home_en": "The Deep",
+   "area": "百慕大三角",
+   "certainty": "stated",
+   "ev": [
+    "L:viscous::Bermuda Triangle"
+   ],
+   "also": []
+  },
+  "arroyos": {
+   "home_zh": "西班牙哈莱姆",
+   "home_en": "Spanish Harlem",
+   "area": "Spanish Harlem",
+   "certainty": "stated",
+   "ev": [
+    "L:tengu::free Spanish Harlem",
+    "L:tengu::Arroyo's took Ivy home"
+   ],
+   "also": []
+  },
+  "warden_family": {
+   "home_zh": "守着纽约的炼金世家，宅子没说",
+   "home_en": "",
+   "area": null,
+   "certainty": "implied",
+   "ev": [
+    "L:warden::When the portal opened in Central Park",
+    "V:warden_select_02_hero_3d"
+   ],
+   "also": [],
+   "note": "官方没说现实里的具体区域"
+  }
+ },
+ "city": [
+  {
+   "zh": "上城",
+   "en": "Uptown",
+   "where": "百老汇线（蓝），顺序 Uptown、Times Square、Downtown",
+   "ev": [
+    "S:cityneversleeps"
+   ]
+  },
+  {
+   "zh": "时代广场",
+   "en": "Times Square",
+   "where": "百老汇线（蓝），顺序 Uptown、Times Square、Downtown",
+   "ev": [
+    "S:cityneversleeps"
+   ]
+  },
+  {
+   "zh": "下城",
+   "en": "Downtown",
+   "where": "百老汇线（蓝），顺序 Uptown、Times Square、Downtown",
+   "ev": [
+    "S:cityneversleeps"
+   ]
+  },
+  {
+   "zh": "百老汇",
+   "en": "Broadway",
+   "where": "中路蓝线",
+   "ev": [
+    "V:patron_male_broadway_attacked_01_announcer"
+   ]
+  },
+  {
+   "zh": "格林威治",
+   "en": "Greenwich",
+   "where": "绿线",
+   "ev": [
+    "V:patron_male_greenwich_attacked_01_announcer",
+    "S:cityneversleeps"
+   ]
+  },
+  {
+   "zh": "约克线",
+   "en": "York",
+   "where": "黄线",
+   "ev": [
+    "S:cityneversleeps"
+   ]
+  },
+  {
+   "zh": "昂布里亚大学",
+   "en": "Umbria University",
+   "where": "格林威治线",
+   "ev": [
+    "S:cityneversleeps"
+   ]
+  },
+  {
+   "zh": "中央公园",
+   "en": "Central Park",
+   "where": "格林威治线；第一次涡旋在这里开门",
+   "ev": [
+    "S:cityneversleeps",
+    "L:warden::portal opened in Central Park"
+   ]
+  },
+  {
+   "zh": "绞刑榆树",
+   "en": "Hangman's Elm",
+   "where": "格林威治线中央公园段",
+   "ev": [
+    "S:cityneversleeps"
+   ]
+  },
+  {
+   "zh": "褐石老宅区",
+   "en": "The Brownstones",
+   "where": "格林威治线",
+   "ev": [
+    "S:cityneversleeps"
+   ]
+  },
+  {
+   "zh": "老菲尔法克斯工厂",
+   "en": "Old Fairfax Factories",
+   "where": "约克线",
+   "ev": [
+    "S:cityneversleeps"
+   ]
+  },
+  {
+   "zh": "证券交易所",
+   "en": "Stock Exchange",
+   "where": "约克线",
+   "ev": [
+    "S:cityneversleeps"
+   ]
+  },
+  {
+   "zh": "海港码头",
+   "en": "Seaport Dock",
+   "where": "约克线，17 号码头一带的船",
+   "ev": [
+    "S:cityneversleeps"
+   ]
+  },
+  {
+   "zh": "剧院区",
+   "en": "Theater",
+   "where": "四个街区之一；绿线旁、源祖一侧",
+   "ev": [
+    "S:cityneversleeps",
+    "W:Cursed_Apple::contained within a large theater"
+   ]
+  },
+  {
+   "zh": "唐人街",
+   "en": "Chinatown",
+   "where": "四个街区之一；绿线旁、隐王一侧，有钟楼",
+   "ev": [
+    "S:cityneversleeps",
+    "W:Cursed_Apple::Bell Tower"
+   ]
+  },
+  {
+   "zh": "闹鬼空地",
+   "en": "Haunted Lot",
+   "where": "四个街区之一；约克线旁、隐王一侧，有篮球场",
+   "ev": [
+    "S:cityneversleeps",
+    "W:Cursed_Apple::there is a basketball court"
+   ]
+  },
+  {
+   "zh": "广场区",
+   "en": "Plaza",
+   "where": "四个街区之一；源祖一侧，菲尔法克斯雕像和下沉广场",
+   "ev": [
+    "S:cityneversleeps",
+    "W:Cursed_Apple::Sunken Plaza"
+   ]
+  },
+  {
+   "zh": "幸运龙招牌",
+   "en": "Lucky Dragon",
+   "where": "唐人街钟楼下",
+   "ev": [
+    "W:Rem::Lucky Dragon"
+   ]
+  },
+  {
+   "zh": "巴隆妮斯酒店",
+   "en": "The Baroness Hotel",
+   "where": "百老汇线，源祖方蓝线守卫旁",
+   "ev": [
+    "W:Baroness_Hotel::located on Broadway"
+   ]
+  },
+  {
+   "zh": "耶洗别台球厅",
+   "en": "Jezebel's",
+   "where": "街区没说",
+   "ev": [
+    "C:inferno|viscous|02#05"
+   ]
+  },
+  {
+   "zh": "Little Alexandria 珍本书店",
+   "en": "Little Alexandria",
+   "where": "苏荷",
+   "ev": [
+    "C:bookworm|atlas|02#01"
+   ]
+  },
+  {
+   "zh": "巫师之袖纹身店",
+   "en": "The Wizard's Sleeve",
+   "where": "苏荷（婆婆推荐给维克多）",
+   "ev": [
+    "C:baba|frank|02#03"
+   ]
+  },
+  {
+   "zh": "苏荷使魔猫咖",
+   "en": "Soho cat café",
+   "where": "苏荷",
+   "ev": [
+    "V:newscaster_headline_73_newscaster"
+   ]
+  },
+  {
+   "zh": "苏荷使魔收容所",
+   "en": "Soho familiar shelter",
+   "where": "苏荷，市政巫政厅开的",
+   "ev": [
+    "V:newscaster_seasonal_headline_22_newscaster"
+   ]
+  },
+  {
+   "zh": "切尔西的闹鬼旅馆",
+   "en": "Haunted Chelsea hotel",
+   "where": "头条里写 chelsea hotel",
+   "ev": [
+    "V:newscaster_headline_28_newscaster"
+   ]
+  },
+  {
+   "zh": "布朗克斯",
+   "en": "Bronx",
+   "where": "黑市仪式材料被查",
+   "ev": [
+    "V:newscaster_headline_30_newscaster"
+   ]
+  },
+  {
+   "zh": "哈莱姆",
+   "en": "Harlem",
+   "where": "小学生把法器当烟灰缸做",
+   "ev": [
+    "V:newscaster_headline_41_newscaster"
+   ]
+  },
+  {
+   "zh": "西班牙哈莱姆",
+   "en": "Spanish Harlem",
+   "where": "青藤和阿若悠家的街区",
+   "ev": [
+    "L:tengu::Spanish Harlem"
+   ]
+  },
+  {
+   "zh": "中城",
+   "en": "Midtown",
+   "where": "格瑞墓家的顶层公寓",
+   "ev": [
+    "C:unicorn|necro|02#02"
+   ]
+  },
+  {
+   "zh": "地狱厨房",
+   "en": "Hell's Kitchen",
+   "where": "哈雷黛的廉价旅馆",
+   "ev": [
+    "C:doorman|astro|01#02"
+   ]
+  },
+  {
+   "zh": "麦迪逊大道",
+   "en": "Madison Avenue",
+   "where": "奇物店",
+   "ev": [
+    "V:newscaster_headline_38_newscaster"
+   ]
+  },
+  {
+   "zh": "马布尔山",
+   "en": "Marble Hill",
+   "where": "附身科病房",
+   "ev": [
+    "L:nurse::Marble Hill Possession Ward"
+   ]
+  },
+  {
+   "zh": "范科特兰公园",
+   "en": "Van Cortlandt Park",
+   "where": "墓地里埋着巫妖之手",
+   "ev": [
+    "L:necro::Van Cortlandt Park"
+   ]
+  },
+  {
+   "zh": "三一教堂",
+   "en": "Trinity Church",
+   "where": "格瑞墓要去办事；头条担心是亡灵定时炸弹",
+   "ev": [
+    "V:necro_unselect_08_hero_3d",
+    "V:newscaster_headline_53_newscaster"
+   ]
+  },
+  {
+   "zh": "康尼岛",
+   "en": "Coney Island",
+   "where": "杂耍班所在地",
+   "ev": [
+    "L:unicorn::Coney Island Side Show"
+   ]
+  },
+  {
+   "zh": "康尼岛飓风过山车",
+   "en": "Coney Island Cyclone",
+   "where": "有死灵法师在这收集恐惧被捕",
+   "ev": [
+    "V:newscaster_headline_46_newscaster"
+   ]
+  },
+  {
+   "zh": "雷克斯岛监狱",
+   "en": "Rikers",
+   "where": "蝰邪的常住地",
+   "ev": [
+    "C:yamato|viper|03#01"
+   ]
+  },
+  {
+   "zh": "31 号码头",
+   "en": "Pier 31",
+   "where": "那里干活的人记恨炽焱",
+   "ev": [
+    "V:necro_kill_inferno_04_hero_3d"
+   ]
+  },
+  {
+   "zh": "大都会博物馆",
+   "en": "The MET",
+   "where": "异域文物展；开尔文带回的文物在此",
+   "ev": [
+    "V:newscaster_headline_24_newscaster"
+   ]
+  },
+  {
+   "zh": "现代艺术博物馆",
+   "en": "Museum of Modern Art",
+   "where": "约翰·盖斯特专展",
+   "ev": [
+    "V:newscaster_headline_69_newscaster"
+   ]
+  },
+  {
+   "zh": "洛克菲勒广场",
+   "en": "Rockefeller Plaza",
+   "where": "大家拿它笑开尔文的冰",
+   "ev": [
+    "V:kelvin_upgrade_power3_07_hero_3d"
+   ]
+  },
+  {
+   "zh": "Park 上的末日预言者",
+   "en": "Doomsayer on Park",
+   "where": "台词只说 on Park，是公园大道还是公园里没法确定",
+   "ev": [
+    "C:baba|punkgoat|02#04"
+   ]
+  },
+  {
+   "zh": "布鲁克林大桥",
+   "en": "Brooklyn Bridge",
+   "where": "哈雷黛没空去的景点",
+   "ev": [
+    "C:bookworm|astro|02#04"
+   ]
+  },
+  {
+   "zh": "Dana 牛排店",
+   "en": "Dana's Steak Shrine",
+   "where": "哈雷黛没空去的地方",
+   "ev": [
+    "C:bookworm|astro|02#04"
+   ]
+  },
+  {
+   "zh": "B 线地铁",
+   "en": "B line",
+   "where": "头条称停运，原因不明",
+   "ev": [
+    "V:newscaster_headline_47_newscaster"
+   ]
+  },
+  {
+   "zh": "长岛",
+   "en": "Long Island",
+   "where": "鼠王要拿下建国",
+   "ev": [
+    "V:ratking_select_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "黑堡",
+   "en": "Black Château",
+   "where": "位置没说",
+   "ev": [
+    "C:priest|dynamo|01#01"
+   ]
+  },
+  {
+   "zh": "布鲁克林",
+   "en": "Brooklyn",
+   "where": "头条里的数学老师",
+   "ev": [
+    "V:newscaster_headline_84_newscaster"
+   ]
+  },
+  {
+   "zh": "自由岛",
+   "en": "Liberty Island",
+   "where": "游客去处",
+   "ev": [
+    "V:krill_kill_astro_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "洛克菲勒中心",
+   "en": "Rockefeller Center",
+   "where": "同洛克菲勒广场的梗",
+   "ev": [
+    "V:doorman_enemy_kelvin_kill_on_ice_path_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "华夫饼店",
+   "en": "Waffle House",
+   "where": "哈雷黛和记者交换线索的地方（视觉小说）",
+   "ev": [
+    "N:holliday::Deep Conversations At The Waffle House"
+   ]
+  },
+  {
+   "zh": "广场区铜牛",
+   "en": "Plaza bull statue",
+   "where": "Plaza 街区一角（对照现实的华尔街铜牛是 wiki 的解读）",
+   "ev": [
+    "W:Storyline::large statue of a bull"
+   ]
+  }
+ ]
+}

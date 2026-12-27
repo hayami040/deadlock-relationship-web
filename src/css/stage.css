@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#0a0c0c;color:#F3E7CF;font:500 16px/1.7 "Zh Serif","Songti SC",serif;overflow:hidden;-webkit-text-size-adjust:100%}
+:lang(zh){text-autospace:normal;text-spacing-trim:trim-start;font-synthesis-style:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+#stage{position:fixed;inset:0;overflow:hidden;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;outline:none;background:#110e0d url(assets/map/dark.webp) center/700px}
+#stage.drag{cursor:grabbing!important}
+.layer{position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0}.moving .layer,.moving .place,.moving .tag{will-change:transform}
+#gl,#fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#bg{z-index:0}#gl{z-index:1}#world{z-index:2}#veil{z-index:3}#fx{z-index:5}#top{z-index:6}.focus #gl{z-index:4}
+#veil{position:absolute;inset:0;background:#07090a;opacity:0;pointer-events:none;transition:opacity .16s}.focus #veil{opacity:.66}
+#bg img{position:absolute;display:block;max-width:none}.base{box-shadow:0 0 0 6px #050404,46px 64px 0 rgb(0 0 0/.55)}.tile{opacity:0;transition:opacity .2s}.tile.ok{opacity:1}
+/* 地名：印刷体是官方说得出在哪儿的，粉笔字是官方没说在哪条街的 */
+.place{position:absolute;white-space:nowrap;transform:translate(-50%,-50%) rotate(var(--r)) scale(var(--ls,1));height:58px;line-height:58px;padding:0 17px;font-size:var(--s);pointer-events:none}
+.place{transition:opacity .2s}.place.gone{opacity:0}.place.mini{height:38px;line-height:38px;padding:0 10px;transition:opacity .2s}.far .place.mini{opacity:0}
+.place.print{background:#E9DCC5;color:#15100f;font-family:"Zh Serif","Songti SC",serif;font-weight:900;box-shadow:5px 8px 0 rgb(0 0 0/.6)}
+.place.chalk{background:#1b1f1e;color:#f1e8d4;font-family:"Zh Hand","Kaiti SC",cursive;box-shadow:5px 8px 0 rgb(0 0 0/.6)}
+.crest{position:absolute;width:92px;height:92px;margin:-46px 0 0 -46px;transition:transform .18s cubic-bezier(.2,.9,.3,1.3)}.crest.on{z-index:25;transform:scale(var(--cs,1));transform-origin:50% 92%}.crest.on::after{content:attr(data-n);position:absolute;left:50%;bottom:100%;transform:translate(-50%,-2px);font:900 17px/1 "Zh Black","PingFang SC",sans-serif;padding:5px 8px;background:#F3E7CF;color:#15100f;white-space:nowrap;box-shadow:2px 3px 0 rgb(0 0 0/.65)}.crest.on.dn{transform-origin:50% 12%;scale:.72}.crest.on.dn::after{bottom:auto;top:100%;transform:translate(-50%,2px)}.crest svg{display:block;overflow:visible;filter:drop-shadow(4px 6px 0 rgb(0 0 0/.55))}
+/* 关系标签：贴在相关名牌边上，屏幕上保持 13px */
+.tag{position:absolute;z-index:9;font:900 13px/1.25 "Zh Black","PingFang SC",sans-serif;padding:2px 6px;background:var(--c);color:#15100f;white-space:nowrap;pointer-events:none;box-shadow:2px 3px 0 rgb(0 0 0/.65)}
+[data-side=t]>.tag{left:50%;bottom:calc(100% + 143px*(var(--pop,1) - 1) - 4px*var(--ik,1));transform:translate(-50%,0) scale(var(--ik,1));transform-origin:50% 100%}
+[data-side=b]>.tag{left:50%;top:calc(100% + 41px*(var(--pop,1) - 1) - 3px*var(--ik,1));transform:translate(-50%,0) scale(var(--ik,1));transform-origin:50% 0}
+[data-side=r]>.tag{left:calc(100% + 115px*(var(--pop,1) - 1) + 2px*var(--ik,1));top:50%;transform:translate(0,-50%) scale(var(--ik,1));transform-origin:0 50%}
+.tag.dark{color:#fff3df}.tag.minor{font-size:12px}.far .tag{text-wrap:balance;white-space:normal;width:max-content;max-width:4.6em;text-align:center;line-height:1.12}.far [data-side=b]>.tag{max-width:none;white-space:nowrap}
+.names{position:absolute;left:0;top:0;z-index:30;pointer-events:none}
+.fig{position:absolute;opacity:0;transition:opacity .25s;pointer-events:none;max-width:none}.main>.fig,#top .fig{opacity:1}
+.plate,.nplate{transition:translate .22s cubic-bezier(.2,.9,.3,1.1)}.plate.main,.nplate.main{z-index:20}
+.maelstrom{position:absolute;width:0;height:0}.maelstrom i{position:absolute;left:-190px;top:-330px;width:380px;height:380px;background:url(assets/map/swirl.webp) center/100% 100%;opacity:.5;animation:spin 46s linear infinite}.maelstrom .m2{left:-120px;top:-260px;width:240px;height:240px;opacity:.7;animation-duration:23s}.maelstrom .m3{display:none}@keyframes spin{to{transform:rotate(-360deg)}}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.001s!important;animation:none!important}}

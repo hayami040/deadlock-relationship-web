@@ -1,0 +1,1059 @@
+{
+ "code": "yamato",
+ "real_name": {
+  "en": "Kaori",
+  "zh": "香织",
+  "ev": [
+   "L:yamato::花桜梨とその兄の大和にとって",
+   "V:patron_male_ally_yamato_start_05_announcer",
+   "V:doorman_power4_on_yamato_ability_3d"
+  ]
+ },
+ "identity_zh": "流亡纽约的第七月首领，顶着亡兄的名字",
+ "life": [
+  {
+   "zh": "生在日本黑帮首领家，和哥哥大和从小就知道，父亲死后第七月归他们俩。",
+   "ev": [
+    "L:yamato::犯罪組織のボスの家に生まれた花桜梨とその兄の大和にとって"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "父亲死后，兄妹俩平起平坐地管了第七月很多年，赚了大钱，开始打算进军美国。",
+   "ev": [
+    "L:yamato::かれらは対等の立場で組織を率いて利益と成功を"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "原定计划是哥哥去美国开拓，香织留在日本坐镇。一些手下不愿意听香织指挥。",
+   "ev": [
+    "L:yamato::大和がアメリカに渡って花桜梨の",
+    "L:yamato::指揮をとるという計画を快く思わない部下たちがいたことだった",
+    "V:doorman_kill_yamato_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "手下叛变，来得又快又血腥。哥哥为了保护她丢了命，她带着几个忠心的部下逃到美国。",
+   "ev": [
+    "L:yamato::大和は花桜梨を",
+    "L:yamato::守るために命を落とし"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "来接应的人本来等的是哥哥，分不清日本人名的男女，把她叫成“大和”。她没有纠正，从此用哥哥的名字，接着做哥哥的梦。",
+   "ev": [
+    "L:yamato::会う予定となっていた男であった",
+    "L:yamato::その夢を受け継ぐことが最善の道であろうと考えたからだ"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "到纽约没多久，这是她在纽约过的第一个圣诞节。日本老家那边还有仇人在追杀她。",
+   "ev": [
+    "V:shopkeeper_hotdog_seasonal_t4_yamato_01_shopkeeper",
+    "V:patron_male_ally_yamato_start_03_announcer"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "在纽约重新拉起第七月。眼下规模还小，在岚梦嘴里只是个“帮派”，还没到 OSIC 要动手的程度。",
+   "ev": [
+    "C:yamato|haze|03#02",
+    "C:yamato|haze|03#04",
+    "V:doorman_power4_on_yamato_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "蝰邪认识一个欠第七月一百美元的人，因为这一百块被她杀了。",
+   "ev": [
+    "V:viper_select_09_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "四处跟纽约别的帮派家族挑事，想当城里唯一的黑道老大。",
+   "ev": [
+    "C:yamato|astro|03#03",
+    "C:yamato|inferno|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "拿墨菲警监的命要挟哈雷黛：你乖乖出力，他就能活。",
+   "ev": [
+    "C:yamato|astro|02#02",
+    "C:yamato|astro|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "当面命令莫克双雄替她干活，对方推说只是临时合作、想保持独立，她说“我不是在谈条件，我是在威胁你们”。",
+   "ev": [
+    "C:yamato|krill|01#01",
+    "C:yamato|krill|01#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "在打听坐过牢的莫莉·莫伦佐，说有很要紧的事必须跟她谈，没说是什么事。",
+   "ev": [
+    "C:yamato|viper|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "杀过多少人自己没数过，她说没疯到要记账，也没软弱到会记得。",
+   "ev": [
+    "C:yamato|priest|02#02"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "让第七月压过所有对手、拿下纽约，把哥哥没实现的美国梦做成。她说自己要的是留下一份基业，复仇是顺带的，该来的时候自然会来。",
+  "ev": [
+   "C:yamato|gigawatt|02#04",
+   "L:yamato::その夢を受け継ぐことが最善の道であろうと考えたからだ",
+   "V:yamato_killstreak_high_01_hero_announcer",
+   "V:patron_male_ally_yamato_start_05_announcer"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "冷酷傲慢，开口就是命令和威胁，极重家人和名号，对有本事的人才肯夸一句。",
+  "ev": [
+   "C:yamato|forge|02#05",
+   "C:yamato|kelvin|02#04",
+   "C:yamato|bebop|01#03",
+   "V:yamato_ally_dynamo_clutch_heal_03_hero_3d"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "seventh_moon",
+   "role_zh": "首领，曾和哥哥共同掌管",
+   "status": "leader",
+   "ev": [
+    "L:yamato::かれらは対等の立場で組織を率いて利益と成功を",
+    "V:patron_female_ally_yamato_start_02_announcer",
+    "V:patron_female_ally_yamato_start_05_announcer"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "atlas",
+   "score": -1,
+   "weight": 3,
+   "zh": "说亚伯兰欠她人情，理由是“我还没当场砍了你”。背地里嫌他搭话烦人，不过承认这个侦探很耐打（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|atlas|02#01",
+    "C:yamato|atlas|02#03",
+    "C:yamato|atlas|01#02",
+    "V:yamato_ally_atlas_unkillable_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": 0,
+   "weight": 3,
+   "zh": "觉得没杀过人的剑客等于拿了把没用的剑。阿波罗想拜她练剑，她说先证明你值得我花时间；杀了他又承认底子不差（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|fencer|01#03",
+    "C:yamato|fencer|02#04",
+    "V:yamato_kill_fencer_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 1,
+   "weight": 2,
+   "zh": "本来把雪莉小姐当成他的“主人”，听说是母亲后，让他好好保护家人。她也喜欢比波普打架的路数（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|bebop|01#03",
+    "C:yamato|bebop|03#03",
+    "V:yamato_ally_bebop_uppercut_towards_boss_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -2,
+   "weight": 2,
+   "zh": "张口就说比利蠢，被骂回来还是说他蠢。",
+   "ev": [
+    "C:yamato|punkgoat|01#01",
+    "C:yamato|punkgoat|01#03",
+    "V:yamato_kill_punkgoat_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -1,
+   "weight": 2,
+   "zh": "卡厉可报价想接第七月的活，她一口回绝，说用不着。杀掉卡厉可时说早看穿了她的心思（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|nano|01#01",
+    "C:yamato|nano|01#02",
+    "V:yamato_kill_nano_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": 0,
+   "weight": 2,
+   "zh": "只关心他会不会杀人，听到肯定的答案就说“好”。成了对手则骂他是肮脏的吸血鬼（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|drifter|02#03",
+    "C:yamato|drifter|02#05",
+    "V:yamato_kill_drifter_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 0,
+   "weight": 2,
+   "zh": "欺负他听不懂日语，当面说他落到今天是自己的虚荣心害的（日语台词，译文据 wiki 听写），还告诉他那不是夸奖。被他救了会认真说记着这份情。",
+   "ev": [
+    "C:yamato|dynamo|02#01",
+    "C:yamato|dynamo|02#03",
+    "V:yamato_ally_dynamo_clutch_heal_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 2,
+   "weight": 2,
+   "zh": "把灰爪当同类，说他老不是骂他。打倒他时说杀老人没什么可高兴的，称他是值得敬重的战士（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|orion|01#02",
+    "C:yamato|orion|02#03",
+    "V:yamato_kill_orion_01_hero_3d",
+    "V:yamato_kill_orion_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": -1,
+   "weight": 4,
+   "zh": "知道岚梦会进人的梦，叫她别进自己脑子。被警告有人盯着也说不在乎，还放话以后岚梦得听第七月的。私下夸过她又美又可怕（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|haze|01#01",
+    "C:yamato|haze|01#03",
+    "C:yamato|haze|02#02",
+    "V:yamato_ally_haze_big_ult_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": -1,
+   "weight": 4,
+   "zh": "瞧不起警察，用墨菲的命逼哈雷黛配合。看过她套人之后又觉得这女人值得雇来用（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|astro|02#03",
+    "C:yamato|astro|01#01",
+    "V:yamato_ally_astro_lasso_victim_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": -2,
+   "weight": 3,
+   "zh": "只把炽焱当酒保，说自己的计划是杀光敌人外加当他不存在。知道他是退出江湖的人，放话事后要烧了他的酒吧（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|inferno|01#03",
+    "C:yamato|inferno|02#02",
+    "V:yamato_kill_inferno_02_hero_3d",
+    "V:yamato_kill_inferno_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": -1,
+   "weight": 3,
+   "zh": "承认连门多萨都怕青藤，但只叫她“石像鬼”，警告她别背后捅刀，说想帮人的都是傻子。还说东哈勒姆拿到手也不错（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|tengu|01#01",
+    "C:yamato|tengu|02#01",
+    "C:yamato|tengu|02#05",
+    "C:yamato|tengu|03#02",
+    "V:yamato_kill_tengu_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 0,
+   "weight": 2,
+   "zh": "问他是不是因为太勇敢才死的。开尔文骂她残忍卑劣，她认了，说你该庆幸我今天替你杀人。",
+   "ev": [
+    "C:yamato|kelvin|01#03",
+    "C:yamato|kelvin|02#04",
+    "V:yamato_ally_kelvin_clutch_heal_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌她摆架子，几次提出帮她把那条胳膊砍下来，说真的不介意。知道她背后有守誓者（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|ghost|02#03",
+    "C:yamato|ghost|03#01",
+    "C:yamato|ghost|03#03",
+    "V:yamato_kill_ghost_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -2,
+   "weight": 2,
+   "zh": "受不了劳什的狂妄和蹩脚搭讪，威胁拿硫酸泼他的脸。嘴上仍会认可他那一脚踩得不赖。",
+   "ev": [
+    "C:yamato|lash|02#03",
+    "C:yamato|lash|03#04",
+    "C:yamato|lash|03#06",
+    "V:yamato_ally_lash_see_massive_stomp_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": -1,
+   "weight": 2,
+   "zh": "不拿她当同事，直接下令“你要保住我的命”。说美国人的傲慢让人受不了，也承认她有战士的本能（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|forge|02#01",
+    "C:yamato|forge|02#05",
+    "C:yamato|forge|01#02",
+    "V:yamato_ally_forge_wall_stun_kill_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 1,
+   "weight": 3,
+   "zh": "欣赏蜃景正派，连他当面说没法回夸她，也觉得正好证明自己没看错。对“欠你人情很可怕”这句，她夸他聪明。",
+   "ev": [
+    "C:yamato|mirage|01#01",
+    "C:yamato|mirage|01#03",
+    "C:yamato|mirage|02#03",
+    "C:yamato|mirage|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": -2,
+   "weight": 3,
+   "zh": "想逼莫克双雄替第七月干活，不许他们碰她的刀。打倒他们后说大的做大衣，小的做帽子（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|krill|01#01",
+    "C:yamato|krill|01#05",
+    "C:yamato|krill|02#02",
+    "V:yamato_kill_krill_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 1,
+   "weight": 3,
+   "zh": "先骂她天真，又把她比作在地毯上撒尿的小狗，蠢归蠢，莫名招人喜欢，最后答应一起喝咖啡。杀她时说有点可惜（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|bookworm|01#01",
+    "C:yamato|bookworm|03#06",
+    "V:yamato_kill_bookworm_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": 1,
+   "weight": 3,
+   "zh": "看中柒够狠，说两人合作会很顺。被问起来美国的原因，她只答了两个字：背叛。成了对手则说要替抓他的人把活干完（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|gigawatt|01#01",
+    "C:yamato|gigawatt|01#03",
+    "C:yamato|gigawatt|02#02",
+    "V:yamato_kill_gigawatt_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": 1,
+   "weight": 2,
+   "zh": "喜欢诛邪者是梵蒂冈的杀手，说总比找个讲道德的人强。对他的信仰没兴趣，杀他时骂他是狂信徒（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|priest|01#01",
+    "C:yamato|priest|01#03",
+    "V:yamato_kill_priest_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": -2,
+   "weight": 2,
+   "zh": "当面说维克多是怪胎，违背自然，根本不该存在。被顶了嘴气得话都没说完。",
+   "ev": [
+    "C:yamato|frank|01#01",
+    "C:yamato|frank|01#03",
+    "C:yamato|frank|01#05",
+    "C:yamato|frank|01#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": -1,
+   "weight": 2,
+   "zh": "两人的对话字幕只剩阿紫那一半：看得出她在说家人的事，惹得阿紫当场骂人。杀她时叫她爬回父母身边去（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:artist|yamato|03#02",
+    "C:artist|yamato|03#08",
+    "V:yamato_kill_artist_03_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "viper",
+   "score": -3,
+   "weight": 3,
+   "zh": "说宁可伏剑自尽，也不会让蝰邪进第七月丢人，还叫她“虫子”。不过想通过她找到莫莉·莫伦佐。",
+   "ev": [
+    "C:yamato|viper|01#02",
+    "C:yamato|viper|02#02",
+    "C:yamato|viper|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -2,
+   "weight": 4,
+   "zh": "把灵魅看成拿下纽约的对手。灵魅提议仪式后合作，她说我不需要你的友谊，是你需要我的。见她出手后又说第七月也许有她一个位子。心里早打算哪天亲手干掉她，还要吞掉她的生意（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|wraith|02#04",
+    "V:yamato_ally_wraith_kill_in_lift_02_hero_3d",
+    "C:yamato|wraith|03#03",
+    "V:yamato_ally_wraith_killed_in_lane_01_hero_3d",
+    "V:yamato_kill_wraith_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -1,
+   "weight": 2,
+   "zh": "夸过她换位的招数聪明，但认为悖论组织跟第七月比就像婴儿（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "V:yamato_ally_chrono_swap_to_boss_02_hero_3d",
+    "V:yamato_kill_chrono_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": -1,
+   "weight": 3,
+   "zh": "盯上了口袋的手提箱，要对方交出来，还说难怪家里人不要你（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "V:yamato_kill_synth_04_hero_3d",
+    "V:yamato_kill_synth_05_hero_3d",
+    "V:yamato_kill_synth_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": -1,
+   "weight": 2,
+   "zh": "说这不是小姑娘该来的地方，认为她在糟蹋死者的记忆（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "V:yamato_kill_necro_03_hero_3d",
+    "V:yamato_kill_necro_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌西尔芙没有纪律，说自己不会是任何人的猎物。",
+   "ev": [
+    "V:yamato_kill_werewolf_02_hero_3d",
+    "V:yamato_kill_werewolf_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": 0,
+   "weight": 2,
+   "zh": "见过他出手后，觉得沃督值得花钱雇（日语台词，译文据 wiki 听写）。对上时说绝不向他低头。",
+   "ev": [
+    "V:yamato_ally_warden_big_ult_01_hero_3d",
+    "V:yamato_ally_warden_big_ult_03_hero_3d",
+    "V:yamato_kill_warden_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 0,
+   "weight": 2,
+   "zh": "夸他下手不留情、人够硬气。成了对手则说他在扮英雄，骗自己（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "V:yamato_ally_shiv_multikill_01_hero_3d",
+    "V:yamato_ally_shiv_unkillable_02_hero_3d",
+    "V:yamato_kill_shiv_01_hero_3d",
+    "V:yamato_kill_shiv_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 1,
+   "weight": 2,
+   "zh": "认可薇妲的枪法，杀她时说杀了可惜，又嫌她不穿鞋（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "V:yamato_ally_hornet_far_snipe_01_hero_3d",
+    "V:yamato_kill_hornet_05_hero_3d",
+    "V:yamato_kill_hornet_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": -1,
+   "weight": 2,
+   "zh": "觉得这团黏液恶心、来路不明，但也说过关键时刻他还有点用（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "V:yamato_kill_viscous_05_hero_3d",
+    "V:yamato_ally_viscous_clutch_cube_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": -1,
+   "weight": 2,
+   "zh": "骂赛凌是可怕的怪物和伪君子，叫她滚回马戏团（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "V:yamato_kill_unicorn_01_hero_3d",
+    "V:yamato_kill_unicorn_04_hero_3d",
+    "V:yamato_kill_unicorn_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": -2,
+   "weight": 2,
+   "zh": "认为门侍就该老实待客，放话要烧掉巴隆妮斯酒店（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "V:yamato_kill_doorman_01_hero_3d",
+    "V:yamato_kill_doorman_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ratking",
+   "score": -2,
+   "weight": 3,
+   "zh": "讨厌老鼠，宣布长岛归第七月，不归鼠王（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "V:yamato_kill_ratking_03_hero_3d",
+    "V:yamato_kill_ratking_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "baba",
+   "score": -2,
+   "weight": 2,
+   "zh": "骂婆婆是老不死的女巫，说她的时代过去了（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "V:yamato_kill_baba_04_hero_3d",
+    "V:yamato_kill_baba_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -2,
+   "weight": 1,
+   "zh": "把米娜当成不知天高地厚的小丫头，说她丢家族的脸（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "V:yamato_kill_vampirebat_03_hero_3d",
+    "V:yamato_kill_vampirebat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": -1,
+   "weight": 1,
+   "zh": "把雷姆当成敌人养的宠物，说是除了只害兽（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "V:yamato_kill_familiar_03_hero_3d",
+    "V:yamato_kill_familiar_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": -1,
+   "weight": 2,
+   "zh": "说无双魔术师弄脏了彼此的羁绊，根本不懂什么叫奉献（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "V:yamato_kill_magician_03_hero_3d",
+    "V:yamato_kill_magician_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chessmaster",
+   "score": -1,
+   "weight": 1,
+   "zh": "叫他老糊涂别挡路，没空陪他玩（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "V:yamato_kill_chessmaster_01_hero_3d",
+    "V:yamato_kill_chessmaster_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "deadpack",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌丹尼吵，说死人就该闭嘴，也不把菲尔法克斯实业放在眼里（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "V:yamato_kill_deadpack_02_hero_3d",
+    "V:yamato_kill_deadpack_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nurse",
+   "score": -1,
+   "weight": 1,
+   "zh": "说亥芮护士想错了，也算不上什么好护士（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "V:yamato_kill_nurse_01_hero_3d",
+    "V:yamato_kill_nurse_04_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "npc:yamato_bro",
+   "b": "yamato",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "亲哥哥，和她共同掌管第七月，叛变中为保护她而死。她用了他的名字，继承了他的刀，变身时求的也是“哥哥，保佑我”。",
+   "ev": [
+    "L:yamato::守るために命を落とし",
+    "L:yamato::兄の記憶を残し続けるためにも",
+    "V:yamato_ping_use_ability4_08_ping_2d",
+    "V:doorman_power4_on_yamato_short_ability_3d",
+    "C:yamato|fencer|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_seventh_moon_rebels",
+   "b": "yamato",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "日本老家的叛徒不服她指挥，发动叛变把她赶出日本，隐王使者说那边至今还有仇人在追杀她。",
+   "ev": [
+    "L:yamato::指揮をとるという計画を快く思わない部下たちがいたことだった",
+    "V:patron_male_ally_yamato_start_03_announcer"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_seventh_moon_rebels",
+   "b": "npc:yamato_bro",
+   "type": "kill",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "第七月的叛变害死了哥哥大和。",
+   "ev": [
+    "L:yamato::守るために命を落とし",
+    "V:doorman_power4_on_yamato_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "yamato",
+   "b": "wraith",
+   "type": "rival",
+   "dir": "both",
+   "weight": 4,
+   "zh": "两个帮派在抢纽约。灵魅想仪式后化敌为友，大和当面拒绝，私下打算亲手除掉她、接收她的生意（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|wraith|02#03",
+    "C:yamato|wraith|02#04",
+    "V:yamato_ally_wraith_killed_in_lane_01_hero_3d",
+    "V:yamato_kill_wraith_05_hero_3d",
+    "V:wraith_kill_yamato_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "haze",
+   "b": "yamato",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "OSIC 盯着第七月，但嫌它小，还没真动手。岚梦明说，等它从帮派长成大集团，上头就会考虑让她在大和睡梦里动手。",
+   "ev": [
+    "C:yamato|haze|02#01",
+    "C:yamato|haze|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "yamato",
+   "b": "astro",
+   "type": "use",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "大和拿墨菲的命逼哈雷黛出力。",
+   "ev": [
+    "C:yamato|astro|02#02",
+    "C:yamato|astro|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "yamato",
+   "b": "npc:murphy",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "她拿墨菲当筹码：哈雷黛不配合，墨菲就活不成。",
+   "ev": [
+    "C:yamato|astro|02#02",
+    "C:yamato|astro|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "yamato",
+   "b": "atlas",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "亚伯兰说她休想拿到那本书，又说很遗憾她哥哥的事，但书帮不了她。看来大和想为哥哥弄到宝书。",
+   "ev": [
+    "V:atlas_kill_yamato_03_hero_3d",
+    "V:atlas_kill_yamato_04_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "yamato",
+   "b": "krill",
+   "type": "use",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "大和威胁莫克双雄为第七月做事，他们不肯被强迫。",
+   "ev": [
+    "C:yamato|krill|01#01",
+    "C:yamato|krill|01#05",
+    "V:krill_kill_yamato_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "yamato",
+   "b": "tengu",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "青藤不许第七月伸手到东哈勒姆，大和回了一句日语，说拿下那里也不错（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|tengu|03#01",
+    "C:yamato|tengu|03#02",
+    "V:yamato_kill_tengu_03_hero_3d",
+    "V:tengu_kill_yamato_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "yamato",
+   "b": "ratking",
+   "type": "rival",
+   "dir": "both",
+   "weight": 3,
+   "zh": "都把纽约当自己的地盘。大和说长岛是第七月的（日语台词，译文据 wiki 听写），鼠王说纽约轮不到第七月，要压榨也是他来。",
+   "ev": [
+    "V:yamato_kill_ratking_04_hero_3d",
+    "V:ratking_kill_yamato_02_hero_3d",
+    "V:ratking_kill_yamato_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "yamato",
+   "b": "npc:molenzo",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "大和急着找莫莉·莫伦佐谈一件事，内容没说。她托的蝰邪正好捅过莫莉。",
+   "ev": [
+    "C:yamato|viper|03#03",
+    "V:viper_upgrade_power1_09_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "yamato",
+   "b": "npc:dion",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "蜃景不愿看到那沙拉跟第七月扯上关系，大和答“我是个好朋友”。两边具体有什么来往没有交代。",
+   "ev": [
+    "C:yamato|mirage|02#02",
+    "C:yamato|mirage|02#03",
+    "C:yamato|mirage|02#04"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "yamato",
+   "b": "bookworm",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "佩吉想聊聊她的家族，大和最后答应跟她喝咖啡。",
+   "ev": [
+    "C:yamato|bookworm|03#01",
+    "C:yamato|bookworm|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "yamato",
+   "b": "viper",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "蝰邪想进第七月混口饭吃，大和说宁可自尽。",
+   "ev": [
+    "C:yamato|viper|02#01",
+    "C:yamato|viper|02#02",
+    "V:viper_kill_yamato_04_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "yamato_bro",
+   "en": "Yamato (the brother)",
+   "zh": "大和（香织之兄）",
+   "who_zh": "香织的哥哥，第七月的共同首领。本来要去美国开拓，在叛变里为救妹妹而死。",
+   "ev": [
+    "L:yamato::守るために命を落とし",
+    "V:patron_male_ally_yamato_start_05_announcer"
+   ]
+  },
+  {
+   "id": "new_seventh_moon_rebels",
+   "en": "Seventh Moon rebels",
+   "zh": "第七月的叛徒",
+   "who_zh": "不服香织在日本掌权的手下，发动叛变，害死她哥哥。",
+   "ev": [
+    "L:yamato::指揮をとるという計画を快く思わない部下たちがいたことだった",
+    "V:patron_male_ally_yamato_start_03_announcer"
+   ]
+  },
+  {
+   "id": "new_yamato_father",
+   "en": "Kaori's father",
+   "zh": "香织的父亲",
+   "who_zh": "日本犯罪组织的首领，死后第七月由兄妹俩接手。",
+   "ev": [
+    "L:yamato::犯罪組織のボスの家に生まれた花桜梨とその兄の大和にとって"
+   ]
+  },
+  {
+   "id": "new_american_contact",
+   "en": "The American contact",
+   "zh": "美国接头人",
+   "who_zh": "原本要跟哥哥见面的人，把香织错叫成大和，她就此改用这个名字。",
+   "ev": [
+    "L:yamato::会う予定となっていた男であった",
+    "L:yamato::「ヤマト」と呼んだ"
+   ]
+  },
+  {
+   "id": "new_brother_bodyguards",
+   "en": "Her brother's bodyguards",
+   "zh": "哥哥的保镖",
+   "who_zh": "她骂蜃景时说，他让她想起哥哥那个没用的保镖（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "V:yamato_kill_mirage_05_hero_3d"
+   ]
+  },
+  {
+   "id": "murphy",
+   "en": "Captain Murphy",
+   "zh": "墨菲警监",
+   "who_zh": "大和用他的性命要挟哈雷黛。",
+   "ev": [
+    "C:yamato|astro|02#02",
+    "C:yamato|astro|02#03"
+   ]
+  },
+  {
+   "id": "molenzo",
+   "en": "Molly Molenzo",
+   "zh": "莫莉·莫伦佐",
+   "who_zh": "蹲过赖克斯岛监狱的人，大和有要紧事要找她。",
+   "ev": [
+    "C:yamato|viper|03#01",
+    "C:yamato|viper|03#03"
+   ]
+  },
+  {
+   "id": "mendoza",
+   "en": "Mendoza",
+   "zh": "门多萨",
+   "who_zh": "被青藤赶走的黑道头子。大和杀青藤时说感谢她替自己收拾了门多萨（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|tengu|01#01",
+    "V:yamato_kill_tengu_02_hero_3d"
+   ]
+  },
+  {
+   "id": "dion",
+   "en": "Nashala Dion",
+   "zh": "那沙拉·迪昂",
+   "who_zh": "蜃景保护的大使，蜃景担心她跟第七月搅在一起。大和放话要让她来给自己当仆人（日语台词，译文据 wiki 听写）。",
+   "ev": [
+    "C:yamato|mirage|02#02",
+    "V:yamato_kill_mirage_03_hero_3d"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "C:yamato|gigawatt|02#04",
+   "zh": "不是。我要立一份基业。至于复仇，该来的时候自然会来。"
+  },
+  {
+   "ev": "V:yamato_select_03_hero_3d",
+   "zh": "这个名字，我得来自有缘由。绝不容它蒙尘。（日语台词，译文据 wiki 听写）"
+  },
+  {
+   "ev": "V:yamato_select_10_hero_3d",
+   "zh": "兄长，看着我。你的梦想很快就会成真。（日语台词，译文据 wiki 听写）"
+  },
+  {
+   "ev": "C:yamato|krill|01#05",
+   "zh": "我不是在跟你谈条件。我是在威胁你。"
+  },
+  {
+   "ev": "C:yamato|bookworm|03#06",
+   "zh": "你就像只在地毯上撒尿的小狗，蠢，却莫名招人疼。我们去喝杯咖啡。"
+  },
+  {
+   "ev": "V:yamato_ping_use_ability4_08_ping_2d",
+   "zh": "保佑我，哥哥。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "名字会翻面：平时是“大和”，悬停时墨迹化开露出底下的“香织”，移开又被墨盖回去。",
+   "ev": [
+    "V:patron_male_ally_yamato_start_05_announcer",
+    "V:doorman_power4_on_yamato_ability_3d"
+   ]
+  },
+  {
+   "zh": "家传刀横在名牌下沿，悬停时出鞘一寸，露出一线冷光。莫克双雄或哈雷黛这类连线亮起时刀再推出一点，配她那句“碰它就死”。",
+   "ev": [
+    "C:yamato|krill|02#02",
+    "C:yamato|fencer|03#02"
+   ]
+  },
+  {
+   "zh": "头像背后有个更高的男人剪影，是哥哥。悬停时影子贴上来和她重合，像大招变身。",
+   "ev": [
+    "V:yamato_ping_use_ability4_08_ping_2d",
+    "V:yamato_ping_use_ability4_10_ping_2d",
+    "V:artist_portrait_yamato_02_ability_3d"
+   ]
+  },
+  {
+   "zh": "七个月相排成一弧，悬停时依次点亮，第七个最后变成血红的满月。",
+   "ev": [
+    "V:yamato_ping_use_ability4_07_ping_2d"
+   ]
+  },
+  {
+   "zh": "一张皱巴巴的百元欠条，悬停时被一刀劈成两半。来自蝰邪讲的那桩命案。",
+   "ev": [
+    "V:viper_select_09_hero_3d"
+   ]
+  },
+  {
+   "zh": "角落放两杯咖啡，只在点亮和佩吉的连线时冒热气。",
+   "ev": [
+    "C:yamato|bookworm|03#06"
+   ]
+  },
+  {
+   "zh": "台词气泡先弹出竖排日文，再淡入中文；旁边标一句“她知道你听不懂”。",
+   "ev": [
+    "C:yamato|astro|01#03",
+    "C:yamato|dynamo|02#03"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "官方英文客户端里她的背景故事本身就是日文，本档案的 L:yamato 引文都摘自日文原文，内容和官方简中一致。",
+  "wiki 把 yamato_ally_wraith_killed_in_lane_01 译成“不用以后再背叛灵魅了”。它听写的日文是“まあ、いずれこの手で仕留めようと思っていた女だ”，意思是“反正早晚要亲手解决她”，没有“背叛”这个词。",
+  "wiki 引灵魅阵亡台词写“第七月会照看你的生意”，它听写的日文是“お前のビジネスはセブンスムーンがいただこう”，意思是第七月要吞掉你的生意。",
+  "wiki 说第七月在日本疑似已瓦解，官方只说现在的组织“只剩昔日的影子”，没说日本那边的下场。",
+  "wiki 说她杀过欠债人，出处是蝰邪的转述，不是大和自己说的。"
+ ],
+ "open_questions": [
+  "她的日语台词官方字幕全写 Speaks Japanese。凡注明“译文据 wiki 听写”的，日文原文来自 wiki 的听写，官方没有文字版可以对照。",
+  "她找莫莉·莫伦佐到底为了什么，没有交代。",
+  "亚伯兰提到她哥哥和宝书，但大和自己没有台词说过想要那本书，她是否想复活哥哥没有定论。",
+  "那沙拉和第七月是否真有交易，只有蜃景一句担心。",
+  "有五句她的击杀台词（对灵魅、亚伯兰、希弗、比波普、莫克双雄各一句）wiki 听出来是英语，官方字幕却写 Speaks Japanese，可能是字幕没更新。",
+  "和阿紫的三段对话里大和的台词没有字幕，内容不明。"
+ ]
+}

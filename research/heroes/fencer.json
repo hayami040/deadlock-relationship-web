@@ -1,0 +1,1105 @@
+{
+ "code": "fencer",
+ "real_name": null,
+ "identity_zh": "北伊克斯亚掌权者之子，布莱克莫击剑队队长",
+ "life": [
+  {
+   "zh": "出生在北伊克斯亚，一个美丽、讲传统又充满政治暴力的地方。父亲是集总督和将军于一身的掌权者，格瑞墓直接管这叫军阀。",
+   "ev": [
+    "L:fencer::North Ixia is no stranger to brutal political violence",
+    "C:fencer|necro|03#01",
+    "C:fencer|necro|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "五岁起就练剑，格挡这类功夫早就练成了本能，父亲也亲手教过他家传的本事。",
+   "ev": [
+    "V:fencer_upgrade_power3_09_hero_3d",
+    "V:fencer_upgrade_power1_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他的生活受过政治暗杀的影响，这是他自己说的。门侍还说，伊克斯亚的孩子会唱一首童谣，唱他母亲被钉死在树上。",
+   "ev": [
+    "C:fencer|hornet|02#03",
+    "V:doorman_power4_on_fencer_ability_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "为了他的安全，父亲把他送到纽约念书。他一听就知道局势严重了。",
+   "ev": [
+    "L:fencer::it was for his own safety he was being sent to New York for school",
+    "C:fencer|kelvin|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "在布莱克莫学院，他觉得除了少数人，周围全是平庸之辈。派对舞会一概不去，时间都花在击剑场上，当了击剑队长。",
+   "ev": [
+    "L:fencer::a sea of aggressive mediocrity",
+    "L:fencer::captain of the Blackmore fencing team"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "现在 18 岁，等着父亲哪天叫他回家，好证明自己配得上家传宝剑。",
+   "ev": [
+    "C:unicorn|fencer|03#01",
+    "L:fencer::he will get to show that he is worthy of wielding his family's ancestral blade"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "带着父亲交给他的家传宝剑参加仪式。在这之前他从没杀过人。",
+   "ev": [
+    "V:fencer_select_11_hero_3d",
+    "C:fencer|shiv|02#08",
+    "C:yamato|fencer|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "卡厉可、悖论、灵魅都想通过他认识他父亲，全被他挡了回去。",
+   "ev": [
+    "C:fencer|nano|03#04",
+    "C:fencer|chrono|02#02",
+    "C:fencer|wraith|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "一门心思要代表伊克斯亚拿奥运冠军，虽然伊克斯亚至今没被邀请参赛。",
+   "ev": [
+    "V:fencer_select_02_hero_3d",
+    "C:fencer|punkgoat|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "住过巴隆妮斯酒店，上周末还给门侍付过小费，夸那里的早午餐是曼哈顿最好的。",
+   "ev": [
+    "V:fencer_kill_doorman_05_hero_3d",
+    "V:fencer_kill_doorman_06_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "顺口提到父亲的晚宴，结果被魔液当成邀请，只好答应替他安排。",
+   "ev": [
+    "C:fencer|viscous|01#02",
+    "C:fencer|viscous|01#06"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "他说这不是为自己，也不是替父亲办事，是为了家乡，回报值得冒险。具体许什么愿没有说，只看得出他想给家族和伊克斯亚争光。",
+  "ev": [
+   "C:fencer|kelvin|02#04",
+   "C:fencer|kelvin|03#02",
+   "C:fencer|kelvin|03#06",
+   "V:fencer_upgrade_power4_03_hero_3d",
+   "V:patron_female_ally_fencer_start_05_announcer"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "傲得理所当然，讲荣誉、纪律和忠诚，瞧不起人时很直白，却真心敬重有本事的前辈。",
+  "ev": [
+   "V:fencer_select_01_hero_3d",
+   "C:fencer|gigawatt|03#02",
+   "C:fencer|dynamo|02#05"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "ixia_north",
+   "role_zh": "掌权者的独子，别人叫他王储（Dauphin）",
+   "status": "member",
+   "ev": [
+    "C:fencer|mirage|01#01",
+    "C:fencer|mirage|01#02",
+    "C:fencer|krill|03#01",
+    "V:patron_female_ally_fencer_start_02_announcer",
+    "C:familiar|fencer|02#05"
+   ]
+  },
+  {
+   "org": "blackmore",
+   "role_zh": "学生，击剑队队长",
+   "status": "student",
+   "ev": [
+    "L:fencer::captain of the Blackmore fencing team"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "necro",
+   "score": 0,
+   "weight": 4,
+   "zh": "会留意她哪天没来上课，嘴上说只是怕她病了打不好，转头又骂她散漫。觉得她当实验搭档还算可以，被她拿父亲刺激时会顶回去。",
+   "ev": [
+    "C:fencer|necro|02#03",
+    "C:fencer|necro|02#05",
+    "C:fencer|necro|02#07",
+    "V:fencer_kill_necro_03_hero_3d",
+    "V:fencer_kill_necro_01_hero_3d",
+    "C:fencer|necro|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": 1,
+   "weight": 3,
+   "zh": "把亚伯兰当同族兄弟，用伊克斯亚语打招呼，答应赢了就引见父亲。但也认定他忘了自己从哪来，打倒他时并不高兴。",
+   "ev": [
+    "C:fencer|atlas|01#04",
+    "C:fencer|atlas|03#03",
+    "C:fencer|atlas|04#01",
+    "V:fencer_kill_atlas_01_hero_3d",
+    "V:fencer_kill_atlas_03_hero_3d",
+    "V:fencer_kill_atlas_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 1,
+   "weight": 3,
+   "zh": "叫他兄弟，以并肩作战为荣。可炽焱不会说伊克斯亚语，也不认识他这个王储，他觉得炽焱有这么大本事却在台球厅卖酒，是浪费。",
+   "ev": [
+    "C:fencer|inferno|01#01",
+    "C:fencer|inferno|04#03",
+    "C:fencer|inferno|04#05",
+    "V:fencer_kill_inferno_03_hero_3d",
+    "V:fencer_kill_inferno_05_hero_3d",
+    "V:fencer_ally_inferno_burns_down_objective_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 2,
+   "weight": 3,
+   "zh": "说他家人的遭遇不可原谅，答应把剑借给他用。敬重他的纪律和准头，跟他交手觉得荣幸。也听说过波士顿那场火，知道是谁干的。",
+   "ev": [
+    "C:fencer|orion|01#01",
+    "C:fencer|orion|01#03",
+    "C:fencer|orion|03#01",
+    "V:fencer_kill_orion_04_hero_3d",
+    "V:fencer_kill_orion_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 0,
+   "weight": 3,
+   "zh": "赞成她对付人类之友，不赞成暗杀的手段，因为自己也吃过政治暗杀的苦。告诉她伊克斯亚人叫她 Hasha Vogali，死亡低语。",
+   "ev": [
+    "C:fencer|hornet|02#01",
+    "C:fencer|hornet|02#03",
+    "C:fencer|hornet|03#03",
+    "C:fencer|hornet|03#05",
+    "V:fencer_kill_hornet_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 2,
+   "weight": 3,
+   "zh": "觉得蜃景是正派人，说那沙拉有他是福气，请他转达父亲的问候。",
+   "ev": [
+    "C:fencer|mirage|01#04",
+    "C:fencer|mirage|03#01",
+    "C:fencer|mirage|03#03",
+    "V:fencer_kill_mirage_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": -2,
+   "weight": 3,
+   "zh": "看不起口袋丢下家族责任逃跑，说口袋的父亲是个了不起的人，本来世界唾手可得，全糟蹋了。",
+   "ev": [
+    "V:fencer_kill_synth_01_hero_3d",
+    "V:fencer_kill_synth_02_hero_3d",
+    "V:fencer_kill_synth_04_hero_3d",
+    "C:fencer|synth|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -2,
+   "weight": 3,
+   "zh": "喜欢她的猫，不喜欢她的行当。她想见他父亲，他怕哪天有人雇她去杀父亲，叫她离自己家人远点。",
+   "ev": [
+    "C:fencer|nano|01#01",
+    "C:fencer|nano|03#04",
+    "C:fencer|nano|03#06",
+    "V:fencer_kill_nano_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -2,
+   "weight": 3,
+   "zh": "不跟小偷说话，说她这辈子别想靠近自己父亲二十英里以内。",
+   "ev": [
+    "C:fencer|chrono|01#03",
+    "C:fencer|chrono|02#02",
+    "C:fencer|chrono|03#02",
+    "V:fencer_kill_chrono_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -2,
+   "weight": 3,
+   "zh": "很清楚她是谁，所以不肯引见父亲，让她先变成值得谈话的人。说她拿别人的恶习赚钱，再怎么装也只是个带枪的打手。",
+   "ev": [
+    "C:fencer|wraith|02#04",
+    "C:fencer|wraith|02#06",
+    "V:fencer_kill_wraith_01_hero_3d",
+    "V:fencer_kill_wraith_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -2,
+   "weight": 3,
+   "zh": "他这样的人被这类神父叫作恶魔，所以不信任诛邪者，听完对方的保证更不信了。",
+   "ev": [
+    "C:fencer|priest|02#02",
+    "C:fencer|priest|02#04",
+    "V:fencer_kill_priest_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": 1,
+   "weight": 3,
+   "zh": "跟他早就认识，喜欢他的礼数，也好奇他怎么受得了别人的白眼。被他打了会骂，我上周末才给过小费。",
+   "ev": [
+    "C:fencer|doorman|01#02",
+    "C:fencer|doorman|03#01",
+    "V:fencer_kill_doorman_01_hero_3d",
+    "V:fencer_kill_doorman_02_hero_3d",
+    "V:fencer_kill_doorman_06_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -1,
+   "weight": 3,
+   "zh": "不愿让人看见自己和柒混在一起，说对家族有责任。做敌人时说权力没有捷径，不会被妄自尊大的人类吓住。",
+   "ev": [
+    "C:fencer|gigawatt|01#01",
+    "C:fencer|gigawatt|01#03",
+    "V:fencer_kill_gigawatt_01_hero_3d",
+    "V:fencer_kill_gigawatt_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": -1,
+   "weight": 3,
+   "zh": "不听她指挥。她提醒他死在这里会闹出国际事件，他说那就赢下来。打倒她以后想着这下能让父亲另眼相看。",
+   "ev": [
+    "C:fencer|haze|02#02",
+    "C:fencer|haze|02#03",
+    "C:fencer|haze|02#04",
+    "V:fencer_kill_haze_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": 1,
+   "weight": 3,
+   "zh": "嫌学校里没有对手，主动请大和仪式之后陪自己练剑。真打赢了又说她不过如此。",
+   "ev": [
+    "C:yamato|fencer|02#01",
+    "C:yamato|fencer|02#03",
+    "V:fencer_kill_yamato_01_hero_3d",
+    "V:fencer_kill_yamato_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -1,
+   "weight": 3,
+   "zh": "看过他比赛，评价是中等水平，说熊坑的头衔自己哪天想拿就能拿。最气的是劳什把他当成害羞的粉丝。",
+   "ev": [
+    "C:fencer|lash|01#05",
+    "C:fencer|lash|03#06",
+    "V:fencer_kill_lash_03_hero_3d",
+    "V:fencer_kill_lash_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 3,
+   "zh": "同校前辈，他觉得米娜被宠坏了，自视过高。她说自己仪式后要当子爵，他也肯给面子，说愿您长久在位。",
+   "ev": [
+    "C:fencer|vampirebat|02#04",
+    "C:fencer|vampirebat|03#05",
+    "V:fencer_kill_vampirebat_01_hero_3d",
+    "V:fencer_kill_vampirebat_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 0,
+   "weight": 3,
+   "zh": "嫌深海的事跟自己没关系，被他一句话绕进去，只好答应带他参加父亲的晚宴。",
+   "ev": [
+    "C:fencer|viscous|01#06",
+    "C:fencer|viscous|02#04",
+    "V:fencer_kill_viscous_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 1,
+   "weight": 2,
+   "zh": "敬她高尚，可认为东哈勒姆的人该自己救自己，不该全靠她。",
+   "ev": [
+    "C:fencer|tengu|03#03",
+    "C:fencer|tengu|02#01",
+    "V:fencer_kill_tengu_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 2,
+   "zh": "看重有经验的人，主动向奇能讨教，也嫌黑洞抓人再下手不够光明正大。",
+   "ev": [
+    "C:fencer|dynamo|02#03",
+    "C:fencer|dynamo|02#05",
+    "C:fencer|dynamo|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 1,
+   "weight": 2,
+   "zh": "称他是人类里最勇敢的人之一，交过手又说比传说差一点。",
+   "ev": [
+    "C:fencer|kelvin|01#01",
+    "V:fencer_kill_kelvin_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": 1,
+   "weight": 2,
+   "zh": "认可他是值得一战的对手，有纪律、有信念，可惜不在自己这边。",
+   "ev": [
+    "V:fencer_kill_warden_04_hero_3d",
+    "V:fencer_kill_warden_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 1,
+   "weight": 2,
+   "zh": "说她头脑出众，父亲会很欣赏她。但不想替人类的公司打工。",
+   "ev": [
+    "V:fencer_kill_forge_01_hero_3d",
+    "V:fencer_kill_forge_02_hero_3d",
+    "C:fencer|forge|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": -1,
+   "weight": 2,
+   "zh": "说她几天没睡，是一心求死的情绪炸弹，纪律比灰爪差远了，还说她爷爷会对她失望。",
+   "ev": [
+    "C:fencer|astro|01#01",
+    "C:fencer|astro|01#03",
+    "C:fencer|astro|01#05",
+    "V:fencer_kill_astro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -2,
+   "weight": 2,
+   "zh": "问她是闲着花钱还是真干点有用的事。注意到她那件奇怪的首饰，知道守誓者的名字，不肯当她的祭品。",
+   "ev": [
+    "C:fencer|ghost|02#01",
+    "C:fencer|ghost|03#01",
+    "V:fencer_kill_ghost_01_hero_3d",
+    "V:fencer_kill_ghost_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -2,
+   "weight": 2,
+   "zh": "当面威胁割了他的舌头，说自己不是猎物，是来行刑的。",
+   "ev": [
+    "C:fencer|drifter|02#02",
+    "V:fencer_kill_drifter_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -2,
+   "weight": 2,
+   "zh": "她幻想嫁给他、弄死他父亲再继承遗产，他嫌她恶心，说除掉她是给城市做好事。",
+   "ev": [
+    "C:fencer|viper|02#04",
+    "C:fencer|viper|03#05",
+    "V:fencer_kill_viper_02_hero_3d",
+    "V:fencer_kill_viper_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 2,
+   "zh": "骂他蠢羊，说没本事的人才爱骂精英。但比利替伊克斯亚进不了奥运会抱不平时，他认真道了谢。",
+   "ev": [
+    "C:fencer|punkgoat|03#02",
+    "V:fencer_kill_punkgoat_02_hero_3d",
+    "V:fencer_kill_punkgoat_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌她喝酒误事、裤子破烂，说父亲会把她做成斗篷。",
+   "ev": [
+    "C:fencer|werewolf|01#07",
+    "C:fencer|werewolf|03#03",
+    "V:fencer_kill_werewolf_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": -1,
+   "weight": 2,
+   "zh": "不信她是真独角兽，说她是往头上粘角的骗子，看马戏是浪费时间。",
+   "ev": [
+    "C:unicorn|fencer|01#04",
+    "C:unicorn|fencer|03#04",
+    "V:fencer_kill_unicorn_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 0,
+   "weight": 2,
+   "zh": "同队时佩服他一个多余动作都没有，做敌人时说拜克斯特协会该请点好老师。被问杀没杀过人，他老实说没有。",
+   "ev": [
+    "V:fencer_ally_shiv_multikill_02_hero_3d",
+    "C:fencer|shiv|02#08",
+    "V:fencer_kill_shiv_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 0,
+   "weight": 2,
+   "zh": "觉得小孩不该来这种地方。雷姆硬要认他当会捅人的大哥，他拿他没办法。",
+   "ev": [
+    "C:familiar|fencer|02#01",
+    "C:familiar|fencer|02#04",
+    "C:familiar|fencer|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": -1,
+   "weight": 2,
+   "zh": "问鼹鼠是不是他的仆人，说他装文化人，其实就是个罪犯。",
+   "ev": [
+    "C:fencer|krill|01#01",
+    "V:fencer_kill_krill_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 0,
+   "weight": 2,
+   "zh": "配合得来，但不服比波普说他进熊坑会挨揍，说自己是真有天分，不是喝醉的拳手。",
+   "ev": [
+    "C:fencer|bebop|01#04",
+    "C:fencer|bebop|02#05",
+    "V:fencer_kill_bebop_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 0,
+   "weight": 2,
+   "zh": "觉得她人不错，打她像在欺负小学老师，完全没把她当威胁。",
+   "ev": [
+    "V:fencer_kill_bookworm_01_hero_3d",
+    "V:fencer_kill_bookworm_02_hero_3d",
+    "V:fencer_kill_bookworm_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 0,
+   "weight": 1,
+   "zh": "没有私怨，承认他很难缠，说送他走算是帮他解脱。",
+   "ev": [
+    "V:fencer_kill_frank_01_hero_3d",
+    "V:fencer_kill_frank_02_hero_3d",
+    "V:fencer_kill_frank_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": -1,
+   "weight": 1,
+   "zh": "不把变丝巾的把戏放在眼里，但坚决不肯被变成兔子。",
+   "ev": [
+    "V:fencer_kill_magician_03_hero_3d",
+    "V:fencer_kill_magician_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": 0,
+   "weight": 1,
+   "zh": "阿紫问他毕业打算，听他的计划是拿奥运冠军，说佩服他的自信。他那一半对话在文件里缺失。",
+   "ev": [
+    "C:artist|fencer|02#01",
+    "C:artist|fencer|02#05",
+    "C:artist|fencer|02#07"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "ties": [
+  {
+   "a": "npc:mikhail",
+   "b": "fencer",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "米哈伊尔是阿波罗的父亲，北伊克斯亚的掌权者。他把家传宝剑交给儿子，为了安全把他送到纽约。阿波罗以父亲为荣，等着被召回家。",
+   "ev": [
+    "C:fencer|atlas|01#01",
+    "V:fencer_select_11_hero_3d",
+    "C:fencer|kelvin|03#04",
+    "C:fencer|necro|01#02",
+    "L:fencer::his father will call on him to come home"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_apollo_mother",
+   "b": "fencer",
+   "type": "family",
+   "dir": "both",
+   "weight": 4,
+   "zh": "门侍说伊克斯亚的孩子有首童谣，唱阿波罗的母亲被钉在树上。阿波罗自己从没提过母亲，只说过政治暗杀影响了他的生活。",
+   "ev": [
+    "V:doorman_power4_on_fencer_ability_3d",
+    "C:fencer|hornet|02#03"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "fencer",
+   "b": "necro",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "布莱克莫的同班同学和实验搭档，见面就拿对方父亲互相戳。阿波罗会留意她哪天没来上课，她也承认没那么讨厌他。",
+   "ev": [
+    "V:necro_kill_fencer_01_hero_3d",
+    "V:fencer_kill_necro_03_hero_3d",
+    "C:fencer|necro|01#01",
+    "C:fencer|necro|01#02",
+    "C:fencer|necro|02#01",
+    "V:necro_kill_fencer_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "fencer",
+   "b": "atlas",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "同为伊克斯亚人，互相说家乡话。阿波罗想把他拉进自己的圈子，亚伯兰不吃这套，说这里不是北伊克斯亚，敢动他的人照样揍。",
+   "ev": [
+    "C:fencer|atlas|01#04",
+    "C:fencer|atlas|03#04",
+    "C:fencer|atlas|04#02",
+    "V:atlas_kill_fencer_01_hero_3d",
+    "V:atlas_kill_fencer_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "atlas",
+   "b": "npc:mikhail",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "亚伯兰认得米哈伊尔的名字，打倒阿波罗时叫他小暴君，说果然是米哈伊尔的儿子。听得出他对这家人没好感，原因没讲。",
+   "ev": [
+    "C:fencer|atlas|01#01",
+    "C:fencer|atlas|01#03",
+    "V:atlas_kill_fencer_02_hero_3d",
+    "V:atlas_kill_fencer_03_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "fencer",
+   "b": "inferno",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "阿波罗想认同胞，炽焱说自己是纽约人，不会说伊克斯亚语，也不认识他。炽焱嫌他把伊克斯亚人当成全部个性。",
+   "ev": [
+    "C:fencer|inferno|01#05",
+    "C:fencer|inferno|01#06",
+    "C:fencer|inferno|04#03",
+    "V:inferno_kill_fencer_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "fencer",
+   "b": "orion",
+   "type": "ally",
+   "dir": "both",
+   "weight": 3,
+   "zh": "灰爪说不要安慰，要他的剑，阿波罗答应了。灰爪的儿媳生前爱看他家的王室八卦。",
+   "ev": [
+    "C:fencer|orion|01#02",
+    "C:fencer|orion|01#03",
+    "C:fencer|orion|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "fencer",
+   "b": "mirage",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "两边都清楚对方的身份，阿波罗敬重蜃景的为人。",
+   "ev": [
+    "C:fencer|mirage|01#01",
+    "C:fencer|mirage|03#01",
+    "C:fencer|mirage|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:mikhail",
+   "b": "npc:dion",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "阿波罗两次替父亲向镇尼大使那沙拉问好，蜃景也打算让她给米哈伊尔写信，两边有外交往来。",
+   "ev": [
+    "C:fencer|mirage|01#04",
+    "V:fencer_kill_mirage_01_hero_3d",
+    "V:mirage_kill_fencer_03_hero_3d",
+    "V:mirage_kill_fencer_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "nano",
+   "b": "fencer",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "卡厉可想让阿波罗引见他父亲，阿波罗怕她哪天接到杀父亲的单子，不肯。",
+   "ev": [
+    "C:fencer|nano|03#01",
+    "C:fencer|nano|03#04",
+    "C:fencer|nano|03#06",
+    "V:fencer_kill_nano_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "fencer",
+   "b": "chrono",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "悖论想借救命之恩见他父亲、参观他家宅邸，阿波罗说小偷休想靠近。",
+   "ev": [
+    "C:fencer|chrono|01#03",
+    "C:fencer|chrono|02#01",
+    "C:fencer|chrono|02#02",
+    "C:fencer|chrono|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "fencer",
+   "b": "wraith",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "灵魅想见他父亲，他让她先变成值得谈话的人。",
+   "ev": [
+    "C:fencer|wraith|02#01",
+    "C:fencer|wraith|02#04",
+    "V:fencer_kill_wraith_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_spencer_fontaine",
+   "b": "wraith",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "布莱克莫学生斯宾塞·方丹欠灵魅的钱。阿波罗说只是同学，不会跟蠢到欠她钱的人做朋友。",
+   "ev": [
+    "C:fencer|wraith|01#03",
+    "C:fencer|wraith|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "fencer",
+   "b": "synth",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "一个守着家业，一个丢下家业。阿波罗看不起口袋逃避责任，口袋劝他别活成他父亲的样子。",
+   "ev": [
+    "V:fencer_kill_synth_01_hero_3d",
+    "V:fencer_kill_synth_04_hero_3d",
+    "C:fencer|synth|01#01",
+    "C:fencer|synth|01#02",
+    "V:synth_kill_fencer_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "fencer",
+   "b": "npc:maximilian",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "阿波罗对口袋说，你父亲是个了不起的人。他没点名，按家世指的应该是马克西米利安。",
+   "ev": [
+    "V:fencer_kill_synth_02_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "org:fairfax",
+   "b": "org:ixia_north",
+   "type": "pact",
+   "dir": "both",
+   "weight": 4,
+   "zh": "菲尔法克斯实业和北伊克斯亚有合同要谈。丹尼打倒阿波罗后，担心两边关系更僵，还说马克西米利安会想知道。",
+   "ev": [
+    "V:deadpack_kill_fencer_01_hero_3d",
+    "V:deadpack_kill_fencer_02_hero_3d",
+    "V:deadpack_kill_fencer_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "fencer",
+   "b": "doorman",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "阿波罗一家住过巴隆妮斯酒店，门侍夸他们最有礼数，小费给得最抠。",
+   "ev": [
+    "C:fencer|doorman|01#01",
+    "C:fencer|doorman|02#01",
+    "C:fencer|doorman|02#03",
+    "V:fencer_kill_doorman_06_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "fencer",
+   "b": "hornet",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "薇妲在伊克斯亚有个外号叫死亡低语。阿波罗认同她的目标，不认同她的暗杀手段。",
+   "ev": [
+    "C:fencer|hornet|02#01",
+    "C:fencer|hornet|02#03",
+    "C:fencer|hornet|03#03",
+    "C:fencer|hornet|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "fencer",
+   "b": "yamato",
+   "type": "rival",
+   "dir": "both",
+   "weight": 3,
+   "zh": "两人都用家传的剑。阿波罗想拜托她陪练，大和说先证明你值得。",
+   "ev": [
+    "C:yamato|fencer|02#03",
+    "C:yamato|fencer|02#04",
+    "C:yamato|fencer|03#02",
+    "C:yamato|fencer|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "fencer",
+   "b": "lash",
+   "type": "rival",
+   "dir": "both",
+   "weight": 3,
+   "zh": "阿波罗说劳什只有中等水平，熊坑头衔想拿就拿。劳什把他当成要签名的粉丝。",
+   "ev": [
+    "C:fencer|lash|01#05",
+    "C:fencer|lash|01#06",
+    "V:fencer_kill_lash_04_hero_3d",
+    "V:lash_kill_fencer_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "fencer",
+   "b": "vampirebat",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "米娜说自己仪式后会当上子爵，要和他谈谈，他应下了。两人都出自布莱克莫。",
+   "ev": [
+    "C:fencer|vampirebat|02#03",
+    "C:fencer|vampirebat|02#04",
+    "V:vampirebat_kill_fencer_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "fencer",
+   "b": "npc:pardoner",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "阿波罗见过现任子爵一次，觉得这人很有意思。",
+   "ev": [
+    "C:fencer|vampirebat|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "fencer",
+   "b": "priest",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "阿波罗说这种人管自己的同胞叫恶魔。诛邪者说不在乎出身，但谁像怪物一样行事他就动手。",
+   "ev": [
+    "C:fencer|priest|02#02",
+    "C:fencer|priest|02#03",
+    "C:fencer|priest|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "fencer",
+   "b": "viscous",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "阿波罗一时说漏嘴，答应安排魔液参加父亲的晚宴。",
+   "ev": [
+    "C:fencer|viscous|01#02",
+    "C:fencer|viscous|01#05",
+    "C:fencer|viscous|01#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:ixia_north",
+   "b": "org:ixia_south",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "南伊克斯亚五年前成了美国第 52 个州，北伊克斯亚正在打仗。丹尼拿保护南边当理由推销武器，但没有台词直说是南北互打。",
+   "ev": [
+    "V:newscaster_headline_63_newscaster",
+    "V:deadpack_select_08_hero_3d"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "mikhail",
+   "en": "Mikhail",
+   "zh": "米哈伊尔",
+   "who_zh": "阿波罗的父亲，北伊克斯亚的掌权者，身兼总督和将军。信奉忠诚高于一切，先打碎敌人的希望再取胜。",
+   "ev": [
+    "C:fencer|atlas|01#01",
+    "C:fencer|necro|03#04",
+    "C:fencer|nano|02#03",
+    "V:fencer_upgrade_power3_05_hero_3d"
+   ]
+  },
+  {
+   "id": "new_apollo_mother",
+   "en": "Apollo's mother",
+   "zh": "阿波罗的母亲",
+   "who_zh": "只在门侍的话里出现：伊克斯亚的童谣唱她被钉在树上。多半已经遇害。",
+   "ev": [
+    "V:doorman_power4_on_fencer_ability_3d"
+   ]
+  },
+  {
+   "id": "new_spencer_fontaine",
+   "en": "Spencer Fontaine",
+   "zh": "斯宾塞·方丹",
+   "who_zh": "布莱克莫学生，欠了灵魅的钱。阿波罗只承认是同学。",
+   "ev": [
+    "C:fencer|wraith|01#03",
+    "C:fencer|wraith|01#04"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:fencer_select_01_hero_3d",
+   "zh": "我父亲对我的期望不算高，只能说恰如其分。毕竟你要是最强的，指望你赢有什么不对？"
+  },
+  {
+   "ev": "C:fencer|kelvin|02#04",
+   "zh": "这不是为了我自己，是为了我的家乡。"
+  },
+  {
+   "ev": "C:fencer|priest|02#02",
+   "zh": "你这种人管我们叫恶魔。所以不，我不信你。"
+  },
+  {
+   "ev": "V:fencer_select_11_hero_3d",
+   "zh": "父亲把这把剑托付给我，我不会让他蒙羞。"
+  },
+  {
+   "ev": "C:fencer|mirage|02#02",
+   "zh": "我住在纽约，但它永远不会是我的家。"
+  },
+  {
+   "ev": "V:fencer_kill_doorman_06_hero_3d",
+   "zh": "上周末我才给过他小费，他居然想杀我？真没品。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "黑金配色的家传剑斜插在名牌上，悬停时拔出来，剑尖在牌面上划出家族徽记，亮红光。",
+   "ev": [
+    "V:fencer_select_12_hero_3d",
+    "V:fencer_upgrade_power1_01_hero_3d",
+    "V:fencer_use_power1_02_ability_3d"
+   ]
+  },
+  {
+   "zh": "光标快速点过来会被剑身叮的一声弹开，跳出一句 How embarrassing for you.，对应他的格挡反击。",
+   "ev": [
+    "V:fencer_use_power3_04_ability_3d"
+   ]
+  },
+  {
+   "zh": "连点名牌触发大招：画面定住半秒，念出 Itani lo sahn，然后几道剑光从左到右穿过名牌。",
+   "ev": [
+    "V:fencer_use_power4_start_02_ult_3d"
+   ]
+  },
+  {
+   "zh": "名牌底边做成击剑场的计分灯，悬停时他那一侧亮红灯得分，对手那侧永远是 0。",
+   "ev": [
+    "L:fencer::he instead put his energy on the piste"
+   ]
+  },
+  {
+   "zh": "一枚奥运五环徽章，伊克斯亚的位置是空白旗，旁边贴着比利写的 bullshit 便条。",
+   "ev": [
+    "C:fencer|punkgoat|03#01",
+    "V:fencer_select_02_hero_3d"
+   ]
+  },
+  {
+   "zh": "背景暗处有棵枯树，长时间悬停时远处传来孩子唱歌的字幕，对应门侍说的那首童谣。做得克制一点，不画人。",
+   "ev": [
+    "V:doorman_power4_on_fencer_ability_3d"
+   ]
+  },
+  {
+   "zh": "名牌角上夹着巴隆妮斯酒店的早午餐账单，小费一栏少得可怜。",
+   "ev": [
+    "C:fencer|doorman|02#03",
+    "V:fencer_kill_doorman_05_hero_3d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 把米哈伊尔写成伊克斯亚军阀。阿波罗自己说英文里没有对应的词，是总督加将军，军阀是格瑞墓的叫法。",
+  "wiki 把王储（Crown Prince）当头衔。阿波罗两次说这不是他的头衔。蜃景叫他 Dauphin 时他没有否认，使者叫他伊克斯亚王子。",
+  "新闻播报里有个叫 Mikhail Lesan 的明星魅魔出了回忆录。只是同名，没有任何台词说他就是阿波罗的父亲，不要合并。",
+  "wiki 说破坏者（Wrecker）是伊克斯亚屠夫，在北伊克斯亚打过仗。这是已移除英雄的旧设定，不采用。"
+ ],
+ "open_questions": [
+  "北伊克斯亚和谁在打仗，官方没有直说。已知南伊克斯亚五年前成为美国第 52 个州，北边有战乱，菲尔法克斯在那里谈合同，OSIC 的岚梦也在那里行动过。没有台词说南北双方互相仇视，所以这条线只写推断。",
+  "阿波罗的母亲是不是真的死于暗杀、谁下的手，没有交代。只有门侍的童谣和阿波罗那句含糊的话。",
+  "亚伯兰为什么叫他小暴君、他说的“我的人”指谁，没有讲。亚伯兰是南边还是北边出身也没有出处。",
+  "他想靠仪式为家乡换来什么（停战、胜利还是别的）没有明说。",
+  "他和赛凌、阿紫的部分对话缺了一半语音。Itani lo sahn 等伊克斯亚语在台词里没有翻译，wiki 译作“无人与我匹敌”，只能当线索。"
+ ]
+}

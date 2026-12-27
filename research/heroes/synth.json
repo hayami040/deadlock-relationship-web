@@ -1,0 +1,1049 @@
+{
+  "code": "synth",
+  "real_name": {
+    "en": "Arin Fairfax",
+    "zh": "艾伦·菲尔法克斯",
+    "ev": [
+      "L:synth::Arin Fairfax"
+    ]
+  },
+  "identity_zh": "中枪没死、躲了五年的菲尔法克斯家继承人",
+  "life": [
+    {
+      "zh": "生在菲尔法克斯家，父亲马克西米利安是菲尔法克斯实业的掌门人，口袋是头号继承人。家里还有母亲和一个姐妹。",
+      "ev": [
+        "L:synth::the eldest heir to Fairfax Industries",
+        "L:synth::their parent's company",
+        "C:forge|synth|03#04",
+        "C:baba|deadpack|03#02"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "读过布莱克莫学院，自己说像上辈子的事，也承认有些部分还是怀念的。小时候爱去巴隆妮斯酒店和康尼岛。",
+      "ev": [
+        "C:fencer|synth|02#02",
+        "C:fencer|synth|02#03",
+        "C:fencer|synth|02#05",
+        "V:synth_kill_doorman_05_hero_3d",
+        "V:synth_kill_doorman_01_hero_3d",
+        "V:synth_kill_unicorn_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "奇能教授是口袋的教父，也曾是父亲的朋友。",
+      "ev": [
+        "C:dynamo|synth|03#03",
+        "C:dynamo|synth|02#01",
+        "C:dynamo|synth|02#02"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "家里安排了和米娜的婚事，婚礼还没办，口袋就出事了。",
+      "ev": [
+        "L:vampirebat::an arranged marriage",
+        "L:vampirebat::Then her betrothed was assassinated",
+        "L:vampirebat::wait until after the wedding",
+        "C:vampirebat|synth|03#02"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "18岁生日当天胸口中枪，被丢下等死。开枪的是卡厉可，子弹再偏四分之一英寸就正中心脏。",
+      "ev": [
+        "L:synth::shot and left for dead on their 18th birthday",
+        "V:synth_select_04_hero_3d",
+        "C:nano|synth|02#02",
+        "C:nano|synth|02#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "活下来以后躲了五年，和莫克双雄住在一起，三个人把彼此当成家人。",
+      "ev": [
+        "L:synth::living in hiding for the past 5 years",
+        "C:gigawatt|synth|03#01",
+        "C:gigawatt|synth|03#02",
+        "C:gigawatt|synth|03#04",
+        "C:krill|synth|01#04",
+        "V:synth_kill_werewolf_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "改名口袋，一是保命，二是想活出和父母没关系的自己。TA说等哪天不再为这个姓丢脸了，再把它用回来。",
+      "ev": [
+        "L:synth::Taking on the name \"Pocket\"",
+        "L:synth::forge their own identity separate from their parents",
+        "V:synth_select_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "这五年里没告诉教父奇能自己还活着，因为不知道能信谁；也没告诉米娜。",
+      "ev": [
+        "C:dynamo|synth|03#01",
+        "C:dynamo|synth|03#04",
+        "C:vampirebat|synth|02#01"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "如今主动露面，说自己不能躲一辈子，准备好面对父亲了。",
+      "ev": [
+        "C:unicorn|synth|01#02",
+        "C:unicorn|synth|01#04",
+        "V:synth_select_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "身份其实已经瞒不住了：奇能、米娜、麦金妮、赛凌、悖论、格瑞墓、门侍、空骨丹尼都直接叫出过艾伦这个名字，开枪的卡厉可当然也知道是谁。",
+      "ev": [
+        "C:dynamo|synth|03#01",
+        "V:vampirebat_kill_synth_05_hero_3d",
+        "C:forge|krill|02#01",
+        "C:unicorn|synth|03#04",
+        "V:chrono_kill_synth_05_hero_3d",
+        "V:necro_kill_synth_02_hero_3d",
+        "V:doorman_power4_on_synth_ability_3d",
+        "V:deadpack_kill_synth_04_hero_3d",
+        "C:nano|synth|02#02"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "没叫真名但话里点破身世的也不少：亚伯兰提到TA的老爹，还说知道TA是谁；阿波罗、比利、阿紫、开尔文和蝰邪都知道TA的家世。",
+      "ev": [
+        "C:atlas|synth|02#01",
+        "V:atlas_kill_synth_05_hero_3d",
+        "V:fencer_kill_synth_02_hero_3d",
+        "V:punkgoat_kill_synth_03_hero_3d",
+        "C:artist|synth|02#03",
+        "C:kelvin|synth|01#01",
+        "V:viper_kill_synth_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "盖斯特夫人是认错人的那个：她只觉得口袋眼熟，当成自家基金会带出去摆拍的流浪儿。口袋回了句被你认出来了，没有提真名。",
+      "ev": [
+        "C:ghost|synth|01#01",
+        "C:ghost|synth|01#03",
+        "C:ghost|synth|01#04",
+        "V:ghost_kill_synth_04_hero_3d"
+      ],
+      "certainty": "implied"
+    }
+  ],
+  "deeds": [
+    {
+      "zh": "死守着一只装满灵体的手提箱，说什么也不让父亲拿到。空骨丹尼管它叫公司财产。",
+      "ev": [
+        "V:synth_select_02_hero_3d",
+        "V:synth_upgrade_power4_05_hero_3d",
+        "V:synth_use_power1_08_ability_3d",
+        "V:deadpack_use_power4_on_synth_01_ult_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "靠躲进这只箱子活到今天。TA说箱子救过自己的命，也说它本来不是用来当武器的。",
+      "ev": [
+        "V:synth_upgrade_power3_04_hero_3d",
+        "V:synth_upgrade_power3_07_hero_3d",
+        "V:synth_upgrade_power1_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "参加仪式前没杀过人，至少TA是这么回答孤猎的。打起来以后一边道歉一边动手，越来越怕自己变成父亲那样的人。",
+      "ev": [
+        "C:drifter|synth|01#01",
+        "C:drifter|synth|01#02",
+        "V:synth_kill_anyhero_04_hero_3d",
+        "V:synth_melee_kill_04_hero_3d",
+        "V:synth_upgrade_power4_09_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "箱子招来一堆惦记它的人：悖论明说想要，格瑞墓叫TA交出来，蝰邪琢磨着拿去卖。",
+      "ev": [
+        "V:chrono_kill_synth_03_hero_3d",
+        "V:necro_kill_synth_05_hero_3d",
+        "V:viper_kill_synth_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "发誓要拆掉菲尔法克斯旗下的佣兵公司 ETS（这句台词是对已下架英雄 Wrecker 说的）。",
+      "ev": [
+        "V:synth_kill_wrecker_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "拒绝了好几个伸手的人：比波普让TA仪式后去他那儿住，灵魅给TA留了工作，亚伯兰问TA是不是惹了麻烦，TA都推掉了。",
+      "ev": [
+        "C:bebop|synth|02#01",
+        "C:bebop|synth|02#02",
+        "C:synth|wraith|01#01",
+        "C:synth|wraith|01#02",
+        "C:atlas|synth|01#04"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "motive": {
+    "zh": "借守护神的力量拦住父亲，以继承人的身份夺回菲尔法克斯实业，把它改好，也不让箱子落进父亲手里。TA强调这不是复仇。",
+    "ev": [
+      "V:synth_select_02_hero_3d",
+      "V:synth_select_08_hero_3d",
+      "V:synth_select_11_hero_3d",
+      "V:synth_killstreak_high_01_hero_announcer",
+      "V:synth_select_05_hero_3d",
+      "V:patron_male_ally_synth_start_02_announcer",
+      "V:patron_female_ally_synth_start_06_announcer"
+    ],
+    "certainty": "stated"
+  },
+  "personality": {
+    "zh": "话少，戒心重，别人一关心就往外推。心软，讨厌暴力，动完手会自责。",
+    "ev": [
+      "C:orion|synth|02#01",
+      "C:orion|synth|02#02",
+      "C:haze|synth|03#02",
+      "C:astro|synth|02#04",
+      "V:synth_unselect_09_hero_3d",
+      "V:synth_kill_anyhero_01_hero_3d"
+    ]
+  },
+  "affiliations": [
+    {
+      "org": "fairfax",
+      "role_zh": "头号继承人，中枪后脱离家族",
+      "status": "former",
+      "ev": [
+        "L:synth::the eldest heir to Fairfax Industries",
+        "V:synth_killstreak_high_01_hero_announcer"
+      ]
+    },
+    {
+      "org": "blackmore",
+      "role_zh": "校友",
+      "status": "former",
+      "ev": [
+        "C:fencer|synth|02#02",
+        "C:fencer|synth|02#03",
+        "V:synth_kill_fencer_01_hero_3d"
+      ]
+    }
+  ],
+  "stances": [
+    {
+      "to": "atlas",
+      "score": 0,
+      "weight": 3,
+      "zh": "亚伯兰一提TA的老爹，TA就让他别装熟。不讨厌这个侦探，但认定他帮不上忙。",
+      "ev": [
+        "C:atlas|synth|01#04",
+        "C:atlas|synth|02#01",
+        "C:atlas|synth|02#02",
+        "V:synth_ally_atlas_pass_on_zipline_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "fencer",
+      "score": 0,
+      "weight": 3,
+      "zh": "同是布莱克莫出来的豪门孩子，懂他背的压力，劝他别照着父亲的样子活。",
+      "ev": [
+        "C:fencer|synth|01#01",
+        "C:fencer|synth|02#03",
+        "V:synth_kill_fencer_02_hero_3d",
+        "V:synth_kill_fencer_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "bebop",
+      "score": 2,
+      "weight": 2,
+      "zh": "觉得他是个好儿子，羡慕他有个值得救的妈妈。比波普想收留TA，TA很感激但没答应。",
+      "ev": [
+        "C:bebop|synth|01#03",
+        "C:bebop|synth|02#02",
+        "V:synth_kill_bebop_04_hero_3d",
+        "V:synth_kill_bebop_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "nano",
+      "score": -3,
+      "weight": 5,
+      "zh": "五年前朝TA胸口开枪的人。TA不信那套没想杀你的说法，一直防着她再来补枪。",
+      "ev": [
+        "C:nano|synth|01#02",
+        "C:nano|synth|02#01",
+        "C:nano|synth|02#03",
+        "C:nano|synth|03#01",
+        "C:nano|synth|03#03",
+        "V:synth_ally_nano_killed_in_lane_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "unicorn",
+      "score": 0,
+      "weight": 4,
+      "zh": "躲藏时期的熟人，嫌赛凌像保姆一样跟过来劝TA回去，说别告诉我该待在哪儿。",
+      "ev": [
+        "C:unicorn|synth|01#04",
+        "C:unicorn|synth|02#02",
+        "C:unicorn|synth|03#01",
+        "C:unicorn|synth|03#03",
+        "V:synth_kill_unicorn_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "drifter",
+      "score": -3,
+      "weight": 2,
+      "zh": "纯粹的恶。TA没想到会遇见一个能让自己父亲都显得像好人的家伙。",
+      "ev": [
+        "V:synth_kill_drifter_01_hero_3d",
+        "V:synth_kill_drifter_02_hero_3d",
+        "V:synth_kill_drifter_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "dynamo",
+      "score": 0,
+      "weight": 4,
+      "zh": "教父。TA为没报平安道过歉，但心里没底，总怕他会站到父亲那边。",
+      "ev": [
+        "C:dynamo|synth|03#04",
+        "C:dynamo|synth|02#03",
+        "C:dynamo|synth|02#05",
+        "V:synth_kill_dynamo_01_hero_3d",
+        "V:synth_kill_dynamo_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "orion",
+      "score": 1,
+      "weight": 2,
+      "zh": "以前读过他的事迹，敬他拼命，也会拿他那把弓打趣。",
+      "ev": [
+        "V:synth_kill_orion_03_hero_3d",
+        "V:synth_kill_orion_05_hero_3d",
+        "C:orion|synth|03#01"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "haze",
+      "score": 0,
+      "weight": 3,
+      "zh": "本来怕 OSIC 盯上箱子，岚梦装作没看见，TA松了口气。但还是不信任她，说自己几年前就不信人了。",
+      "ev": [
+        "C:haze|synth|01#01",
+        "C:haze|synth|01#05",
+        "C:haze|synth|03#02",
+        "V:synth_ally_haze_pass_on_zipline_01_hero_3d",
+        "V:synth_kill_haze_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "astro",
+      "score": 1,
+      "weight": 2,
+      "zh": "嘴上说我不是小孩，可听到有人想照看自己，心里是高兴的。",
+      "ev": [
+        "C:astro|synth|01#02",
+        "C:astro|synth|01#04",
+        "V:synth_kill_astro_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "kelvin",
+      "score": 1,
+      "weight": 2,
+      "zh": "小时候的偶像。看他如今这副样子，说他不该落得这个下场。",
+      "ev": [
+        "V:synth_kill_kelvin_01_hero_3d",
+        "V:synth_kill_kelvin_05_hero_3d",
+        "V:synth_kill_kelvin_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "ghost",
+      "score": -2,
+      "weight": 3,
+      "zh": "被她当成流浪儿和小偷也懒得辩解，只想躲开。TA知道她拿底层人的命续命，说必须有人拦住她。",
+      "ev": [
+        "C:ghost|synth|01#04",
+        "C:ghost|synth|03#04",
+        "V:synth_kill_ghost_04_hero_3d",
+        "V:synth_kill_ghost_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "forge",
+      "score": -3,
+      "weight": 4,
+      "zh": "叫她麦吉，是老熟人。恨她明知父亲是什么人还替他造武器，说她是帮凶，还怀疑她是父亲派来的。",
+      "ev": [
+        "C:forge|synth|02#05",
+        "C:forge|synth|03#05",
+        "V:synth_kill_forge_04_hero_3d",
+        "V:synth_kill_forge_03_hero_3d",
+        "V:synth_ally_forge_pass_on_zipline_01_hero_3d",
+        "V:synth_ally_forge_killed_in_lane_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "vampirebat",
+      "score": -1,
+      "weight": 5,
+      "zh": "前未婚妻。TA认定米娜爱的是自己的姓，嫌她比记忆里还糟，但也为当年的事说过对不起。",
+      "ev": [
+        "C:vampirebat|synth|02#04",
+        "C:vampirebat|synth|01#02",
+        "V:synth_kill_vampirebat_01_hero_3d",
+        "V:synth_kill_vampirebat_04_hero_3d",
+        "V:synth_kill_vampirebat_02_hero_3d",
+        "V:synth_ping_see_vampirebat_02_ping_2d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "krill",
+      "score": 3,
+      "weight": 5,
+      "zh": "真正的家人，当面说过我爱你们。队友时看到他们倒下会喊出 MOMO。",
+      "ev": [
+        "C:krill|synth|02#01",
+        "C:krill|synth|02#03",
+        "C:krill|synth|01#03",
+        "V:synth_ally_krill_killed_in_lane_02_hero_3d",
+        "V:synth_kill_krill_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "gigawatt",
+      "score": -3,
+      "weight": 3,
+      "zh": "觉得他是纯粹的恶，最怕他和自己父亲联手，绝不能让他如愿。",
+      "ev": [
+        "V:synth_kill_gigawatt_02_hero_3d",
+        "V:synth_kill_gigawatt_03_hero_3d",
+        "V:synth_kill_gigawatt_05_hero_3d",
+        "C:gigawatt|synth|01#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "shiv",
+      "score": 1,
+      "weight": 2,
+      "zh": "同队时说喜欢这家伙，还叫他帅气的混蛋；对上了又骂他和卡厉可没两样。",
+      "ev": [
+        "V:synth_ally_shiv_pass_on_zipline_01_hero_3d",
+        "V:synth_ping_see_shiv_02_ping_2d",
+        "V:synth_kill_shiv_02_hero_3d",
+        "V:synth_kill_shiv_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "priest",
+      "score": -1,
+      "weight": 3,
+      "zh": "觉得他疯得不轻，还冲他说，真想猎怪物就去猎我父亲。",
+      "ev": [
+        "V:synth_kill_priest_01_hero_3d",
+        "V:synth_kill_priest_02_hero_3d",
+        "V:synth_kill_priest_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "artist",
+      "score": 0,
+      "weight": 1,
+      "zh": "阿紫当面戳穿TA还想要爸妈认可。口袋的回话没有收录，看不出TA怎么想。",
+      "ev": [
+        "C:artist|synth|02#05",
+        "V:synth_ally_artist_killed_in_lane_01_hero_3d"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "to": "viper",
+      "score": -2,
+      "weight": 2,
+      "zh": "说她是最糟糕的那种人，衬得自己爸妈都算正常；同队时也在猜她什么时候反水。",
+      "ev": [
+        "V:synth_kill_viper_01_hero_3d",
+        "V:synth_kill_viper_04_hero_3d",
+        "V:synth_ally_viper_pass_on_zipline_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "wraith",
+      "score": 0,
+      "weight": 3,
+      "zh": "客气地回绝了她给的工作。知道她手里有势力，怕她拿莫克双雄出气，也不肯当她的棋子。",
+      "ev": [
+        "C:synth|wraith|01#02",
+        "V:synth_kill_wraith_02_hero_3d",
+        "V:synth_kill_wraith_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "punkgoat",
+      "score": 1,
+      "weight": 3,
+      "zh": "两人都恨菲尔法克斯实业，目标一样，只可惜没能联手。TA觉得比利被人利用了。",
+      "ev": [
+        "V:synth_kill_punkgoat_04_hero_3d",
+        "V:synth_kill_punkgoat_05_hero_3d",
+        "V:synth_kill_punkgoat_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "necro",
+      "score": 2,
+      "weight": 3,
+      "zh": "觉得和她有很多共同点，自己也带着危险的东西，没资格说教。想等仪式结束后帮她。",
+      "ev": [
+        "V:synth_kill_necro_02_hero_3d",
+        "V:synth_kill_necro_03_hero_3d",
+        "V:synth_kill_necro_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "inferno",
+      "score": 1,
+      "weight": 2,
+      "zh": "两人原本打算之后喝一杯。TA觉得他人不坏，只是处境不好。",
+      "ev": [
+        "V:synth_kill_inferno_02_hero_3d",
+        "V:synth_kill_inferno_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "tengu",
+      "score": 2,
+      "weight": 2,
+      "zh": "把她当英雄看，和她动手时会问自己是不是哪里出了毛病。",
+      "ev": [
+        "V:synth_kill_tengu_04_hero_3d",
+        "V:synth_kill_tengu_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "lash",
+      "score": -2,
+      "weight": 2,
+      "zh": "一眼看出他自大底下的没自信，说这人比自己爸还膨胀。",
+      "ev": [
+        "V:synth_kill_lash_01_hero_3d",
+        "V:synth_kill_lash_02_hero_3d",
+        "V:synth_kill_lash_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "mirage",
+      "score": 1,
+      "weight": 1,
+      "zh": "佩服他到死都忠心，也担心打死他会闹成国际纠纷。",
+      "ev": [
+        "V:synth_kill_mirage_05_hero_3d",
+        "V:synth_kill_mirage_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "bookworm",
+      "score": 2,
+      "weight": 2,
+      "zh": "觉得佩吉是好人，不该被卷进来。",
+      "ev": [
+        "V:synth_kill_bookworm_01_hero_3d",
+        "V:synth_kill_bookworm_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "chrono",
+      "score": -2,
+      "weight": 3,
+      "zh": "以前是悖论的铁粉，现在觉得她扒了那身行头也就是个有钱混蛋。",
+      "ev": [
+        "V:synth_kill_chrono_03_hero_3d",
+        "V:synth_kill_chrono_02_hero_3d",
+        "V:synth_kill_chrono_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "familiar",
+      "score": 2,
+      "weight": 2,
+      "zh": "对雷姆下手让TA觉得自己成了怪物。",
+      "ev": [
+        "V:synth_kill_familiar_02_hero_3d",
+        "V:synth_kill_familiar_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "werewolf",
+      "score": 0,
+      "weight": 2,
+      "zh": "佩服她够硬，但怀疑她是父亲雇来抓自己的。",
+      "ev": [
+        "V:synth_kill_werewolf_03_hero_3d",
+        "V:synth_kill_werewolf_04_hero_3d",
+        "V:synth_kill_werewolf_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "magician",
+      "score": 0,
+      "weight": 1,
+      "zh": "嫌他们闹腾得不是时候，还调侃这对搭档最好签过婚前协议。",
+      "ev": [
+        "V:synth_kill_magician_02_hero_3d",
+        "V:synth_ally_magician_pass_on_zipline_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "doorman",
+      "score": -1,
+      "weight": 3,
+      "zh": "小时候常去巴隆妮斯，那时他没这么瘆人。现在总觉得他还在自己脑子里。",
+      "ev": [
+        "V:synth_kill_doorman_01_hero_3d",
+        "V:synth_kill_doorman_03_hero_3d",
+        "V:synth_kill_doorman_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "frank",
+      "score": 1,
+      "weight": 2,
+      "zh": "希望他找到答案，又觉得不知道过去是种福气。",
+      "ev": [
+        "V:synth_kill_frank_05_hero_3d",
+        "V:synth_kill_frank_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "hornet",
+      "score": -1,
+      "weight": 2,
+      "zh": "说她不是想改变世界，只是想看它烧光。但同队时也庆幸她在自己这边。",
+      "ev": [
+        "V:synth_kill_hornet_02_hero_3d",
+        "V:synth_kill_hornet_03_hero_3d",
+        "V:synth_ally_hornet_pass_on_zipline_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "viscous",
+      "score": 1,
+      "weight": 1,
+      "zh": "挺喜欢他的，打倒他会内疚。",
+      "ev": [
+        "V:synth_kill_viscous_02_hero_3d",
+        "V:synth_kill_viscous_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "warden",
+      "score": 0,
+      "weight": 2,
+      "zh": "可怜他，劝他别替父母活着。这话和TA劝阿波罗的几乎一样。",
+      "ev": [
+        "V:synth_kill_warden_03_hero_3d",
+        "V:synth_kill_warden_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "yamato",
+      "score": -1,
+      "weight": 1,
+      "zh": "说她跟自己母亲一定合得来，这可不是夸奖。",
+      "ev": [
+        "V:synth_kill_yamato_02_hero_3d",
+        "V:synth_kill_yamato_05_hero_3d"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "ties": [
+    {
+      "a": "npc:maximilian",
+      "b": "synth",
+      "type": "family",
+      "dir": "both",
+      "weight": 5,
+      "zh": "父亲。口袋说他是怪物，想拦住他，还说父亲大概更希望TA来杀他。视觉小说里他向盖斯特夫人打听自己儿子的下落，说原以为人已经死了。",
+      "ev": [
+        "C:forge|synth|03#05",
+        "V:synth_select_11_hero_3d",
+        "N:oath::I don't suppose you know where my son is?",
+        "N:oath::So did I. But tomorrow's problems are for tomorrow."
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "npc:maximilian",
+      "b": "synth",
+      "type": "kill",
+      "dir": "a>b",
+      "weight": 5,
+      "zh": "口袋一口咬定生日那一枪是父亲安排的，门侍也嘲讽说家里人巴不得TA死。但官方背景写的是TA并不知道谁是幕后，卡厉可不肯说雇主是谁。",
+      "ev": [
+        "V:synth_select_04_hero_3d",
+        "C:vampirebat|synth|01#02",
+        "L:synth::Arin doesn't know who is trying to keep them",
+        "V:doorman_power4_on_synth_short_ability_3d",
+        "C:nano|synth|03#06"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "nano",
+      "b": "synth",
+      "type": "kill",
+      "dir": "a>b",
+      "weight": 5,
+      "zh": "五年前口袋18岁生日那天，卡厉可朝TA胸口开了一枪，差四分之一英寸没打中心脏。两人对那一枪是失手还是留情各说各话。",
+      "ev": [
+        "C:nano|synth|02#01",
+        "C:nano|synth|02#02",
+        "C:nano|synth|02#03",
+        "C:nano|synth|02#04",
+        "L:synth::shot and left for dead on their 18th birthday"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "synth",
+      "b": "vampirebat",
+      "type": "love",
+      "dir": "both",
+      "weight": 5,
+      "zh": "家里包办的婚约，婚礼前口袋中枪失踪。米娜说自己爱过TA，口袋说你爱的是我的姓。现在互称未婚夫和前任，见面就吵。",
+      "ev": [
+        "L:vampirebat::an arranged marriage",
+        "L:vampirebat::Then her betrothed was assassinated",
+        "C:vampirebat|synth|02#03",
+        "C:vampirebat|synth|02#04",
+        "C:vampirebat|synth|03#02",
+        "V:synth_ping_see_vampirebat_02_ping_2d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "krill",
+      "b": "synth",
+      "type": "family",
+      "dir": "both",
+      "weight": 5,
+      "zh": "五年里收留并保护口袋的人。双方都说爱对方，这次也是以一家人的身份陪TA来的。",
+      "ev": [
+        "C:krill|synth|01#02",
+        "C:krill|synth|01#04",
+        "C:krill|synth|02#03",
+        "C:krill|synth|02#04",
+        "V:krill_kill_synth_06_hero_3d",
+        "C:unicorn|synth|03#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "dynamo",
+      "b": "synth",
+      "type": "family",
+      "dir": "both",
+      "weight": 4,
+      "zh": "教父和教子。奇能怪TA没告诉自己还活着，说本来可以帮忙；口袋当时不知道能信谁。奇能替父亲说话这件事是个疙瘩。",
+      "ev": [
+        "C:dynamo|synth|03#01",
+        "C:dynamo|synth|03#03",
+        "C:dynamo|synth|03#04",
+        "C:dynamo|synth|02#04",
+        "C:dynamo|synth|02#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "unicorn",
+      "b": "synth",
+      "type": "know",
+      "dir": "both",
+      "weight": 4,
+      "zh": "赛凌知道TA的真名和躲在哪儿，劝TA留在莫克双雄身边。口袋怀疑她是跟来当保姆的，她否认。",
+      "ev": [
+        "C:unicorn|synth|01#01",
+        "C:unicorn|synth|01#05",
+        "C:unicorn|synth|03#01",
+        "C:unicorn|synth|03#03",
+        "C:unicorn|synth|03#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "synth",
+      "b": "forge",
+      "type": "enemy",
+      "dir": "a>b",
+      "weight": 4,
+      "zh": "父亲公司的军工研发主管。口袋问是不是父亲派她来的，她说当然是，却不肯说为什么；她自己图的是口袋接班后还能保住工作。",
+      "ev": [
+        "L:forge::the head of Fairfax Industries Military R&D department",
+        "C:forge|synth|02#02",
+        "C:forge|synth|02#06",
+        "C:forge|synth|02#07",
+        "C:forge|synth|02#08",
+        "V:synth_kill_forge_04_hero_3d",
+        "V:synth_kill_forge_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "npc:lili_fairfax",
+      "b": "synth",
+      "type": "family",
+      "dir": "both",
+      "weight": 4,
+      "zh": "口袋的母亲，没人说她好话：口袋羡慕别人有个值得救的妈妈，麦金妮骂她是真婊子。莉莉这个名字来自阿紫的传闻，官方没有明说她就是口袋的母亲。",
+      "ev": [
+        "C:bebop|synth|01#03",
+        "V:synth_kill_bebop_02_hero_3d",
+        "C:forge|synth|03#04",
+        "C:artist|deadpack|03#01"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "npc:new_pocket_sister",
+      "b": "synth",
+      "type": "family",
+      "dir": "both",
+      "weight": 3,
+      "zh": "口袋的姐妹，麦金妮说她随妈。",
+      "ev": [
+        "C:forge|synth|03#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "deadpack",
+      "b": "synth",
+      "type": "enemy",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "替菲尔法克斯卖命的试飞员，知道口袋是艾伦。他要收回箱子，也不许TA毁掉公司，同时又发愁杀了TA没法跟老板交代。",
+      "ev": [
+        "V:deadpack_kill_synth_04_hero_3d",
+        "V:deadpack_kill_synth_03_hero_3d",
+        "V:deadpack_use_power4_on_synth_01_ult_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "chrono",
+      "b": "synth",
+      "type": "enemy",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "悖论认得出TA是艾伦，张口就要TA交出箱子。口袋以前还是悖论的粉丝。",
+      "ev": [
+        "V:chrono_kill_synth_03_hero_3d",
+        "V:chrono_kill_synth_05_hero_3d",
+        "V:synth_kill_chrono_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "synth",
+      "b": "fencer",
+      "type": "know",
+      "dir": "both",
+      "weight": 3,
+      "zh": "布莱克莫学院的校友，都有个分量很重的父亲。口袋劝他别活成父亲，他嫌口袋把自己的问题往他身上套。",
+      "ev": [
+        "C:fencer|synth|02#01",
+        "C:fencer|synth|02#02",
+        "C:fencer|synth|01#01",
+        "C:fencer|synth|01#02"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "maximilian",
+      "en": "Maximilian Fairfax",
+      "zh": "马克西米利安·菲尔法克斯",
+      "who_zh": "口袋的父亲，菲尔法克斯实业的掌门人。口袋认定是他买凶杀自己，参加仪式就是为了拦住他。",
+      "ev": [
+        "V:synth_select_04_hero_3d",
+        "C:baba|deadpack|03#02",
+        "C:forge|synth|02#06"
+      ]
+    },
+    {
+      "id": "lili_fairfax",
+      "en": "Lili Fairfax",
+      "zh": "莉莉·菲尔法克斯",
+      "who_zh": "传闻里送女儿一幅沃特豪斯画作当生日礼物的菲尔法克斯夫人，多半就是口袋的母亲，但没有明文确认。",
+      "ev": [
+        "C:artist|deadpack|03#01",
+        "C:forge|synth|03#04"
+      ]
+    },
+    {
+      "id": "new_pocket_sister",
+      "en": "Pocket's sister",
+      "zh": "口袋的姐妹",
+      "who_zh": "没有名字。麦金妮只说她随妈，口袋没提过她。",
+      "ev": [
+        "C:forge|synth|03#04"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "ev": "V:synth_select_04_hero_3d",
+      "zh": "我18岁生日，我爸送的礼物是胸口一颗子弹。今天总算有机会说声“谢谢”了。"
+    },
+    {
+      "ev": "V:synth_select_03_hero_3d",
+      "zh": "等我不再为这个姓丢脸了，我再把它用回来。"
+    },
+    {
+      "ev": "V:synth_select_11_hero_3d",
+      "zh": "最难受的是，我要是想杀他，我爸反而会更骄傲。可我只是想拦住他。"
+    },
+    {
+      "ev": "C:vampirebat|synth|02#04",
+      "zh": "你爱的不是我，你爱的是我的姓。"
+    },
+    {
+      "ev": "C:bebop|synth|01#03",
+      "zh": "哼。有个值得救的妈妈，真好啊。"
+    },
+    {
+      "ev": "V:synth_kill_werewolf_02_hero_3d",
+      "zh": "你以为我会怕狼人？我跟一个鼹鼠人住一块儿。"
+    }
+  ],
+  "plate_ideas": [
+    {
+      "zh": "名牌做成那只手提箱。鼠标移上去箱盖弹开一条缝，灵体往外窜，再猛地合上。",
+      "ev": [
+        "V:synth_use_power1_06_ability_3d",
+        "V:synth_use_power1_08_ability_3d"
+      ]
+    },
+    {
+      "zh": "姓名条可以翻面：平时写口袋，悬停时翻出划掉的艾伦·菲尔法克斯。",
+      "ev": [
+        "V:synth_select_03_hero_3d",
+        "L:synth::Taking on the name \"Pocket\""
+      ]
+    },
+    {
+      "zh": "左胸位置有个弹孔，旁边一根四分之一英寸的标尺，连到卡厉可的线从这个弹孔穿出去。",
+      "ev": [
+        "C:nano|synth|02#03"
+      ]
+    },
+    {
+      "zh": "一张18岁生日贺卡，寄件人是爸爸，打开里面夹着一颗子弹。",
+      "ev": [
+        "V:synth_select_04_hero_3d"
+      ]
+    },
+    {
+      "zh": "一只青蛙从箱子里探头。蝰邪说TA像长大版的 Greb 小孩，抱只青蛙出去能骗过十个人里的八个。",
+      "ev": [
+        "C:viper|synth|02#01",
+        "C:viper|synth|02#03"
+      ]
+    },
+    {
+      "zh": "外套内侧露出 Kelsey Evans 的衣标，上面有洗不掉的血迹。孤猎闻得出血味，还认得牌子。",
+      "ev": [
+        "C:drifter|synth|02#01",
+        "C:drifter|synth|02#02",
+        "C:drifter|synth|03#01"
+      ]
+    },
+    {
+      "zh": "围巾随鼠标飘动。青藤、雷姆和蝰邪都夸过它。",
+      "ev": [
+        "V:tengu_kill_synth_05_hero_3d",
+        "V:familiar_kill_synth_01_hero_3d",
+        "V:viper_ally_synth_pass_on_zipline_01_hero_3d"
+      ]
+    },
+    {
+      "zh": "悬停在通往莫克双雄的线上时，冒出一个气泡喊 MOMO！",
+      "ev": [
+        "V:synth_ally_krill_killed_in_lane_02_hero_3d"
+      ]
+    }
+  ],
+  "wiki_conflicts": [
+    "wiki 说箱子是口袋从父亲那里偷来的，官方文本没有写怎么得来的。只有空骨丹尼叫它公司财产，口袋说要防着父亲拿到。",
+    "wiki 说口袋中过枪后离开过纽约一阵。门侍和诛邪者确实说TA回到纽约，但柒、赛凌的对话都指向TA就躲在莫克双雄的地下，两边对不上。",
+    "官方简中背景写“被双亲抛下等死”，英文只说中枪后被丢下等死，没提父母。",
+    "wiki 说大和也想要箱子，数据里她对口袋的击杀台词只标注为说日语，没有原文，所以没采用。",
+    "wiki 里有忽略米娜时说她自恋的语音，官方语音数据里没有这句，没采用。"
+  ],
+  "open_questions": [
+    "买凶的到底是谁。口袋说是父亲，背景故事说TA不知道。反方向的线索也有：视觉小说里父亲说自己也以为孩子死了，空骨丹尼担心杀了口袋不好向马克西米利安交代。",
+    "卡厉可那一枪是不是故意打偏。她先说没想杀你，接着又说我没那么准、是你命大，听不出是承认失手还是在打趣。",
+    "麦金妮说是口袋的父亲派她来帮忙，但拒绝说原因。",
+    "口袋和诛邪者的对话只留下诛邪者那句我向你保证，不知道答应了什么。",
+    "盖斯特夫人说口袋是基金会摆拍过的流浪儿，口袋回答被你认出来了。这是真有其事还是顺水推舟，没有别的台词佐证。",
+    "希弗开口就说这有点尴尬，口袋的回话没有收录，两人以前有什么过节不清楚。",
+    "口袋对米娜解释过是父亲要杀TA，但从没当着她的面说过开枪的是卡厉可。"
+  ]
+}

@@ -1,0 +1,985 @@
+{
+ "code": "mirage",
+ "real_name": null,
+ "identity_zh": "镇尼大使那沙拉的人类保镖",
+ "life": [
+  {
+   "zh": "给镇尼当差不用投简历，是镇尼带着条件找上门来的。他由此成了镇尼大使那沙拉·迪昂的保镖，到现在有几年了。",
+   "ev": [
+    "L:mirage::Employed by Djinn ambassador Nashala Dion",
+    "C:atlas|mirage|03#02",
+    "C:atlas|mirage|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "在英国学会了打保龄球，称它是“国王的运动”。那沙拉回瓶子里休息时，他就去打球。",
+   "ev": [
+    "C:astro|mirage|03#02",
+    "C:astro|mirage|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "去年出席科隆的一场峰会，会上一个叫齐格弗里德的人遇刺，他后来认出凶手是卡厉可。",
+   "ev": [
+    "C:nano|mirage|03#03",
+    "C:nano|mirage|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "第一次来美国，随那沙拉到纽约执行外交任务，想从美国政府手里买下怀俄明的一部分，给镇尼建立主权国家。",
+   "ev": [
+    "L:mirage::they can negotiate with the US government for a sale of part of Wyoming",
+    "C:bookworm|mirage|03#02",
+    "C:haze|mirage|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "和那沙拉住在巴隆妮斯酒店，没怎么观光，只去看过图书馆，觉得很震撼。",
+   "ev": [
+    "V:mirage_kill_doorman_01_hero_3d",
+    "V:mirage_kill_doorman_02_hero_3d",
+    "C:dynamo|mirage|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "带着装有那沙拉的瓶子参加仪式。",
+   "ev": [
+    "C:bebop|mirage|01#03",
+    "C:bebop|mirage|01#04",
+    "V:mirage_ping_pre_game_03_ping_2d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "打仗时把那沙拉的瓶子带在身上。他认为把她留在酒店柜子里更危险，跟着自己才安全。",
+   "ev": [
+    "C:bebop|mirage|01#04",
+    "C:inferno|mirage|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "替那沙拉把关。盖斯特夫人想见大使又不肯说理由，他答复说等她愿意坦白了再考虑。",
+   "ev": [
+    "C:ghost|mirage|02#03",
+    "C:ghost|mirage|02#05",
+    "C:ghost|mirage|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "保守行程秘密。开尔文盼着哪天能读到他的见闻，他说不会有这一天，透露细节会严重辜负那沙拉的信任。",
+   "ev": [
+    "C:kelvin|mirage|02#03",
+    "C:kelvin|mirage|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "为镇尼联络菲尔法克斯，问麦金妮愿不愿意开发一件不是武器的东西。",
+   "ev": [
+    "C:forge|mirage|01#03",
+    "C:forge|mirage|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "约莫克双雄仪式后谈一件事：有人对怀俄明意见不同，那沙拉有些担心。莫克双雄问是不是另一个镇尼，他没有回答。",
+   "ev": [
+    "C:krill|mirage|02#03",
+    "C:krill|mirage|02#04",
+    "C:krill|mirage|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "和渡鸦交过手，说镇尼和苏维埃帝国之间没有和解可言。渡鸦这个角色没有正式上线。",
+   "ev": [
+    "V:mirage_kill_operative_01_hero_3d",
+    "V:mirage_kill_operative_04_hero_3d",
+    "V:mirage_kill_operative_05_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "替镇尼召唤守护神，换来一个属于他们的国家，也就是怀俄明的那块地。这是那沙拉的使命，他把它当成自己的职责。他自己想要什么，没有说过。",
+  "ev": [
+   "V:mirage_select_04_hero_3d",
+   "V:mirage_killstreak_high_02_hero_announcer",
+   "V:mirage_ping_pre_game_03_ping_2d",
+   "V:mirage_ping_post_game_01_ping_2d",
+   "V:patron_male_ally_mirage_start_04_announcer",
+   "V:patron_male_ally_mirage_start_02_announcer"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "守礼、忠诚，说话正经，看重荣誉和纪律。平时温和，谁敢碰那沙拉就跟谁拼命。",
+  "ev": [
+   "C:fencer|mirage|03#02",
+   "C:haze|mirage|02#02",
+   "C:drifter|mirage|03#02",
+   "V:mirage_killstreak_mid_03_hero_announcer"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "djinn",
+   "role_zh": "镇尼大使那沙拉的保镖，他本人是人类",
+   "status": "employee",
+   "ev": [
+    "L:mirage::most Djinn employ human bodyguards",
+    "L:mirage::Employed by Djinn ambassador Nashala Dion",
+    "V:mirage_select_05_hero_3d"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "atlas",
+   "score": 1,
+   "weight": 3,
+   "zh": "起初怪他收钱办案，不尽公民责任。看出宝书散发恶意后理解了他的坚持，认为他的信念不输自己。",
+   "ev": [
+    "C:atlas|mirage|01#03",
+    "C:atlas|mirage|02#01",
+    "V:mirage_kill_atlas_04_hero_3d",
+    "V:mirage_kill_atlas_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": 1,
+   "weight": 3,
+   "zh": "认得他是王储，感谢他的夸奖。觉得他剑术还要练，也担心两人交手会伤了伊克斯亚和镇尼的关系。",
+   "ev": [
+    "C:fencer|mirage|01#01",
+    "C:fencer|mirage|03#04",
+    "V:mirage_kill_fencer_04_hero_3d",
+    "V:mirage_kill_fencer_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 1,
+   "weight": 2,
+   "zh": "看重他的勇气和热情，杀他时说自己并不高兴。",
+   "ev": [
+    "C:bebop|mirage|02#01",
+    "V:mirage_kill_bebop_02_hero_3d",
+    "V:mirage_kill_bebop_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -2,
+   "weight": 4,
+   "zh": "说她没有荣誉，以前救人，现在为钱杀人，已经没救了。认出她是科隆峰会的刺客。只有一次承认她出乎意料地随和。",
+   "ev": [
+    "C:nano|mirage|01#01",
+    "C:nano|mirage|01#05",
+    "C:nano|mirage|01#07",
+    "C:nano|mirage|03#04",
+    "C:nano|mirage|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -3,
+   "weight": 4,
+   "zh": "那沙拉提醒过他要当心这个人。对方敢砸瓶子就杀，称他身上有自己很久没感受过的邪恶。",
+   "ev": [
+    "C:drifter|mirage|02#01",
+    "C:drifter|mirage|03#02",
+    "C:drifter|mirage|03#04",
+    "V:mirage_kill_drifter_04_hero_3d",
+    "V:mirage_kill_drifter_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 3,
+   "zh": "觉得教授人很善良，托他带自己和那沙拉参观哥伦比亚。英文词想不起来时也肯问他。",
+   "ev": [
+    "C:dynamo|mirage|02#01",
+    "C:dynamo|mirage|02#02",
+    "C:dynamo|mirage|01#08",
+    "V:mirage_kill_dynamo_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 1,
+   "weight": 2,
+   "zh": "敬他是战斗到底的战士，说他死得其所。对话里蜃景那半边台词缺失，没法知道他怎么回应对方“责任是陷阱”的忠告。",
+   "ev": [
+    "V:mirage_kill_orion_02_hero_3d",
+    "V:mirage_kill_orion_03_hero_3d",
+    "V:mirage_kill_orion_04_hero_3d",
+    "C:mirage|orion|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 1,
+   "weight": 3,
+   "zh": "欣赏她有纪律，希望这是和美国合作的开始。真打起来又会怀疑她是不是奉命行事，让 OSIC 别挡路。",
+   "ev": [
+    "C:haze|mirage|02#02",
+    "C:haze|mirage|01#01",
+    "V:mirage_kill_haze_02_hero_3d",
+    "V:mirage_kill_haze_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": -1,
+   "weight": 3,
+   "zh": "平时聊得来，还跟她说起保龄球。但认为她被仇恨蒙了眼，迟早死在这条路上，不配当执法者。",
+   "ev": [
+    "C:astro|mirage|02#01",
+    "C:astro|mirage|02#03",
+    "C:astro|mirage|03#04",
+    "V:mirage_kill_astro_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 1,
+   "weight": 3,
+   "zh": "向他打听纽约夜生活，答应带那沙拉去耶洗别台球厅。看他太镇定，猜他当过兵。",
+   "ev": [
+    "C:inferno|mirage|01#01",
+    "C:inferno|mirage|01#03",
+    "C:inferno|mirage|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 1,
+   "weight": 2,
+   "zh": "客气地互祝成功，但不肯把自己和那沙拉的见闻告诉他。认为他有勇气，能独当一面。",
+   "ev": [
+    "C:kelvin|mirage|03#02",
+    "C:kelvin|mirage|02#04",
+    "V:mirage_kill_kelvin_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -2,
+   "weight": 3,
+   "zh": "听过她的传闻，不信任她，不放她去见那沙拉。背后说她是坏人，是守誓者的奴隶。",
+   "ev": [
+    "C:ghost|mirage|01#03",
+    "C:ghost|mirage|02#06",
+    "V:mirage_ally_ghost_pass_on_zipline_01_hero_3d",
+    "V:mirage_kill_ghost_01_hero_3d",
+    "V:mirage_kill_ghost_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 1,
+   "weight": 3,
+   "zh": "想请她为镇尼开发武器以外的东西，也认同替大人物做事的人不多。会向她打听马克西米利安的人品。",
+   "ev": [
+    "C:forge|mirage|01#03",
+    "C:forge|mirage|02#04",
+    "C:forge|mirage|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 1,
+   "weight": 3,
+   "zh": "听说他们门路广，约好仪式后请他们办事，同时防着他们打瓶子的主意。觉得这两位挺有趣。",
+   "ev": [
+    "C:krill|mirage|02#01",
+    "C:krill|mirage|02#03",
+    "C:krill|mirage|01#03",
+    "V:mirage_kill_krill_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 1,
+   "weight": 2,
+   "zh": "因为她带着亚瑟王故事集而聊起来，觉得她心地善良，那沙拉也会喜欢她。与她为敌时先请她原谅。",
+   "ev": [
+    "C:bookworm|mirage|01#01",
+    "C:bookworm|mirage|01#03",
+    "V:mirage_kill_bookworm_01_hero_3d",
+    "V:mirage_kill_bookworm_03_hero_3d",
+    "V:mirage_kill_bookworm_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 1,
+   "weight": 2,
+   "zh": "耐心跟他解释瓶子里的那沙拉是谁，把他当迷路的孩子，动手后会说对不起。",
+   "ev": [
+    "C:familiar|mirage|01#04",
+    "C:familiar|mirage|02#03",
+    "V:mirage_kill_familiar_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -2,
+   "weight": 3,
+   "zh": "那沙拉要他信任柒，他认为这是冲动短视的决定。觉得柒居心不良，这种人不该留在世上。",
+   "ev": [
+    "C:gigawatt|mirage|03#02",
+    "C:gigawatt|mirage|03#04",
+    "V:mirage_ally_gigawatt_pass_on_zipline_01_hero_3d",
+    "V:mirage_kill_gigawatt_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌她没有纪律，说她是自己恶习的奴隶。对话里他那半边台词缺失。",
+   "ev": [
+    "V:mirage_kill_werewolf_03_hero_3d",
+    "V:mirage_kill_werewolf_04_hero_3d",
+    "C:werewolf|mirage|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": 1,
+   "weight": 3,
+   "zh": "在他的酒店住得很愉快，记得他帮那沙拉搬行李时很和气，成了敌人后有些失望。",
+   "ev": [
+    "V:mirage_kill_doorman_01_hero_3d",
+    "V:mirage_kill_doorman_02_hero_3d",
+    "V:mirage_kill_doorman_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -2,
+   "weight": 2,
+   "zh": "嫌她一身廉价烟味，品行更廉价，叫她讨厌的女人。她说要把那沙拉扔进哈德逊河，他警告她别碰。",
+   "ev": [
+    "C:viper|mirage|01#01",
+    "C:viper|mirage|02#04",
+    "V:mirage_kill_viper_01_hero_3d",
+    "V:mirage_kill_viper_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -2,
+   "weight": 3,
+   "zh": "不愿让那沙拉和第七月扯上关系，说欠她人情很可怕。认为她残忍，死得活该。",
+   "ev": [
+    "C:yamato|mirage|01#02",
+    "C:yamato|mirage|02#02",
+    "C:yamato|mirage|02#04",
+    "V:mirage_kill_yamato_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -2,
+   "weight": 4,
+   "zh": "悖论打那沙拉的主意，他说镇尼不拆掉悖论不罢休。做队友时承认她机灵，但会先摸摸钱包还在不在。",
+   "ev": [
+    "V:mirage_kill_chrono_01_hero_3d",
+    "V:mirage_kill_chrono_03_hero_3d",
+    "V:mirage_ally_chrono_steals_rejuv_02_hero_3d",
+    "V:mirage_ally_chrono_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 1,
+   "weight": 2,
+   "zh": "喜欢她，觉得她人很好，应该交更好的朋友。",
+   "ev": [
+    "V:mirage_kill_tengu_01_hero_3d",
+    "V:mirage_kill_tengu_02_hero_3d",
+    "V:mirage_kill_tengu_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 1,
+   "weight": 2,
+   "zh": "说镇尼和深海无冤无仇，向他道歉。猜那沙拉会觉得他很可爱。",
+   "ev": [
+    "V:mirage_kill_viscous_01_hero_3d",
+    "V:mirage_kill_viscous_02_hero_3d",
+    "V:mirage_kill_viscous_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 1,
+   "weight": 2,
+   "zh": "同情他，希望他有一天能找到要找的答案。",
+   "ev": [
+    "V:mirage_kill_frank_01_hero_3d",
+    "V:mirage_kill_frank_02_hero_3d",
+    "V:mirage_kill_frank_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 1,
+   "weight": 2,
+   "zh": "认可口袋目标高尚，但觉得这孩子还应付不了这种场面。",
+   "ev": [
+    "V:mirage_kill_synth_03_hero_3d",
+    "V:mirage_kill_synth_04_hero_3d",
+    "V:mirage_kill_synth_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 1,
+   "weight": 2,
+   "zh": "说她勇敢，也是出色的表演者。",
+   "ev": [
+    "V:mirage_kill_unicorn_01_hero_3d",
+    "V:mirage_kill_unicorn_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": 0,
+   "weight": 2,
+   "zh": "佩服他的信念，但认为他对守护神的执念是盲目，盲目不算忠诚。",
+   "ev": [
+    "V:mirage_kill_warden_03_hero_3d",
+    "V:mirage_kill_warden_04_hero_3d",
+    "V:mirage_kill_warden_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": 0,
+   "weight": 2,
+   "zh": "觉得他们表演不错，劝两口子先把矛盾解决了。",
+   "ev": [
+    "V:mirage_kill_magician_02_hero_3d",
+    "V:mirage_kill_magician_03_hero_3d",
+    "V:mirage_kill_magician_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -1,
+   "weight": 2,
+   "zh": "把他当成对镇尼的威胁，说自己又不是血族，他找错了猎物。",
+   "ev": [
+    "V:mirage_kill_priest_01_hero_3d",
+    "V:mirage_kill_priest_02_hero_3d",
+    "V:mirage_kill_priest_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": -1,
+   "weight": 2,
+   "zh": "做队友时祝镇尼指引她的准星。做敌人时说生死轮不到她来定。",
+   "ev": [
+    "V:mirage_ally_hornet_pass_on_zipline_01_hero_3d",
+    "V:mirage_kill_hornet_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": -1,
+   "weight": 2,
+   "zh": "劝她换个主人，让死者安息，别给巫妖当棋子。",
+   "ev": [
+    "V:mirage_kill_necro_01_hero_3d",
+    "V:mirage_kill_necro_03_hero_3d",
+    "V:mirage_kill_necro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 2,
+   "zh": "说他无知得惊人，愤怒毫无用处，也盼他有一天心里能平静。",
+   "ev": [
+    "V:mirage_kill_punkgoat_01_hero_3d",
+    "V:mirage_kill_punkgoat_02_hero_3d",
+    "V:mirage_kill_punkgoat_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -1,
+   "weight": 2,
+   "zh": "受不了他的自负，希望他长点谦虚。",
+   "ev": [
+    "V:mirage_kill_lash_03_hero_3d",
+    "V:mirage_kill_lash_04_hero_3d",
+    "V:mirage_kill_lash_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 2,
+   "zh": "觉得她幼稚，总有一天会长大，明白自己干了蠢事。",
+   "ev": [
+    "V:mirage_kill_vampirebat_01_hero_3d",
+    "V:mirage_kill_vampirebat_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -1,
+   "weight": 2,
+   "zh": "当她是贪婪傲慢的罪犯，说恶习只会走进死路。",
+   "ev": [
+    "V:mirage_kill_wraith_01_hero_3d",
+    "V:mirage_kill_wraith_03_hero_3d",
+    "V:mirage_kill_wraith_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": -1,
+   "weight": 2,
+   "zh": "对拜克斯特协会派来的人有点失望，说他也许以后才算得上威胁。",
+   "ev": [
+    "V:mirage_kill_shiv_04_hero_3d",
+    "V:mirage_kill_shiv_05_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "npc:dion",
+   "b": "mirage",
+   "type": "work",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "那沙拉是雇主，他是贴身保镖，愿意为她死，也愿意为她杀人。佩吉问他们是不是一对，他说只是工作关系。他也会抱怨她有时冲动短视。",
+   "ev": [
+    "L:mirage::Employed by Djinn ambassador Nashala Dion",
+    "V:mirage_killstreak_mid_03_hero_announcer",
+    "C:bookworm|mirage|02#04",
+    "C:gigawatt|mirage|03#02",
+    "C:ghost|mirage|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:djinn",
+   "b": "npc:dion",
+   "type": "work",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "那沙拉是镇尼的大使，代表族人到纽约谈判买地建国。",
+   "ev": [
+    "L:mirage::Djinn ambassador Nashala Dion",
+    "V:newscaster_headline_51_newscaster"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:djinn",
+   "b": "org:new_us_government",
+   "type": "pact",
+   "dir": "both",
+   "weight": 5,
+   "zh": "镇尼想买下怀俄明的一部分建国，谈判还在进行。蜃景的理由是美国要钱要权，镇尼两样都给得起。",
+   "ev": [
+    "L:mirage::negotiate with the US government for a sale of part of Wyoming",
+    "V:newscaster_headline_51_newscaster",
+    "C:astro|mirage|01#02",
+    "C:haze|mirage|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:djinn",
+   "b": "org:paradox_org",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "悖论想把镇尼大使装进博物馆，蜃景说镇尼要拆掉整个组织。",
+   "ev": [
+    "V:mirage_kill_chrono_01_hero_3d",
+    "V:mirage_kill_chrono_03_hero_3d",
+    "V:mirage_kill_chrono_05_hero_3d",
+    "V:chrono_kill_mirage_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "nano",
+   "b": "mirage",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "去年科隆峰会上两人都在场，卡厉可认出了他，他也反应过来刺杀齐格弗里德的就是她。她只肯说是“据称”。",
+   "ev": [
+    "C:nano|mirage|03#03",
+    "C:nano|mirage|03#04",
+    "C:nano|mirage|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "drifter",
+   "b": "mirage",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "孤猎威胁要扯出他的喉咙，还问砸了那只瓶子会怎样，说这笔账以后再算。他回答会杀了对方。",
+   "ev": [
+    "C:drifter|mirage|01#07",
+    "C:drifter|mirage|01#09",
+    "C:drifter|mirage|03#01",
+    "C:drifter|mirage|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "mirage",
+   "b": "npc:new_raven",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "和渡鸦是老对手，见面就说“又见面了”“你又一次失败了”。渡鸦没有正式上线。",
+   "ev": [
+    "V:mirage_kill_operative_01_hero_3d",
+    "V:mirage_kill_operative_04_hero_3d",
+    "V:mirage_kill_operative_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "mirage",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "他和那沙拉是巴隆妮斯酒店的客人。门侍敬重他的忠诚，承诺万一他战死，会照顾好那沙拉，送她去任何地方。",
+   "ev": [
+    "V:mirage_kill_doorman_01_hero_3d",
+    "C:doorman|mirage|03#01",
+    "C:doorman|mirage|03#03",
+    "V:doorman_kill_mirage_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "mirage",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "约好仪式后见面，请莫克双雄处理一个在怀俄明问题上和那沙拉意见不同的人。",
+   "ev": [
+    "C:krill|mirage|02#01",
+    "C:krill|mirage|02#03",
+    "C:krill|mirage|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "forge",
+   "b": "mirage",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "他代表镇尼探口风，想请菲尔法克斯研发部门开发非武器的东西，麦金妮答应往上报。",
+   "ev": [
+    "C:forge|mirage|01#01",
+    "C:forge|mirage|01#03",
+    "C:forge|mirage|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "dynamo",
+   "b": "mirage",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "奇能答应带他和那沙拉参观哥伦比亚。",
+   "ev": [
+    "C:dynamo|mirage|02#01",
+    "C:dynamo|mirage|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "mirage",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "炽焱非要他带那沙拉去耶洗别台球厅玩一晚，他只好答应。",
+   "ev": [
+    "C:inferno|mirage|01#01",
+    "C:inferno|mirage|01#02",
+    "C:inferno|mirage|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "haze",
+   "b": "mirage",
+   "type": "admire",
+   "dir": "both",
+   "weight": 3,
+   "zh": "两人都看重对方的纪律。成为敌人时，岚梦指责镇尼绕开官方渠道，但仍说敬重他。",
+   "ev": [
+    "C:haze|mirage|02#01",
+    "C:haze|mirage|02#02",
+    "V:haze_kill_mirage_01_hero_3d",
+    "V:haze_kill_mirage_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:mikhail",
+   "b": "npc:dion",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "阿波罗的父亲认识那沙拉，托儿子向她问好。蜃景打败阿波罗后，也想着让那沙拉给他父亲写封信。",
+   "ev": [
+    "C:fencer|mirage|01#04",
+    "C:fencer|mirage|01#05",
+    "V:fencer_kill_mirage_01_hero_3d",
+    "V:mirage_kill_fencer_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:dion",
+   "b": "gigawatt",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "那沙拉要求蜃景信任柒，说明她和柒打过交道或有所打算，具体内容没有说。",
+   "ev": [
+    "C:gigawatt|mirage|03#02",
+    "C:gigawatt|mirage|03#04"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "npc:dion",
+   "b": "org:seventh_moon",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "蜃景担心那沙拉和第七月扯上关系。大和说自己是值得交的朋友，他说欠她人情很可怕。",
+   "ev": [
+    "C:yamato|mirage|02#02",
+    "C:yamato|mirage|02#03",
+    "C:yamato|mirage|02#04"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "dion",
+   "en": "Nashala Dion",
+   "zh": "那沙拉·迪昂",
+   "who_zh": "镇尼大使，蜃景的雇主。每次现身不能超过 48 分钟，之后要回瓶子里休息。健谈，说话带冷幽默，有时冲动，想看纽约夜生活。",
+   "ev": [
+    "L:mirage::longer than 48 minutes without resting within a vessel",
+    "C:astro|mirage|03#02",
+    "C:familiar|mirage|03#06",
+    "C:gigawatt|mirage|03#02",
+    "C:inferno|mirage|01#01"
+   ]
+  },
+  {
+   "id": "new_sigfreid",
+   "en": "Sigfreid",
+   "zh": "齐格弗里德",
+   "who_zh": "在科隆峰会上遇刺的人，凶手是卡厉可。身份没有说明，官方字幕拼作 Sigfreid。",
+   "ev": [
+    "C:nano|mirage|03#04",
+    "C:nano|mirage|03#05"
+   ]
+  },
+  {
+   "id": "new_raven",
+   "en": "Raven",
+   "zh": "渡鸦",
+   "who_zh": "未正式上线的角色，和苏维埃帝国有关，蜃景的老对手。",
+   "ev": [
+    "V:mirage_kill_operative_01_hero_3d",
+    "V:mirage_kill_operative_04_hero_3d"
+   ]
+  },
+  {
+   "id": "mikhail",
+   "en": "Mikhail",
+   "zh": "米哈伊尔",
+   "who_zh": "阿波罗的父亲，认识那沙拉。这几段对话里只称“我父亲”，没有叫名字。",
+   "ev": [
+    "C:fencer|mirage|01#04",
+    "V:fencer_kill_mirage_01_hero_3d"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:mirage_killstreak_mid_03_hero_announcer",
+   "zh": "我愿意为那沙拉去死……当然也愿意为她杀人。"
+  },
+  {
+   "ev": "V:mirage_select_04_hero_3d",
+   "zh": "我会尽我的本分，为镇尼建起一个家。"
+  },
+  {
+   "ev": "C:astro|mirage|03#02",
+   "zh": "喜欢。她离开瓶子的时候，跟她聊天很有意思。她休息的时候，我就能去打保龄球。"
+  },
+  {
+   "ev": "C:dynamo|mirage|01#08",
+   "zh": "对！混蛋。他们有的很迷人，有的是混蛋。"
+  },
+  {
+   "ev": "C:drifter|mirage|03#04",
+   "zh": "不。我会杀了你。"
+  },
+  {
+   "ev": "V:mirage_unselect_08_hero_3d",
+   "zh": "今天命运对我另有安排……今天……我要去尝尝热狗。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "那沙拉的瓶子：名牌旁立一只精致的高瓶，里面有发光的人影。悬停时瓶塞弹开，人影升出来绕名牌一圈。",
+   "ev": [
+    "C:inferno|mirage|03#01",
+    "V:mirage_use_power4_04_ult_3d"
+   ]
+  },
+  {
+   "zh": "48 分钟倒计时：那沙拉现身后，瓶身亮起从 48:00 往下走的刻度，走完她就缩回瓶子。",
+   "ev": [
+    "L:mirage::longer than 48 minutes"
+   ]
+  },
+  {
+   "zh": "火焰圣甲虫：悬停时几只圣甲虫从名牌边缘爬出来，沿着敌对关系线爬向对方。",
+   "ev": [
+    "V:unicorn_kill_mirage_02_hero_3d"
+   ]
+  },
+  {
+   "zh": "保龄球彩蛋：那沙拉回瓶子休息后，一只保龄球滚过名牌底边，撞倒一排球瓶。",
+   "ev": [
+    "C:astro|mirage|03#02",
+    "C:astro|mirage|03#04"
+   ]
+  },
+  {
+   "zh": "怀俄明地契：名牌背景是一张地图，怀俄明的方形边框一闪一闪，盖着“谈判中”的章。",
+   "ev": [
+    "V:mirage_killstreak_high_02_hero_announcer",
+    "C:haze|mirage|03#03",
+    "V:mirage_select_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "突然大喊：平时名牌很安静，点一下就震一震，蹦出大字“为了镇尼！”，旁边冒出米娜的小字“你不用每句都喊”。",
+   "ev": [
+    "V:mirage_desperation_power3_04_ability_3d",
+    "V:vampirebat_kill_mirage_05_hero_3d",
+    "V:viper_kill_mirage_04_hero_3d"
+   ]
+  },
+  {
+   "zh": "游客清单：一张便签写着图书馆、哥伦比亚、耶洗别台球厅、新泽西、热狗，只有图书馆打了勾。",
+   "ev": [
+    "C:dynamo|mirage|03#02",
+    "C:dynamo|mirage|02#01",
+    "C:inferno|mirage|01#03",
+    "V:mirage_unselect_01_hero_3d",
+    "V:mirage_unselect_08_hero_3d"
+   ]
+  },
+  {
+   "zh": "沙尘暴：名牌展开时先卷起一阵沙，沙落下后才露出头像。",
+   "ev": [
+    "V:mirage_desperation_power1_04_ability_3d",
+    "V:mirage_upgrade_power1_02_hero_3d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 说是那沙拉本人带着工作找到他。原话是“他们会带着条件来找你”，指镇尼，没有说是她亲自来的。",
+  "wiki 说卡厉可在他眼皮底下杀了人。对话只确认他当时在科隆峰会，没说他在案发现场，也没说他负责保护死者。",
+  "wiki 写作 Siegfried，官方字幕是 Sigfreid。",
+  "wiki 推断他认为那沙拉不靠许愿也能谈成怀俄明。原话只是“如果有人能办到，那就是她”。",
+  "wiki 说悖论一直在反复尝试偷那沙拉。官方台词只有双方放话，没有具体的行窃经过。",
+  "wiki 提到早期版本里他叫 Sandeep，现行官方文本没有这个名字，未采用。"
+ ],
+ "open_questions": [
+  "他的本名没有提过。",
+  "那沙拉和柒、第七月之间到底有什么打算，只有蜃景的只言片语。",
+  "反对怀俄明计划的人是谁，莫克双雄猜是另一个镇尼，他没有承认也没有否认。",
+  "他和灰爪、西尔芙、门侍的对话只有对方那一半，他的回答在官方文本里缺失。",
+  "他和悖论没有开局对话，关系来自双方的击杀台词。",
+  "渡鸦的台词仍在官方文件里，但角色没有上线。"
+ ]
+}

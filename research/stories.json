@@ -1,0 +1,3044 @@
+[
+ {
+  "id": "fairfax",
+  "title_zh": "生日那一枪",
+  "hook_zh": "都以为死了五年的继承人，自己走回来了",
+  "cast": [
+   "synth",
+   "nano",
+   "vampirebat",
+   "krill",
+   "dynamo",
+   "npc:maximilian",
+   "forge",
+   "deadpack"
+  ],
+  "steps": [
+   {
+    "zh": "口袋本名艾伦，菲尔法克斯家的头号继承人。十八岁生日那天，卡厉可朝TA胸口开了一枪，就偏了那么一点。枪手认账，却说自己没想杀人。",
+    "focus": [
+     "synth",
+     "nano"
+    ],
+    "edges": [
+     "nano|synth"
+    ],
+    "quote": {
+     "ev": "C:nano|synth|02#03",
+     "zh": "少来。那颗子弹再往右偏四分之一英寸，就正中我心脏了。"
+    },
+    "ev": [
+     "C:nano|synth|02#02",
+     "L:synth::shot and left for dead on their 18th birthday"
+    ]
+   },
+   {
+    "zh": "米娜正等着嫁进这个豪门，枪声一响，婚事没了。家里花重金替她找来血族，把她转化成吸血鬼当补偿。她说自己爱过艾伦，口袋不信。",
+    "focus": [
+     "synth",
+     "vampirebat"
+    ],
+    "edges": [
+     "synth|vampirebat"
+    ],
+    "quote": {
+     "ev": "C:vampirebat|synth|02#04",
+     "zh": "你爱的不是我，是我的姓。"
+    },
+    "ev": [
+     "C:vampirebat|synth|02#03",
+     "L:vampirebat::Then her betrothed was assassinated",
+     "L:vampirebat::It took a small fortune, but eventually they found a vampire who was willing to turn her"
+    ]
+   },
+   {
+    "zh": "人其实没死。口袋改了名，躲在地下，跟莫克双雄一住五年，住成了一家人。教父奇能一直被蒙在鼓里，见了面才怪TA怎么不来找自己。",
+    "focus": [
+     "synth",
+     "krill",
+     "dynamo"
+    ],
+    "edges": [
+     "krill|synth",
+     "dynamo|synth"
+    ],
+    "quote": {
+     "ev": "C:dynamo|synth|03#04",
+     "zh": "对不起，我只是……不确定能相信谁。"
+    },
+    "ev": [
+     "L:synth::living in hiding for the past 5 years",
+     "C:dynamo|synth|03#01",
+     "C:dynamo|synth|03#03",
+     "C:krill|synth|02#03"
+    ]
+   },
+   {
+    "zh": "谁下的单？口袋一口咬定是父亲马克西米利安。可背景故事写的是TA并不知道主使，卡厉可也从没承认过雇主是谁，只说和他差不多算朋友。",
+    "focus": [
+     "synth",
+     "npc:maximilian",
+     "nano"
+    ],
+    "edges": [
+     "npc:maximilian|synth",
+     "nano|npc:maximilian"
+    ],
+    "quote": {
+     "ev": "V:synth_select_04_hero_3d",
+     "zh": "我十八岁生日，父亲送的礼物是胸口一颗子弹。今天轮到我说声“谢谢”了。"
+    },
+    "ev": [
+     "L:synth::Arin doesn't know who is trying to keep them from taking control",
+     "C:nano|forge|01#04"
+    ]
+   },
+   {
+    "zh": "教父这边也成了疙瘩。奇能和马克西米利安原是老朋友，如今淡了。口袋说那人不是好人，奇能不肯附和，口袋就当他是在替父亲说话。",
+    "focus": [
+     "synth",
+     "dynamo",
+     "npc:maximilian"
+    ],
+    "edges": [
+     "dynamo|npc:maximilian",
+     "dynamo|synth"
+    ],
+    "quote": {
+     "ev": "C:dynamo|synth|02#04",
+     "zh": "他是个复杂的人。这不是一回事。"
+    },
+    "ev": [
+     "C:dynamo|synth|02#02",
+     "C:dynamo|synth|02#03",
+     "V:synth_kill_dynamo_04_hero_3d"
+    ]
+   },
+   {
+    "zh": "父亲的人也到了场。麦金妮承认是老板派她来的，为什么派却让口袋自己去问。试飞员丹尼更干脆：不能让艾伦毁了他的饭碗。",
+    "focus": [
+     "synth",
+     "forge",
+     "deadpack",
+     "npc:maximilian"
+    ],
+    "edges": [
+     "forge|synth",
+     "deadpack|synth",
+     "forge|npc:maximilian",
+     "deadpack|npc:maximilian"
+    ],
+    "quote": {
+     "ev": "C:forge|synth|02#05",
+     "zh": "麦吉，你压根没有良心，哪来的脏不脏。我只想知道是不是我爸派你来的。"
+    },
+    "ev": [
+     "C:forge|synth|02#06",
+     "C:forge|synth|02#08",
+     "V:deadpack_kill_synth_04_hero_3d"
+    ]
+   },
+   {
+    "zh": "口袋问卡厉可散场后会不会来补一枪，她说犯不着，再问该防谁，她就不讲了。碰上米娜，她只聊派对、订裙子，那一枪半个字没提。",
+    "focus": [
+     "synth",
+     "nano",
+     "vampirebat"
+    ],
+    "edges": [
+     "nano|synth",
+     "nano|vampirebat"
+    ],
+    "quote": {
+     "ev": "C:nano|synth|03#04",
+     "zh": "你该担心的人不是我。"
+    },
+    "ev": [
+     "C:nano|synth|03#01",
+     "C:nano|synth|03#06",
+     "C:vampirebat|nano|02#01",
+     "C:vampirebat|nano|03#02"
+    ]
+   },
+   {
+    "zh": "仪式当天，口袋要拦住父亲，把公司拿回来，还强调这不是复仇。TA让莫克双雄别跟来，两人偏不听，说不会让TA一个人扛。",
+    "focus": [
+     "synth",
+     "npc:maximilian",
+     "krill"
+    ],
+    "edges": [
+     "npc:maximilian|synth",
+     "krill|synth"
+    ],
+    "quote": {
+     "ev": "C:krill|synth|01#04",
+     "zh": "我知道。所以我们才要一家人一起面对。"
+    },
+    "ev": [
+     "C:krill|synth|01#01",
+     "C:krill|synth|01#02",
+     "V:synth_select_08_hero_3d",
+     "V:synth_select_11_hero_3d",
+     "V:synth_killstreak_high_01_hero_announcer"
+    ]
+   }
+  ],
+  "open_zh": "到底是谁雇了卡厉可，官方一直没说。她嘴里那个“该担心的人”是谁，也没有下文。"
+ },
+ {
+  "id": "talon",
+  "title_zh": "一场假火灾",
+  "hook_zh": "能灭火的儿媳，怎么会死在火里？",
+  "cast": [
+   "orion",
+   "npc:talon_family",
+   "shiv",
+   "drifter",
+   "npc:hathorne",
+   "fencer",
+   "hornet",
+   "priest",
+   "haze",
+   "nano",
+   "doorman",
+   "krill"
+  ],
+  "steps": [
+   {
+    "zh": "灰爪猎了近四十年怪物，很少陪家人。退休时他挑希弗接班，自己回家宠孙辈，每周三给全家做晚饭，日子总算像样了。",
+    "focus": [
+     "orion",
+     "npc:talon_family",
+     "shiv"
+    ],
+    "edges": [
+     "npc:talon_family|orion",
+     "orion|shiv"
+    ],
+    "ev": [
+     "L:orion::spent close to 40 years hunting monsters that preyed on man",
+     "L:orion::He cooked dinner for the whole family every Wednesday",
+     "V:orion_kill_shiv_01_hero_3d"
+    ]
+   },
+   {
+    "zh": "然后电话来了：儿子家失火，一家人都没逃出来，当局说是意外。灰爪不信。儿媳是伊克斯亚人，动个念头就能灭火，人一定是起火前就死了。",
+    "focus": [
+     "orion",
+     "npc:talon_family"
+    ],
+    "edges": [
+     "npc:talon_family|orion"
+    ],
+    "quote": {
+     "ev": "C:astro|orion|03#02",
+     "zh": "我儿子，我儿媳，还有我的……我的孙儿们。"
+    },
+    "ev": [
+     "L:orion::a freak accident",
+     "L:orion::an Ixian who could snuff out flame with a thought",
+     "L:orion::they had to be dead long before there was a fire"
+    ]
+   },
+   {
+    "zh": "他当面问老对头孤猎，是不是你干的。两人斗了很多年，灰爪一直没能除掉他。孤猎不认，给的理由比认了还让人发毛。",
+    "focus": [
+     "orion",
+     "drifter"
+    ],
+    "edges": [
+     "drifter|orion"
+    ],
+    "quote": {
+     "ev": "C:drifter|orion|01#02",
+     "zh": "卫斯理，我要真想杀你的孙子孙女，你我都清楚，我会把你绑起来，让你看着。"
+    },
+    "ev": [
+     "C:drifter|orion|01#01",
+     "C:drifter|orion|01#03",
+     "V:nano_kill_drifter_01_hero_3d"
+    ]
+   },
+   {
+    "zh": "他认定的仇家是人类之友和领头的霍桑。波士顿有场集会，与会者被锁在楼里放火烧，保安身上插着箭。阿波罗当面点破，他只装糊涂。",
+    "focus": [
+     "orion",
+     "npc:hathorne",
+     "fencer"
+    ],
+    "edges": [
+     "npc:hathorne|orion",
+     "fencer|orion"
+    ],
+    "quote": {
+     "ev": "C:fencer|orion|03#05",
+     "zh": "那几个身上插着箭的私人保安呢？"
+    },
+    "ev": [
+     "V:orion_select_02_hero_3d",
+     "C:fencer|orion|03#03",
+     "C:fencer|orion|03#04"
+    ]
+   },
+   {
+    "zh": "追杀霍桑的不止他一个。薇妲小时候死在塞勒姆的霍桑法官手里，如今专杀他的后代。两个复仇的人说得上话，她拿灰爪当父亲看。",
+    "focus": [
+     "orion",
+     "hornet",
+     "npc:hathorne"
+    ],
+    "edges": [
+     "hornet|orion",
+     "hornet|npc:hathorne"
+    ],
+    "quote": {
+     "ev": "C:orion|hornet|03#01",
+     "zh": "卫斯理，我就是……我就是想让你知道，要是我有你这样的父亲，我想我不会死。"
+    },
+    "ev": [
+     "L:hornet::A victim of John Hathorne during the Salem Witch Trials",
+     "C:punkgoat|hornet|01#03"
+    ]
+   },
+   {
+    "zh": "希弗请他回拜克斯特协会，他不肯，说今天别拿这个逼我。可希弗自己还没站稳：诛邪者放过话，哪天他走偏了，灰爪也保不住他。",
+    "focus": [
+     "orion",
+     "shiv",
+     "priest"
+    ],
+    "edges": [
+     "orion|shiv",
+     "orion|priest",
+     "priest|shiv"
+    ],
+    "quote": {
+     "ev": "C:priest|orion|03#05",
+     "zh": "他要是走偏了，你护不住他，我们不会放过他。"
+    },
+    "ev": [
+     "C:orion|shiv|03#01",
+     "C:orion|shiv|03#04"
+    ]
+   },
+   {
+    "zh": "老相识都看得出他要往绝路上走。岚梦寄过慰问卡，卡厉可为没去葬礼道歉，门侍说要坐前排看他送命，诛邪者也来劝，没一个劝得动。",
+    "focus": [
+     "orion",
+     "haze",
+     "nano",
+     "doorman",
+     "priest"
+    ],
+    "edges": [
+     "haze|orion",
+     "nano|orion",
+     "doorman|orion",
+     "orion|priest"
+    ],
+    "quote": {
+     "ev": "C:priest|orion|01#05",
+     "zh": "你在盯着深渊看，卫斯理，我们都知道那会走到哪一步。"
+    },
+    "ev": [
+     "C:haze|orion|01#04",
+     "C:nano|orion|01#03",
+     "C:doorman|orion|01#01",
+     "C:doorman|orion|01#02"
+    ]
+   },
+   {
+    "zh": "仪式当天，灰爪和薇妲都明白，要是一切顺利，这可能就是最后一面。他要霍桑血债血偿，也备了后手：万一失败，请莫克双雄替他找一个人。",
+    "focus": [
+     "orion",
+     "hornet",
+     "npc:hathorne",
+     "krill"
+    ],
+    "edges": [
+     "hornet|orion",
+     "npc:hathorne|orion",
+     "krill|orion"
+    ],
+    "quote": {
+     "ev": "C:krill|orion|02#01",
+     "zh": "要是今天失败了，你们能帮我找一个人吗？"
+    },
+    "ev": [
+     "C:orion|hornet|02#01",
+     "C:orion|hornet|02#02",
+     "V:orion_select_10_hero_3d",
+     "V:orion_killstreak_high_02_hero_announcer"
+    ]
+   }
+  ],
+  "open_zh": "霍桑是不是真凶，官方没有证实。灰爪托人找的是谁、想跟哪位死者说话，也都没说。"
+ },
+ {
+  "id": "tome",
+  "title_zh": "谁都想要的书",
+  "hook_zh": "一本邪书，一张黑血写的字条",
+  "cast": [
+   "atlas",
+   "npc:tome",
+   "npc:paige_parents",
+   "bookworm",
+   "chrono",
+   "necro",
+   "npc:lich",
+   "priest",
+   "ghost",
+   "npc:oathkeeper",
+   "wraith",
+   "warden"
+  ],
+  "steps": [
+   {
+    "zh": "侦探亚伯兰推开办公室的门，宝书就摆在桌上，旁边一张黑血写的字条：别让他们拿到它。从那以后，他家被撬，办公室被翻三次，车也烧了。",
+    "focus": [
+     "atlas",
+     "npc:tome"
+    ],
+    "edges": [
+     "atlas|npc:tome"
+    ],
+    "ev": [
+     "L:atlas::found The Tome sitting on his desk",
+     "L:atlas::Don't let them have it",
+     "L:atlas::his home has been broken into, his office tossed on 3 different occasions, and his car firebombed"
+    ]
+   },
+   {
+    "zh": "他到处打听书的来历，最早跑的就有佩吉父母的珍本书店，看来没问出什么。佩吉倒是一见面就想借，他一口回绝，只想让她离远点。",
+    "focus": [
+     "atlas",
+     "npc:paige_parents",
+     "bookworm"
+    ],
+    "edges": [
+     "atlas|npc:paige_parents",
+     "atlas|bookworm",
+     "bookworm|npc:paige_parents"
+    ],
+    "quote": {
+     "ev": "C:bookworm|atlas|01#01",
+     "zh": "好酷的宝书，能给我看看吗？"
+    },
+    "ev": [
+     "C:bookworm|atlas|02#04",
+     "V:atlas_kill_bookworm_01_hero_3d"
+    ]
+   },
+   {
+    "zh": "悖论也盯上了书。亚伯兰一直在查她们的组织，她当面让他别再打听，眼睛却往书上瞟。他警告她，敢碰就没好下场。",
+    "focus": [
+     "atlas",
+     "chrono",
+     "npc:tome"
+    ],
+    "edges": [
+     "atlas|chrono",
+     "atlas|npc:tome"
+    ],
+    "quote": {
+     "ev": "V:chrono_kill_atlas_05_hero_3d",
+     "zh": "那本宝书会归悖论所有。"
+    },
+    "ev": [
+     "C:atlas|chrono|01#01",
+     "C:atlas|chrono|02#05",
+     "C:atlas|chrono|01#03"
+    ]
+   },
+   {
+    "zh": "格瑞墓来得更直接：导师巫妖要这本书，她就伸手讨。亚伯兰说她不是头一个来抢的死灵法师，可真要同队，他照样让这孩子躲在身后。",
+    "focus": [
+     "atlas",
+     "necro",
+     "npc:lich",
+     "npc:tome"
+    ],
+    "edges": [
+     "atlas|necro",
+     "npc:lich|npc:tome",
+     "necro|npc:lich"
+    ],
+    "quote": {
+     "ev": "V:necro_kill_atlas_03_hero_3d",
+     "zh": "我导师说她需要那本宝书。"
+    },
+    "ev": [
+     "V:atlas_kill_necro_05_hero_3d",
+     "C:necro|atlas|03#02"
+    ]
+   },
+   {
+    "zh": "诛邪者认定书是邪物，要他交出来。两人一起经历过褐石老宅那件事，诛邪者说自己救了人，亚伯兰觉得本来能救更多。书当然不给，他只信自己。",
+    "focus": [
+     "atlas",
+     "priest"
+    ],
+    "edges": [
+     "atlas|priest"
+    ],
+    "quote": {
+     "ev": "C:priest|atlas|03#07",
+     "zh": "我当时就该拦住你。"
+    },
+    "ev": [
+     "V:priest_kill_atlas_04_hero_3d",
+     "C:priest|atlas|03#05",
+     "C:priest|atlas|03#06",
+     "C:priest|atlas|01#04"
+    ]
+   },
+   {
+    "zh": "盖斯特夫人也开口要过，理由没说。没上线的视觉小说里有条分支：当年召来守誓者的正是这本书，两人还联手把它封了进去。",
+    "focus": [
+     "atlas",
+     "ghost",
+     "npc:tome",
+     "npc:oathkeeper"
+    ],
+    "edges": [
+     "atlas|ghost",
+     "npc:oathkeeper|npc:tome",
+     "ghost|npc:oathkeeper"
+    ],
+    "quote": {
+     "ev": "C:atlas|ghost|02#02",
+     "zh": "这是个恶灵。你的书也不错。"
+    },
+    "ev": [
+     "V:ghost_kill_atlas_03_hero_3d",
+     "N:oath::Long ago, the Tome was used to conjure Oathkeeper."
+    ]
+   },
+   {
+    "zh": "为了这本书，他连灵魅的牌局都缺席了。灵魅不图书，只心疼这个牌友，劝他趁早脱手。他说今天来，就是为了这个。",
+    "focus": [
+     "atlas",
+     "wraith"
+    ],
+    "edges": [
+     "atlas|wraith"
+    ],
+    "quote": {
+     "ev": "C:atlas|wraith|01#05",
+     "zh": "知道知道，落到坏人手里巴拉巴拉。亚伯，你不是什么天选之人，你就是抓了一手烂牌。把书扔了，把日子过回来。"
+    },
+    "ev": [
+     "C:atlas|wraith|01#01",
+     "C:atlas|wraith|01#02",
+     "C:atlas|wraith|01#06"
+    ]
+   },
+   {
+    "zh": "仪式当天，亚伯兰要借守护神让这本书彻底消失，自己也好过回从前的日子。沃督同样想毁了它，格瑞墓和诛邪者还等着伸手。",
+    "focus": [
+     "atlas",
+     "npc:tome",
+     "warden",
+     "necro",
+     "priest"
+    ],
+    "edges": [
+     "atlas|npc:tome",
+     "npc:tome|warden",
+     "atlas|necro",
+     "atlas|priest"
+    ],
+    "quote": {
+     "ev": "C:atlas|dynamo|03#02",
+     "zh": "教授，要是今天顺利，就没有什么书给你看了。"
+    },
+    "ev": [
+     "C:priest|atlas|01#04",
+     "V:warden_kill_atlas_03_hero_3d",
+     "V:necro_kill_atlas_02_hero_3d",
+     "V:priest_kill_atlas_04_hero_3d"
+    ]
+   }
+  ],
+  "open_zh": "书是谁送来的，字条里的“他们”是谁，巫妖拿它要做什么，到现在都没有答案。"
+ },
+ {
+  "id": "seven",
+  "title_zh": "柒越狱以后",
+  "hook_zh": "七国高手布的结界，没能抹掉他的灵魂",
+  "cast": [
+   "gigawatt",
+   "npc:volker",
+   "nurse",
+   "priest",
+   "krill",
+   "ratking",
+   "chrono",
+   "haze",
+   "dynamo",
+   "npc:seven_lover",
+   "chessmaster",
+   "astro"
+  ],
+  "steps": [
+   {
+    "zh": "柒被关在永寂黑渊，处决当晚结界失灵，他大笑着杀光了行刑的人。亥芮护士的同门沃尔克就在那儿任职，多半也死在他手里。",
+    "focus": [
+     "gigawatt",
+     "npc:volker",
+     "nurse"
+    ],
+    "edges": [
+     "gigawatt|npc:volker",
+     "gigawatt|nurse",
+     "npc:volker|nurse"
+    ],
+    "quote": {
+     "ev": "C:nurse|gigawatt|01#05",
+     "zh": "节哀这种话我就不说了，免得侮辱你。"
+    },
+    "ev": [
+     "L:gigawatt::He laughed as he massacred his tormentors",
+     "C:nurse|gigawatt|01#04",
+     "V:gigawatt_kill_nurse_05_hero_3d"
+    ]
+   },
+   {
+    "zh": "欠下的命不止这些。诛邪者当面说，你杀过我一个朋友，柒压根不当回事。神父这次有命令在身，只能先忍着。",
+    "focus": [
+     "gigawatt",
+     "priest"
+    ],
+    "edges": [
+     "gigawatt|priest"
+    ],
+    "quote": {
+     "ev": "C:priest|gigawatt|02#02",
+     "zh": "得了吧，你还肯跟我合作呢，我杀的顶多算你一个同事。"
+    },
+    "ev": [
+     "C:priest|gigawatt|02#01",
+     "C:priest|gigawatt|01#02"
+    ]
+   },
+   {
+    "zh": "他逃到纽约，招呼不打就住进了莫克双雄的旧地铁隧道，还想请两人仪式后再挖一条。鼠王也帮过他的忙，正等他兑现答应的那一半。",
+    "focus": [
+     "gigawatt",
+     "krill",
+     "ratking"
+    ],
+    "edges": [
+     "gigawatt|krill",
+     "gigawatt|ratking"
+    ],
+    "quote": {
+     "ev": "C:ratking|gigawatt|03#02",
+     "zh": "别谢我，把你答应的那份办了就行。"
+    },
+    "ev": [
+     "C:gigawatt|krill|01#04",
+     "C:gigawatt|krill|02#06",
+     "C:ratking|gigawatt|03#03"
+    ]
+   },
+   {
+    "zh": "藏身处还是漏了。悖论知道他的安全屋在哪，问他肯出什么价封口，期限到仪式结束为止。柒的回答里没有一个子儿。",
+    "focus": [
+     "gigawatt",
+     "chrono"
+    ],
+    "edges": [
+     "chrono|gigawatt"
+    ],
+    "quote": {
+     "ev": "C:gigawatt|chrono|02#02",
+     "zh": "值你一条命。"
+    },
+    "ev": [
+     "C:gigawatt|chrono|02#01",
+     "C:gigawatt|chrono|02#05"
+    ]
+   },
+   {
+    "zh": "OSIC的岚梦盯了他很久。真要同队，两人得先谈好请完守护神隔多久翻脸。柒知道四十八小时是做梦，还价十六小时，岚梦说可以。",
+    "focus": [
+     "gigawatt",
+     "haze"
+    ],
+    "edges": [
+     "gigawatt|haze"
+    ],
+    "quote": {
+     "ev": "C:gigawatt|haze|03#01",
+     "zh": "召唤完守护神，你想隔多久我们再翻脸？"
+    },
+    "ev": [
+     "C:gigawatt|haze|03#02",
+     "C:gigawatt|haze|03#04",
+     "C:gigawatt|haze|03#05",
+     "V:haze_kill_gigawatt_02_hero_3d"
+    ]
+   },
+   {
+    "zh": "柒也有佩服的人。奇能研究星际大门的成果给他铺了路，他当面道谢，说没有教授也许就没有今天的自己。教授可高兴不起来。",
+    "focus": [
+     "gigawatt",
+     "dynamo"
+    ],
+    "edges": [
+     "dynamo|gigawatt"
+    ],
+    "quote": {
+     "ev": "C:dynamo|gigawatt|02#04",
+     "zh": "这下我只剩害怕了。"
+    },
+    "ev": [
+     "C:dynamo|gigawatt|02#01",
+     "C:dynamo|gigawatt|02#03"
+    ]
+   },
+   {
+    "zh": "源祖的使者点过他一段旧事：先是有人不许他得到命运，接着恋人又想把它据为己有。奇能以为他没爱过人，他说恰恰相反。",
+    "focus": [
+     "gigawatt",
+     "npc:seven_lover",
+     "dynamo"
+    ],
+    "edges": [
+     "gigawatt|npc:seven_lover",
+     "dynamo|gigawatt"
+    ],
+    "quote": {
+     "ev": "C:dynamo|gigawatt|01#03",
+     "zh": "不。正是爱过的人，才说得这么轻巧。"
+    },
+    "ev": [
+     "V:patron_female_ally_gigawatt_start_05_announcer",
+     "C:dynamo|gigawatt|01#02"
+    ]
+   },
+   {
+    "zh": "仪式当天，柒要的是成神，连守护神都得向他低头。所罗门警告他别逼自己改主意，他赌对方不敢。岚梦和哈雷黛都等着散场抓他。",
+    "focus": [
+     "gigawatt",
+     "chessmaster",
+     "haze",
+     "astro"
+    ],
+    "edges": [
+     "chessmaster|gigawatt",
+     "gigawatt|haze",
+     "astro|gigawatt"
+    ],
+    "quote": {
+     "ev": "C:chessmaster|gigawatt|03#04",
+     "zh": "要是我牺牲自己的愿望来抵消你的，你觉得守护神会怎么做？"
+    },
+    "ev": [
+     "C:chessmaster|gigawatt|03#05",
+     "C:baba|gigawatt|03#02",
+     "C:frank|gigawatt|01#03",
+     "C:gigawatt|astro|03#01"
+    ]
+   }
+  ],
+  "open_zh": "他当年犯了什么事、那位恋人是谁、和鼠王换了什么，官方都没说。"
+ },
+ {
+  "id": "kelvin",
+  "title_zh": "活着回来的死人",
+  "hook_zh": "整支队伍没回来，只有他睁开了眼",
+  "cast": [
+   "kelvin",
+   "npc:kelvin_team",
+   "ghost",
+   "npc:maximilian",
+   "punkgoat",
+   "npc:ettrick",
+   "gigawatt",
+   "baba",
+   "shiv",
+   "haze",
+   "dynamo"
+  ],
+  "steps": [
+   {
+    "zh": "听说北极藏着第八座星际大门，开尔文召集了同代最聪明的一批人。盖斯特夫人和马克西米利安都掏了钱，队伍风光出发，再没回来。",
+    "focus": [
+     "kelvin",
+     "npc:kelvin_team",
+     "ghost",
+     "npc:maximilian"
+    ],
+    "edges": [
+     "kelvin|npc:kelvin_team",
+     "ghost|kelvin",
+     "kelvin|npc:maximilian"
+    ],
+    "quote": {
+     "ev": "C:ghost|kelvin|01#03",
+     "zh": "我是认真的。远征显然没按计划走，可要不是您出钱，我们连出发的机会都没有。"
+    },
+    "ev": [
+     "L:kelvin::8th astral gate hidden in the arctic",
+     "L:kelvin::They never returned",
+     "C:deadpack|kelvin|02#01"
+    ]
+   },
+   {
+    "zh": "一年半后，渔船捞起他冻僵的尸体。船员正凿冰，他睁开了眼。没有脉搏，伤口也不流血，远征途中的事一件都想不起来。",
+    "focus": [
+     "kelvin",
+     "npc:kelvin_team"
+    ],
+    "edges": [
+     "kelvin|npc:kelvin_team"
+    ],
+    "ev": [
+     "L:kelvin::were shocked when Kelvin opened his eyes",
+     "L:kelvin::there was no blood",
+     "L:kelvin::Having no memory of what happened on the expedition"
+    ]
+   },
+   {
+    "zh": "有人不肯放过这笔账。比利说柒杀的是挡路的人，开尔文害死的是信他的人。开尔文说只要能改变这件事，付出什么都行，比利不信。",
+    "focus": [
+     "kelvin",
+     "punkgoat",
+     "npc:kelvin_team"
+    ],
+    "edges": [
+     "kelvin|punkgoat",
+     "kelvin|npc:kelvin_team"
+    ],
+    "quote": {
+     "ev": "C:punkgoat|kelvin|01#03",
+     "zh": "是吗？我怎么觉得你可没求守护神拿你的命去换他们的。"
+    },
+    "ev": [
+     "C:punkgoat|kelvin|03#04",
+     "C:punkgoat|kelvin|01#02"
+    ]
+   },
+   {
+    "zh": "他回来后去找老朋友埃特里克。当年开尔文嫌他野心太大，把他推开了，他还在筹款会上大闹过一场，盖斯特夫人到现在都记得。",
+    "focus": [
+     "kelvin",
+     "npc:ettrick",
+     "ghost"
+    ],
+    "edges": [
+     "kelvin|npc:ettrick",
+     "ghost|npc:ettrick"
+    ],
+    "quote": {
+     "ev": "C:ghost|kelvin|03#04",
+     "zh": "我不知道。回纽约以后我找过他，可他像是凭空消失了。"
+    },
+    "ev": [
+     "V:doorman_power4_on_kelvin_short_ability_3d",
+     "C:ghost|kelvin|03#01"
+    ]
+   },
+   {
+    "zh": "柒恨他，却不许别人动他。开尔文偏偏认定，要杀自己的只会是埃特里克。玩家据此猜两人是同一个，官方没有证实。",
+    "focus": [
+     "kelvin",
+     "gigawatt",
+     "npc:ettrick"
+    ],
+    "edges": [
+     "gigawatt|kelvin",
+     "gigawatt|npc:ettrick",
+     "kelvin|npc:ettrick"
+    ],
+    "quote": {
+     "ev": "C:gigawatt|kelvin|02#03",
+     "zh": "是恨。可真要有人杀你，那也得是我。"
+    },
+    "ev": [
+     "C:gigawatt|kelvin|01#01",
+     "V:kelvin_revenge_kill_hero_3d",
+     "V:kelvin_kill_gigawatt_02_hero_3d"
+    ]
+   },
+   {
+    "zh": "婆婆问起埃特里克的下落，他拿仪式要开始岔开。她干脆挑明，我看你不是开尔文。他说她疯了，可他自己也怕哪天丢了本心。",
+    "focus": [
+     "kelvin",
+     "baba"
+    ],
+    "edges": [
+     "baba|kelvin"
+    ],
+    "quote": {
+     "ev": "C:baba|kelvin|03#03",
+     "zh": "音符你都有，就是没有音乐……"
+    },
+    "ev": [
+     "C:baba|kelvin|02#01",
+     "C:baba|kelvin|02#04",
+     "C:baba|kelvin|03#05",
+     "C:baba|kelvin|03#06",
+     "C:kelvin|shiv|01#03"
+    ]
+   },
+   {
+    "zh": "他把后事托给了希弗，看来希弗也应下了。OSIC也想问清他的身体是怎么回事，岚梦来传话，却暗示他散场后趁早消失。",
+    "focus": [
+     "kelvin",
+     "shiv",
+     "haze"
+    ],
+    "edges": [
+     "kelvin|shiv",
+     "haze|kelvin"
+    ],
+    "quote": {
+     "ev": "C:kelvin|shiv|01#03",
+     "zh": "要是哪天我真的失去了自己，我希望拜克斯特协会来了结我。"
+    },
+    "ev": [
+     "C:haze|kelvin|02#04",
+     "C:haze|kelvin|02#05"
+    ]
+   },
+   {
+    "zh": "仪式当天，开尔文要查清自己怎么死的，奇能要找回身体，两个老朋友约好一起赢。柒也放了话：等真相揭晓，他再挑日子来杀人。",
+    "focus": [
+     "kelvin",
+     "dynamo",
+     "gigawatt"
+    ],
+    "edges": [
+     "dynamo|kelvin",
+     "gigawatt|kelvin"
+    ],
+    "quote": {
+     "ev": "C:dynamo|kelvin|02#01",
+     "zh": "这故事都不用编：两个搞科学的，拼了命要夺回自己的人生。"
+    },
+    "ev": [
+     "C:gigawatt|kelvin|01#02",
+     "C:gigawatt|kelvin|01#04",
+     "C:kelvin|wraith|02#04"
+    ]
+   }
+  ],
+  "open_zh": "队员是怎么死的，醒来的还是不是原来那个开尔文，都没有答案。"
+ },
+ {
+  "id": "mendoza",
+  "title_zh": "空出来的地盘",
+  "hook_zh": "黑帮头子跑了，东哈勒姆谁来接盘？",
+  "cast": [
+   "tengu",
+   "npc:mendoza",
+   "npc:sophia",
+   "npc:carlos",
+   "ratking",
+   "inferno",
+   "viper",
+   "lash",
+   "wraith",
+   "yamato"
+  ],
+  "steps": [
+   {
+    "zh": "十八年前，一尊石像鬼突然活过来，赶跑了正在打人的门多萨手下。阿若悠一家请它回家，小索菲亚看它身上爬满藤，给它起名青藤。",
+    "focus": [
+     "tengu",
+     "npc:mendoza",
+     "npc:sophia",
+     "npc:carlos"
+    ],
+    "edges": [
+     "npc:mendoza|tengu",
+     "npc:sophia|tengu",
+     "npc:carlos|tengu"
+    ],
+    "quote": {
+     "ev": "L:tengu::I'm going to call you Ivy.",
+     "zh": "那我就叫你青藤吧。"
+    },
+    "ev": [
+     "L:tengu::sending the attackers fleeing in horror",
+     "L:tengu::18 years have passed since the day the Arroyo's took Ivy home",
+     "C:tengu|ghost|03#03"
+    ]
+   },
+   {
+    "zh": "青藤花了这么多年拆掉门多萨集团，把他赶出东哈勒姆，可没有杀他。鼠王觉得这是留了祸根，提醒她当心背后。",
+    "focus": [
+     "tengu",
+     "npc:mendoza",
+     "ratking"
+    ],
+    "edges": [
+     "npc:mendoza|tengu"
+    ],
+    "quote": {
+     "ev": "C:ratking|tengu|03#03",
+     "zh": "可你没斩草除根、杀了门多萨……他还在外头等机会，你当心背后。"
+    },
+    "ev": [
+     "L:tengu::dismantle the Mendoza Syndicate and free Spanish Harlem from its grasp"
+    ]
+   },
+   {
+    "zh": "门多萨手下早换过人。炽焱年轻时替他干脏活，后来全身而退去当酒保，顶上来的是蝰邪。两人谁也瞧不上谁。",
+    "focus": [
+     "npc:mendoza",
+     "inferno",
+     "viper"
+    ],
+    "edges": [
+     "inferno|npc:mendoza",
+     "npc:mendoza|viper",
+     "inferno|viper"
+    ],
+    "quote": {
+     "ev": "C:viper|inferno|01#01",
+     "zh": "今天来的是哪个炽焱？连环纵火犯，还是专调无酒精甜饮料的大师？"
+    },
+    "ev": [
+     "C:lash|inferno|02#04",
+     "V:inferno_kill_viper_03_hero_3d",
+     "L:inferno::his youth was filled with no small amount of arson, murder, and evidence disposal"
+    ]
+   },
+   {
+    "zh": "蝰邪替门多萨杀人，被青藤拦下，定了十三项罪。如今她人在外面，还跟炽焱说，有点想拿守护神的愿望把青藤捅个稀烂。",
+    "focus": [
+     "tengu",
+     "viper",
+     "npc:mendoza",
+     "inferno"
+    ],
+    "edges": [
+     "tengu|viper",
+     "npc:mendoza|viper",
+     "inferno|viper"
+    ],
+    "quote": {
+     "ev": "C:viper|tengu|02#06",
+     "zh": "是啊，定了十三项。实际数字可精彩多了。"
+    },
+    "ev": [
+     "C:viper|tengu|02#03",
+     "C:viper|inferno|03#06",
+     "V:tengu_kill_viper_02_hero_3d"
+    ]
+   },
+   {
+    "zh": "门多萨也有压不住的人。他放话说劳什那场会打假拳，劳什偏不输，信了他的灵魅赔了一大笔。看来从那以后，谁整门多萨，她就捧谁。",
+    "focus": [
+     "npc:mendoza",
+     "lash",
+     "wraith"
+    ],
+    "edges": [
+     "lash|npc:mendoza",
+     "lash|wraith",
+     "npc:mendoza|wraith"
+    ],
+    "quote": {
+     "ev": "C:lash|wraith|01#02",
+     "zh": "门多萨整天说些狗屁话。"
+    },
+    "ev": [
+     "C:lash|wraith|01#01",
+     "C:lash|wraith|01#03",
+     "C:tengu|wraith|01#03"
+    ]
+   },
+   {
+    "zh": "位子一空，灵魅就在东哈勒姆露了面。她说只是看朋友，青藤警告她别想插进来。结果蝰邪抖出一件事：青藤的妹妹就在给灵魅打工。",
+    "focus": [
+     "tengu",
+     "wraith",
+     "npc:sophia",
+     "viper"
+    ],
+    "edges": [
+     "tengu|wraith",
+     "npc:sophia|wraith",
+     "npc:sophia|tengu",
+     "tengu|viper"
+    ],
+    "quote": {
+     "ev": "C:viper|tengu|03#05",
+     "zh": "我就想知道，你妹妹给灵魅打工，你作何感想。"
+    },
+    "ev": [
+     "C:tengu|wraith|02#03",
+     "C:dynamo|tengu|02#04"
+    ]
+   },
+   {
+    "zh": "大和的第七月也想在纽约扎根。灵魅提议仪式后别当仇人，她不领情。青藤警告她别碰东哈勒姆，她说想帮人的都是傻子。",
+    "focus": [
+     "yamato",
+     "wraith",
+     "tengu"
+    ],
+    "edges": [
+     "wraith|yamato",
+     "tengu|yamato"
+    ],
+    "quote": {
+     "ev": "C:yamato|wraith|02#04",
+     "zh": "我不需要你的友谊。是你需要我的。"
+    },
+    "ev": [
+     "C:yamato|wraith|02#03",
+     "C:yamato|tengu|03#01",
+     "C:yamato|tengu|02#05"
+    ]
+   },
+   {
+    "zh": "仪式当天，大和要让第七月拿下纽约，灵魅只想跟守护神要钱，蝰邪惦记着捅人。青藤说这次是为自己来的，可那条街她还得守着。",
+    "focus": [
+     "yamato",
+     "wraith",
+     "viper",
+     "tengu"
+    ],
+    "edges": [
+     "wraith|yamato",
+     "tengu|wraith",
+     "tengu|viper",
+     "tengu|yamato"
+    ],
+    "quote": {
+     "ev": "V:wraith_kill_yamato_01_hero_3d",
+     "zh": "你别想在纽约站稳脚跟。"
+    },
+    "ev": [
+     "C:yamato|gigawatt|02#04",
+     "V:yamato_killstreak_high_01_hero_announcer",
+     "C:atlas|wraith|03#01",
+     "C:atlas|wraith|03#04",
+     "C:tengu|inferno|02#03",
+     "C:viper|inferno|03#06"
+    ]
+   }
+  ],
+  "open_zh": "门多萨现在躲在哪，正式剧情没说。没上线的视觉小说里有条分支，说他根本没离开纽约。"
+ },
+ {
+  "id": "bearpit",
+  "title_zh": "拳台上的药费",
+  "hook_zh": "他瞒着妈妈打黑拳，给她挣药钱",
+  "cast": [
+   "bebop",
+   "npc:shelly",
+   "krill",
+   "lash",
+   "wraith",
+   "chessmaster",
+   "npc:johann_jr",
+   "ghost",
+   "gigawatt",
+   "drifter"
+  ],
+  "steps": [
+   {
+    "zh": "废品场的寡妇雪莉小姐没能有孩子，就亲手造了比波普，把他当儿子养。白天两人一起干活，晚上一起听爵士，他的名字也从那儿来。",
+    "focus": [
+     "bebop",
+     "npc:shelly"
+    ],
+    "edges": [
+     "bebop|npc:shelly"
+    ],
+    "quote": {
+     "ev": "C:yamato|bebop|01#02",
+     "zh": "是我母亲，不是我主人。"
+    },
+    "ev": [
+     "L:bebop::he was the son she couldn't have",
+     "L:bebop::Together they would work in the iron yard during the day, and listen to jazz at night",
+     "C:bebop|chrono|03#02"
+    ]
+   },
+   {
+    "zh": "后来雪莉病倒，比波普开始瞒着她，夜里去熊坑打擂台挣药费。莫克双雄拿他下注赢钱，也想办法帮过雪莉，没帮上太多。",
+    "focus": [
+     "bebop",
+     "npc:shelly",
+     "krill"
+    ],
+    "edges": [
+     "bebop|npc:shelly",
+     "bebop|krill"
+    ],
+    "quote": {
+     "ev": "C:bebop|krill|03#03",
+     "zh": "抱歉，我们没能多帮她一点。"
+    },
+    "ev": [
+     "L:bebop::the activities that Bebop does at night to pay for her medicine",
+     "C:bebop|krill|02#05",
+     "V:bebop_select_03_hero_3d"
+    ]
+   },
+   {
+    "zh": "台上的死对头是劳什，两人都赢过对方，谁也不服谁。灵魅常押比波普赢，见了劳什就拿那场败仗笑他，笑一次就够他恼一次。",
+    "focus": [
+     "bebop",
+     "lash",
+     "wraith"
+    ],
+    "edges": [
+     "bebop|lash",
+     "lash|wraith",
+     "bebop|wraith"
+    ],
+    "quote": {
+     "ev": "V:bebop_kill_lash_03_hero_3d",
+     "zh": "早跟你说了，劳什，你赢我那次是走运。"
+    },
+    "ev": [
+     "C:lash|wraith|02#01",
+     "C:lash|wraith|02#02",
+     "C:lash|wraith|02#03",
+     "V:lash_kill_bebop_05_hero_3d"
+    ]
+   },
+   {
+    "zh": "瞒得并不严实。所罗门问起他母亲的身体，答应有件事不跟雪莉提，没点明是什么。灵魅问他打算骗雪莉到什么时候，他说自己没骗。",
+    "focus": [
+     "bebop",
+     "chessmaster",
+     "npc:shelly",
+     "wraith"
+    ],
+    "edges": [
+     "bebop|chessmaster",
+     "chessmaster|npc:shelly",
+     "bebop|wraith"
+    ],
+    "quote": {
+     "ev": "C:bebop|wraith|02#05",
+     "zh": "对，你只是在骗你自己。"
+    },
+    "ev": [
+     "C:chessmaster|bebop|01#01",
+     "C:chessmaster|bebop|02#02",
+     "C:bebop|wraith|02#03",
+     "C:bebop|wraith|02#04"
+    ]
+   },
+   {
+    "zh": "没上线的视觉小说里有条分支：雪莉的医生是约翰，他奶奶盖斯特夫人偷翻病历，上门劝雪莉接手守誓者续命，被一口回绝。",
+    "focus": [
+     "npc:shelly",
+     "npc:johann_jr",
+     "ghost"
+    ],
+    "edges": [
+     "npc:johann_jr|npc:shelly",
+     "ghost|npc:shelly",
+     "ghost|npc:johann_jr"
+    ],
+    "quote": {
+     "ev": "N:oath::You're not offering me a miracle. You're offering me a curse.",
+     "zh": "你给我的不是奇迹，是诅咒。"
+    },
+    "ev": [
+     "N:oath::Oh, I went through your files last week when you invited me over for dinner.",
+     "N:oath::Johann called and told me all about you, Lady Geist."
+    ]
+   },
+   {
+    "zh": "正式剧情里也有人盯着她。柒说真要对付比波普，会先从雪莉下手。比波普好心请孤猎回家吃饭，听那口气，孤猎多半是冲她来的。",
+    "focus": [
+     "bebop",
+     "npc:shelly",
+     "gigawatt",
+     "drifter"
+    ],
+    "edges": [
+     "bebop|gigawatt",
+     "drifter|npc:shelly",
+     "bebop|npc:shelly"
+    ],
+    "quote": {
+     "ev": "C:bebop|gigawatt|01#03",
+     "zh": "她想必是位可爱的女士。可话说回来，我要是真把你当威胁，就会从她下手来对付你。"
+    },
+    "ev": [
+     "C:bebop|gigawatt|01#04",
+     "C:drifter|bebop|01#03",
+     "C:drifter|bebop|01#04",
+     "V:drifter_kill_bebop_04_hero_3d"
+    ]
+   },
+   {
+    "zh": "仪式当天，隐王的使者说药救不了雪莉，比波普只能来求守护神。哪怕和劳什分到一队他也忍。劳什说赢了要许愿，让世上没有比波普。",
+    "focus": [
+     "bebop",
+     "npc:shelly",
+     "lash"
+    ],
+    "edges": [
+     "bebop|npc:shelly",
+     "bebop|lash"
+    ],
+    "quote": {
+     "ev": "C:bebop|lash|03#02",
+     "zh": "我对雪莉小姐的爱，胜过对你的恨。这一仗我们会赢……我只盼着你死在半路上。"
+    },
+    "ev": [
+     "V:patron_male_ally_bebop_start_05_announcer",
+     "V:bebop_select_02_hero_3d",
+     "C:bebop|lash|02#04"
+    ]
+   }
+  ],
+  "open_zh": "雪莉小姐得的是什么病，官方没说。婆婆提过会另找办法帮她，是什么办法也没下文。"
+ },
+ {
+  "id": "oathkeeper",
+  "title_zh": "胳膊里的恶灵",
+  "hook_zh": "锁了五十年，锁快撑不住了",
+  "cast": [
+   "ghost",
+   "npc:oathkeeper",
+   "npc:johann_jr",
+   "npc:johann",
+   "chrono",
+   "drifter",
+   "necro",
+   "priest",
+   "orion"
+  ],
+  "steps": [
+   {
+    "zh": "盖斯特夫人老到住进养老院时，守誓者找上门：拿活人的命换她的青春。她答应了，转手就用结界把它锁进自己手臂，一锁快五十年。",
+    "focus": [
+     "ghost",
+     "npc:oathkeeper"
+    ],
+    "edges": [
+     "ghost|npc:oathkeeper"
+    ],
+    "quote": {
+     "ev": "V:ghost_select_02_hero_3d",
+     "zh": "我欠守誓者的债，会还清的。"
+    },
+    "ev": [
+     "L:ghost::nothing more than a frail woman in a nursing home",
+     "L:ghost::after making a pact with Oathkeeper she would bind and ward him",
+     "N:oath::Closer to f... 50."
+    ]
+   },
+   {
+    "zh": "锁越来越松，它的胃口越来越大。视觉小说里，替她看锁的是当医生的孙子约翰，五年前刚加固过一回。他看不惯奶奶拿人命续命。",
+    "focus": [
+     "ghost",
+     "npc:oathkeeper",
+     "npc:johann_jr"
+    ],
+    "edges": [
+     "ghost|npc:johann_jr",
+     "npc:johann_jr|npc:oathkeeper",
+     "ghost|npc:oathkeeper"
+    ],
+    "quote": {
+     "ev": "C:ghost|inferno|03#02",
+     "zh": "眼下他最爱干两件事：行医，还有装圣人。"
+    },
+    "ev": [
+     "L:ghost::the strength of the Ward has weakened, and Oathkeeper hungers more than he ever has in the past",
+     "N:oath::You reapplied the ward 5 years ago!",
+     "N:oath::That thing in your arm is a cancer."
+    ]
+   },
+   {
+    "zh": "她还有桩旧怨。悖论组织偷走了亡夫约翰的一幅画，她当面讨还，悖论先装傻，后来干脆承认。她说这一天自己等了五十年。",
+    "focus": [
+     "ghost",
+     "npc:johann",
+     "chrono"
+    ],
+    "edges": [
+     "ghost|npc:johann",
+     "chrono|ghost"
+    ],
+    "quote": {
+     "ev": "C:ghost|chrono|01#06",
+     "zh": "夫人，我们早就偷过你了，你正是最适合拿来逗的人。想要回那幅画，我建议你自己去找。祝你好运。"
+    },
+    "ev": [
+     "C:ghost|chrono|01#01",
+     "C:ghost|chrono|01#02",
+     "V:ghost_kill_chrono_04_hero_3d"
+    ]
+   },
+   {
+    "zh": "孤猎想放守誓者出来。两个怪物是老相识，他见了面先跟她的手臂打招呼，嫌她把这么有意思的家伙锁着。守誓者也托她带了句话。",
+    "focus": [
+     "ghost",
+     "drifter",
+     "npc:oathkeeper"
+    ],
+    "edges": [
+     "drifter|ghost",
+     "drifter|npc:oathkeeper"
+    ],
+    "quote": {
+     "ev": "C:drifter|ghost|02#03",
+     "zh": "它说，回头见。"
+    },
+    "ev": [
+     "C:drifter|ghost|01#03",
+     "C:drifter|ghost|02#01",
+     "V:drifter_kill_ghost_02_hero_3d",
+     "V:drifter_kill_ghost_04_hero_3d"
+    ]
+   },
+   {
+    "zh": "格瑞墓一开口就报出守誓者的名字，说它在胳膊里吵个没完。盖斯特夫人没想到外人也听得见，只丢下一句，这事以后再谈。",
+    "focus": [
+     "ghost",
+     "necro",
+     "npc:oathkeeper"
+    ],
+    "edges": [
+     "ghost|necro",
+     "necro|npc:oathkeeper"
+    ],
+    "quote": {
+     "ev": "C:necro|ghost|03#03",
+     "zh": "就是，他一直在尖叫，说想对人做些什么，停都停不下来。"
+    },
+    "ev": [
+     "C:necro|ghost|03#05",
+     "C:necro|ghost|03#06"
+    ]
+   },
+   {
+    "zh": "诛邪者老早就认识她。这回梵蒂冈没派他来对付她，他认定是她买通了人，她没承认。他照样放话，仪式一完就砍掉她那条胳膊。",
+    "focus": [
+     "ghost",
+     "priest",
+     "npc:oathkeeper"
+    ],
+    "edges": [
+     "ghost|priest",
+     "npc:oathkeeper|priest"
+    ],
+    "quote": {
+     "ev": "C:priest|ghost|02#02",
+     "zh": "等这事完了，我的胳膊就不再是问题了。"
+    },
+    "ev": [
+     "C:priest|ghost|01#03",
+     "C:priest|ghost|01#04",
+     "C:priest|ghost|01#05",
+     "C:priest|ghost|02#01"
+    ]
+   },
+   {
+    "zh": "灰爪说她运气好，拜克斯特协会要是知道这笔交易，多半早把她埋了。守誓者他也要除掉，但在他眼里，更该管的是她本人。",
+    "focus": [
+     "ghost",
+     "orion",
+     "npc:oathkeeper"
+    ],
+    "edges": [
+     "ghost|orion",
+     "npc:oathkeeper|orion"
+    ],
+    "quote": {
+     "ev": "C:ghost|orion|03#03",
+     "zh": "失控的怪物可不是守誓者。"
+    },
+    "ev": [
+     "C:ghost|orion|03#01",
+     "V:orion_kill_ghost_04_hero_3d"
+    ]
+   },
+   {
+    "zh": "仪式当天，她要借守护神甩掉守誓者，还不肯变回老太太。锁要是先断，它会来算账。孤猎等着开锁，诛邪者等着动刀。",
+    "focus": [
+     "ghost",
+     "npc:oathkeeper",
+     "drifter",
+     "priest"
+    ],
+    "edges": [
+     "ghost|npc:oathkeeper",
+     "drifter|ghost",
+     "ghost|priest"
+    ],
+    "quote": {
+     "ev": "V:ghost_ping_pre_game_04_ping_2d",
+     "zh": "我很快就能摆脱你了，守誓者。"
+    },
+    "ev": [
+     "V:patron_male_ally_ghost_start_02_announcer",
+     "V:patron_female_ally_ghost_start_04_announcer",
+     "C:drifter|ghost|01#03",
+     "C:priest|ghost|02#01"
+    ]
+   }
+  ],
+  "open_zh": "视觉小说写了九个结局，有献祭孙子的，有拿自己换他的，也有和守誓者好聚好散的，没有哪个算正史。"
+ },
+ {
+  "id": "drifter",
+  "title_zh": "人人要他死",
+  "hook_zh": "子爵、神父、狼人，排队要孤猎的命",
+  "cast": [
+   "drifter",
+   "npc:pardoner",
+   "vampirebat",
+   "shiv",
+   "orion",
+   "werewolf",
+   "priest"
+  ],
+  "steps": [
+   {
+    "zh": "孤猎是活了很多代人的血族，杀人取乐，从不认血族的规矩。纽约子爵帕多纳下令追猎他，他根本不当回事，张口就直呼人家西蒙。",
+    "focus": [
+     "drifter",
+     "npc:pardoner"
+    ],
+    "edges": [
+     "drifter|npc:pardoner"
+    ],
+    "quote": {
+     "ev": "C:drifter|vampirebat|02#05",
+     "zh": "这事有段好笑的故事……以后再讲给你听。"
+    },
+    "ev": [
+     "L:drifter::has naked contempt for vampiric laws and tradition",
+     "L:drifter::while Viscounts and Elders cry for his execution",
+     "C:drifter|vampirebat|02#03"
+    ]
+   },
+   {
+    "zh": "子爵的位子也有人惦记。米娜家花重金让她成了血族，她却发现自己排在最底层。她一边拍帕多纳的马屁，一边盘算着仪式后取代他。",
+    "focus": [
+     "vampirebat",
+     "npc:pardoner"
+    ],
+    "edges": [
+     "npc:pardoner|vampirebat"
+    ],
+    "quote": {
+     "ev": "C:fencer|vampirebat|03#02",
+     "zh": "反正他马上就过时了。"
+    },
+    "ev": [
+     "L:vampirebat::the clout she held as a human has no weight in vampire high society",
+     "V:vampirebat_unselect_07_hero_3d",
+     "V:vampirebat_select_05_hero_3d"
+    ]
+   },
+   {
+    "zh": "米娜拿追猎令跟孤猎套近乎，还要给这位传奇做件定制外套，孤猎点了头。可真成了对手，他又说她这种小孩永远当不上子爵。",
+    "focus": [
+     "drifter",
+     "vampirebat"
+    ],
+    "edges": [
+     "drifter|vampirebat"
+    ],
+    "quote": {
+     "ev": "C:drifter|vampirebat|01#01",
+     "zh": "等我当上子爵，就撤掉对你的追猎令。"
+    },
+    "ev": [
+     "C:drifter|vampirebat|03#07",
+     "V:drifter_kill_vampirebat_02_hero_3d"
+    ]
+   },
+   {
+    "zh": "孤猎从前有个搭档希弗，两人一起欠下不少人命。后来希弗跟他翻了脸。灰爪救过希弗的命，还挑他接自己在拜克斯特协会的班。",
+    "focus": [
+     "drifter",
+     "shiv",
+     "orion"
+    ],
+    "edges": [
+     "drifter|shiv",
+     "orion|shiv"
+    ],
+    "quote": {
+     "ev": "C:drifter|shiv|03#02",
+     "zh": "老朋友见面没挨刀子，你就知足吧。"
+    },
+    "ev": [
+     "C:drifter|shiv|03#01",
+     "C:unicorn|shiv|01#04",
+     "V:shiv_kill_drifter_03_hero_3d"
+    ]
+   },
+   {
+    "zh": "西尔芙当年没能拦住他们，死了很多人，她一直放不下。灰爪竟然替“那种人”撑腰，她当面就骂，说的多半是希弗。",
+    "focus": [
+     "werewolf",
+     "drifter",
+     "shiv",
+     "orion"
+    ],
+    "edges": [
+     "drifter|werewolf",
+     "shiv|werewolf",
+     "orion|werewolf"
+    ],
+    "quote": {
+     "ev": "C:werewolf|orion|03#03",
+     "zh": "是没必要，但你种下什么，就得收什么。"
+    },
+    "ev": [
+     "V:doorman_power4_on_werewolf_ability_3d",
+     "C:werewolf|orion|03#01",
+     "V:shiv_kill_werewolf_04_hero_3d"
+    ]
+   },
+   {
+    "zh": "诛邪者两个都信不过。他问希弗这出戏还能演多久，希弗说一辈子。对孤猎他懒得问，只说仪式一完就往心口钉木桩。",
+    "focus": [
+     "priest",
+     "shiv",
+     "drifter"
+    ],
+    "edges": [
+     "priest|shiv",
+     "drifter|priest"
+    ],
+    "quote": {
+     "ev": "C:drifter|priest|01#02",
+     "zh": "放这话的诛邪者，你不是第一个，也绝不会是最后一个。"
+    },
+    "ev": [
+     "C:priest|shiv|03#01",
+     "C:priest|shiv|03#04",
+     "C:drifter|priest|01#01"
+    ]
+   },
+   {
+    "zh": "仪式当天，旧账全排在散场之后：诛邪者备着木桩，西尔芙要跟两人分别了结，米娜等着换子爵。孤猎不图愿望，他说杀人白干都乐意。",
+    "focus": [
+     "drifter",
+     "priest",
+     "werewolf",
+     "shiv",
+     "vampirebat",
+     "npc:pardoner"
+    ],
+    "edges": [
+     "drifter|priest",
+     "drifter|werewolf",
+     "shiv|werewolf",
+     "npc:pardoner|vampirebat",
+     "drifter|npc:pardoner"
+    ],
+    "quote": {
+     "ev": "C:werewolf|drifter|01#04",
+     "zh": "行，那就把仪式打完，看看没了那个扔飞刀的疯子撑腰，你会怎么样。"
+    },
+    "ev": [
+     "C:werewolf|drifter|02#02",
+     "C:werewolf|shiv|03#01",
+     "V:drifter_select_05_hero_3d"
+    ]
+   }
+  ],
+  "open_zh": "孤猎说来纽约是为了见一个老朋友，不是为守护神，没说是谁。"
+ },
+ {
+  "id": "hand",
+  "title_zh": "断手里的导师",
+  "hook_zh": "她挖出一只断手，管它叫最好的朋友",
+  "cast": [
+   "necro",
+   "npc:lich",
+   "npc:tome",
+   "atlas",
+   "chrono",
+   "viper",
+   "priest",
+   "orion",
+   "lash",
+   "bookworm",
+   "doorman",
+   "gigawatt",
+   "chessmaster"
+  ],
+  "steps": [
+   {
+    "zh": "格瑞墓的父母忙得顾不上她，她就去墓地跟死人说心事。有个女人的声音应了她，领她挖出一只铅盒，里面是巫妖的断手，她拜了师。",
+    "focus": [
+     "necro",
+     "npc:lich"
+    ],
+    "edges": [
+     "necro|npc:lich"
+    ],
+    "quote": {
+     "ev": "V:necro_upgrade_power4_01_hero_3d",
+     "zh": "有个巫妖当最好的朋友，不借用她的力量岂不是白交了？"
+    },
+    "ev": [
+     "L:necro::her parents were often too busy meeting with clients",
+     "L:necro::A woman's voice that seemed to respond to Graves' complaints",
+     "L:necro::guided her to a lead-lined box buried in Van Cortlandt Park"
+    ]
+   },
+   {
+    "zh": "巫妖教她死灵术，也支使她办事。巫妖想要亚伯兰带着的宝书，她就去讨。拿书做什么，她没说过。亚伯兰死活不给。",
+    "focus": [
+     "necro",
+     "npc:lich",
+     "npc:tome",
+     "atlas"
+    ],
+    "edges": [
+     "necro|npc:lich",
+     "npc:lich|npc:tome",
+     "atlas|necro"
+    ],
+    "ev": [
+     "V:necro_kill_atlas_03_hero_3d",
+     "V:necro_kill_atlas_02_hero_3d",
+     "V:atlas_kill_necro_05_hero_3d"
+    ]
+   },
+   {
+    "zh": "惦记这只手的人不少。悖论先礼后兵，预告组织会派人来取。蝰邪说横竖都要拿走，就看到时候格瑞墓还喘不喘气。",
+    "focus": [
+     "necro",
+     "chrono",
+     "viper"
+    ],
+    "edges": [
+     "chrono|necro",
+     "necro|viper"
+    ],
+    "quote": {
+     "ev": "C:necro|chrono|02#02",
+     "zh": "那悖论的那个人会后悔走这一趟。"
+    },
+    "ev": [
+     "C:necro|chrono|02#01",
+     "C:necro|viper|02#05"
+    ]
+   },
+   {
+    "zh": "诛邪者也来要手，理由不一样：巫妖在利用她，照这么下去她活不长。格瑞墓不肯给，还当他是在威胁自己。",
+    "focus": [
+     "necro",
+     "priest",
+     "npc:lich"
+    ],
+    "edges": [
+     "necro|priest",
+     "npc:lich|priest",
+     "necro|npc:lich"
+    ],
+    "quote": {
+     "ev": "C:necro|priest|03#07",
+     "zh": "威胁你？我是在救你的命。"
+    },
+    "ev": [
+     "C:necro|priest|01#03",
+     "C:necro|priest|01#04",
+     "C:necro|priest|03#01"
+    ]
+   },
+   {
+    "zh": "灰爪也劝过她，巫妖早就提醒她提防这个人，还让她带一句“你好”。两边像是老相识，到底有什么过节，谁也不说。",
+    "focus": [
+     "necro",
+     "orion",
+     "npc:lich"
+    ],
+    "edges": [
+     "npc:lich|orion",
+     "necro|orion"
+    ],
+    "quote": {
+     "ev": "C:necro|orion|03#03",
+     "zh": "巫妖没有朋友。"
+    },
+    "ev": [
+     "V:necro_kill_orion_03_hero_3d",
+     "V:necro_kill_orion_05_hero_3d"
+    ]
+   },
+   {
+    "zh": "连最讨人嫌的劳什都看不下去，说那只手敢找麻烦，他就去揍它。佩吉劝她松手，被她几句顶回来，口气像极了自己失踪的弟弟。",
+    "focus": [
+     "necro",
+     "lash",
+     "npc:lich",
+     "bookworm"
+    ],
+    "edges": [
+     "lash|necro",
+     "lash|npc:lich",
+     "bookworm|necro"
+    ],
+    "quote": {
+     "ev": "C:necro|bookworm|01#05",
+     "zh": "你说话跟布莱斯一模一样。"
+    },
+    "ev": [
+     "C:necro|lash|03#03",
+     "C:necro|lash|03#06",
+     "V:lash_kill_necro_03_hero_3d"
+    ]
+   },
+   {
+    "zh": "还有人想替她换个师父。门侍说可以由他来教，柒叫她别信导师，所罗门可惜她跟错了人，说绝不能让那只巫妖回来。",
+    "focus": [
+     "necro",
+     "doorman",
+     "gigawatt",
+     "chessmaster",
+     "npc:lich"
+    ],
+    "edges": [
+     "doorman|necro",
+     "gigawatt|necro",
+     "chessmaster|npc:lich"
+    ],
+    "quote": {
+     "ev": "C:necro|gigawatt|02#03",
+     "zh": "导师只教他们想让你学的东西。他们没胆量，只会借年轻人去挣自己得不到的荣耀。"
+    },
+    "ev": [
+     "V:doorman_power4_on_necro_ability_3d",
+     "V:chessmaster_kill_necro_05_hero_3d",
+     "V:chessmaster_kill_necro_02_hero_3d"
+    ]
+   },
+   {
+    "zh": "仪式当天，格瑞墓瞒着父母来了，看来主要是想让导师高兴。她还答应灰爪，活下来就替他跟一位死者说话。想收走断手的人，也都来了。",
+    "focus": [
+     "necro",
+     "npc:lich",
+     "orion",
+     "priest",
+     "chrono",
+     "viper"
+    ],
+    "edges": [
+     "necro|npc:lich",
+     "necro|orion",
+     "necro|priest",
+     "chrono|necro",
+     "necro|viper"
+    ],
+    "quote": {
+     "ev": "V:orion_kill_necro_02_hero_3d",
+     "zh": "不是你在用那只巫妖手，格瑞墓，是它在用你。"
+    },
+    "ev": [
+     "V:necro_select_04_hero_3d",
+     "C:necro|orion|01#03",
+     "C:necro|bebop|01#02",
+     "V:chrono_kill_necro_01_hero_3d"
+    ]
+   }
+  ],
+  "open_zh": "巫妖回来以后要做什么，和灰爪有什么旧账，官方都没交代。"
+ },
+ {
+  "id": "lenny",
+  "title_zh": "赎回莱尼",
+  "hook_zh": "他卖灵魂还赌债，她去找神赎回来",
+  "cast": [
+   "unicorn",
+   "npc:coney_family",
+   "npc:lenny",
+   "wraith",
+   "lash",
+   "viper",
+   "inferno",
+   "atlas",
+   "chessmaster",
+   "chrono",
+   "nano",
+   "drifter",
+   "doorman"
+  ],
+  "steps": [
+   {
+    "zh": "赛凌是真的独角兽，躲在康尼岛杂耍班里，好让观众以为角是道具。美人鱼珂露芭、铁德、木头人莱尼这帮同事，是她自己挑的家人。",
+    "focus": [
+     "unicorn",
+     "npc:coney_family",
+     "npc:lenny"
+    ],
+    "edges": [
+     "npc:coney_family|unicorn",
+     "npc:lenny|unicorn"
+    ],
+    "quote": {
+     "ev": "V:unicorn_select_01_hero_3d",
+     "zh": "我喜欢在杂耍班干活……他们，呃，他们是我的自己人，你懂吧？"
+    },
+    "ev": [
+     "L:unicorn::most folk would assume her appearance was just part of an act",
+     "L:unicorn::the found family she's made at work"
+    ]
+   },
+   {
+    "zh": "莱尼打欠条赌钱，填不上窟窿，最后卖掉了一部分灵魂。债多半是欠灵魅的，她收到了钱，也说自己劝过。",
+    "focus": [
+     "npc:lenny",
+     "unicorn",
+     "wraith"
+    ],
+    "edges": [
+     "npc:lenny|unicorn",
+     "npc:lenny|wraith"
+    ],
+    "quote": {
+     "ev": "C:unicorn|wraith|01#01",
+     "zh": "我想让你知道，我劝过你朋友。"
+    },
+    "ev": [
+     "L:unicorn::sold part of their soul in order to cover a gambling debt",
+     "C:unicorn|atlas|01#03",
+     "C:unicorn|wraith|02#02"
+    ]
+   },
+   {
+    "zh": "看来灵魅就是收钱的那位，可她又说莱尼是个好人，很高兴赛凌来了，帮赛凌就是帮他。赛凌一点不领情，开口就顶了回去。",
+    "focus": [
+     "unicorn",
+     "wraith",
+     "npc:lenny"
+    ],
+    "edges": [
+     "unicorn|wraith",
+     "npc:lenny|wraith"
+    ],
+    "quote": {
+     "ev": "C:unicorn|wraith|02#02",
+     "zh": "你操什么心，你钱都拿到了。"
+    },
+    "ev": [
+     "C:unicorn|wraith|02#01",
+     "C:unicorn|wraith|02#03"
+    ]
+   },
+   {
+    "zh": "莱尼惹的麻烦不止这一处。看来他在熊坑吃过劳什的亏，出了什么事没细说，反正赛凌至今不肯搭理劳什。蝰邪还欠着莱尼的钱，倒盼着少个债主。",
+    "focus": [
+     "npc:lenny",
+     "unicorn",
+     "lash",
+     "viper"
+    ],
+    "edges": [
+     "lash|unicorn",
+     "lash|npc:lenny",
+     "npc:lenny|viper"
+    ],
+    "quote": {
+     "ev": "C:unicorn|viper|02#03",
+     "zh": "要么你帮了朋友，要么我少一个债主，反正咱俩双赢。"
+    },
+    "ev": [
+     "V:unicorn_kill_lash_02_hero_3d",
+     "C:unicorn|lash|01#04"
+    ]
+   },
+   {
+    "zh": "老朋友都听说了。炽焱愿意拉这小子一把，亚伯兰气赛凌不来找自己帮忙，所罗门一点也不意外，不过有他在场，赛凌还是很高兴。",
+    "focus": [
+     "unicorn",
+     "inferno",
+     "atlas",
+     "chessmaster"
+    ],
+    "edges": [
+     "inferno|unicorn",
+     "atlas|unicorn",
+     "chessmaster|unicorn"
+    ],
+    "quote": {
+     "ev": "C:chessmaster|unicorn|01#04",
+     "zh": "真希望我能觉得意外。莱尼嘛，永远是莱尼。"
+    },
+    "ev": [
+     "C:unicorn|inferno|01#05",
+     "V:atlas_kill_unicorn_03_hero_3d",
+     "C:chessmaster|unicorn|01#05"
+    ]
+   },
+   {
+    "zh": "她露这一面要担风险。悖论那伙人老来偷她的角，卡厉可说认识出大价钱的买家，没说自己接没接单。孤猎打算仪式后杀了她，她只好拿供血跟他讲价。",
+    "focus": [
+     "unicorn",
+     "chrono",
+     "nano",
+     "drifter"
+    ],
+    "edges": [
+     "chrono|unicorn",
+     "nano|unicorn",
+     "drifter|unicorn"
+    ],
+    "quote": {
+     "ev": "C:unicorn|drifter|02#02",
+     "zh": "不，我打算仪式后杀了你，是因为我知道独角兽的血是什么味道。"
+    },
+    "ev": [
+     "V:unicorn_kill_chrono_04_hero_3d",
+     "C:unicorn|drifter|02#03",
+     "C:unicorn|nano|01#01",
+     "L:unicorn::have poachers looking to saw off her horn?"
+    ]
+   },
+   {
+    "zh": "角的事归角的事，她还是找悖论留了条后路：万一仪式搞砸，能不能把一个人的灵魂偷回来？悖论从没偷过这种东西，反倒来了兴致。",
+    "focus": [
+     "unicorn",
+     "chrono"
+    ],
+    "edges": [
+     "chrono|unicorn"
+    ],
+    "quote": {
+     "ev": "C:unicorn|chrono|01#06",
+     "zh": "真要全搞砸了，我很乐意帮忙……哪怕只图个新鲜。"
+    },
+    "ev": [
+     "C:unicorn|chrono|01#01"
+    ]
+   },
+   {
+    "zh": "仪式当天，赛凌把本事亮给守护神看，只求赎回那块灵魂。门侍专往她痛处戳：这回救下来，下回他图方便，还不是照样卖？",
+    "focus": [
+     "unicorn",
+     "npc:lenny",
+     "doorman"
+    ],
+    "edges": [
+     "npc:lenny|unicorn"
+    ],
+    "quote": {
+     "ev": "V:unicorn_use_power4_22_ult_3d",
+     "zh": "我不会让你失望的，莱尼……"
+    },
+    "ev": [
+     "V:doorman_power4_on_unicorn_ability_3d",
+     "L:unicorn::Is revealing her power to The Patrons a risk? Yes.",
+     "L:unicorn::do whatever it takes to get it back"
+    ]
+   }
+  ],
+  "open_zh": "莱尼的灵魂卖给了谁，官方没说。"
+ },
+ {
+  "id": "bryce",
+  "title_zh": "找布莱斯",
+  "hook_zh": "弟弟被赶出家门，没人肯说为什么",
+  "cast": [
+   "bookworm",
+   "npc:bryce",
+   "npc:paige_parents",
+   "orion",
+   "gigawatt",
+   "viper",
+   "priest",
+   "haze",
+   "inferno"
+  ],
+  "steps": [
+   {
+    "zh": "佩吉从图书馆回到家，弟弟布莱斯已经被赶走，父母在哭。布莱斯一直想碰家里不许碰的危险魔法，可他到底干了什么，爸妈死活不说。",
+    "focus": [
+     "bookworm",
+     "npc:bryce",
+     "npc:paige_parents"
+    ],
+    "edges": [
+     "npc:bryce|npc:paige_parents",
+     "bookworm|npc:bryce",
+     "bookworm|npc:paige_parents"
+    ],
+    "ev": [
+     "L:bookworm::she came home from the library to find her brother gone and her parents crying",
+     "L:bookworm::refusal to let him dabble in magics that they deemed too dangerous",
+     "L:bookworm::her parents have remained silent about what happened with Bryce"
+    ]
+   },
+   {
+    "zh": "几年过去，她越找越放不下，瞒着父母来参加仪式。灰爪说她像自己的儿媳，劝她回家，劝不动，就答应尽力护着她。",
+    "focus": [
+     "bookworm",
+     "npc:paige_parents",
+     "orion"
+    ],
+    "edges": [
+     "bookworm|npc:paige_parents",
+     "bookworm|orion"
+    ],
+    "quote": {
+     "ev": "C:bookworm|orion|03#06",
+     "zh": "不，灰爪。是我来保护你。"
+    },
+    "ev": [
+     "L:bookworm::obsession with finding him has only grown",
+     "C:bookworm|orion|03#02",
+     "C:bookworm|orion|01#01",
+     "C:bookworm|orion|03#05"
+    ]
+   },
+   {
+    "zh": "她硬着头皮去问越狱犯柒。刚说到自己有个弟弟，柒就叫出了布莱斯的名字。他看来知道些内情，却不肯当场讲。",
+    "focus": [
+     "bookworm",
+     "gigawatt",
+     "npc:bryce"
+    ],
+    "edges": [
+     "bookworm|gigawatt",
+     "gigawatt|npc:bryce"
+    ],
+    "quote": {
+     "ev": "C:bookworm|gigawatt|02#08",
+     "zh": "仪式之后来找我。"
+    },
+    "ev": [
+     "C:bookworm|gigawatt|02#06",
+     "C:bookworm|gigawatt|02#07"
+    ]
+   },
+   {
+    "zh": "蝰邪也认识布莱斯，两人一起混过，她说弟弟比姐姐好玩多了。什么时候的事、一起干过什么，她没提。",
+    "focus": [
+     "bookworm",
+     "viper",
+     "npc:bryce"
+    ],
+    "edges": [
+     "npc:bryce|viper",
+     "bookworm|npc:bryce"
+    ],
+    "quote": {
+     "ev": "V:viper_kill_bookworm_03_hero_3d",
+     "zh": "哎，她弟弟说得对，她真是绷得太紧了。"
+    },
+    "ev": [
+     "V:viper_kill_bookworm_02_hero_3d"
+    ]
+   },
+   {
+    "zh": "诛邪者的话最难听，说她是在为一个不值得的人白白送命。看来他清楚布莱斯变成了什么样，但一个字也没细说。",
+    "focus": [
+     "bookworm",
+     "priest",
+     "npc:bryce"
+    ],
+    "edges": [
+     "npc:bryce|priest",
+     "bookworm|npc:bryce"
+    ],
+    "quote": {
+     "ev": "V:priest_kill_bookworm_03_hero_3d",
+     "zh": "对不起，佩吉，你弟弟已经没救了。"
+    },
+    "ev": [
+     "V:priest_kill_bookworm_04_hero_3d"
+    ]
+   },
+   {
+    "zh": "OSIC在关注她的家人，岚梦劝她放手。炽焱像是她父母的熟人，提起她弟弟，说了句很遗憾。人人都像知道点什么，就她蒙在鼓里。",
+    "focus": [
+     "bookworm",
+     "haze",
+     "inferno"
+    ],
+    "edges": [
+     "bookworm|haze",
+     "bookworm|inferno"
+    ],
+    "quote": {
+     "ev": "V:haze_kill_bookworm_04_hero_3d",
+     "zh": "放你弟弟走吧，佩吉……你会过得更快乐。"
+    },
+    "ev": [
+     "C:bookworm|haze|01#03",
+     "V:inferno_kill_bookworm_01_hero_3d",
+     "V:inferno_kill_bookworm_02_hero_3d"
+    ]
+   },
+   {
+    "zh": "仪式当天，佩吉要查清真相，把弟弟救回来。她最怕布莱斯变成柒那样的人，偏偏最像样的线索，得等散场后去找柒要。",
+    "focus": [
+     "bookworm",
+     "npc:bryce",
+     "gigawatt"
+    ],
+    "edges": [
+     "bookworm|npc:bryce",
+     "bookworm|gigawatt"
+    ],
+    "quote": {
+     "ev": "V:bookworm_select_03_hero_3d",
+     "zh": "但愿我还来得及救他。"
+    },
+    "ev": [
+     "V:bookworm_kill_gigawatt_01_hero_3d",
+     "L:bookworm::She will discover what happened to her brother",
+     "C:bookworm|gigawatt|02#08"
+    ]
+   }
+  ],
+  "open_zh": "布莱斯做过什么、现在在哪，至今没说。格瑞墓问她家书店的死灵术专区为什么那么烂，佩吉只说说来话长。"
+ },
+ {
+  "id": "jezebel",
+  "title_zh": "救一家酒吧",
+  "hook_zh": "洗手的纵火犯重新动手，只怕自己会喜欢",
+  "cast": [
+   "inferno",
+   "npc:mendoza",
+   "npc:hank",
+   "ghost",
+   "krill",
+   "werewolf",
+   "wraith",
+   "tengu",
+   "necro",
+   "doorman"
+  ],
+  "steps": [
+   {
+    "zh": "炽焱年轻时替门多萨干活，放火、杀人、毁证据样样来，后来全身而退。汉克救过他的命，如今他就在汉克的耶洗别台球厅当酒保。",
+    "focus": [
+     "inferno",
+     "npc:mendoza",
+     "npc:hank"
+    ],
+    "edges": [
+     "inferno|npc:mendoza",
+     "inferno|npc:hank"
+    ],
+    "quote": {
+     "ev": "C:frank|inferno|02#04",
+     "zh": "汉克救过我的命……我起码得帮他保住生意。"
+    },
+    "ev": [
+     "L:inferno::his youth was filled with no small amount of arson, murder, and evidence disposal",
+     "C:lash|inferno|02#04"
+    ]
+   },
+   {
+    "zh": "酒吧生意变差，炼金局又揪住一堆问题，眼看要关门。没上线的视觉小说里，期限只有两周。炽焱来参加仪式保店，瞒着汉克。",
+    "focus": [
+     "inferno",
+     "npc:hank"
+    ],
+    "edges": [
+     "inferno|npc:hank"
+    ],
+    "quote": {
+     "ev": "C:unicorn|inferno|03#04",
+     "zh": "不知道。他要是知道了就会担心我，那更糟。"
+    },
+    "ev": [
+     "C:ghost|inferno|02#02",
+     "C:unicorn|inferno|03#02",
+     "N:infernus::You have two weeks to fix this."
+    ]
+   },
+   {
+    "zh": "老主顾都来搭手。盖斯特夫人问能帮什么忙，莫克双雄也主动开口，西尔芙约他一起去请神。炽焱说，来参加仪式就是在帮了。",
+    "focus": [
+     "inferno",
+     "ghost",
+     "krill",
+     "werewolf"
+    ],
+    "edges": [
+     "ghost|inferno",
+     "inferno|krill",
+     "inferno|werewolf"
+    ],
+    "quote": {
+     "ev": "C:werewolf|inferno|01#03",
+     "zh": "怎么样，咱们去召唤个神明，救一家酒吧？"
+    },
+    "ev": [
+     "C:ghost|inferno|02#03",
+     "C:ghost|inferno|02#04",
+     "C:inferno|krill|03#06"
+    ]
+   },
+   {
+    "zh": "灵魅也来了，她想把这个旧日同伙拉回去。炽焱嘴上说不想她，私下跟莫克双雄承认，躲着她，是怕自己真会听进去。",
+    "focus": [
+     "inferno",
+     "wraith",
+     "krill"
+    ],
+    "edges": [
+     "inferno|wraith",
+     "inferno|krill"
+    ],
+    "quote": {
+     "ev": "C:inferno|wraith|03#05",
+     "zh": "这句话多练练，下次你再说，我也许就信了。"
+    },
+    "ev": [
+     "C:inferno|krill|01#04",
+     "V:wraith_ally_inferno_burns_down_objective_01_hero_3d"
+    ]
+   },
+   {
+    "zh": "青藤以前听他说过自己变了，不再干这种事，结果在仪式上碰见他。她说信不过他，但很想信。炽焱没争辩，说自己活该。",
+    "focus": [
+     "inferno",
+     "tengu"
+    ],
+    "edges": [
+     "inferno|tengu"
+    ],
+    "quote": {
+     "ev": "C:tengu|inferno|02#01",
+     "zh": "我以为你不会再干这种事了，炽焱。"
+    },
+    "ev": [
+     "C:tengu|inferno|03#01",
+     "C:tengu|inferno|03#02",
+     "C:tengu|inferno|03#03",
+     "C:tengu|inferno|02#02"
+    ]
+   },
+   {
+    "zh": "旧账也有人记着。格瑞墓能跟死人说话，她说31号码头干活的那些人，提起他没一句好话。门侍把话挑得更明。",
+    "focus": [
+     "inferno",
+     "necro",
+     "doorman"
+    ],
+    "edges": [
+     "inferno|necro",
+     "doorman|inferno"
+    ],
+    "quote": {
+     "ev": "V:doorman_power4_on_inferno_ability_3d",
+     "zh": "你毁过很多人的一生，炽焱。你真以为救下汉克的酒吧，就能弥补你造成的伤害？"
+    },
+    "ev": [
+     "V:necro_kill_inferno_04_hero_3d"
+    ]
+   },
+   {
+    "zh": "仪式当天，炽焱是替汉克打的。西尔芙问他紧不紧张，他怕的不是输，是打着打着，又找回从前那种感觉。",
+    "focus": [
+     "inferno",
+     "npc:hank",
+     "werewolf"
+    ],
+    "edges": [
+     "inferno|npc:hank",
+     "inferno|werewolf"
+    ],
+    "quote": {
+     "ev": "C:werewolf|inferno|02#04",
+     "zh": "我只怕自己会喜欢上。"
+    },
+    "ev": [
+     "C:werewolf|inferno|02#02",
+     "C:werewolf|inferno|02#03",
+     "V:inferno_ping_pre_game_06_ping_2d"
+    ]
+   }
+  ],
+  "open_zh": "31号码头到底出过什么事，他自己从没讲过。"
+ },
+ {
+  "id": "troubadour",
+  "title_zh": "追到纽约的凶手",
+  "hook_zh": "他炸成一群乌鸦，从她眼前飞走了",
+  "cast": [
+   "astro",
+   "npc:troubadour",
+   "werewolf",
+   "haze",
+   "priest",
+   "yamato",
+   "npc:murphy",
+   "gigawatt",
+   "drifter",
+   "orion"
+  ],
+  "steps": [
+   {
+    "zh": "小镇马库姆接连死人，胸腔被扯开，内脏像被鸟啄过。警长哈雷黛追到游吟杀手面前，他却炸成乌鸦飞了。半年后，她追到纽约。",
+    "focus": [
+     "astro",
+     "npc:troubadour"
+    ],
+    "edges": [
+     "astro|npc:troubadour"
+    ],
+    "ev": [
+     "L:astro::the bodies were found with their ribcages ripped open",
+     "L:astro::exploded into a murder of crows and flew away",
+     "L:astro::That was 6 months ago"
+    ]
+   },
+   {
+    "zh": "想要这个人的不止她。西尔芙盯着他的赏金，先来敲打她别抢生意。真成了对手，岚梦要她把人留给OSIC，诛邪者也说交给他。",
+    "focus": [
+     "astro",
+     "npc:troubadour",
+     "werewolf",
+     "haze",
+     "priest"
+    ],
+    "edges": [
+     "astro|werewolf",
+     "npc:troubadour|werewolf",
+     "astro|haze",
+     "npc:troubadour|priest",
+     "astro|priest"
+    ],
+    "quote": {
+     "ev": "C:werewolf|astro|02#04",
+     "zh": "我不碰你的悬赏，西尔芙。拦下游吟杀手我就回家。"
+    },
+    "ev": [
+     "C:werewolf|astro|02#03",
+     "V:werewolf_kill_astro_02_hero_3d",
+     "V:haze_kill_astro_04_hero_3d",
+     "V:priest_kill_astro_01_hero_3d"
+    ]
+   },
+   {
+    "zh": "大和忽然提起了墨菲。墨菲是哈雷黛在纽约警局的朋友，她一听就急。大和的意思很清楚：乖乖配合，朋友才有命。",
+    "focus": [
+     "astro",
+     "yamato",
+     "npc:murphy"
+    ],
+    "edges": [
+     "astro|yamato",
+     "astro|npc:murphy",
+     "npc:murphy|yamato"
+    ],
+    "quote": {
+     "ev": "C:yamato|astro|02#03",
+     "zh": "别担心，警长。演好你的角色，他就能活。"
+    },
+    "ev": [
+     "C:yamato|astro|02#02",
+     "C:punkgoat|astro|02#01"
+    ]
+   },
+   {
+    "zh": "为了报仇，她连越狱犯柒都肯当队友，只是把话说在前头：散场就得把他交出去。柒一点不恼，答得还很客气。",
+    "focus": [
+     "astro",
+     "gigawatt"
+    ],
+    "edges": [
+     "astro|gigawatt"
+    ],
+    "quote": {
+     "ev": "C:gigawatt|astro|03#02",
+     "zh": "这事一完，你要是铁了心不要命，我很乐意收下。"
+    },
+    "ev": [
+     "C:gigawatt|astro|03#01"
+    ]
+   },
+   {
+    "zh": "孤猎没见过游吟杀手，却像很懂这路人。他说马库姆对那人只是场乐子，真让他知道你放不下，你就成了他的新消遣。她不听。",
+    "focus": [
+     "astro",
+     "drifter",
+     "npc:troubadour"
+    ],
+    "edges": [
+     "astro|drifter",
+     "drifter|npc:troubadour"
+    ],
+    "quote": {
+     "ev": "C:drifter|astro|01#07",
+     "zh": "哦，我可不想剧透。但信我一句，警长……为你自己好，算了吧。"
+    },
+    "ev": [
+     "C:drifter|astro|01#05",
+     "C:drifter|inferno|02#06"
+    ]
+   },
+   {
+    "zh": "真正懂她的是灰爪，两人一对眼神就明白了。他劝她别理那套正义和复仇的说教：复仇不是为了死人，是为了活人。",
+    "focus": [
+     "astro",
+     "orion"
+    ],
+    "edges": [
+     "astro|orion"
+    ],
+    "quote": {
+     "ev": "C:astro|orion|02#04",
+     "zh": "我就知道我喜欢你。"
+    },
+    "ev": [
+     "C:astro|orion|02#03",
+     "C:astro|orion|03#01",
+     "C:astro|orion|01#02"
+    ]
+   },
+   {
+    "zh": "仪式当天，哈雷黛求守护神的只有一件事：让她找到游吟杀手。办完她就回家。可大和那句话还悬着，墨菲的命也压在今天。",
+    "focus": [
+     "astro",
+     "npc:troubadour",
+     "yamato",
+     "npc:murphy"
+    ],
+    "edges": [
+     "astro|npc:troubadour",
+     "astro|yamato",
+     "npc:murphy|yamato"
+    ],
+    "quote": {
+     "ev": "C:dynamo|astro|03#04",
+     "zh": "我不是要抓他。我是要杀了他。"
+    },
+    "ev": [
+     "V:astro_select_09_hero_3d",
+     "C:werewolf|astro|02#04",
+     "C:yamato|astro|02#03"
+    ]
+   }
+  ],
+  "open_zh": "哈雷黛的姐妹也死了，是不是游吟杀手干的，官方没说。游吟杀手本人还没露过面。"
+ },
+ {
+  "id": "underground",
+  "title_zh": "地底下的邻居",
+  "hook_zh": "鼠王要建国，邻居们各有盘算",
+  "cast": [
+   "ratking",
+   "deadpack",
+   "punkgoat",
+   "krill",
+   "synth",
+   "gigawatt",
+   "atlas",
+   "viper",
+   "frank",
+   "unicorn"
+  ],
+  "steps": [
+   {
+    "zh": "鼠王管着纽约地下的老鼠。丹尼给一种灭鼠药站过台，害惨了他的子民。丹尼说药不是自己研发的，鼠王照样当他是帮凶。",
+    "focus": [
+     "ratking",
+     "deadpack"
+    ],
+    "edges": [
+     "deadpack|ratking"
+    ],
+    "quote": {
+     "ev": "C:deadpack|ratking|01#03",
+     "zh": "我有31个子民惨叫着死掉，全是拜你所赐。"
+    },
+    "ev": [
+     "C:deadpack|ratking|01#04",
+     "C:deadpack|ratking|01#05"
+    ]
+   },
+   {
+    "zh": "他不想再躲灭鼠车了，要拿下长岛建国，叫拉塔尼亚，不肯走的人一律处死。比利答应帮忙，只求放过几个熟人，还想搬去住。",
+    "focus": [
+     "ratking",
+     "punkgoat"
+    ],
+    "edges": [
+     "punkgoat|ratking"
+    ],
+    "quote": {
+     "ev": "C:ratking|punkgoat|01#04",
+     "zh": "这样吧，你可以来玩，但不能买房。"
+    },
+    "ev": [
+     "L:ratking::Declare Long Island as the new sovereign nation of Ratannia",
+     "L:ratking::Execute every human that refuses to leave this new rat utopia",
+     "C:ratking|punkgoat|02#03"
+    ]
+   },
+   {
+    "zh": "地底下还住着莫克双雄，靠隧道替人运货，自己给自己干活。照鼠王的说法，他给过两人机会，让他们认自己当王，两人没领情。",
+    "focus": [
+     "ratking",
+     "krill"
+    ],
+    "edges": [
+     "krill|ratking"
+    ],
+    "quote": {
+     "ev": "V:ratking_kill_krill_02_hero_3d",
+     "zh": "你们俩早该认我当王的。"
+    },
+    "ev": [
+     "V:ratking_kill_krill_04_hero_3d",
+     "L:krill::help facilitate illicit trade and commerce between the boroughs"
+    ]
+   },
+   {
+    "zh": "莫克双雄那儿还藏过一个人。菲尔法克斯家的继承人口袋中枪以后，躲在他们身边五年，三个人把彼此当成一家人。",
+    "focus": [
+     "krill",
+     "synth"
+    ],
+    "edges": [
+     "krill|synth"
+    ],
+    "quote": {
+     "ev": "C:krill|synth|02#04",
+     "zh": "我们也爱你。"
+    },
+    "ev": [
+     "L:synth::living in hiding for the past 5 years",
+     "C:gigawatt|synth|03#01",
+     "C:gigawatt|synth|03#02"
+    ]
+   },
+   {
+    "zh": "后来越狱犯柒也钻了下来，占了莫克双雄的旧隧道。鼠王跟他有笔交易，又怕他放雷暴伤着老鼠，提前警告他小心点。",
+    "focus": [
+     "krill",
+     "gigawatt",
+     "ratking"
+    ],
+    "edges": [
+     "gigawatt|krill",
+     "gigawatt|ratking"
+    ],
+    "quote": {
+     "ev": "C:gigawatt|krill|01#04",
+     "zh": "那是因为我没问。"
+    },
+    "ev": [
+     "C:gigawatt|krill|01#03",
+     "C:ratking|gigawatt|02#01",
+     "C:ratking|gigawatt|02#03"
+    ]
+   },
+   {
+    "zh": "地面上的人也往下闯。亚伯兰被勒令不许再进下水道，偏又来了，鼠王嘴上放他一马。蝰邪更过分，直接偷到了老鼠头上。",
+    "focus": [
+     "ratking",
+     "atlas",
+     "viper"
+    ],
+    "edges": [
+     "atlas|ratking",
+     "ratking|viper"
+    ],
+    "quote": {
+     "ev": "V:ratking_kill_viper_03_hero_3d",
+     "zh": "你还不如待在牢里安全，蝰邪。"
+    },
+    "ev": [
+     "C:ratking|atlas|03#01",
+     "C:ratking|atlas|03#05",
+     "V:ratking_kill_viper_01_hero_3d"
+    ]
+   },
+   {
+    "zh": "鼠王对自己人很护短。手下的瓦莱丽看来喜欢上了维克多，他先找上门，要维克多到时候像个绅士，温柔点回绝。",
+    "focus": [
+     "ratking",
+     "frank"
+    ],
+    "edges": [
+     "frank|ratking"
+    ],
+    "quote": {
+     "ev": "C:ratking|frank|03#05",
+     "zh": "瓦莱丽。她是个好姑娘，就是心太野，随她妈。"
+    },
+    "ev": [
+     "C:ratking|frank|03#07",
+     "C:ratking|frank|03#08"
+    ]
+   },
+   {
+    "zh": "仪式当天，鼠王说计划已经稳了，请守护神只是多上道保险。赛凌懂他的火气，也劝他别走过头，他骂她混在人堆里，不配谈当怪胎。",
+    "focus": [
+     "ratking",
+     "unicorn"
+    ],
+    "edges": [
+     "ratking|unicorn"
+    ],
+    "quote": {
+     "ev": "V:unicorn_kill_ratking_04_hero_3d",
+     "zh": "我懂你为什么这样，但你做得太过了。"
+    },
+    "ev": [
+     "L:ratking::help hedge his bets",
+     "V:ratking_kill_unicorn_01_hero_3d",
+     "V:unicorn_kill_ratking_01_hero_3d"
+    ]
+   }
+  ],
+  "open_zh": "柒和鼠王到底做了什么交易，没人说过。"
+ },
+ {
+  "id": "victor",
+  "title_zh": "谁造了维克多",
+  "hook_zh": "他在停尸台上醒来，浑身是别人的零件",
+  "cast": [
+   "frank",
+   "npc:victor_creator",
+   "atlas",
+   "dynamo",
+   "artist",
+   "baba",
+   "nano",
+   "bebop",
+   "npc:shelly",
+   "yamato"
+  ],
+  "steps": [
+   {
+    "zh": "维克多在停尸台上醒来，不知道谁造了自己、为什么造，也不知道身上的零件是谁的。他在纽约到处找，盼着有人认得出哪怕一块。",
+    "focus": [
+     "frank",
+     "npc:victor_creator"
+    ],
+    "edges": [
+     "frank|npc:victor_creator"
+    ],
+    "quote": {
+     "ev": "V:frank_select_07_hero_3d",
+     "zh": "别人说“去见造物主”，像是在吓唬人。可我为了见到我的造物主，什么都愿意做。"
+    },
+    "ev": [
+     "L:frank::woke up on a mortuary table with no knowledge of his creator, why he was made, and whom he is made of",
+     "L:frank::Now searching the five boroughs for answers, Victor is hoping to find someone who can identify any part of him"
+    ]
+   },
+   {
+    "zh": "他见人就打听。亚伯兰让他先帮忙把守护神请来，之后再查。奇能在大学教书，他就追问人家医学院的尸体，奇能愣了愣，答应去问。",
+    "focus": [
+     "frank",
+     "atlas",
+     "dynamo"
+    ],
+    "edges": [
+     "atlas|frank",
+     "dynamo|frank"
+    ],
+    "quote": {
+     "ev": "C:frank|dynamo|02#05",
+     "zh": "他们的尸体是从哪来的？"
+    },
+    "ev": [
+     "C:frank|atlas|01#03",
+     "C:frank|atlas|01#04",
+     "C:frank|dynamo|02#08"
+    ]
+   },
+   {
+    "zh": "身上的记号也是线索，阿紫和婆婆都给他介绍纹身师。婆婆却忽然逼他发誓，要拼命守住这副身体，别让外来的灵魂抢了去。",
+    "focus": [
+     "frank",
+     "artist",
+     "baba"
+    ],
+    "edges": [
+     "artist|frank",
+     "baba|frank"
+    ],
+    "quote": {
+     "ev": "C:baba|frank|03#07",
+     "zh": "你就是你。要是哪天觉得有别的灵魂来敲你这身体的门，答应我，拼了命也要挡住。"
+    },
+    "ev": [
+     "C:artist|frank|03#01",
+     "C:baba|frank|02#03",
+     "C:baba|frank|03#10"
+    ]
+   },
+   {
+    "zh": "最像知情人的是卡厉可。她拐着弯打听他念不念旧，问完又不肯认账。她还说他的处境比他想的危险，得等仪式后再谈。",
+    "focus": [
+     "frank",
+     "nano"
+    ],
+    "edges": [
+     "frank|nano"
+    ],
+    "quote": {
+     "ev": "C:frank|nano|02#03",
+     "zh": "假设啊，要是你身上有一部分属于我杀掉的人，你会介意吗？"
+    },
+    "ev": [
+     "C:frank|nano|02#01",
+     "C:frank|nano|02#05",
+     "C:frank|nano|03#05"
+    ]
+   },
+   {
+    "zh": "比波普也是被造出来的，可他有雪莉小姐疼。维克多看着羡慕，比波普就硬要带他回家见她，说咱们这样的人得抱团。",
+    "focus": [
+     "frank",
+     "bebop",
+     "npc:shelly"
+    ],
+    "edges": [
+     "bebop|frank",
+     "bebop|npc:shelly"
+    ],
+    "quote": {
+     "ev": "C:frank|bebop|01#03",
+     "zh": "生命里有这样一个人，一定很好吧。"
+    },
+    "ev": [
+     "C:frank|bebop|01#06"
+    ]
+   },
+   {
+    "zh": "不是谁都这么客气。大和当面说他是怪物，压根不该存在。维克多早听惯了，让她闭嘴，她刚要放狠话，就被他一句堵了回去。",
+    "focus": [
+     "frank",
+     "yamato"
+    ],
+    "edges": [
+     "frank|yamato"
+    ],
+    "quote": {
+     "ev": "C:yamato|frank|01#08",
+     "zh": "你要怎样？杀了我？"
+    },
+    "ev": [
+     "C:yamato|frank|01#05",
+     "C:yamato|frank|01#06"
+    ]
+   },
+   {
+    "zh": "仪式当天，为了答案他什么代价都肯付，拿到以后怎么办还没想过。卡厉可那句话也得等散场再问，她没说清到底是什么危险。",
+    "focus": [
+     "frank",
+     "npc:victor_creator",
+     "nano"
+    ],
+    "edges": [
+     "frank|npc:victor_creator",
+     "frank|nano"
+    ],
+    "quote": {
+     "ev": "V:frank_select_10_hero_3d",
+     "zh": "有人造我总有个理由，我只是得查清楚是谁，又是为什么。"
+    },
+    "ev": [
+     "V:frank_select_02_hero_3d",
+     "V:frank_upgrade_power3_07_hero_3d",
+     "C:frank|nano|02#06"
+    ]
+   }
+  ],
+  "open_zh": "造他的人是谁，到现在没有线索，柒当面否认过是自己。卡厉可说的危险是什么，也没有下文。"
+ },
+ {
+  "id": "warden",
+  "title_zh": "把神拦在门外",
+  "hook_zh": "有人来请神，有人是来杀神的",
+  "cast": [
+   "warden",
+   "npc:warden_parents",
+   "npc:hidden_king",
+   "npc:archmother",
+   "orion",
+   "doorman",
+   "chessmaster",
+   "baba",
+   "priest",
+   "ghost"
+  ],
+  "steps": [
+   {
+    "zh": "沃督家祖祖辈辈都在防备神秘灾祸，传到父母那代，只当老人家讲故事。五十年前中央公园开了门，他们毫无准备，没守住这座城。",
+    "focus": [
+     "warden",
+     "npc:warden_parents"
+    ],
+    "edges": [
+     "npc:warden_parents|warden"
+    ],
+    "quote": {
+     "ev": "V:warden_sad_03_hero_3d",
+     "zh": "我不能像父母那样失败……"
+    },
+    "ev": [
+     "L:warden::amusing anecdotes told by their superstitious grandparents",
+     "L:warden::they were unprepared",
+     "V:warden_select_02_hero_3d"
+    ]
+   },
+   {
+    "zh": "父母不许下一代再打瞌睡，从出生起就把他练成杀戮机器，只为一件事：不让守护神进来。隐王也好，源祖也好，在他眼里都得拦。",
+    "focus": [
+     "warden",
+     "npc:warden_parents",
+     "npc:hidden_king",
+     "npc:archmother"
+    ],
+    "edges": [
+     "npc:warden_parents|warden",
+     "npc:hidden_king|warden",
+     "npc:archmother|warden"
+    ],
+    "quote": {
+     "ev": "V:warden_select_06_hero_3d",
+     "zh": "放任不管，守护神就会带来人类的末日。"
+    },
+    "ev": [
+     "L:warden::Warden was trained since birth to be a supernatural killing machine",
+     "V:warden_select_01_hero_3d"
+    ]
+   },
+   {
+    "zh": "两边的使者还都想拉他。源祖那边明知他恨源祖，劝他今天先联手除掉隐王。隐王那边猜不透他要什么，只看出他怕失败。",
+    "focus": [
+     "warden",
+     "npc:archmother",
+     "npc:hidden_king"
+    ],
+    "edges": [
+     "npc:archmother|warden",
+     "npc:hidden_king|warden"
+    ],
+    "quote": {
+     "ev": "V:patron_male_ally_warden_start_05_announcer",
+     "zh": "我看不出你想要什么，沃督……但我知道你害怕失败。别怕，隐王会带你走向胜利。"
+    },
+    "ev": [
+     "V:patron_female_ally_warden_start_05_announcer"
+    ]
+   },
+   {
+    "zh": "他从前敬仰灰爪，想不通偏偏是他也会站到守护神那边。灰爪问他，这是你自己会选的日子吗？听完回答，说了声对不起。",
+    "focus": [
+     "warden",
+     "orion"
+    ],
+    "edges": [
+     "orion|warden"
+    ],
+    "quote": {
+     "ev": "C:orion|warden|02#04",
+     "zh": "沃督，过着空洞日子的，是我们俩。"
+    },
+    "ev": [
+     "V:warden_kill_orion_02_hero_3d",
+     "V:warden_kill_orion_03_hero_3d",
+     "C:orion|warden|01#01",
+     "C:orion|warden|01#03"
+    ]
+   },
+   {
+    "zh": "门侍的心情正好相反。他跟两位守护神是老相识，请了假来叙旧。所罗门早看出他藏着本性，质问他说好的不偏不倚哪去了。",
+    "focus": [
+     "doorman",
+     "npc:archmother",
+     "npc:hidden_king",
+     "chessmaster"
+    ],
+    "edges": [
+     "doorman|npc:archmother",
+     "doorman|npc:hidden_king",
+     "chessmaster|doorman"
+    ],
+    "quote": {
+     "ev": "V:doorman_ping_pre_game_03_ping_2d",
+     "zh": "又能见到城市之母和琥珀王了，真叫人激动。"
+    },
+    "ev": [
+     "V:chessmaster_kill_doorman_02_hero_3d",
+     "V:chessmaster_kill_doorman_03_hero_3d",
+     "C:doorman|forge|03#02"
+    ]
+   },
+   {
+    "zh": "公园里的两位老人也坐不住了。所罗门说守护神得有大人看着。婆婆不许外地人为了力量拆掉曼哈顿，也想陪老朋友玩一场。",
+    "focus": [
+     "chessmaster",
+     "baba"
+    ],
+    "edges": [
+     "baba|chessmaster"
+    ],
+    "quote": {
+     "ev": "V:baba_select_03_hero_3d",
+     "zh": "总不能让我那个下棋的朋友独享乐子。"
+    },
+    "ev": [
+     "V:chessmaster_select_01_hero_3d",
+     "L:baba::she's not going to sit back and watch a bunch of tourists tear apart Manhattan in pursuit of power"
+    ]
+   },
+   {
+    "zh": "诛邪者奉命来纽约除魔，两边的使者都知道他没好感，只谢他肯承认“今天”不是敌人。言下之意，过了今天是不是敌人就难说了。",
+    "focus": [
+     "priest",
+     "npc:archmother",
+     "npc:hidden_king"
+    ],
+    "edges": [
+     "npc:archmother|priest",
+     "npc:hidden_king|priest"
+    ],
+    "quote": {
+     "ev": "V:patron_male_ally_priest_start_01_announcer",
+     "zh": "奎因神父，我知道你对隐王没有好感。可源祖是个暴君……我们联手，把这座城从她手里解放出来。"
+    },
+    "ev": [
+     "V:patron_female_ally_priest_start_03_announcer",
+     "V:patron_male_ally_priest_start_03_announcer",
+     "L:priest::he has once again been dispatched to New York"
+    ]
+   },
+   {
+    "zh": "仪式当天，沃督不是来许愿的，他要弥补父母的失败。麻烦在于仪式一旦打成，总有一位会进来，盖斯特夫人就问他，那你替祂们打什么仗？",
+    "focus": [
+     "warden",
+     "npc:warden_parents",
+     "npc:hidden_king",
+     "npc:archmother",
+     "ghost"
+    ],
+    "edges": [
+     "npc:warden_parents|warden",
+     "npc:hidden_king|warden",
+     "npc:archmother|warden"
+    ],
+    "quote": {
+     "ev": "V:warden_ping_pre_game_01_ping_2d",
+     "zh": "该杀个神了。"
+    },
+    "ev": [
+     "C:ghost|warden|01#02",
+     "V:warden_select_03_hero_3d"
+    ]
+   }
+  ],
+  "open_zh": "守护神降临之后要做什么，两边只说会有新时代。沃督打算怎么在仪式里除掉祂们，也没说清。"
+ }
+]

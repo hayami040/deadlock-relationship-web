@@ -1,0 +1,1336 @@
+{
+ "code": "ghost",
+ "real_name": {
+  "en": "Jeanne Geist",
+  "zh": "吉安娜·盖斯特",
+  "ev": [
+   "L:ghost::Once, Lady Jeanne Geist was the toast of the town",
+   "N:oath::Lady Jeanne Geist."
+  ]
+ },
+ "identity_zh": "靠吸人性命维持青春的上流社会贵妇",
+ "life": [
+  {
+   "zh": "年轻时是纽约上流社会的大红人。",
+   "ev": [
+    "L:ghost::Once, Lady Jeanne Geist was the toast of the town"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "她是法国人，嫁给了德国画家约翰·盖斯特，姓氏随夫。丈夫带她跑过几百场筹款酒会，应酬成了本能。",
+   "ev": [
+    "C:tengu|ghost|02#04",
+    "C:ghost|forge|01#04",
+    "V:newscaster_headline_69_newscaster"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "两人有个儿子沃尔特，沃尔特又生了小约翰，就是现在的约翰·盖斯特医生。丈夫已经去世。",
+   "ev": [
+    "N:oath::We named him after dad. Johann?",
+    "C:tengu|ghost|01#03",
+    "C:necro|ghost|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "年老色衰后被上流社会淡忘，最后成了养老院里翻来覆去讲当年风光的老太太。",
+   "ev": [
+    "L:ghost::nothing more than a frail woman in a nursing home"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "异域空间的恶灵守誓者找上门：可以还她青春，代价是她得不断吸取活人的精华。她明知对方不可信，还是答应了。",
+   "ev": [
+    "L:ghost::he could restore her youth; all she had to do was drain the essence of the living to sustain herself"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "她留了后手：契约一成立就用结界把守誓者锁在自己手臂里，什么时候喂、喂谁，都由她说了算。",
+   "ev": [
+    "L:ghost::after making a pact with Oathkeeper she would bind and ward him",
+    "N:oath::...and I decide who gets to die."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "这一锁就是差不多50年。",
+   "ev": [
+    "N:oath::Closer to f... 50."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "悖论组织偷走了丈夫的一幅画。她对悖论说过“这一天我等了50年”，照此推算，失窃也是半个世纪前的事。",
+   "ev": [
+    "C:ghost|chrono|01#01",
+    "C:ghost|chrono|01#03",
+    "C:ghost|chrono|01#06",
+    "V:ghost_kill_chrono_04_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "如今结界越来越弱，守誓者的胃口却越来越大。孙子5年前刚重做过一次结界，现在又撑不住了。",
+   "ev": [
+    "L:ghost::the strength of the Ward has weakened, and Oathkeeper hungers more than he ever has in the past",
+    "N:oath::You reapplied the ward 5 years ago!"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "几十年来一直杀人喂守誓者。视觉小说开场，她家地板上就有上一位访客的血，她拿地毯盖住了。",
+   "ev": [
+    "N:oath::If I wanted to talk to the last guy I probably wouldn't have killed him.",
+    "N:oath::Let me, ah, move the rug."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "常拿流浪汉下手。以前杀一个能管整个泳装季，现在只够撑到开车去汉普顿。",
+   "ev": [
+    "N:oath::Last year, I could kill a vagrant and enjoy the rest of swimsuit season",
+    "V:shopkeeper_hotdog_seasonal_t4_ghost_03_shopkeeper"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "名下有慈善基金会，会把流浪儿拉出来给媒体拍照，口袋就当过这种道具。",
+   "ev": [
+    "C:ghost|synth|01#03",
+    "C:ghost|synth|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "出钱资助了开尔文那次失踪的北极探险。",
+   "ev": [
+    "C:ghost|kelvin|01#01",
+    "C:ghost|kelvin|01#03",
+    "V:ghost_kill_kelvin_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "给布莱克莫学院捐款，格瑞墓的父母又给她的基金会捐款。",
+   "ev": [
+    "C:necro|ghost|02#03",
+    "V:ghost_kill_necro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "诛邪者一口咬定，这次梵蒂冈没派他来对付盖斯特夫人，是因为她买通了人。她没有正面否认。",
+   "ev": [
+    "C:priest|ghost|01#03",
+    "C:priest|ghost|01#04",
+    "C:priest|ghost|01#05"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "想拿到亚伯兰的宝书，击倒他时开口就要。",
+   "ev": [
+    "V:ghost_kill_atlas_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "视觉小说里，她趁去孙子家吃饭翻了他的病历，盯上重病的雪莉小姐，想把守誓者转手给她。这是其中一条分支的剧情。",
+   "ev": [
+    "N:oath::Oh, I went through your files last week when you invited me over for dinner.",
+    "N:oath::What if I told you that you can bar death from entering your home?"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "结界快撑不住了，守誓者一旦脱困就会找她算账。她要赶在那之前借守护神的力量彻底摆脱他，而且不想变回老太太。",
+  "ev": [
+   "V:ghost_ping_pre_game_04_ping_2d",
+   "C:priest|ghost|02#02",
+   "V:patron_male_ally_ghost_start_02_announcer",
+   "V:patron_female_ally_ghost_start_04_announcer",
+   "N:oath::As soon as the ward fails, I'm as good as dead!"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "势利毒舌，极重体面，下手不眨眼；对亡夫和看得上的人才有好脸色。",
+  "ev": [
+   "C:ghost|hornet|02#02",
+   "C:gigawatt|ghost|02#03",
+   "C:ghost|wraith|03#02",
+   "N:oath::I loved my husband, Detective."
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "new_geist_foundation",
+   "role_zh": "盖斯特基金会的主人，出钱办慈善、资助探险",
+   "status": "leader",
+   "ev": [
+    "C:ghost|synth|01#03",
+    "C:werewolf|kelvin|03#06"
+   ]
+  },
+  {
+   "org": "jezebels",
+   "role_zh": "耶洗别的常客，有固定包厢",
+   "status": "client",
+   "ev": [
+    "C:ghost|inferno|01#01",
+    "N:oath::Always a pleasure to see you, Lady Geist. Usual booth?"
+   ]
+  },
+  {
+   "org": "osic",
+   "role_zh": "因为守誓者被OSIC盯着",
+   "status": "target",
+   "ev": [
+    "C:haze|ghost|01#01",
+    "C:haze|ghost|01#03",
+    "V:haze_kill_ghost_04_hero_3d"
+   ]
+  },
+  {
+   "org": "blackmore",
+   "role_zh": "布莱克莫学院的捐款人",
+   "status": "ally",
+   "ev": [
+    "C:necro|ghost|02#01",
+    "C:necro|ghost|02#03"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "atlas",
+   "score": -1,
+   "weight": 4,
+   "zh": "当面叫他“蛮汉”，却惦记着他的宝书。视觉小说有一条分支里，两人发现宝书和守誓者有关，联手召唤了守护神，亚伯兰还搬进了她家。",
+   "ev": [
+    "C:atlas|ghost|01#01",
+    "C:atlas|ghost|01#03",
+    "V:ghost_kill_atlas_03_hero_3d",
+    "N:oath::I think it's safe to assume Oathkeeper and the Tome are connected."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌他是个无知小鬼，又承认这年轻人有前途；杀了他会说守誓者能吃上贵族，该高兴了。",
+   "ev": [
+    "C:fencer|ghost|02#02",
+    "C:fencer|ghost|02#04",
+    "V:ghost_kill_fencer_02_hero_3d",
+    "V:ghost_kill_fencer_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 1,
+   "weight": 2,
+   "zh": "起初嫌他是台机器，听他说了句法语立刻道歉，改口叫他有教养的人。得知他也不太在乎人命，觉得很合得来。",
+   "ev": [
+    "C:bebop|ghost|01#01",
+    "C:bebop|ghost|01#03",
+    "C:bebop|ghost|03#01",
+    "C:bebop|ghost|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -2,
+   "weight": 2,
+   "zh": "死活不肯叫他比利，只叫威廉；笑他晚上啃罐头，自己回顶层公寓睡觉。",
+   "ev": [
+    "C:punkgoat|ghost|01#03",
+    "C:punkgoat|ghost|01#05",
+    "C:punkgoat|ghost|02#02",
+    "V:ghost_kill_punkgoat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": 2,
+   "weight": 3,
+   "zh": "称她是“有品质的女人”，约好杀完人一起去品酒，还得知她收藏了亡夫的画。站到对面时又嫌她一股暴发户味。",
+   "ev": [
+    "C:nano|ghost|01#04",
+    "C:nano|ghost|02#03",
+    "C:nano|ghost|02#05",
+    "C:nano|ghost|03#03",
+    "C:nano|ghost|03#05",
+    "V:ghost_kill_nano_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": -1,
+   "weight": 1,
+   "zh": "叫她“马戏团怪胎”，被顶了一句才勉强夸她的外套不算难看。",
+   "ev": [
+    "C:unicorn|ghost|01#01",
+    "C:unicorn|ghost|01#03",
+    "V:ghost_kill_unicorn_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "deadpack",
+   "score": 0,
+   "weight": 1,
+   "zh": "丹尼向她推销飞行器，看样子被她回绝了。她的原话没收录，看不出更多态度。",
+   "ev": [
+    "C:deadpack|ghost|01#01",
+    "C:deadpack|ghost|01#03",
+    "C:deadpack|ghost|01#05"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "drifter",
+   "score": -2,
+   "weight": 4,
+   "zh": "他是守誓者的老相识，一心想放守誓者出来，还当面吓唬她结界撑不久了。她嘴硬说不怕，被戳到痛处只会叫他闭嘴。",
+   "ev": [
+    "C:drifter|ghost|01#05",
+    "C:drifter|ghost|03#01",
+    "C:drifter|ghost|03#04",
+    "V:ghost_kill_drifter_03_hero_3d",
+    "V:ghost_kill_drifter_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 0,
+   "weight": 2,
+   "zh": "嫌他的外套寒碜，对他提醒结界状况倒是客气道谢；反目时会嘲笑他再也找不回身体。",
+   "ev": [
+    "C:dynamo|ghost|01#03",
+    "C:dynamo|ghost|01#05",
+    "C:dynamo|ghost|02#02",
+    "C:dynamo|ghost|02#04",
+    "V:ghost_kill_dynamo_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 0,
+   "weight": 4,
+   "zh": "认识她父母，对方给自己的基金会捐款，不想得罪他们。这孩子崇拜亡夫的画，还能听见守誓者说话，让她很意外，说好以后再谈。",
+   "ev": [
+    "C:necro|ghost|01#04",
+    "C:necro|ghost|01#06",
+    "C:necro|ghost|03#04",
+    "C:necro|ghost|03#06",
+    "V:ghost_kill_necro_04_hero_3d",
+    "V:ghost_kill_necro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": -1,
+   "weight": 3,
+   "zh": "记得他当年很英俊，如今拿他的胆固醇和关节炎开玩笑。他说她才是那头失控的怪物，她嘴硬说一切尽在掌握。",
+   "ev": [
+    "V:ghost_kill_orion_01_hero_3d",
+    "V:ghost_kill_orion_05_hero_3d",
+    "V:ghost_ally_orion_far_shot_02_hero_3d",
+    "C:ghost|orion|02#02",
+    "C:ghost|orion|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": -1,
+   "weight": 4,
+   "zh": "怕她。知道她背后的OSIC盯着守誓者，说自己一向躲着“国家赞助的刺客”，希望政府少管她的事。",
+   "ev": [
+    "C:haze|ghost|01#02",
+    "C:haze|ghost|02#02",
+    "V:ghost_kill_haze_01_hero_3d",
+    "V:ghost_kill_haze_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": -2,
+   "weight": 4,
+   "zh": "嫌她衣服难看，把她当乡下来的。哈雷黛放话抓到游吟杀手后就来查她，她只回了句“祝你好运”。",
+   "ev": [
+    "C:astro|ghost|02#03",
+    "C:astro|ghost|02#05",
+    "C:astro|ghost|03#06",
+    "V:ghost_kill_astro_02_hero_3d",
+    "V:ghost_kill_astro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 2,
+   "weight": 4,
+   "zh": "熟客和酒保，叫他阿焱，说只有他会调像样的金汤力。听说酒吧有难，主动问能帮什么忙。",
+   "ev": [
+    "C:ghost|inferno|01#01",
+    "C:ghost|inferno|02#03",
+    "V:ghost_kill_inferno_01_hero_3d",
+    "V:ghost_ally_inferno_killed_in_lane_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 1,
+   "weight": 3,
+   "zh": "孙子是她的粉丝。听她讲完阿若悠一家收留她的事，答应活下来就给卡洛斯的竞选开支票；翻脸时又说她不过是尊花园雕像。",
+   "ev": [
+    "C:tengu|ghost|01#03",
+    "C:tengu|ghost|03#04",
+    "C:tengu|ghost|03#06",
+    "V:ghost_kill_tengu_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 0,
+   "weight": 4,
+   "zh": "她是北极探险的金主。愿意和他聊，也想知道出了什么事，但一直记着那笔打水漂的投资，见他站到对面更是火大。",
+   "ev": [
+    "C:ghost|kelvin|01#02",
+    "C:ghost|kelvin|01#04",
+    "V:ghost_kill_kelvin_01_hero_3d",
+    "V:ghost_kill_kelvin_05_hero_3d",
+    "V:ghost_ally_kelvin_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -2,
+   "weight": 2,
+   "zh": "被他叫“绿胳膊莎莉”后，说哪天决定杀他，就是因为这次对话。承认他的胡子还行。",
+   "ev": [
+    "C:ghost|lash|01#02",
+    "C:ghost|lash|01#04",
+    "C:ghost|lash|03#02",
+    "C:ghost|lash|03#04",
+    "V:ghost_kill_lash_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 0,
+   "weight": 4,
+   "zh": "嫌她一身机油味，也承认她脑子好用；自己说过两人以前打交道还算和气。",
+   "ev": [
+    "C:ghost|forge|02#01",
+    "V:ghost_kill_forge_01_hero_3d",
+    "V:ghost_kill_forge_02_hero_3d",
+    "V:ghost_ally_forge_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 1,
+   "weight": 3,
+   "zh": "欣赏他的忠心和风度，说那沙拉有他是福气。想在仪式后见那沙拉，却不肯告诉他要谈什么。",
+   "ev": [
+    "C:ghost|mirage|02#03",
+    "C:ghost|mirage|02#05",
+    "C:ghost|mirage|03#01",
+    "C:ghost|mirage|03#03",
+    "V:ghost_kill_mirage_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": -2,
+   "weight": 3,
+   "zh": "叫他们大老鼠，嫌臭。克里尔警告她：想保住那条漂亮胳膊，就对莫客气点。",
+   "ev": [
+    "C:ghost|krill|01#01",
+    "C:ghost|krill|01#03",
+    "C:ghost|krill|01#04",
+    "C:ghost|krill|03#02",
+    "V:ghost_kill_krill_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 0,
+   "weight": 2,
+   "zh": "叫她孩子，劝她别来这种地方，还觉得孙子约翰会喜欢她。对她带来的《悲惨世界》毫无兴趣。",
+   "ev": [
+    "C:bookworm|ghost|01#01",
+    "C:bookworm|ghost|01#05",
+    "V:ghost_kill_bookworm_02_hero_3d",
+    "V:ghost_kill_bookworm_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -2,
+   "weight": 4,
+   "zh": "悖论偷过她亡夫的画，她当面讨要，对方反而叫她自己去找。她去看过悖论的展览，评价是又俗又用力过猛。",
+   "ev": [
+    "C:ghost|chrono|01#01",
+    "C:ghost|chrono|01#03",
+    "C:ghost|chrono|01#05",
+    "C:ghost|chrono|02#01",
+    "C:ghost|chrono|02#03",
+    "V:ghost_kill_chrono_01_hero_3d",
+    "V:ghost_kill_chrono_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": -1,
+   "weight": 4,
+   "zh": "认出TA是基金会当年拿来做宣传的流浪儿，还要TA领情；怀疑TA的名牌外套是抢来的。没认出TA是菲尔法克斯家的人。",
+   "ev": [
+    "C:ghost|synth|01#01",
+    "C:ghost|synth|01#03",
+    "C:ghost|synth|01#05",
+    "C:ghost|synth|03#03",
+    "V:ghost_kill_synth_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -2,
+   "weight": 2,
+   "zh": "不愿被人看见和罪犯走在一起，说他是罪有应得的怪物；并肩作战时又惊叹他的力量。",
+   "ev": [
+    "C:gigawatt|ghost|02#01",
+    "C:gigawatt|ghost|02#03",
+    "V:ghost_kill_gigawatt_01_hero_3d",
+    "V:ghost_ally_gigawatt_multi_kill_ult_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 2,
+   "weight": 3,
+   "zh": "觉得他帅，主动约他仪式后去耶洗别喝一杯；听说他刚进拜克斯特协会不久，又嫌他是新手。",
+   "ev": [
+    "C:ghost|shiv|01#01",
+    "C:ghost|shiv|01#05",
+    "C:ghost|shiv|02#03",
+    "C:ghost|shiv|03#03",
+    "C:ghost|shiv|03#05",
+    "V:ghost_kill_shiv_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": -2,
+   "weight": 2,
+   "zh": "问她狗绳在哪，说她被恶习控制、衣服恶心，孙子约翰绝不能带这种女人回家。",
+   "ev": [
+    "C:werewolf|ghost|03#01",
+    "V:ghost_kill_werewolf_02_hero_3d",
+    "V:ghost_kill_werewolf_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": -1,
+   "weight": 2,
+   "zh": "说巴隆妮斯酒店从前很迷人，后来水准一塌糊涂。他一打听守誓者，她就叫他闭嘴。",
+   "ev": [
+    "C:doorman|ghost|01#03",
+    "C:doorman|ghost|03#02",
+    "C:doorman|ghost|03#04",
+    "V:ghost_kill_doorman_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -2,
+   "weight": 4,
+   "zh": "旧相识，直呼他Rourke。知道他恨不得来杀的是自己，和他同队都怕背后中枪；反过来骂他毫无自知之明。",
+   "ev": [
+    "C:priest|ghost|01#01",
+    "C:priest|ghost|01#03",
+    "C:priest|ghost|02#04",
+    "C:priest|ghost|03#02",
+    "V:ghost_kill_priest_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 1,
+   "weight": 3,
+   "zh": "先说他是一摊蹒跚的烂肉，后来又主动说要把约翰医生介绍给他，叮嘱他别说出去，免得坏了自己的名声。",
+   "ev": [
+    "C:frank|ghost|02#02",
+    "C:frank|ghost|03#01",
+    "C:frank|ghost|03#03",
+    "C:frank|ghost|03#05",
+    "V:ghost_kill_frank_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 0,
+   "weight": 3,
+   "zh": "薇妲说自己因为被当成她这种人而送命，她这个真怪物却风光无限。她答：因为我就是全场焦点。不过也劝她别浪费复仇的机会。",
+   "ev": [
+    "C:ghost|hornet|01#03",
+    "C:ghost|hornet|02#01",
+    "C:ghost|hornet|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": 0,
+   "weight": 1,
+   "zh": "阿紫来打听亡夫约翰是什么样的人，听完说他一定很了不起。盖斯特夫人的回答没收录，只能看出她愿意聊丈夫。",
+   "ev": [
+    "C:artist|ghost|01#01",
+    "C:artist|ghost|01#03"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "viscous",
+   "score": 0,
+   "weight": 1,
+   "zh": "它说自己和她的胳膊颜色很配，是朋友，她说不是。私下想过舀一勺它当保湿霜。",
+   "ev": [
+    "C:ghost|viscous|01#03",
+    "C:ghost|viscous|01#05",
+    "C:ghost|viscous|01#06",
+    "V:ghost_kill_viscous_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -2,
+   "weight": 3,
+   "zh": "蝰邪看上她的耳环，扬言仪式后抢她。她说尽管来试，还断定对方迟早死在阴沟里。",
+   "ev": [
+    "C:viper|ghost|01#02",
+    "C:viper|ghost|01#05",
+    "C:viper|ghost|01#06",
+    "C:viper|ghost|02#03",
+    "V:ghost_kill_viper_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": -1,
+   "weight": 2,
+   "zh": "说他是个整天苦着脸的混蛋，质问他为什么替那些人打仗。",
+   "ev": [
+    "C:ghost|warden|01#02",
+    "C:ghost|warden|02#01",
+    "C:ghost|warden|02#03",
+    "V:ghost_kill_warden_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": 0,
+   "weight": 2,
+   "zh": "瞧不起她是暴发户，却喜欢她的帽子，听说她靠赌债插队订到，还夸了一句。对趁人无力时下手，两人意见一致。",
+   "ev": [
+    "C:ghost|wraith|01#02",
+    "C:ghost|wraith|01#04",
+    "C:ghost|wraith|02#01",
+    "C:ghost|wraith|02#07",
+    "C:ghost|wraith|03#02",
+    "V:ghost_kill_wraith_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -1,
+   "weight": 1,
+   "zh": "觉得根本没法和她聊天。大和提出帮她砍掉那条胳膊，她婉拒了。",
+   "ev": [
+    "C:yamato|ghost|03#01",
+    "C:yamato|ghost|03#02",
+    "C:yamato|ghost|03#04",
+    "V:ghost_ally_yamato_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得这姑娘有潜力，有自己当年的野心，就是没有自己的天赋，还劝她换一批朋友。",
+   "ev": [
+    "V:ghost_ally_vampirebat_pass_on_zipline_01_hero_3d",
+    "V:ghost_kill_vampirebat_02_hero_3d",
+    "V:ghost_kill_vampirebat_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": -1,
+   "weight": 1,
+   "zh": "嫌它懒，叫它找份工作，说自己不玩枕头大战。",
+   "ev": [
+    "V:ghost_kill_familiar_02_hero_3d",
+    "V:ghost_kill_familiar_05_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "ghost",
+   "b": "npc:oathkeeper",
+   "type": "pact",
+   "dir": "both",
+   "weight": 5,
+   "zh": "她用活人的性命换青春，又设结界把守誓者锁进手臂，一锁约50年。守誓者认为这违背了交易的本意，说脱困后要她付出代价。",
+   "ev": [
+    "L:ghost::after making a pact with Oathkeeper she would bind and ward him",
+    "N:oath::Was against the spirit of the bargain. And when I am free of this prison, you will answer for it.",
+    "V:ghost_select_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "npc:johann",
+   "type": "love",
+   "dir": "both",
+   "weight": 5,
+   "zh": "亡夫，德国画家。她的枪是他送的，至今提起仍满是怀念。视觉小说里她警告亚伯兰，再暗示她不爱丈夫就让他尸骨无存。",
+   "ev": [
+    "C:necro|ghost|01#02",
+    "C:astro|ghost|01#02",
+    "N:oath::I loved my husband, Detective."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "npc:johann_jr",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "孙子，叫她“奶奶”（Oma），也是替她维护结界的医生。他知道她杀人，为此吵过不止一次。她夸他是纽约最好的医生之一，也嫌他爱说教。",
+   "ev": [
+    "C:tengu|ghost|01#03",
+    "C:ghost|inferno|03#02",
+    "N:oath::Uh, he said his grandmother would like to have a chat",
+    "N:oath::You reapplied the ward 5 years ago!"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "npc:new_walter_geist",
+   "type": "family",
+   "dir": "both",
+   "weight": 4,
+   "zh": "儿子，约翰医生的父亲，已去世。他研究过守誓者并留下详细笔记，也向母亲讲过结界的原理，靠这些给她争取了几十年时间。",
+   "ev": [
+    "N:oath::We named him after dad. Johann?",
+    "N:oath::Your father described it as a puzzle box",
+    "N:oath::The notes dad kept on him were meticulous",
+    "N:oath::dad brought you as much time as he could, but time is up!"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "drifter",
+   "b": "npc:oathkeeper",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "老相识。孤猎见面先跟她的胳膊打招呼，想把守誓者放出来；守誓者也托盖斯特夫人捎话给他：“回头见。”",
+   "ev": [
+    "C:drifter|ghost|01#01",
+    "C:drifter|ghost|01#03",
+    "C:drifter|ghost|01#05",
+    "C:drifter|ghost|02#01",
+    "C:drifter|ghost|02#03",
+    "V:drifter_kill_ghost_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "drifter",
+   "b": "ghost",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "孤猎要她放了守誓者，她绝不答应。",
+   "ev": [
+    "V:drifter_kill_ghost_04_hero_3d",
+    "V:ghost_kill_drifter_03_hero_3d",
+    "C:drifter|ghost|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "ghost",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "两人早就认识。诛邪者认定她有罪，说事后要砍下她的胳膊，只是这次的任务目标不是她。",
+   "ev": [
+    "C:priest|ghost|01#01",
+    "C:priest|ghost|01#03",
+    "C:priest|ghost|01#04",
+    "C:priest|ghost|01#06",
+    "C:priest|ghost|02#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:osic",
+   "b": "ghost",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "OSIC知道守誓者的事，岚梦传话：她自己解决不了，组织就会出手。",
+   "ev": [
+    "C:haze|ghost|01#01",
+    "C:haze|ghost|01#03",
+    "C:haze|ghost|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:paradox_org",
+   "b": "ghost",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "悖论组织偷了她亡夫的画，还拿这事取笑她。她扬言要让这个组织垮掉。",
+   "ev": [
+    "C:ghost|chrono|01#01",
+    "C:ghost|chrono|01#03",
+    "C:ghost|chrono|01#06",
+    "V:ghost_kill_chrono_05_hero_3d",
+    "V:chrono_kill_ghost_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "ghost",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "哈雷黛认定她干过可怕的事，说好解决游吟杀手之后就来查清楚。",
+   "ev": [
+    "C:astro|ghost|03#05",
+    "V:ghost_kill_astro_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "inferno",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "耶洗别的熟客和酒保，彼此的家人和生意都放在心上。",
+   "ev": [
+    "C:ghost|inferno|02#01",
+    "C:ghost|inferno|02#03",
+    "C:ghost|inferno|03#01",
+    "C:ghost|inferno|03#03",
+    "V:ghost_kill_inferno_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "npc:hank",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "耶洗别的老板。她会问起他的近况，酒吧被Alchemy Bureau刁难，她也愿意帮忙。",
+   "ev": [
+    "C:ghost|inferno|02#01",
+    "C:ghost|inferno|02#02",
+    "C:ghost|inferno|02#03",
+    "N:oath::Very much so. The usual please, Hank."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "kelvin",
+   "type": "pact",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "她出钱资助了那次北极探险，队伍却没能回来。",
+   "ev": [
+    "C:ghost|kelvin|01#01",
+    "C:ghost|kelvin|01#03",
+    "V:ghost_kill_kelvin_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "npc:ettrick",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "他在开尔文的筹款会上大闹过一场，她嫌他没礼貌，失踪了正好。",
+   "ev": [
+    "C:ghost|kelvin|03#01",
+    "C:ghost|kelvin|03#03",
+    "C:ghost|kelvin|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "synth",
+   "type": "use",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "口袋流浪时被她的基金会拿去做宣传。她只觉得TA眼熟，没认出是菲尔法克斯家的继承人。",
+   "ev": [
+    "C:ghost|synth|01#01",
+    "C:ghost|synth|01#03",
+    "C:ghost|synth|01#04",
+    "V:ghost_kill_synth_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "npc:maximilian",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "老熟人，互相直呼其名，她常出席他的派对。视觉小说有一条分支里，她和他签了血契，把守誓者转给了他。",
+   "ev": [
+    "C:ghost|forge|01#03",
+    "N:oath::you were the brat that Maximilian paraded around incessantly",
+    "N:oath::I assume you'll want a blood contract?"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "forge",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "以前打过交道，她说还算和气。麦金妮15岁被马克西米利安带着到处炫耀时，两人就见过。",
+   "ev": [
+    "V:ghost_kill_forge_02_hero_3d",
+    "N:oath::I was also 15.",
+    "C:ghost|forge|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "forge",
+   "b": "ghost",
+   "type": "pact",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "视觉小说一条分支里，她提着啤酒上门道歉，麦金妮答应帮忙，造了个新结界：像电池一样存住生命力，慢慢喂守誓者。这只是结局之一。",
+   "ev": [
+    "N:oath::The ward I built you is more like a battery",
+    "N:oath::I built it to drip feed it"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "ghost",
+   "b": "atlas",
+   "type": "ally",
+   "dir": "both",
+   "weight": 4,
+   "zh": "视觉小说一条分支里两人联手召唤守护神，把守誓者封进宝书，之后亚伯兰搬进了她家。游戏里也录了对应这段剧情的台词。",
+   "ev": [
+    "N:oath::Restore the missing pages of the Tome; so that Oathkeeper may be bound to it and not to me.",
+    "N:oath::The guest room is down the hall.",
+    "V:atlas_kill_ghost_vn_02_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "npc:tome",
+   "b": "npc:oathkeeper",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "视觉小说里守护神亲口说，很久以前有人用宝书召唤出了守誓者。",
+   "ev": [
+    "N:oath::Long ago, the Tome was used to conjure Oathkeeper."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "npc:shelly",
+   "type": "use",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "视觉小说一条分支里，她趁雪莉病重，想把守誓者塞给她。雪莉拒绝了，说这不是奇迹，是诅咒。",
+   "ev": [
+    "N:oath::You're not offering me a miracle. You're offering me a curse."
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "npc:johann_jr",
+   "b": "npc:shelly",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "约翰是雪莉小姐的医生，会打电话提醒她提防自己的奶奶。",
+   "ev": [
+    "N:oath::Because I knew you would never reveal your patients' personal information!",
+    "N:oath::Johann called and told me all about you, Lady Geist."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "necro",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "她认识格瑞墓的父母，对方给她的基金会捐款。格瑞墓能直接听见守誓者说话，两人约好以后细谈。",
+   "ev": [
+    "V:ghost_kill_necro_03_hero_3d",
+    "C:necro|ghost|03#03",
+    "C:necro|ghost|03#04",
+    "C:necro|ghost|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "nano",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "互相欣赏，约好仪式后去品酒。卡厉可第一次接单杀人后，买了幅她亡夫的《Die Zitadelle》庆祝。",
+   "ev": [
+    "C:nano|ghost|01#01",
+    "C:nano|ghost|01#03",
+    "C:nano|ghost|02#03",
+    "C:nano|ghost|02#04",
+    "C:nano|ghost|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "shiv",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "她主动约他仪式后去耶洗别喝酒，他答应了。",
+   "ev": [
+    "C:ghost|shiv|01#01",
+    "C:ghost|shiv|01#05",
+    "C:ghost|shiv|01#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "frank",
+   "type": "ally",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "答应仪式后介绍约翰医生替他保养身体。",
+   "ev": [
+    "C:frank|ghost|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "tengu",
+   "type": "pact",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "答应活下来就给卡洛斯的竞选开支票。",
+   "ev": [
+    "C:tengu|ghost|03#01",
+    "C:tengu|ghost|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "viper",
+   "b": "ghost",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "看上她的耳环，扬言仪式后抢她。",
+   "ev": [
+    "C:viper|ghost|01#01",
+    "C:viper|ghost|01#05",
+    "V:viper_kill_ghost_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "orion",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她记得灰爪年轻时的模样，说明早就见过他。灰爪说协会要是知道守誓者的事，早把她埋了。",
+   "ev": [
+    "V:ghost_kill_orion_01_hero_3d",
+    "C:ghost|orion|03#01"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "baba",
+   "b": "ghost",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "婆婆直呼她吉安娜，还说约翰会对她很失望，像是认识这家人。",
+   "ev": [
+    "V:baba_kill_ghost_02_hero_3d",
+    "V:baba_kill_ghost_03_hero_3d"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "oathkeeper",
+   "en": "Oathkeeper",
+   "zh": "守誓者",
+   "who_zh": "锁在她手臂里的异域恶灵，给她青春，也随时可能要她的命。平时只有她听得见，格瑞墓是例外。",
+   "ev": [
+    "L:ghost::A powerful spirit from another plane",
+    "N:oath::only I can hear him",
+    "C:necro|ghost|03#03",
+    "C:necro|ghost|03#05"
+   ]
+  },
+  {
+   "id": "johann",
+   "en": "Johann Geist",
+   "zh": "约翰·盖斯特",
+   "who_zh": "亡夫，德国画家，代表作有《Verloren in der Stille》《Die Zitadelle》。她的枪是他送的。",
+   "ev": [
+    "C:necro|ghost|01#02",
+    "C:necro|ghost|01#05",
+    "C:nano|ghost|01#03",
+    "C:astro|ghost|01#02",
+    "V:newscaster_headline_69_newscaster"
+   ]
+  },
+  {
+   "id": "johann_jr",
+   "en": "Dr. Johann Geist (Jr.)",
+   "zh": "约翰·盖斯特医生",
+   "who_zh": "孙子兼医生，替她维护结界，也是雪莉小姐的医生。青藤的粉丝。",
+   "ev": [
+    "C:tengu|ghost|01#03",
+    "C:frank|ghost|03#03",
+    "N:oath::The lock is still intact, but... the ward is getting weaker."
+   ]
+  },
+  {
+   "id": "new_walter_geist",
+   "en": "Walter Geist",
+   "zh": "沃尔特·盖斯特",
+   "who_zh": "她的儿子，约翰医生的父亲，已去世。生前研究守誓者和结界，给母亲争取了时间。",
+   "ev": [
+    "N:oath::We named him after dad. Johann?",
+    "N:oath::dad brought you as much time as he could, but time is up!"
+   ]
+  },
+  {
+   "id": "hank",
+   "en": "Hank",
+   "zh": "汉克",
+   "who_zh": "耶洗别台球厅的老板，她常去他那儿喝酒。",
+   "ev": [
+    "C:ghost|inferno|02#01",
+    "N:oath::Very much so. The usual please, Hank."
+   ]
+  },
+  {
+   "id": "maximilian",
+   "en": "Maximilian Fairfax",
+   "zh": "马克西米利安·菲尔法克斯",
+   "who_zh": "菲尔法克斯实业的掌门，她的老熟人，也是转手守誓者的备选对象。",
+   "ev": [
+    "C:ghost|forge|01#03",
+    "N:oath::Not a horrible suggestion... I'm sure he'd try to either bind or weaponize Oathkeeper"
+   ]
+  },
+  {
+   "id": "shelly",
+   "en": "Miss Shelly",
+   "zh": "雪莉小姐",
+   "who_zh": "比波普的制造者，约翰医生的病人。视觉小说里拒绝了她的“奇迹”。",
+   "ev": [
+    "N:oath::I'd say it's rude to lock out a visitor."
+   ]
+  },
+  {
+   "id": "ettrick",
+   "en": "Ettrick",
+   "zh": "埃特里克",
+   "who_zh": "开尔文的朋友，在筹款会上闹过事，她记得他很没礼貌。",
+   "ev": [
+    "C:ghost|kelvin|03#01",
+    "C:ghost|kelvin|03#03",
+    "C:ghost|kelvin|03#05"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:ghost_select_05_hero_3d",
+   "zh": "为了重来一次，我付出了可怕的代价……再来一回，我照样心甘情愿。"
+  },
+  {
+   "ev": "V:ghost_select_09_hero_3d",
+   "zh": "我没有出卖灵魂……我是救了自己的命。"
+  },
+  {
+   "ev": "V:ghost_unselect_10_hero_3d",
+   "zh": "这份羞辱，我会默默咽下……等哪天你倒了霉，你会一直琢磨：那是命，还是盖斯特夫人？"
+  },
+  {
+   "ev": "C:ghost|hornet|02#02",
+   "zh": "那是因为，我就是全场的焦点。"
+  },
+  {
+   "ev": "C:tengu|ghost|01#05",
+   "zh": "我很注意保湿。"
+  },
+  {
+   "ev": "V:ghost_kill_inferno_01_hero_3d",
+   "zh": "唉，只有他会调一杯像样的金汤力。可惜了。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "名牌一侧伸出发绿光的手臂，上臂扣着一把生锈的锁。平时微微发抖，悬停时锁上多裂一道缝，绿光从缝里漏出来。",
+   "ev": [
+    "V:shopkeeper_hotdog_t4_ghost_03_shopkeeper",
+    "C:drifter|ghost|03#01"
+   ]
+  },
+  {
+   "zh": "头像在年轻和衰老之间切换：悬停时皱纹慢慢爬上来，点一下吸走旁边一缕绿色魂气，又变回年轻。",
+   "ev": [
+    "L:ghost::he could restore her youth",
+    "V:ghost_select_10_hero_3d"
+   ]
+  },
+  {
+   "zh": "名牌底边铺一块地毯，掀开一角能看到血迹，鼠标一碰地毯就自己盖回去。",
+   "ev": [
+    "N:oath::Let me, ah, move the rug."
+   ]
+  },
+  {
+   "zh": "墙上挂着两幅约翰的画，画签写《Verloren in der Stille》和《Die Zitadelle》，旁边留一个空画框，那是被悖论偷走的一幅。悬停在悖论的连线上时，空框亮起。",
+   "ev": [
+    "C:necro|ghost|01#05",
+    "C:nano|ghost|01#03",
+    "C:ghost|chrono|01#01",
+    "C:ghost|chrono|01#06"
+   ]
+  },
+  {
+   "zh": "一杯金汤力，杯底压着给阿焱的小费。和炽焱的线高亮时，冰块碰一下杯壁。",
+   "ev": [
+    "V:ghost_kill_inferno_01_hero_3d",
+    "V:ghost_enemy_inferno_killed_mid_ult_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "一瓶保湿霜，标签的颜色和魔液一样。点开冒出一句“我很注意保湿”。",
+   "ev": [
+    "C:tengu|ghost|01#05",
+    "V:ghost_kill_viscous_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "亡夫送的左轮手枪，枪边放一张歌剧票：打完仪式还想赶上瓦格纳专场。",
+   "ev": [
+    "C:astro|ghost|01#02",
+    "V:ghost_win_early_01_alt_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "一本支票簿，悬停时自动签名，抬头依次是布莱克莫学院、开尔文的探险队、卡洛斯的竞选。",
+   "ev": [
+    "C:necro|ghost|02#03",
+    "C:ghost|kelvin|01#03",
+    "C:tengu|ghost|03#06"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki给出丈夫生卒年（1805至1880）和儿子沃尔特生于1850年，依据是视觉小说里的墓碑图片，文字稿和语音里没有年份，未采用。",
+  "wiki说结界是沃尔特造的。文字稿只说他解释过原理、留下笔记、“争取了时间”，对话里设计者只说是已去世的“他”，所以记为推断。",
+  "wiki说她投资了菲尔法克斯实业，唯一依据是丹尼那句“她是个投资人”（V:deadpack_kill_ghost_02_hero_3d），没点明投的是公司还是他的项目。",
+  "wiki说悖论在50年前偷了画。台词里只有“我等了50年”和“你们已经偷过我了”，没有明说失窃年份。"
+ ],
+ "open_questions": [
+  "约翰医生到底是儿子还是孙子：对青藤说“我孙子”，视觉小说里也是孙子（叫她Oma）；可她对维克多说“我儿子是医生”（C:frank|ghost|03#01）。可能是口误、旧设定，或者在瞒年龄。本档案按孙子写。",
+  "《守誓者的束缚》尚未正式上线，九个结局互相排斥，哪条算正史没有定论。凡只在某条分支出现的事，条目里都已注明。",
+  "她想和那沙拉谈什么，没有说明（C:ghost|mirage|02#05）。",
+  "诛邪者说她“知道该收买谁”，具体买通了谁没有交代。她叫他罗克（Rourke），看来是诛邪者的本名。",
+  "和阿紫、丹尼、沃督的对话缺了几行（官方文本没收录），这几条态度只能看个大概。",
+  "守护神是否真能让她既摆脱守誓者又保住青春，使者只是许诺。"
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "code": "magician",
+ "real_name": {
+  "en": "Henry and Savannah",
+  "zh": "亨利和莎瓦娜",
+  "ev": [
+   "L:magician::Henry and Savannah knew they were soulmates",
+   "V:patron_female_ally_magician_start_02_announcer",
+   "V:patron_female_big_healing_by_magician_announcer"
+  ]
+ },
+ "identity_zh": "共用一具身体、整天吵架的魔术师夫妻鬼魂",
+ "life": [
+  {
+   "zh": "亨利小时候，父母嫌他太小太冲动，不让他碰真魔法，只给了他一副牌。他靠手法练出一身戏法，不用神秘道具也不念咒，把同学看得眼花缭乱。",
+   "ev": [
+    "L:magician::they gave him a deck of cards to play with",
+    "L:magician::done without mystic artifacts or incantation"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "高中时亨利认识了莎瓦娜，两人都爱舞台魔术，很快相恋，还搭档表演。",
+   "ev": [
+    "L:magician::their mutual love of stage magic sparked a whirlwind romance",
+    "L:magician::created an act together"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "亨利在毕业舞会上求婚，毕业后不久两人结婚。双方父母都不高兴。",
+   "ev": [
+    "L:magician::at prom, Henry proposed to Savannah",
+    "L:magician::both sets of parents were not thrilled at this prospect"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "为了证明感情，两人请一位血秘术师把他们的灵魂永远绑在一起。",
+   "ev": [
+    "L:magician::having a blood mystic bind their souls for eternity"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "一次舞台事故让两人双双丧命。亨利说是莎瓦娜站错了位置，莎瓦娜说是亨利没等提示。",
+   "ev": [
+    "L:magician::an on-stage accident claimed both their lives",
+    "L:magician::Henry claims Savannah was out of position",
+    "L:magician::Savannah says Henry didn't wait for his cue"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "灵魂绑在一起，谁也没法离开人世。现在两个鬼魂挤在一具身体里，轮流掌控，不停拌嘴。",
+   "ev": [
+    "L:magician::neither one of them have been able to move on",
+    "V:patron_male_ally_magician_start_01_announcer",
+    "V:magician_henry_select_04_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "生前以“了不起的亨利”和“惊艳的莎瓦娜”登台，演出有过名气。莫克双雄说他们的舞台表演精彩极了，米娜说他们早就过气了。",
+   "ev": [
+    "V:magician_henry_respawn_10_hero_3d",
+    "V:magician_savannah_respawn_10_hero_3d",
+    "V:krill_kill_magician_03_hero_3d",
+    "V:vampirebat_kill_magician_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "争着开这具身体。一方倒下，另一方就接手，上来先怪对方害自己丢了命。",
+   "ev": [
+    "V:magician_henry_respawn_02_hero_3d",
+    "V:magician_henry_respawn_04_hero_3d",
+    "V:magician_savannah_respawn_02_hero_3d",
+    "V:magician_savannah_respawn_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "为了分开，两人答应仪式期间先装作不讨厌对方，时限 60 分钟。",
+   "ev": [
+    "V:magician_henry_select_05_hero_3d",
+    "V:magician_savannah_select_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "打架时仍会把对方叫出来当助手，嘴上说“就像以前一样”，也说“别搞砸了”。",
+   "ev": [
+    "V:magician_henry_use_power2_07_ability_3d",
+    "V:magician_henry_use_power2_05_ability_3d",
+    "V:magician_savannah_use_power2_07_ability_3d",
+    "V:magician_savannah_use_power2_05_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "爱把人变成兔子，两人都说这是自己最喜欢的戏法，很多英雄因此恨得牙痒。",
+   "ev": [
+    "V:magician_henry_use_power3_06_ability_3d",
+    "V:magician_savannah_use_power3_06_ability_3d",
+    "V:werewolf_kill_magician_02_hero_3d",
+    "V:punkgoat_bespoke_ability_line_12_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "解开当年绑死两人灵魂的契约，从此各走各的路。两人虽然互相嫌弃，也明白只有合作才有机会。",
+  "ev": [
+   "L:magician::need to work together if they want to have any chance of undoing their eternal union",
+   "V:magician_henry_select_01_hero_3d",
+   "V:patron_female_ally_magician_start_02_announcer",
+   "V:patron_male_ally_magician_start_02_announcer"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "两人都爱出风头，都觉得自己才靠谱。亨利自夸，莎瓦娜专门拆台。",
+  "ev": [
+   "V:magician_henry_respawn_07_hero_3d",
+   "V:magician_savannah_respawn_07_hero_3d",
+   "V:magician_henry_use_power4_07_ult_3d",
+   "V:magician_savannah_select_06_hero_3d",
+   "V:magician_savannah_select_08_hero_3d"
+  ]
+ },
+ "affiliations": [],
+ "stances": [
+  {
+   "to": "astro",
+   "score": 0,
+   "weight": 1,
+   "zh": "只有哈雷黛那一半台词。她嘲笑他们魔术烂、人都死了，还说难怪老婆会离开。他们怎么回答，官方文本里没有。",
+   "ev": [
+    "C:magician|astro|01#01",
+    "C:magician|astro|02#01",
+    "C:magician|astro|02#03",
+    "C:magician|astro|03#05"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "ties": [
+  {
+   "a": "magician",
+   "b": "npc:new_savannah",
+   "type": "love",
+   "dir": "both",
+   "weight": 5,
+   "zh": "高中恋人，舞会求婚，毕业就结婚，还把灵魂永远绑在一起。这是过去的感情，现在只剩怨气。",
+   "ev": [
+    "L:magician::knew they were soulmates",
+    "L:magician::married soon after graduation",
+    "V:doorman_power4_on_magician_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "magician",
+   "b": "npc:new_savannah",
+   "type": "scorn",
+   "dir": "both",
+   "weight": 5,
+   "zh": "死后困在一具身体里，互相推卸事故责任，抢着掌控身体，都盼着早点摆脱对方。",
+   "ev": [
+    "L:magician::a bickering pair of ghosts",
+    "L:magician::no one was sure who to blame",
+    "V:magician_henry_select_01_hero_3d",
+    "V:magician_henry_select_10_hero_3d",
+    "V:magician_savannah_select_06_hero_3d",
+    "V:magician_henry_select_09_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_blood_mystic",
+   "b": "magician",
+   "type": "pact",
+   "dir": "both",
+   "weight": 5,
+   "zh": "应两人请求，把他们的灵魂绑在一起，直到永远。现在他们想解除的就是这件事。",
+   "ev": [
+    "L:magician::having a blood mystic bind their souls for eternity",
+    "L:magician::undoing their eternal union"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_henry_parents",
+   "b": "magician",
+   "type": "family",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "亨利的父母不许他碰真魔法，给他一副牌打发时间，他因此走上魔术这条路。后来他们也不看好这桩婚事。",
+   "ev": [
+    "L:magician::Henry's parents told him he was too young and impulsive to mess with real magic",
+    "L:magician::both sets of parents were not thrilled"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "new_savannah",
+   "en": "Savannah",
+   "zh": "莎瓦娜",
+   "who_zh": "亨利的妻子和搭档，艺名“惊艳的莎瓦娜”。和亨利共用一具身体，没在掌控身体时就当幽灵助手。",
+   "ev": [
+    "L:magician::he met Savannah",
+    "V:magician_savannah_use_power4_07_ult_3d",
+    "V:magician_henry_use_power2_03_ability_3d",
+    "V:haze_ally_magician_pass_on_zipline_01_hero_3d"
+   ]
+  },
+  {
+   "id": "new_blood_mystic",
+   "en": "The blood mystic",
+   "zh": "血秘术师",
+   "who_zh": "把两人灵魂绑在一起的人，没有名字。",
+   "ev": [
+    "L:magician::blood mystic"
+   ]
+  },
+  {
+   "id": "new_henry_parents",
+   "en": "Henry's parents",
+   "zh": "亨利的父母",
+   "who_zh": "给了亨利第一副牌。莎瓦娜的父母同样反对婚事。",
+   "ev": [
+    "L:magician::Henry's parents told him he was too young",
+    "L:magician::both sets of parents were not thrilled at this prospect"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:magician_henry_select_10_hero_3d",
+   "zh": "莎瓦娜：可别让亨利开这具身体，他净做糟糕的决定。亨利：那当然，我都娶了你。"
+  },
+  {
+   "ev": "V:magician_savannah_select_06_hero_3d",
+   "zh": "亨利：你即将看到我最精彩的戏法。莎瓦娜：怎么，你要把我的尊严变没？亨利：见鬼去吧，莎瓦娜。"
+  },
+  {
+   "ev": "V:magician_henry_select_01_hero_3d",
+   "zh": "亨利：我等不及要摆脱你了。莎瓦娜：彼此彼此，伙计。"
+  },
+  {
+   "ev": "V:magician_savannah_select_09_hero_3d",
+   "zh": "亨利：我想说我们会尽力，但莎瓦娜向来只出 35% 的力。莎瓦娜：我听得见。亨利：就是说给你听的。"
+  },
+  {
+   "ev": "V:magician_henry_respawn_10_hero_3d",
+   "zh": "亨利：了不起的亨利重新上马啦，宝贝。"
+  },
+  {
+   "ev": "V:magician_savannah_respawn_10_hero_3d",
+   "zh": "莎瓦娜：惊艳的莎瓦娜来收拾烂摊子了。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "谁在开身体：名牌分正反两面，一面写亨利，一面写莎瓦娜。每悬停一次就翻面换人，被换下的那位变成半透明幽灵飘在旁边。",
+   "ev": [
+    "V:magician_henry_respawn_01_hero_3d",
+    "V:magician_savannah_respawn_01_hero_3d",
+    "V:haze_ally_magician_pass_on_zipline_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "拌嘴气泡：展开时左右两边轮流弹出短句，“我来开。”“她没有。”，像两个人抢着说话。",
+   "ev": [
+    "V:magician_savannah_select_04_hero_3d",
+    "V:magician_savannah_select_09_hero_3d"
+   ]
+  },
+  {
+   "zh": "变兔子：点一下名牌，旁边随机一位英雄的头像变成兔子，几秒后变回来，被变过的人会抖两下。",
+   "ev": [
+    "V:magician_henry_use_power3_05_ability_3d",
+    "V:werewolf_kill_magician_02_hero_3d",
+    "V:forge_kill_magician_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "猜错的牌：悬停时扇形展开一叠牌，抽出一张永远不是梅花 3，牌背上写着“你的牌是这张吗”。",
+   "ev": [
+    "L:magician::a deck of cards",
+    "V:punkgoat_kill_magician_04_hero_3d"
+   ]
+  },
+  {
+   "zh": "解不开的红绳：两面名牌之间连着一根红绳结，鼠标拖拽时越拉越紧。",
+   "ev": [
+    "L:magician::bind their souls for eternity"
+   ]
+  },
+  {
+   "zh": "旧剧院海报：底板做成演出海报，亨利和莎瓦娜的名字排得一样大，互相把对方的名字划掉又写回去。",
+   "ev": [
+    "V:artist_portrait_magician_04_ability_3d",
+    "V:magician_henry_use_power4_10_ult_3d",
+    "V:magician_savannah_use_power4_10_ult_3d"
+   ]
+  },
+  {
+   "zh": "60 分钟沙漏：角落放一只计时器，标着“假装恩爱剩余时间”。",
+   "ev": [
+    "V:magician_savannah_select_05_hero_3d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 说他们生前没有孩子，依据只是阿紫一句“谢天谢地他们没生孩子”，本人没有说过。",
+  "wiki 从声音推测身体是木头人偶或自动机械，官方文本没有说这具身体是什么。",
+  "wiki 说哈雷黛因为离过婚所以能体会他们。对话只有她的一半，原句是“我也经历过”，不知道对方先说了什么。",
+  "wiki 说仪式前两人必须先商定谁开身体。台词里他们根本没商定，两人都说是自己。",
+  "官方简中写“用秘法将灵魂绑在一起”，漏掉了英文里动手的那位血秘术师。"
+ ],
+ "open_questions": [
+  "他们本人只有选人、重生、技能和标点语音，没有针对其他英雄的击杀和队友台词，所以对别的英雄是什么态度无从得知。",
+  "和哈雷黛的三段对话缺了他们那一半，也不清楚当时说话的是亨利还是莎瓦娜。最后一句“难怪你老婆离开你”听起来是对亨利说的。",
+  "舞台事故到底是谁的错，没有定论。",
+  "Sinclair 应是夫妻两人的姓，使者把他们叫作 The Sinclairs，但没有出现过完整姓名。",
+  "绑定灵魂的血秘术师是谁，没有交代。"
+ ]
+}

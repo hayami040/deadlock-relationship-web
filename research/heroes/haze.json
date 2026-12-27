@@ -1,0 +1,1124 @@
+{
+ "code": "haze",
+ "real_name": null,
+ "identity_zh": "OSIC睡魔作战队的入梦刺客",
+ "life": [
+  {
+   "zh": "把一辈子都交给了OSIC，一身本事也是OSIC训练出来的。",
+   "ev": [
+    "V:haze_select_04_hero_3d",
+    "V:haze_upgrade_power4_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "编在睡魔作战队，日常任务是潜入目标的梦，评估威胁等级，必要时让人“长眠”。",
+   "ev": [
+    "L:haze::infiltrating the dreams of persons of interest"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "去北伊克斯亚执行过任务。她拿这段经历回绝空骨丹尼介绍的ETS（菲尔法克斯旗下公司），看来在那边见识过他们的做派。",
+   "ev": [
+    "C:deadpack|haze|01#01",
+    "C:deadpack|haze|01#02",
+    "C:deadpack|haze|01#03",
+    "C:deadpack|haze|01#04",
+    "C:deadpack|haze|01#05"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "和灰爪是旧识，叫他卫斯理。内森去世后她寄过一张慰问卡，两人再见面就是在仪式上。",
+   "ev": [
+    "C:haze|orion|01#01",
+    "C:haze|orion|01#03",
+    "C:haze|orion|01#04",
+    "C:haze|orion|02#01",
+    "C:haze|orion|02#02",
+    "C:haze|orion|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "仪式之前就认识了从梦境流落到纽约的雷姆，雷姆还为自己惹的麻烦道过歉。婆婆说前几天在公园看见她带着“孩子”，她否认自己有孩子。",
+   "ev": [
+    "C:familiar|haze|03#01",
+    "C:familiar|haze|03#02",
+    "C:baba|haze|02#01",
+    "C:baba|haze|02#02"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "受OSIC派遣来参加仪式，自己也说这趟差事越来越怪。",
+   "ev": [
+    "V:haze_select_03_hero_3d",
+    "V:haze_ping_pre_game_05_ping_2d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "在梦里杀人。比波普当面问起，她只能打圆场说刚才那句“我们不当怪物”里的“我们”是泛指。",
+   "ev": [
+    "C:bebop|haze|03#02",
+    "C:bebop|haze|03#03",
+    "C:bebop|haze|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "当着卡厉可的面说今天之内就会杀了她。",
+   "ev": [
+    "C:nano|haze|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "盯了柒很久，说他躲着自己的日子到头了。两人这回要是同队，就约好召唤完守护神后休战16小时再互相动手。",
+   "ev": [
+    "V:haze_kill_gigawatt_02_hero_3d",
+    "V:haze_kill_gigawatt_04_hero_3d",
+    "C:gigawatt|haze|03#01",
+    "C:gigawatt|haze|03#03",
+    "C:gigawatt|haze|03#04",
+    "C:gigawatt|haze|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "到处替OSIC招人：劝过亚伯兰、格瑞墓、维克多、薇妲，还替马洛给奇能带话，说邀请一直有效。青藤主动问，她反而不同意。",
+   "ev": [
+    "C:atlas|haze|02#01",
+    "C:necro|haze|02#03",
+    "C:necro|haze|02#05",
+    "C:frank|haze|02#05",
+    "C:haze|hornet|01#01",
+    "C:dynamo|haze|01#01",
+    "C:haze|tengu|02#01",
+    "C:haze|tengu|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "规矩之内常睁一只眼闭一只眼：不问口袋箱子里是什么，暗示开尔文趁她写报告时赶紧走人。",
+   "ev": [
+    "C:haze|synth|01#04",
+    "C:haze|synth|01#06",
+    "C:haze|kelvin|02#04",
+    "C:haze|kelvin|02#05",
+    "C:haze|kelvin|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "答应把雷姆送回家。",
+   "ev": [
+    "C:familiar|haze|02#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "替OSIC向盖斯特夫人下最后通牒：守誓者的事自己不解决，OSIC就来插手。",
+   "ev": [
+    "C:haze|ghost|01#01",
+    "C:haze|ghost|01#03"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "奉OSIC之命来办差，具体任务没有公开。她没说过自己想许什么愿，两边使者都拿“过自己的人生”引诱她。",
+  "ev": [
+   "V:haze_select_03_hero_3d",
+   "C:fencer|haze|03#01",
+   "C:fencer|haze|03#02",
+   "V:patron_male_ally_haze_start_01_announcer",
+   "V:patron_male_ally_haze_start_05_announcer",
+   "V:patron_female_ally_haze_start_03_announcer"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "公事公办，冷面讲冷笑话。信奉为目的可以不择手段，对孩子和老实人却会心软。",
+  "ev": [
+   "C:haze|hornet|02#04",
+   "C:haze|krill|03#02",
+   "C:haze|krill|03#04",
+   "C:artist|haze|03#03",
+   "C:familiar|haze|03#02"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "osic",
+   "role_zh": "睡魔作战队探员，上线是马洛探员",
+   "status": "member",
+   "ev": [
+    "L:haze::As a member of the notorious Sandman Division",
+    "C:bookworm|haze|02#02"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "atlas",
+   "score": 1,
+   "weight": 3,
+   "zh": "想拉他进OSIC，理由是他们不缺踹门的人，缺的是会在乎踹了谁家门的人。",
+   "ev": [
+    "C:atlas|haze|02#01",
+    "C:atlas|haze|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": 0,
+   "weight": 3,
+   "zh": "不想让他来：他要是死在这儿就是国际纠纷，还得向马洛解释。话说得很硬，不肯给他特殊待遇。",
+   "ev": [
+    "C:fencer|haze|01#01",
+    "C:fencer|haze|02#01",
+    "C:fencer|haze|02#03",
+    "V:haze_kill_fencer_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "baba",
+   "score": 0,
+   "weight": 2,
+   "zh": "本来只当她是来抱怨交税的老太太，直到她张口打听马洛。打倒她后说得去查查苏荷女巫团。",
+   "ev": [
+    "C:baba|haze|03#02",
+    "C:baba|haze|03#04",
+    "V:haze_kill_baba_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 1,
+   "weight": 3,
+   "zh": "欣赏他对雪莉小姐忠心，向他保证OSIC不会把他从她身边带走。",
+   "ev": [
+    "C:bebop|haze|02#01",
+    "C:bebop|haze|03#01",
+    "C:bebop|haze|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -2,
+   "weight": 5,
+   "zh": "清楚她是谁，也不打算寒暄，直说今天之内要杀了她。",
+   "ev": [
+    "C:nano|haze|01#02",
+    "C:nano|haze|01#04",
+    "V:haze_kill_nano_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 1,
+   "weight": 2,
+   "zh": "被夸领带好看有点不习惯，也认可她坦白说自己紧张。可要是打倒了她，第一反应是OSIC会想要尸检。",
+   "ev": [
+    "C:unicorn|haze|01#02",
+    "C:unicorn|haze|01#04",
+    "C:unicorn|haze|03#03",
+    "V:haze_kill_unicorn_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "deadpack",
+   "score": 1,
+   "weight": 3,
+   "zh": "看不上他推荐的ETS，却当面谢过他：他定下的vorpal手雷操作规范救过她好多朋友。",
+   "ev": [
+    "C:deadpack|haze|01#02",
+    "C:deadpack|haze|03#01",
+    "C:deadpack|haze|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -2,
+   "weight": 3,
+   "zh": "直说OSIC是在利用他，真要抓他，他早死了。他死的时候她谢天谢地，说局里会高兴。",
+   "ev": [
+    "C:drifter|haze|01#02",
+    "V:haze_kill_drifter_01_hero_3d",
+    "V:haze_kill_drifter_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 3,
+   "zh": "替马洛转达招揽，也尊敬这位教授，不过坦白说他的死活不是首要考虑。",
+   "ev": [
+    "C:dynamo|haze|01#01",
+    "C:dynamo|haze|01#03",
+    "C:dynamo|haze|03#04",
+    "V:haze_kill_dynamo_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 1,
+   "weight": 3,
+   "zh": "觉得她有潜力，劝她将来进OSIC当灵媒，同时要她仪式后去见一趟典藏师，多半是为了那只巫妖之手。",
+   "ev": [
+    "C:necro|haze|01#01",
+    "C:necro|haze|02#03",
+    "C:necro|haze|02#05",
+    "C:necro|haze|03#01",
+    "C:necro|haze|03#02",
+    "V:haze_kill_necro_02_hero_3d",
+    "V:haze_kill_necro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 2,
+   "weight": 4,
+   "zh": "老相识，直呼其名。为内森的死向他致哀，关心他是不是重回拜克斯特协会了。",
+   "ev": [
+    "C:haze|orion|01#01",
+    "C:haze|orion|01#03",
+    "C:haze|orion|03#01",
+    "V:haze_ally_orion_far_shot_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 1,
+   "weight": 4,
+   "zh": "看过档案，认为这位警长能干，也愿意合作抓人。但她坚持游吟杀手归OSIC管，成了对手就嫌对方不如祖父。",
+   "ev": [
+    "C:haze|astro|01#01",
+    "C:haze|astro|02#03",
+    "V:haze_kill_astro_02_hero_3d",
+    "V:haze_kill_astro_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 0,
+   "weight": 2,
+   "zh": "看出他不是普通酒保。他想托关系找炼金局帮忙，她没答应。",
+   "ev": [
+    "C:haze|inferno|02#01",
+    "C:haze|inferno|02#03",
+    "C:haze|inferno|03#06",
+    "C:haze|inferno|03#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 2,
+   "weight": 3,
+   "zh": "真心佩服她为这座城市做的事，但不赞成她进OSIC：心太软，难熬的日子会一直留在心里。",
+   "ev": [
+    "C:haze|tengu|01#01",
+    "C:haze|tengu|01#03",
+    "C:haze|tengu|02#04",
+    "C:haze|tengu|02#06",
+    "V:haze_kill_tengu_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 1,
+   "weight": 3,
+   "zh": "OSIC想查他的身体状况，她公事公办地通知了，又暗示他可以趁自己写报告时消失。",
+   "ev": [
+    "C:haze|kelvin|02#01",
+    "C:haze|kelvin|02#05",
+    "V:haze_kill_kelvin_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -2,
+   "weight": 4,
+   "zh": "警告她赶紧处理守誓者，不然OSIC就插手。骂过她是吸血的水蛭，还故意漏一句“今天不是冲你来的”。",
+   "ev": [
+    "C:haze|ghost|01#01",
+    "C:haze|ghost|01#03",
+    "C:haze|ghost|03#01",
+    "C:haze|ghost|03#03",
+    "V:haze_enemy_ghost_kill_fat_ghost_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌他话多又自大，听他编两人主演的电影，只关心男主角最后死不死。",
+   "ev": [
+    "C:haze|lash|02#04",
+    "C:haze|lash|03#01",
+    "V:haze_kill_lash_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 0,
+   "weight": 2,
+   "zh": "聊OSIC驻纽约和菲尔法克斯旧事时挺和气，成了对手就说她当初有机会选对路，现在是自食其果。",
+   "ev": [
+    "C:haze|forge|01#02",
+    "C:haze|forge|02#01",
+    "C:haze|forge|02#05",
+    "V:haze_kill_forge_04_hero_3d",
+    "V:haze_kill_forge_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌她是个被惯坏的小鬼，她想贿赂自己也被一口回绝。",
+   "ev": [
+    "C:vampirebat|haze|01#04",
+    "C:vampirebat|haze|01#06",
+    "V:haze_kill_vampirebat_01_hero_3d",
+    "V:haze_kill_vampirebat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 1,
+   "weight": 3,
+   "zh": "敬重他有纪律，但不赞成镇尼绕开官方渠道，靠仪式拿怀俄明的地。",
+   "ev": [
+    "C:haze|mirage|02#01",
+    "C:haze|mirage|01#02",
+    "V:haze_kill_mirage_01_hero_3d",
+    "V:haze_kill_mirage_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 0,
+   "weight": 2,
+   "zh": "知道他俩不交税，还拿会不会抓他们开玩笑，自认很幽默。",
+   "ev": [
+    "C:haze|krill|01#04",
+    "C:haze|krill|03#02",
+    "C:haze|krill|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nurse",
+   "score": 1,
+   "weight": 2,
+   "zh": "把她当同行里的专业人士，对“救人但手段不讨喜”这点很有共鸣。",
+   "ev": [
+    "C:nurse|haze|01#02",
+    "C:nurse|haze|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 1,
+   "weight": 3,
+   "zh": "告诉她OSIC在关注她的家人，但不是冲她来的。觉得她适合当典藏师，也劝她放下弟弟。",
+   "ev": [
+    "C:bookworm|haze|01#03",
+    "C:bookworm|haze|01#05",
+    "V:haze_kill_bookworm_01_hero_3d",
+    "V:haze_kill_bookworm_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -1,
+   "weight": 3,
+   "zh": "明说不信任她，拒绝替她向典藏部门说好话，还追问布斯那把德林杰手枪是不是她偷的。",
+   "ev": [
+    "C:haze|chrono|01#02",
+    "C:haze|chrono|02#01",
+    "C:haze|chrono|02#03",
+    "C:haze|chrono|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 1,
+   "weight": 3,
+   "zh": "故意不认那只箱子：她是睡魔，不是典藏师，不知道就不用上报。知道口袋防着自己，也不生气。",
+   "ev": [
+    "C:haze|synth|01#02",
+    "C:haze|synth|01#04",
+    "C:haze|synth|01#06",
+    "C:haze|synth|03#01",
+    "C:haze|synth|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ratking",
+   "score": -1,
+   "weight": 3,
+   "zh": "劝他趁早换个梦想：真要处决长岛上的所有人，美国政府很快就会收拾他。私下觉得这家伙疯了。",
+   "ev": [
+    "C:ratking|haze|01#02",
+    "C:ratking|haze|01#04",
+    "V:haze_kill_ratking_03_hero_3d",
+    "V:haze_kill_ratking_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 3,
+   "weight": 5,
+   "zh": "嘴上不认“妈妈”这个称呼，却答应送他回家，也承认两人是朋友。对他下手后会道歉，怪自己没护住他。",
+   "ev": [
+    "C:familiar|haze|02#01",
+    "C:familiar|haze|02#03",
+    "C:familiar|haze|03#02",
+    "C:familiar|haze|03#04",
+    "V:haze_kill_familiar_01_hero_3d",
+    "V:haze_kill_familiar_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -2,
+   "weight": 5,
+   "zh": "盯了很久的猎物，说早就梦想着干掉他的这一刻。同队也只肯休战16小时。",
+   "ev": [
+    "C:gigawatt|haze|01#02",
+    "C:gigawatt|haze|03#01",
+    "C:gigawatt|haze|03#05",
+    "V:haze_kill_gigawatt_02_hero_3d",
+    "V:haze_kill_gigawatt_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 1,
+   "weight": 2,
+   "zh": "知道他是灰爪的徒弟，夸他选刀有眼光，还不排斥跟他喝一杯。打赢他时又笑他刀法不到家。",
+   "ev": [
+    "C:haze|shiv|01#01",
+    "C:haze|shiv|01#03",
+    "C:haze|shiv|02#03",
+    "C:haze|shiv|03#01",
+    "V:haze_kill_shiv_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": 1,
+   "weight": 2,
+   "zh": "先确认她控制得住兽性，再把话说开：只要目标死，赏金和功劳都归她。",
+   "ev": [
+    "C:werewolf|haze|01#01",
+    "C:werewolf|haze|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chessmaster",
+   "score": 0,
+   "weight": 2,
+   "zh": "被他问为什么穿上这身制服，答说自己清楚自己是谁。不明白马洛为什么那么看重他。",
+   "ev": [
+    "C:chessmaster|haze|02#04",
+    "C:chessmaster|haze|02#05",
+    "V:haze_kill_chessmaster_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": -1,
+   "weight": 3,
+   "zh": "替OSIC留意巴隆妮斯酒店，还想引他来读自己的脑子，他没上当。打倒他后说这事得告诉马洛。",
+   "ev": [
+    "C:doorman|haze|01#02",
+    "C:doorman|haze|03#02",
+    "C:doorman|haze|03#04",
+    "V:haze_kill_doorman_01_hero_3d",
+    "V:haze_kill_doorman_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": 1,
+   "weight": 3,
+   "zh": "两人都认识马洛，办事也都讲究彻底。成了对手就嫌梵蒂冈越界，叫他回欧洲去。",
+   "ev": [
+    "C:priest|haze|01#01",
+    "C:priest|haze|01#05",
+    "C:priest|haze|02#04",
+    "V:haze_kill_priest_01_hero_3d",
+    "V:haze_kill_priest_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 1,
+   "weight": 2,
+   "zh": "好奇他的梦属于他自己还是属于身上的各个部件，也劝他以后考虑OSIC。",
+   "ev": [
+    "C:frank|haze|01#03",
+    "C:frank|haze|01#07",
+    "C:frank|haze|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": -1,
+   "weight": 3,
+   "zh": "招揽被拒。劝她别把霍桑杀成烈士，那只会让人类之友更团结。成了对手就管她叫本土恐怖分子。",
+   "ev": [
+    "C:haze|hornet|01#01",
+    "C:haze|hornet|03#05",
+    "V:haze_kill_hornet_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": 1,
+   "weight": 2,
+   "zh": "先怀疑她是谁家的特工，发现只是个吓坏的学生，叹口气让她跟紧自己。打倒她时说有时真恨这份工作。",
+   "ev": [
+    "C:artist|haze|01#02",
+    "C:artist|haze|01#04",
+    "C:artist|haze|03#03",
+    "V:haze_kill_artist_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 1,
+   "weight": 3,
+   "zh": "认真对待深海秘境的问题，要他仪式后把恶魔的事讲清楚，好让OSIC有准备。被问爱好时说自己拉大提琴。",
+   "ev": [
+    "C:haze|viscous|01#01",
+    "C:haze|viscous|01#03",
+    "C:haze|viscous|02#06",
+    "C:haze|viscous|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -1,
+   "weight": 2,
+   "zh": "说联邦政府根本不知道有她这号人，私下嫌她是滑头小人，不值得自己出手。",
+   "ev": [
+    "C:viper|haze|01#02",
+    "V:haze_kill_viper_04_hero_3d",
+    "V:haze_ally_viper_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": 0,
+   "weight": 3,
+   "zh": "佩服他有信念，也笑他除了开枪该有点别的爱好。成了对手就说他是自我膨胀的罪犯，纽约有她就够了。",
+   "ev": [
+    "C:haze|warden|01#01",
+    "C:haze|warden|01#03",
+    "V:haze_ally_warden_big_ult_02_hero_3d",
+    "V:haze_kill_warden_01_hero_3d",
+    "V:haze_kill_warden_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": 0,
+   "weight": 2,
+   "zh": "告诉她OSIC不关心她的小赌场。真打起来却说她早就被注意到了，总算是个像样的目标。",
+   "ev": [
+    "C:haze|wraith|01#02",
+    "V:haze_kill_wraith_02_hero_3d",
+    "V:haze_kill_wraith_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -2,
+   "weight": 3,
+   "zh": "明着警告她OSIC在盯着。第七月现在规模太小不值得动手，等它做大，上级就会考虑派她在睡梦里杀人。",
+   "ev": [
+    "C:yamato|haze|02#01",
+    "C:yamato|haze|02#03",
+    "C:yamato|haze|03#02",
+    "C:yamato|haze|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": 0,
+   "weight": 1,
+   "zh": "搞不清眼下是哪一个无双在操纵身体，说自己以前还挺喜欢兔子的。",
+   "ev": [
+    "V:haze_ally_magician_pass_on_zipline_01_hero_3d",
+    "V:haze_kill_magician_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -2,
+   "weight": 2,
+   "zh": "嫌他只会嚷嚷，嘴上反抗和真去争取是两码事。打倒他时讽刺说，你不是想引起OSIC注意吗，现在有了。",
+   "ev": [
+    "V:haze_kill_punkgoat_01_hero_3d",
+    "V:haze_kill_punkgoat_04_hero_3d",
+    "V:haze_kill_punkgoat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "org:osic",
+   "b": "haze",
+   "type": "work",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "她是OSIC睡魔作战队的探员，这次也是奉命来参加仪式。",
+   "ev": [
+    "L:haze::As a member of the notorious Sandman Division",
+    "V:haze_select_03_hero_3d",
+    "V:haze_select_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:marlowe",
+   "b": "haze",
+   "type": "work",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "马洛是她的上线。她替他传话招人，出了大事也先想到怎么向他交代。",
+   "ev": [
+    "C:bookworm|haze|02#02",
+    "C:bookworm|haze|02#04",
+    "C:dynamo|haze|01#01",
+    "V:haze_kill_fencer_02_hero_3d",
+    "V:haze_kill_doorman_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "haze",
+   "b": "familiar",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "雷姆管她叫妈妈，她不认，却答应送他回家，也承认两人是朋友。两人的渊源没有交代。",
+   "ev": [
+    "C:familiar|haze|02#01",
+    "C:familiar|haze|02#02",
+    "C:familiar|haze|02#03",
+    "C:familiar|haze|02#04",
+    "C:familiar|haze|03#03",
+    "C:familiar|haze|03#04"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "haze",
+   "b": "nano",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "她当面告诉卡厉可，今天之内就会杀了她。卡厉可以前在活儿上遇到过另一名睡魔。",
+   "ev": [
+    "C:nano|haze|01#04",
+    "C:nano|haze|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "haze",
+   "b": "gigawatt",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "柒从永寂黑渊的刑场逃出来后，OSIC一直在找他，她也盯他很久了。同队时约好召唤完守护神后休战16小时再动手。",
+   "ev": [
+    "L:gigawatt::he tore himself free from his bondage",
+    "C:gigawatt|krill|02#04",
+    "C:gigawatt|krill|02#05",
+    "V:haze_kill_gigawatt_02_hero_3d",
+    "V:haze_kill_gigawatt_04_hero_3d",
+    "C:gigawatt|haze|03#01",
+    "C:gigawatt|haze|03#04",
+    "C:gigawatt|haze|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "haze",
+   "b": "orion",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "多年旧识。灰爪的亲人内森去世后她寄过慰问卡，两人都明白，除了仪式不会有别的重逢机会。",
+   "ev": [
+    "C:haze|orion|01#01",
+    "C:haze|orion|01#02",
+    "C:haze|orion|01#03",
+    "C:haze|orion|01#04",
+    "C:haze|orion|02#02",
+    "C:haze|orion|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "haze",
+   "b": "astro",
+   "type": "ally",
+   "dir": "both",
+   "weight": 4,
+   "zh": "为仪式结成搭档：一个让人睡着，一个套住。背后还有争执，OSIC接管了游吟杀手的案子，她要哈雷黛别再插手。",
+   "ev": [
+    "C:haze|astro|02#01",
+    "C:haze|astro|02#02",
+    "C:haze|astro|02#03",
+    "C:haze|astro|03#02",
+    "C:haze|astro|03#03",
+    "V:haze_kill_astro_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:osic",
+   "b": "npc:troubadour",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "游吟杀手的案子被OSIC接管，马洛亲自到场，岚梦也说这个人归OSIC处理。",
+   "ev": [
+    "N:holliday::Agent Marlowe, OSIC",
+    "N:holliday::if you're going to help me or if you're going to get out of my way",
+    "V:haze_kill_astro_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:osic",
+   "b": "ghost",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "目前是盯着，还没动手。岚梦带来的话是：守誓者的事不解决，OSIC就会插手。",
+   "ev": [
+    "C:haze|ghost|01#01",
+    "C:haze|ghost|01#02",
+    "C:haze|ghost|01#03",
+    "V:haze_kill_ghost_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "haze",
+   "b": "yamato",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "目前是盯着，还没动手。第七月一旦从帮派做大成犯罪集团，上级就可能派她去杀大和。",
+   "ev": [
+    "C:yamato|haze|02#01",
+    "C:yamato|haze|02#03",
+    "C:yamato|haze|03#02",
+    "C:yamato|haze|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:osic",
+   "b": "drifter",
+   "type": "use",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "岚梦直说OSIC现在是在利用孤猎，不是来抓他的。",
+   "ev": [
+    "C:drifter|haze|01#01",
+    "C:drifter|haze|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:marlowe",
+   "b": "dynamo",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "马洛想把奇能招进OSIC，让岚梦带话说邀请还有效，奇能婉拒了。",
+   "ev": [
+    "C:dynamo|haze|01#01",
+    "C:dynamo|haze|01#03",
+    "C:dynamo|haze|01#04",
+    "C:dynamo|haze|01#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:marlowe",
+   "b": "priest",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "马洛和诛邪者是朋友，诛邪者托岚梦给“那混蛋”带好。",
+   "ev": [
+    "C:priest|haze|01#01",
+    "C:priest|haze|01#02",
+    "C:priest|haze|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:marlowe",
+   "b": "baba",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "婆婆认识马洛，叫他老妖怪，却不肯告诉岚梦是怎么认识的。",
+   "ev": [
+    "C:baba|haze|03#01",
+    "C:baba|haze|03#03",
+    "C:baba|haze|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:marlowe",
+   "b": "chessmaster",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "岚梦说马洛很看重所罗门，她自己不明白为什么。",
+   "ev": [
+    "V:haze_kill_chessmaster_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:osic",
+   "b": "bookworm",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "佩吉的家人是OSIC的关注对象，不过OSIC担心的不是佩吉本人。",
+   "ev": [
+    "C:bookworm|haze|01#03",
+    "C:bookworm|haze|01#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:osic",
+   "b": "kelvin",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "OSIC想弄清开尔文的身体是怎么回事，岚梦暗示他仪式后可以趁她写报告时离开。",
+   "ev": [
+    "C:haze|kelvin|02#01",
+    "C:haze|kelvin|02#04",
+    "C:haze|kelvin|02#05",
+    "C:haze|kelvin|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "haze",
+   "b": "warden",
+   "type": "rival",
+   "dir": "both",
+   "weight": 3,
+   "zh": "都把守护纽约当成自己的事。她认为义警不过是罪犯，纽约有她就够了；他说OSIC应付不了这种局面。",
+   "ev": [
+    "V:haze_kill_warden_01_hero_3d",
+    "V:haze_kill_warden_02_hero_3d",
+    "V:warden_kill_haze_02_hero_3d",
+    "V:warden_kill_yamato_05_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "marlowe",
+   "en": "Agent Marlowe",
+   "zh": "马洛探员",
+   "who_zh": "岚梦在OSIC的上线。他在哈雷黛的视觉小说里出场接管游吟杀手案，还认识诛邪者和婆婆，看重所罗门，一直想招揽奇能。",
+   "ev": [
+    "C:bookworm|haze|02#02",
+    "N:holliday::Agent Marlowe, OSIC",
+    "V:baba_ally_haze_big_ult_02_hero_3d"
+   ]
+  },
+  {
+   "id": "talon_family",
+   "en": "Nathan (Grey Talon's son, implied)",
+   "zh": "内森（应为灰爪的儿子）",
+   "who_zh": "岚梦为他的死向灰爪致哀并寄过慰问卡。台词没有直说他是谁，结合灰爪丧子的背景和岚梦那句“去陪你儿子吧”，应该就是灰爪的儿子。",
+   "ev": [
+    "C:haze|orion|01#03",
+    "C:haze|orion|01#04",
+    "V:haze_kill_orion_05_hero_3d"
+   ]
+  },
+  {
+   "id": "troubadour",
+   "en": "The Troubadour",
+   "zh": "游吟杀手",
+   "who_zh": "OSIC接手追查的凶手，岚梦要哈雷黛把他留给OSIC。",
+   "ev": [
+    "V:haze_kill_astro_04_hero_3d"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:haze_select_05_hero_3d",
+   "zh": "光有多亮，我这道影子就有多黑。"
+  },
+  {
+   "ev": "V:haze_select_07_hero_3d",
+   "zh": "连睡魔都派来了，你就知道事情有多糟。"
+  },
+  {
+   "ev": "C:haze|kelvin|01#04",
+   "zh": "噩梦好对付，人怕的东西翻来覆去就那么几样。真正吓人的，是他们梦寐以求的东西。"
+  },
+  {
+   "ev": "C:haze|ghost|02#03",
+   "zh": "私人公司的才叫刺客。拿联邦工资的，叫“资产”。"
+  },
+  {
+   "ev": "V:haze_ping_pre_game_02_ping_2d",
+   "zh": "仪式早点结束，我就能早点把报告填完。"
+  },
+  {
+   "ev": "V:haze_close_call_05_hero_3d",
+   "zh": "我是士兵，不是烈士。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "名牌做成一份OSIC档案，关键字段涂黑。悬停时黑条逐条滑开，露出的仍是“无可奉告”，最后盖上“已被OSIC制裁”的红章。",
+   "ev": [
+    "C:haze|astro|01#03",
+    "V:haze_killstreak_mid_03_hero_announcer"
+   ]
+  },
+  {
+   "zh": "头像前飘着烟雾，悬停时人影先隐进烟里，再从名牌另一侧现身，呼应烟雾弹和那句“现在你看得见我”。",
+   "ev": [
+    "V:haze_use_power2_01_ability_3d",
+    "V:spirit_jar_holder_stalls_haze_02_idol"
+   ]
+  },
+  {
+   "zh": "一条制服小领带挂在名牌下沿，悬停时轻轻摆动。赛凌、米娜、蝰邪都夸过或提过这条领带。",
+   "ev": [
+    "C:unicorn|haze|01#01",
+    "V:vampirebat_ally_haze_pass_on_zipline_01_hero_3d",
+    "C:viper|haze|03#03"
+   ]
+  },
+  {
+   "zh": "名牌一角缩着打盹的小雷姆，悬停时冒出一个“妈妈”气泡，岚梦那边立刻弹出“我不是”。",
+   "ev": [
+    "C:familiar|haze|02#02",
+    "C:familiar|haze|02#03"
+   ]
+  },
+  {
+   "zh": "两把乌兹冲锋枪交叉在牌底，枪身刻着“Censure”和“Penance”（菲尔法克斯定制款）。悬停时枪口绕名牌转一圈，弹壳落下，是弹雨之舞。",
+   "ev": [
+    "V:deadpack_ally_haze_big_ult_01_hero_3d",
+    "V:haze_upgrade_power4_07_hero_3d"
+   ]
+  },
+  {
+   "zh": "大提琴彩蛋：四根细弦横过名牌，光标划过会依次颤动。这是她亲口说的爱好。",
+   "ev": [
+    "C:haze|viscous|02#05",
+    "C:haze|viscous|02#06"
+   ]
+  },
+  {
+   "zh": "和柒的关系线高亮时，名牌上亮起16:00:00的倒计时，这是两人讲好的翻脸时限。",
+   "ev": [
+    "C:gigawatt|haze|03#03",
+    "C:gigawatt|haze|03#04",
+    "C:gigawatt|haze|03#05"
+   ]
+  },
+  {
+   "zh": "名牌底边做成闭着的眼睑，悬停时睁开露出黄色的眼睛，旁边飞过一把睡眠飞刀和一句“午睡时间到”。",
+   "ev": [
+    "V:haze_use_power1_01_ability_3d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki说她奉命刺杀卡厉可和柒。官方台词里她说要杀卡厉可、长期盯着柒，OSIC也在搜捕柒，但没有一句明说“奉命刺杀”。",
+  "wiki说她为仪式做过操练、占卜、算命等准备。她对维克多说的是一般人可以这样准备，没有说自己全都做过。",
+  "wiki称马洛只是“疑似上级”。她对佩吉直接说了my handler Marlowe，按台词可以写实。",
+  "wiki的哈雷黛语音页收录了三段只在哈雷黛视觉小说里解锁的岚梦对话（文件名haze_astro_troubadour_convo01到03）：哈雷黛怪她“没权利闯进我脑子”，她答“你该明白为目的可以不择手段”；哈雷黛后来谢她让自己没有越线。这批对话不在vo_all.json的官方字幕里，无法引用，因此没有写进正文。",
+  "wiki提到旧版台词暗示她帮炽焱脱罪、想招麦金妮进OSIC，这些台词已被移除，没有采用。"
+ ],
+ "open_questions": [
+  "她这次任务的具体目标没有公开。隐王使者说她迟早要决定是为OSIC还是为自己召唤。",
+  "除了wiki收录的哈雷黛那段未入库对话，官方文本没有点名她潜入过哪位英雄的梦。大和和灵魅让她别进自己脑子，只是警告，不能证明发生过。",
+  "她和雷姆怎么认识、雷姆是不是从她的梦里来的，都没有定论。雷姆说睡着时看见她、“她就是我”，灰爪问他从谁的梦里来，他说不能告诉陌生人。",
+  "雷姆对开尔文说“差不多算妈妈的人”想帮他、但她“差不多算爸爸的人”会生气，前者应指岚梦，后者可能指马洛，没有明说。",
+  "她对佩吉说马洛是Sephren这个角色的灵感来源。佩吉那一半台词没有收录，Sephren出自哪部作品不清楚。",
+  "哈雷黛的视觉小说在wiki上标注为尚未正式上线，马洛接管游吟杀手案的情节以后可能改动。",
+  "她的本名、种族和加入OSIC的经过都没有交代。",
+  "她对盖斯特夫人和大和只是盯着，官方没有说她已经动手。"
+ ]
+}

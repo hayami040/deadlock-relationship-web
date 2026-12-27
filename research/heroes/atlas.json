@@ -1,0 +1,1277 @@
+{
+ "code": "atlas",
+ "real_name": null,
+ "identity_zh": "被一本邪书缠上的伊克斯亚私家侦探",
+ "life": [
+  {
+   "zh": "伊克斯亚人，会说伊克斯亚语。听说炽焱从没去过伊克斯亚时他很吃惊。",
+   "ev": [
+    "C:fencer|atlas|04#02",
+    "C:fencer|atlas|04#04",
+    "V:fencer_kill_atlas_02_hero_3d",
+    "C:atlas|inferno|02#02",
+    "C:atlas|inferno|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "在纽约当了多年私家侦探，不归警局管。失窃的艺术品、失踪人口、仪式谋杀，到他手里的案子都能破。平时也接捉奸的活。",
+   "ev": [
+    "L:atlas::Detective Abrams has been a fixture on the New York investigating scene for years",
+    "L:atlas::his days of following cheating spouses",
+    "C:atlas|mirage|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "有一天推开办公室的门，宝书就摆在桌上。旁边只有一张用黑血写的字条：“别让他们拿到它。”",
+   "ev": [
+    "L:atlas::found The Tome sitting on his desk",
+    "L:atlas::Don't let them have it"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "从那以后家被闯、办公室被翻了三次、车被人用燃烧弹炸了。他到现在也不知道书是谁送来的。",
+   "ev": [
+    "L:atlas::his home has been broken into, his office tossed on 3 different occasions, and his car firebombed",
+    "L:atlas::Abrams hasn't figured where the thing came from"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "为了这件案子，他缺席了灵魅的牌局，也很久没在耶洗别露面。",
+   "ev": [
+    "C:atlas|wraith|01#01",
+    "C:atlas|wraith|01#02",
+    "C:atlas|inferno|03#01",
+    "C:atlas|inferno|03#02"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "到处打听宝书的来历，最先去的地方之一就是佩吉父母在苏荷区的珍本书店Little Alexandria，没有结果。他还让她父亲叮嘱女儿离这本书远点。",
+   "ev": [
+    "C:bookworm|atlas|02#02",
+    "C:bookworm|atlas|02#04",
+    "V:atlas_kill_bookworm_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "死死看着宝书，谁要都不给。他说只信得过自己来处理掉它。",
+   "ev": [
+    "C:priest|atlas|01#04",
+    "C:atlas|mirage|02#03",
+    "C:atlas|mirage|02#04",
+    "V:atlas_upgrade_power2_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "已经有不止一个人来抢过，其中包括死灵法师。仪式那周他挨的枪子儿都够多了。",
+   "ev": [
+    "V:atlas_kill_necro_05_hero_3d",
+    "V:atlas_unselect_08_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "和诛邪者一起经历过一栋褐石屋里的事。诛邪者的做法救下了一些人，但不是所有人。亚伯兰认为本来能救更多，后悔当时没拦住他。",
+   "ev": [
+    "C:priest|atlas|03#04",
+    "C:priest|atlas|03#05",
+    "C:priest|atlas|03#06",
+    "C:priest|atlas|03#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "调查过悖论组织，被悖论当面警告别再打听。",
+   "ev": [
+    "C:atlas|chrono|02#05",
+    "C:atlas|chrono|02#06",
+    "C:atlas|chrono|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "跑进过鼠王的下水道，被勒令不许再来。",
+   "ev": [
+    "C:ratking|atlas|03#01",
+    "C:ratking|atlas|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "打牌欠了莫克双雄50块，答应打完仪式就还。",
+   "ev": [
+    "C:atlas|krill|02#01",
+    "C:atlas|krill|02#02",
+    "C:atlas|krill|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "曾经不得不揍过一个保姆，至今心里过意不去。",
+   "ev": [
+    "V:atlas_kill_bookworm_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "视觉小说一条分支里，他把名片托奇能转交给盖斯特夫人，两人发现宝书和守誓者有关。他见到守护神后把许愿机会用来提问，只换来一句话。",
+   "ev": [
+    "N:oath::A friend of yours stopped by, he asked me to give you this.",
+    "N:oath::You didn't give me knowledge, you gave me a sentence!"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "想借守护神彻底处理掉宝书，让它落不到别人手里，自己也能过回原来的日子。他还想弄清楚这究竟是怎么回事。",
+  "ev": [
+   "C:atlas|dynamo|03#02",
+   "C:familiar|atlas|03#02",
+   "C:atlas|wraith|01#05",
+   "C:atlas|wraith|01#06",
+   "V:patron_female_ally_atlas_start_01_announcer",
+   "V:patron_male_ally_atlas_start_01_announcer",
+   "L:atlas::he has a vested interest in figuring out what the hell is going on"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "嘴硬心软，固执又多疑，爱喝酒，爱用拳头解决问题；对可怜人很照顾。",
+  "ev": [
+   "L:atlas::Hard hitting, hard headed, and hard drinking",
+   "V:atlas_select_10_hero_3d",
+   "V:patron_male_ally_atlas_start_04_announcer",
+   "C:atlas|astro|01#03",
+   "C:atlas|krill|01#03"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "jezebels",
+   "role_zh": "耶洗别的常客",
+   "status": "client",
+   "ev": [
+    "V:inferno_kill_atlas_05_hero_3d",
+    "V:atlas_kill_krill_01_hero_3d"
+   ]
+  },
+  {
+   "org": "wraith_org",
+   "role_zh": "灵魅周日牌局的牌友，也是她的客人",
+   "status": "client",
+   "ev": [
+    "V:wraith_kill_atlas_04_hero_3d",
+    "V:atlas_kill_wraith_04_hero_3d",
+    "C:atlas|wraith|01#01"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 3,
+   "zh": "同是伊克斯亚人，能用家乡话寒暄。但他听不惯阿波罗瞧不起人类，说自己用不着象牙塔里的人教做人，还叫他小暴君。",
+   "ev": [
+    "C:fencer|atlas|03#02",
+    "C:fencer|atlas|03#04",
+    "C:fencer|atlas|03#06",
+    "C:fencer|atlas|04#02",
+    "V:atlas_kill_fencer_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "baba",
+   "score": 0,
+   "weight": 2,
+   "zh": "婆婆爱调戏他，还邀他去苏荷女巫团帮忙办生育仪式。他只觉得这老太太很凶，不想知道她到底怎么回事。",
+   "ev": [
+    "C:baba|atlas|01#01",
+    "C:baba|atlas|01#03",
+    "V:atlas_kill_baba_02_hero_3d",
+    "V:atlas_kill_baba_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 1,
+   "weight": 1,
+   "zh": "都靠拳头说话，聊得来，只求他别把自己正在揍的人打飞。",
+   "ev": [
+    "C:atlas|bebop|01#01",
+    "C:atlas|bebop|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 1,
+   "zh": "被他当成警察盘问，还被嘲笑拽文，撂下一句：你中枪我可不会难过。",
+   "ev": [
+    "C:punkgoat|atlas|01#02",
+    "C:punkgoat|atlas|01#06",
+    "C:punkgoat|atlas|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": 0,
+   "weight": 2,
+   "zh": "听说她是被拜克斯特协会赶走的，当面就问。她直说情况不妙会丢下他，他没想到她这么坦白。",
+   "ev": [
+    "C:atlas|nano|01#03",
+    "C:atlas|nano|02#01",
+    "C:atlas|nano|02#03",
+    "C:atlas|nano|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 2,
+   "weight": 4,
+   "zh": "老朋友，关心木头人莱尼欠债的事，夸她肯帮朋友。她站到对面时，他气的是她没来找自己帮忙。",
+   "ev": [
+    "C:unicorn|atlas|01#01",
+    "C:unicorn|atlas|01#03",
+    "C:unicorn|atlas|01#05",
+    "V:atlas_kill_unicorn_02_hero_3d",
+    "V:atlas_kill_unicorn_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -1,
+   "weight": 2,
+   "zh": "不怕他，也不放心他，绝不让这种人拿到宝书。",
+   "ev": [
+    "C:drifter|atlas|02#02",
+    "C:drifter|atlas|03#01",
+    "V:atlas_kill_drifter_02_hero_3d",
+    "V:atlas_kill_drifter_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 2,
+   "zh": "主动说要护着这位教授，觉得他人不坏。教授想事后看看宝书，他说顺利的话就没有宝书可看了。",
+   "ev": [
+    "C:atlas|dynamo|02#01",
+    "C:atlas|dynamo|03#02",
+    "V:atlas_kill_dynamo_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 1,
+   "weight": 3,
+   "zh": "拿她当孩子照顾，夸她比想的有脑子。但她也想要宝书，他坚决不给，还劝她别玩尸体。",
+   "ev": [
+    "C:necro|atlas|03#01",
+    "C:necro|atlas|03#03",
+    "V:atlas_kill_necro_02_hero_3d",
+    "V:atlas_kill_necro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 1,
+   "weight": 3,
+   "zh": "敬重这位老人，说换作别的日子会和他并肩作战。灰爪说他像自己的儿媳，他便说要请全家喝酒，不知道那家人已经不在了。",
+   "ev": [
+    "C:atlas|orion|02#02",
+    "C:atlas|orion|02#04",
+    "C:atlas|orion|03#01",
+    "V:atlas_kill_orion_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 0,
+   "weight": 3,
+   "zh": "她劝他去OSIC干活，他说你们踹门的人够多了。他不想和OSIC结仇，也问过她喜不喜欢这份工作。",
+   "ev": [
+    "C:atlas|haze|01#01",
+    "C:atlas|haze|01#03",
+    "C:atlas|haze|02#01",
+    "C:atlas|haze|02#02",
+    "V:atlas_kill_haze_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 1,
+   "weight": 3,
+   "zh": "听说过马库姆的惨案，一见面就向她道了声“节哀”。知道她祖上是谁，说今天要让他脸上有光。",
+   "ev": [
+    "C:atlas|astro|01#01",
+    "C:atlas|astro|01#03",
+    "C:atlas|astro|03#01",
+    "C:atlas|astro|03#03",
+    "C:atlas|astro|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 2,
+   "weight": 4,
+   "zh": "熟客和酒保，管他叫阿焱，说挺喜欢这家伙。很久没去喝酒，炽焱先问他还好吗。",
+   "ev": [
+    "C:atlas|inferno|01#01",
+    "C:atlas|inferno|03#02",
+    "C:atlas|inferno|03#04",
+    "V:atlas_kill_inferno_02_hero_3d",
+    "V:atlas_kill_inferno_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 1,
+   "weight": 3,
+   "zh": "说纽约欠她一份情，因为她收拾了门多萨，劝她别低估自己。打倒她会内疚。",
+   "ev": [
+    "C:atlas|tengu|01#01",
+    "C:atlas|tengu|02#01",
+    "C:atlas|tengu|02#03",
+    "V:atlas_kill_tengu_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 1,
+   "weight": 2,
+   "zh": "说他是自己见过最自信的死人，觉得他人不错，但对他那套“要抱希望”不买账。",
+   "ev": [
+    "C:atlas|kelvin|01#02",
+    "C:atlas|kelvin|03#01",
+    "C:atlas|kelvin|03#03",
+    "V:atlas_kill_kelvin_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -1,
+   "weight": 4,
+   "zh": "当面说她冷静是因为自我感觉太好，叫她怪物，不想让守誓者吃饱。视觉小说一条分支里两人联手，他搬进了她家，还怕反目后被赶出去。",
+   "ev": [
+    "C:atlas|ghost|03#01",
+    "C:atlas|ghost|03#03",
+    "V:atlas_kill_ghost_05_hero_3d",
+    "V:atlas_kill_ghost_04_hero_3d",
+    "V:atlas_kill_ghost_vn_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -2,
+   "weight": 2,
+   "zh": "受不了他的自恋，说站在他旁边只觉得恶心，约好打赢之后给他脸上来一拳。",
+   "ev": [
+    "C:atlas|lash|01#02",
+    "C:atlas|lash|01#04",
+    "C:atlas|lash|03#04",
+    "V:atlas_kill_lash_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 1,
+   "weight": 1,
+   "zh": "好奇她怎么背得动那么多家伙，提醒她今天自己会到处惹架，她说正好。",
+   "ev": [
+    "C:atlas|forge|02#01",
+    "C:atlas|forge|03#01",
+    "V:atlas_ally_forge_clutch_heal_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 2,
+   "zh": "一眼看出她是刚变成吸血鬼的新人，嫌她烦，还说她永远当不上子爵。",
+   "ev": [
+    "C:vampirebat|atlas|02#02",
+    "C:vampirebat|atlas|03#01",
+    "C:vampirebat|atlas|03#03",
+    "V:atlas_kill_vampirebat_01_hero_3d",
+    "V:atlas_kill_vampirebat_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 1,
+   "weight": 2,
+   "zh": "被他误会成贪财的警探，耐心解释。坦白说背着宝书是因为只信自己，也关心他后不后悔替镇尼办事。",
+   "ev": [
+    "C:atlas|mirage|01#02",
+    "C:atlas|mirage|01#04",
+    "C:atlas|mirage|02#04",
+    "C:atlas|mirage|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 2,
+   "weight": 4,
+   "zh": "牌友，周日牌局常碰面。欠他们50块，答应仪式后结清，打倒他们还惦记着去耶洗别请客赔罪。",
+   "ev": [
+    "C:atlas|krill|02#02",
+    "C:atlas|krill|02#04",
+    "V:atlas_kill_krill_01_hero_3d",
+    "V:atlas_kill_krill_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 1,
+   "weight": 3,
+   "zh": "去过她父母的书店，觉得她是个好孩子，但就是不让她碰宝书。嘴上说达西是个废物，其实连人家全名都记得。",
+   "ev": [
+    "C:bookworm|atlas|01#02",
+    "C:bookworm|atlas|01#04",
+    "C:bookworm|atlas|02#02",
+    "C:bookworm|atlas|02#04",
+    "C:bookworm|atlas|03#05",
+    "V:atlas_kill_bookworm_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -2,
+   "weight": 4,
+   "zh": "一直防着她盯宝书的眼神，警告她敢碰就等着瞧。他还在查悖论组织，被她要求收手。",
+   "ev": [
+    "C:atlas|chrono|01#01",
+    "C:atlas|chrono|01#03",
+    "C:atlas|chrono|02#06",
+    "C:atlas|chrono|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 1,
+   "weight": 4,
+   "zh": "知道TA的真实身份，想跟TA谈谈父亲的事，被一口回绝。他说害怕也没关系，劝TA带上箱子离开这座城市。",
+   "ev": [
+    "C:atlas|synth|01#03",
+    "C:atlas|synth|02#01",
+    "C:atlas|synth|02#03",
+    "C:atlas|synth|03#01",
+    "C:atlas|synth|03#03",
+    "V:atlas_kill_synth_03_hero_3d",
+    "V:atlas_kill_synth_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ratking",
+   "score": -1,
+   "weight": 4,
+   "zh": "以前闯过他的下水道，被警告不许再来。不认他这个国王，但承认他很能打。",
+   "ev": [
+    "C:ratking|atlas|03#01",
+    "C:ratking|atlas|03#05",
+    "V:atlas_kill_ratking_02_hero_3d",
+    "V:atlas_kill_ratking_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 1,
+   "weight": 2,
+   "zh": "答应尽量保护它，以为它是走丢的孩子，想送它回家。被它说梦想太蠢，也只是苦笑。",
+   "ev": [
+    "C:familiar|atlas|01#06",
+    "C:familiar|atlas|02#01",
+    "C:familiar|atlas|02#03",
+    "C:familiar|atlas|03#02",
+    "C:familiar|atlas|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -2,
+   "weight": 3,
+   "zh": "以为他也想抢宝书。不听死刑犯的劝告，质问他干了什么才进永寂黑渊，说他这种人就该烂在里面。",
+   "ev": [
+    "C:atlas|gigawatt|01#04",
+    "C:atlas|gigawatt|02#02",
+    "C:atlas|gigawatt|03#01",
+    "C:atlas|gigawatt|03#03",
+    "V:atlas_kill_gigawatt_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 1,
+   "weight": 2,
+   "zh": "没想到协会会收他这种人，打听他怎么进去的。佩服他抗打，配合起来也顺手。",
+   "ev": [
+    "C:atlas|shiv|01#01",
+    "C:atlas|shiv|01#03",
+    "C:atlas|shiv|03#02",
+    "V:atlas_ally_shiv_unkillable_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": 2,
+   "weight": 4,
+   "zh": "老交情，叫她莉拉，她叫他Abe。她提议再干点荒唐事，他说怕不是个好主意。知道她酗酒，也知道她清醒时有多厉害。",
+   "ev": [
+    "C:werewolf|atlas|01#02",
+    "C:werewolf|atlas|01#04",
+    "C:werewolf|atlas|01#06",
+    "C:werewolf|atlas|02#01",
+    "V:atlas_kill_werewolf_02_hero_3d",
+    "V:atlas_kill_werewolf_05_hero_3d",
+    "V:atlas_ping_see_werewolf_02_ping_2d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chessmaster",
+   "score": 0,
+   "weight": 1,
+   "zh": "只当他是中央公园下棋的，叫他回去下棋。所罗门倒很关心他，说能帮他安排欧洲度假。",
+   "ev": [
+    "V:atlas_kill_chessmaster_02_hero_3d",
+    "V:atlas_kill_chessmaster_05_hero_3d",
+    "C:chessmaster|atlas|03#01",
+    "C:chessmaster|atlas|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": -1,
+   "weight": 3,
+   "zh": "起初还想护着他。后来发现他像是知道宝书的底细却不肯说，直说这人让他发毛。",
+   "ev": [
+    "C:doorman|atlas|01#02",
+    "C:doorman|atlas|01#03",
+    "C:doorman|atlas|02#01",
+    "V:atlas_kill_doorman_02_hero_3d",
+    "V:atlas_kill_doorman_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -1,
+   "weight": 4,
+   "zh": "又高兴又失望地重逢。放不下褐石屋那件事，觉得跟这种人讲不通道理，也绝不把宝书交给梵蒂冈。",
+   "ev": [
+    "C:priest|atlas|01#02",
+    "C:priest|atlas|01#04",
+    "C:priest|atlas|03#03",
+    "C:priest|atlas|03#05",
+    "C:priest|atlas|03#07",
+    "V:atlas_kill_priest_04_hero_3d",
+    "V:atlas_kill_priest_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 1,
+   "weight": 3,
+   "zh": "答应仪式之后帮他查身世，条件是先一起召唤守护神。",
+   "ev": [
+    "C:frank|atlas|01#03",
+    "C:frank|atlas|01#04",
+    "C:frank|atlas|03#01",
+    "C:frank|atlas|03#02",
+    "V:atlas_kill_frank_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 1,
+   "weight": 2,
+   "zh": "看她光脚，问要不要给她买双鞋。认为她的愤怒有道理，做法不对。",
+   "ev": [
+    "C:atlas|hornet|01#01",
+    "C:atlas|hornet|01#03",
+    "V:atlas_kill_hornet_04_hero_3d",
+    "V:atlas_kill_hornet_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": 0,
+   "weight": 1,
+   "zh": "把她当学生，劝她好好上课，今天不该离开画室。",
+   "ev": [
+    "V:atlas_kill_artist_02_hero_3d",
+    "V:atlas_kill_artist_05_hero_3d",
+    "C:artist|atlas|01#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 1,
+   "weight": 1,
+   "zh": "起初以为它在挑衅，后来发现大家都是揍人的，它当场宣布两人是一家人。",
+   "ev": [
+    "C:atlas|viscous|01#02",
+    "C:atlas|viscous|01#04",
+    "C:atlas|viscous|02#03",
+    "C:atlas|viscous|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": 0,
+   "weight": 3,
+   "zh": "见面先问谁把她放出来的，再声明不给钱，最后还是答应事后一起喝酒。防着她把宝书拿去倒卖。",
+   "ev": [
+    "C:viper|atlas|01#01",
+    "C:viper|atlas|02#02",
+    "C:viper|atlas|03#02",
+    "C:viper|atlas|03#04",
+    "V:atlas_kill_viper_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": -1,
+   "weight": 3,
+   "zh": "被他追问为什么带着宝书，只好说总不能随便乱扔。笑他活在非黑即白的世界里，但佩服他的胆量。",
+   "ev": [
+    "C:atlas|warden|01#04",
+    "C:atlas|warden|01#06",
+    "C:atlas|warden|03#02",
+    "C:atlas|warden|03#04",
+    "C:atlas|warden|03#06",
+    "V:atlas_kill_warden_01_hero_3d",
+    "V:atlas_ally_warden_big_ult_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": 1,
+   "weight": 4,
+   "zh": "周日牌局的老熟人。她劝他把书卖了过日子，他说做不到。两人拿谁杀得多赌了50块。",
+   "ev": [
+    "C:atlas|wraith|01#02",
+    "C:atlas|wraith|01#04",
+    "C:atlas|wraith|01#06",
+    "C:atlas|wraith|02#04",
+    "C:atlas|wraith|03#03",
+    "V:atlas_kill_wraith_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -1,
+   "weight": 3,
+   "zh": "为她哥哥的事难过，但说宝书帮不了她，想拿书就先跨过他的尸体。还放话要终结第七月。",
+   "ev": [
+    "V:atlas_kill_yamato_01_hero_3d",
+    "V:atlas_kill_yamato_03_hero_3d",
+    "V:atlas_kill_yamato_04_hero_3d",
+    "C:yamato|atlas|02#02",
+    "C:yamato|atlas|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "deadpack",
+   "score": -1,
+   "weight": 1,
+   "zh": "把他当成菲尔法克斯的玩具，说公司得换个新的了。",
+   "ev": [
+    "V:atlas_kill_deadpack_05_hero_3d",
+    "V:atlas_kill_deadpack_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": 0,
+   "weight": 1,
+   "zh": "看着他们俩，感叹自己为什么不结婚；说年纪大了，不吃魔术这一套。",
+   "ev": [
+    "V:atlas_kill_magician_03_hero_3d",
+    "V:atlas_kill_magician_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nurse",
+   "score": -2,
+   "weight": 2,
+   "zh": "觉得她来自什么诡异医院，不想受她照顾，更不愿想象她照看孩子。",
+   "ev": [
+    "V:atlas_kill_nurse_02_hero_3d",
+    "V:atlas_kill_nurse_03_hero_3d",
+    "V:atlas_kill_nurse_04_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "atlas",
+   "b": "npc:tome",
+   "type": "know",
+   "dir": "both",
+   "weight": 5,
+   "zh": "宝书的看守人。他想毁掉它，打架又得靠它，两边谁也不服谁：书想飞走，他死死拽着。",
+   "ev": [
+    "L:atlas::found The Tome sitting on his desk",
+    "V:atlas_upgrade_power4_06_hero_3d",
+    "V:atlas_upgrade_power4_05_hero_3d",
+    "C:atlas|dynamo|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_tome_sender",
+   "b": "atlas",
+   "type": "pact",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "有人把宝书放到他桌上，留字条托他别让“他们”拿到。至今不知道是谁。",
+   "ev": [
+    "L:atlas::No instruction was left for him save for a brief note scrawled in onyx blood",
+    "L:atlas::Don't let them have it"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_tome_hunters",
+   "b": "atlas",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "一伙身份不明的人冲着宝书来：闯他的家、翻他的办公室、炸他的车。",
+   "ev": [
+    "L:atlas::his home has been broken into, his office tossed on 3 different occasions, and his car firebombed",
+    "V:atlas_unselect_06_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "npc:tome",
+   "b": "npc:oathkeeper",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "视觉小说里守护神亲口说，很久以前有人用宝书召唤出了守誓者。",
+   "ev": [
+    "N:oath::Long ago, the Tome was used to conjure Oathkeeper."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "atlas",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "在一栋褐石屋里共过事，因为该救多少人闹出分歧，至今没解开。诛邪者仍说他是个好人，也想要走宝书。",
+   "ev": [
+    "C:priest|atlas|03#01",
+    "C:priest|atlas|03#04",
+    "C:priest|atlas|03#05",
+    "C:priest|atlas|03#06",
+    "C:priest|atlas|03#08",
+    "V:priest_kill_atlas_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chrono",
+   "b": "atlas",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "悖论想把宝书弄到手，也不许他再查组织的事；他警告她别碰自己的东西。",
+   "ev": [
+    "C:atlas|chrono|01#01",
+    "C:atlas|chrono|01#03",
+    "C:atlas|chrono|02#05",
+    "V:chrono_kill_atlas_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "atlas",
+   "b": "inferno",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "耶洗别的熟客和酒保，彼此下手都会内疚。",
+   "ev": [
+    "C:atlas|inferno|01#01",
+    "C:atlas|inferno|01#02",
+    "C:atlas|inferno|03#01",
+    "C:atlas|inferno|03#03",
+    "V:atlas_kill_inferno_04_hero_3d",
+    "V:inferno_kill_atlas_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "atlas",
+   "b": "werewolf",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "多年老交情，互叫Abe和莉拉。以前一起干过不少荒唐事，她还想约他重温。",
+   "ev": [
+    "C:werewolf|atlas|01#01",
+    "C:werewolf|atlas|01#02",
+    "C:werewolf|atlas|01#03",
+    "C:werewolf|atlas|01#04",
+    "V:werewolf_kill_atlas_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "atlas",
+   "b": "wraith",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "他是灵魅周日牌局的常客。她劝他甩掉宝书，把日子过回来。",
+   "ev": [
+    "C:atlas|wraith|01#01",
+    "C:atlas|wraith|01#03",
+    "C:atlas|wraith|01#05",
+    "V:atlas_kill_wraith_04_hero_3d",
+    "V:wraith_kill_atlas_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "atlas",
+   "b": "krill",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "牌友。他欠他们50块，他们又欠灵魅的钱，说好仪式后结清。",
+   "ev": [
+    "C:atlas|krill|02#01",
+    "C:atlas|krill|02#02",
+    "C:atlas|krill|02#03",
+    "C:atlas|krill|02#04",
+    "V:atlas_kill_krill_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "atlas",
+   "b": "unicorn",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "老朋友，连她那帮杂耍班同伴的近况也清楚。",
+   "ev": [
+    "C:unicorn|atlas|01#01",
+    "C:unicorn|atlas|01#03",
+    "C:unicorn|atlas|01#05",
+    "C:unicorn|atlas|02#05",
+    "C:unicorn|atlas|02#06",
+    "V:atlas_kill_unicorn_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "atlas",
+   "b": "npc:lenny",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "认识木头人莱尼，说他当初就不该借那笔赌债。",
+   "ev": [
+    "C:unicorn|atlas|01#01",
+    "C:unicorn|atlas|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "atlas",
+   "b": "synth",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "他知道口袋的真实身份和家里的事，想帮忙，口袋不领情。",
+   "ev": [
+    "V:atlas_kill_synth_05_hero_3d",
+    "C:atlas|synth|02#01",
+    "C:atlas|synth|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "atlas",
+   "b": "bookworm",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "为查宝书去过她父母的书店，还托她父亲叮嘱她别碰这本书。",
+   "ev": [
+    "C:bookworm|atlas|02#01",
+    "C:bookworm|atlas|02#02",
+    "C:bookworm|atlas|02#04",
+    "V:atlas_kill_bookworm_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "atlas",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "鼠王禁止他再踏进下水道，这次嘴上放他一马，说会盯着他。",
+   "ev": [
+    "C:ratking|atlas|03#01",
+    "C:ratking|atlas|03#03",
+    "C:ratking|atlas|03#05",
+    "V:ratking_kill_atlas_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:lich",
+   "b": "npc:tome",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "格瑞墓的导师要这本宝书，格瑞墓替她来抢。",
+   "ev": [
+    "V:necro_kill_atlas_03_hero_3d",
+    "V:necro_kill_atlas_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "necro",
+   "b": "atlas",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "替导师讨要宝书，说他在摆弄自己不懂的力量。",
+   "ev": [
+    "V:necro_kill_atlas_01_hero_3d",
+    "V:necro_kill_atlas_03_hero_3d",
+    "V:necro_kill_atlas_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "atlas",
+   "type": "ally",
+   "dir": "both",
+   "weight": 4,
+   "zh": "视觉小说一条分支里两人联手召唤守护神，把守誓者封进宝书，亚伯兰带着书搬进她家。游戏里也录了对应的台词。",
+   "ev": [
+    "N:oath::The plan was to destroy the Tome with Oathkeeper inside it!",
+    "N:oath::The guest room is down the hall.",
+    "V:atlas_kill_ghost_vn_01_hero_3d",
+    "V:atlas_kill_ghost_vn_03_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "org:osic",
+   "b": "atlas",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "岚梦替OSIC招揽过他，看中他会在意踹的是谁家的门。他婉拒了。",
+   "ev": [
+    "C:atlas|haze|02#01",
+    "C:atlas|haze|02#02",
+    "C:atlas|haze|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "atlas",
+   "b": "frank",
+   "type": "pact",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "答应帮维克多查身世，前提是先一起召唤守护神。",
+   "ev": [
+    "C:frank|atlas|01#03",
+    "C:frank|atlas|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "warden",
+   "b": "npc:tome",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "认为宝书必须销毁。亚伯兰说他也正想这么干。",
+   "ev": [
+    "V:warden_kill_atlas_03_hero_3d",
+    "C:atlas|warden|01#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "yamato",
+   "b": "atlas",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "亚伯兰认定大和想用宝书救哥哥，说这书帮不了她。大和自己没有明说要书。",
+   "ev": [
+    "V:atlas_kill_yamato_03_hero_3d",
+    "V:atlas_kill_yamato_04_hero_3d",
+    "C:yamato|atlas|02#01",
+    "C:yamato|atlas|02#03"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "atlas",
+   "b": "org:fairfax",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "看不惯菲尔法克斯实业，打倒他们的怪物后放话：叫菲尔法克斯见鬼去吧。",
+   "ev": [
+    "V:atlas_kill_wrecker_05_hero_3d",
+    "V:atlas_kill_deadpack_05_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "tome",
+   "en": "The Tome",
+   "zh": "宝书",
+   "who_zh": "来历不明的邪书，能吸走人的生命，还老想飞走。视觉小说里说它很久以前召唤过守誓者。",
+   "ev": [
+    "L:atlas::found The Tome sitting on his desk",
+    "C:necro|atlas|01#02",
+    "C:atlas|mirage|02#01",
+    "N:oath::Long ago, the Tome was used to conjure Oathkeeper."
+   ]
+  },
+  {
+   "id": "new_tome_sender",
+   "en": "Unknown sender of the Tome",
+   "zh": "送书的神秘人",
+   "who_zh": "把宝书放到他桌上，留下一张黑血字条的人，身份不明。",
+   "ev": [
+    "L:atlas::a brief note scrawled in onyx blood"
+   ]
+  },
+  {
+   "id": "new_tome_hunters",
+   "en": "Unknown Tome hunters",
+   "zh": "抢书的不明势力",
+   "who_zh": "字条里的“他们”，闯他的家、炸他的车，身份不明。",
+   "ev": [
+    "L:atlas::Don't let them have it",
+    "L:atlas::his car firebombed"
+   ]
+  },
+  {
+   "id": "lenny",
+   "en": "Blockhead Lenny",
+   "zh": "木头人莱尼",
+   "who_zh": "赛凌的同伴，欠了赌债。亚伯兰认识他，也为他发愁。",
+   "ev": [
+    "C:unicorn|atlas|01#01",
+    "C:unicorn|atlas|01#03"
+   ]
+  },
+  {
+   "id": "lich",
+   "en": "The Lich",
+   "zh": "巫妖",
+   "who_zh": "格瑞墓的导师，点名要宝书。",
+   "ev": [
+    "V:necro_kill_atlas_03_hero_3d"
+   ]
+  },
+  {
+   "id": "new_paige_father",
+   "en": "Paige's father",
+   "zh": "佩吉的父亲",
+   "who_zh": "珍本书店Little Alexandria的老板。亚伯兰找他打听过宝书，还请他管住女儿。",
+   "ev": [
+    "C:bookworm|atlas|02#01",
+    "C:bookworm|atlas|02#02",
+    "C:bookworm|atlas|02#04",
+    "V:atlas_kill_bookworm_01_hero_3d"
+   ]
+  },
+  {
+   "id": "dealer",
+   "en": "Curiosity Dealer",
+   "zh": "奇物商人",
+   "who_zh": "也打过宝书的主意，问他卖不卖。",
+   "ev": [
+    "V:shopkeeper_hotdog_t4_atlas_03_shopkeeper"
+   ]
+  },
+  {
+   "id": "oathkeeper",
+   "en": "Oathkeeper",
+   "zh": "守誓者",
+   "who_zh": "盖斯特夫人手臂里的恶灵。视觉小说里他查出这恶灵和宝书有关。",
+   "ev": [
+    "N:oath::I think it's safe to assume Oathkeeper and the Tome are connected."
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:atlas_select_01_hero_3d",
+   "zh": "放心，这案子我接了。"
+  },
+  {
+   "ev": "V:atlas_select_09_hero_3d",
+   "zh": "我早晚有一天会死……但不会是今天。"
+  },
+  {
+   "ev": "V:atlas_upgrade_power4_06_hero_3d",
+   "zh": "听好了，书……你得给我干活……"
+  },
+  {
+   "ev": "C:atlas|dynamo|03#02",
+   "zh": "教授，要是一切顺利，到时候就没有什么宝书给你看了。"
+  },
+  {
+   "ev": "C:werewolf|atlas|01#06",
+   "zh": "我一直很无聊，你没发现，是因为我长得太帅了。"
+  },
+  {
+   "ev": "V:atlas_win_late_05_hero_3d",
+   "zh": "看来，相信别人也没那么糟。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "宝书挂在名牌一角，时不时扑腾着要飞走，被一只蓝色大手拽回来。点它一下就猛地往上蹿。",
+   "ev": [
+    "V:atlas_upgrade_power4_05_hero_3d",
+    "V:atlas_upgrade_power4_07_hero_3d"
+   ]
+  },
+  {
+   "zh": "一张黑血写的字条：“别让他们拿到它。”悬停时墨迹慢慢渗开。",
+   "ev": [
+    "L:atlas::a brief note scrawled in onyx blood",
+    "L:atlas::Don't let them have it"
+   ]
+  },
+  {
+   "zh": "名牌做成侦探社的毛玻璃门，上面有三道撬痕和一块烧焦的边，对应办公室被翻三次、车被炸。",
+   "ev": [
+    "L:atlas::his office tossed on 3 different occasions, and his car firebombed"
+   ]
+  },
+  {
+   "zh": "一杯威士忌。和炽焱、西尔芙、蝰邪的连线高亮时自动倒满。",
+   "ev": [
+    "V:werewolf_kill_atlas_05_hero_3d",
+    "V:viper_kill_atlas_05_hero_3d",
+    "V:shopkeeper_hotdog_seasonal_t4_atlas_02_shopkeeper"
+   ]
+  },
+  {
+   "zh": "两张50块的欠条：一张欠莫克双雄，一张是和灵魅赌谁杀得多。",
+   "ev": [
+    "C:atlas|krill|02#02",
+    "C:atlas|wraith|02#04"
+   ]
+  },
+  {
+   "zh": "谁叫它“书”，旁边就弹出一行更正：“是宝书。”",
+   "ev": [
+    "C:punkgoat|atlas|03#02",
+    "C:werewolf|atlas|02#03"
+   ]
+  },
+  {
+   "zh": "案情板：想要宝书的人（悖论、格瑞墓、盖斯特夫人、诛邪者）用红线钉在名牌后面，悬停时红线依次绷紧。",
+   "ev": [
+    "V:chrono_kill_atlas_03_hero_3d",
+    "V:necro_kill_atlas_02_hero_3d",
+    "V:ghost_kill_atlas_03_hero_3d",
+    "V:priest_kill_atlas_05_hero_3d"
+   ]
+  },
+  {
+   "zh": "衣袋里露出半本《傲慢与偏见》，悬停冒出一句：“菲茨威廉是个废物。”",
+   "ev": [
+    "C:bookworm|atlas|03#03",
+    "C:bookworm|atlas|03#05"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki说他“很可能生在伊克斯亚”。台词只能证明他是伊克斯亚人、会说当地语言，没有交代出生地。",
+  "wiki说他的侦探社叫“Abrams Investigations”并有一句口号，依据是视觉小说里名片的图片，文字稿和语音里没有，未采用。",
+  "wiki说车被炸后他只能坐公交，依据是雷姆的一句梦话（V:familiar_sleepy_use_power_atlas_ability_3d），证据偏弱，未采用。",
+  "wiki说他和莫克双雄以前共事过。原句“没想到今天会和你们俩一起干活”看不出这层意思，只能确定是牌友。",
+  "wiki说他知道赛凌真是独角兽。原对话（C:unicorn|atlas|02#03）也可能只是拿她的艺名开玩笑。"
+ ],
+ "open_questions": [
+  "宝书是谁送的、“他们”是谁，官方都没有答案。所罗门说送书的人做对了，门侍也像知道内情，但都没点名。",
+  "褐石屋里到底发生了什么，只有这一段对话提到，细节不明。",
+  "宝书不等于“阿努比斯之书”（The Tome of Anubis）：悖论说那本已在自己手里（C:fencer|chrono|03#05），同时又向亚伯兰讨要宝书。两者有没有关系没有说明。",
+  "视觉小说《守誓者的束缚》尚未正式上线，他和盖斯特夫人联手只是九个结局中的一条分支。游戏文件里有三句对应台词（atlas_kill_ghost_vn_01到03）。",
+  "柒说“我很享受我们之间的较量”，可两人对话里又说从没见过，指什么不清楚。",
+  "灰爪对他说的是“step daughter”（继女），按灰爪的背景故事应为儿媳，像是口误，档案按儿媳写。",
+  "他和西尔芙以前是不是恋人，台词只说“为了旧日情分干点荒唐事”，没有明说。",
+  "和沃督、婆婆、鼠王、所罗门、阿紫的对话缺了几行（官方文本没收录），这几条态度只能看个大概。"
+ ]
+}

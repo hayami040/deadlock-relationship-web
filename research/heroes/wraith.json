@@ -1,0 +1,1138 @@
+{
+ "code": "wraith",
+ "real_name": null,
+ "identity_zh": "纽约地下赌场的老板，靠贿赂和把柄横着走",
+ "life": [
+  {
+   "zh": "家底是自己挣的，不是谁传给她的。她拿这话呛过盖斯特夫人。",
+   "ev": [
+    "C:ghost|wraith|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "早年和炽焱一起混过江湖，后来他金盆洗手去当酒保，她留了下来。",
+   "ev": [
+    "V:wraith_ally_inferno_burns_down_objective_01_hero_3d",
+    "V:wraith_kill_inferno_01_hero_3d",
+    "C:inferno|krill|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "把赌场做成了纽约赌博业的顶梁柱。人人都知道她干什么，但靠贿赂、敲诈和勒索，法律拿她没办法。",
+   "ev": [
+    "L:wraith::The cornerstone of the New York gambling scene",
+    "L:wraith::thanks to a non-trivial amount of bribes, shakedowns, and blackmail"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "生意红火，但源祖使者说她心里清楚墙正在往里收，辛苦攒下的一切都受着威胁。",
+   "ev": [
+    "V:patron_female_ally_wraith_start_01_announcer",
+    "V:patron_female_ally_wraith_start_03_announcer"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "先跟人交朋友，再陪他赌球，等他赔不起了就拿着他的欠条。这套路她当着比利的面讲得一清二楚。",
+   "ev": [
+    "C:punkgoat|wraith|03#09"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "开赌场，也做牌局、掷骰子和体育盘口。亚伯兰、莫克双雄、炽焱、西尔芙、奇物商人都是她的牌友或客人。",
+   "ev": [
+    "V:wraith_unselect_10_hero_3d",
+    "V:atlas_kill_wraith_04_hero_3d",
+    "C:atlas|krill|02#03",
+    "V:inferno_kill_wraith_02_hero_3d",
+    "V:werewolf_kill_wraith_04_hero_3d",
+    "V:shopkeeper_hotdog_seasonal_t4_wraith_03_shopkeeper"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "常年给警察塞钱，管勒索叫“信息保管服务”，管收保护费叫“被我保护”。",
+   "ev": [
+    "V:wraith_kill_astro_01_hero_3d",
+    "V:shopkeeper_hotdog_seasonal_t4_wraith_02_shopkeeper",
+    "V:wraith_select_07_hero_3d",
+    "V:wraith_select_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "雇了青藤的妹妹索菲亚做事，青藤一直不知情，是蝰邪说漏的。在还没正式上线的青藤视觉小说里，索菲亚是替她管账。",
+   "ev": [
+    "C:viper|tengu|03#05",
+    "N:ivy::She's not playing, she's just helping with my books."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "赌熊坑的拳赛，常买比波普赢。听了门多萨的消息押劳什会放水，结果赔了一大笔。",
+   "ev": [
+    "C:lash|wraith|02#01",
+    "C:lash|wraith|01#01",
+    "C:lash|wraith|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "杀过人，手下也替她杀过人。格瑞墓替死者传话说没人恨她，她说因为自己公道。",
+   "ev": [
+    "C:dynamo|wraith|03#02",
+    "C:necro|wraith|03#02",
+    "C:necro|wraith|03#05",
+    "C:necro|wraith|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "手里有一份想除掉的人的名单，问薇妲愿不愿意收钱杀人。",
+   "ev": [
+    "C:hornet|wraith|01#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "似乎正在向市里申请赌场许可证，灵瓮说帮它跑腿也不会批得更快。",
+   "ev": [
+    "V:spirit_jar_holder_stalls_wraith_02_idol"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "motive": {
+  "zh": "向守护神要钱。她说许愿越简单越好，免得被钻空子。隐王使者看出她还有一层心思：既想让人怕，又想让人爱。",
+  "ev": [
+   "C:atlas|wraith|03#01",
+   "C:atlas|wraith|03#02",
+   "C:atlas|wraith|03#04",
+   "C:gigawatt|wraith|03#02",
+   "V:patron_male_ally_wraith_start_01_announcer"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "精明健谈，见谁都想攀交情或下注，赌性大，自认公道，翻脸收债时绝不手软。",
+  "ev": [
+   "C:haze|wraith|02#04",
+   "C:necro|wraith|03#06",
+   "V:wraith_select_04_hero_3d",
+   "V:wraith_select_08_hero_3d"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "wraith_org",
+   "role_zh": "老板",
+   "status": "leader",
+   "ev": [
+    "L:wraith::Wraith's organization is about as open a secret as it comes"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "atlas",
+   "score": 2,
+   "weight": 4,
+   "zh": "牌桌上的老朋友，叫他“亚伯”，劝他赶紧把那本破书卖了好好过日子，说他只是个抓了一手烂牌的人。",
+   "ev": [
+    "C:atlas|wraith|01#01",
+    "C:atlas|wraith|01#03",
+    "C:atlas|wraith|01#05",
+    "V:wraith_kill_atlas_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": 0,
+   "weight": 3,
+   "zh": "想通过阿波罗认识他父亲，被呛“先变成值得搭话的人”。嫌布莱克莫的孩子都一个样，也相信他有本事。",
+   "ev": [
+    "C:fencer|wraith|02#01",
+    "C:fencer|wraith|02#04",
+    "C:fencer|wraith|03#02",
+    "V:wraith_kill_fencer_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 1,
+   "weight": 3,
+   "zh": "下注常买他，还想招他干活，一听他只干正经活就算了。说他瞒着雪莉小姐是在骗自己。",
+   "ev": [
+    "C:lash|wraith|02#01",
+    "C:bebop|wraith|01#01",
+    "C:bebop|wraith|01#03",
+    "C:bebop|wraith|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 3,
+   "zh": "比利说她想当市长不像黑老大，早晚被第七月吃掉，她当场翻脸。平时爱逗他，说他那颗羊头是打赌输来的。",
+   "ev": [
+    "C:punkgoat|wraith|01#02",
+    "C:punkgoat|wraith|01#04",
+    "C:punkgoat|wraith|02#01",
+    "C:punkgoat|wraith|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 1,
+   "weight": 4,
+   "zh": "说自己提醒过赛凌的朋友莱尼。钱已经收回来了，仍愿意帮赛凌，因为帮她就是帮莱尼。成了对手就只剩一句“生意归生意”。",
+   "ev": [
+    "C:unicorn|wraith|01#01",
+    "C:unicorn|wraith|02#02",
+    "C:unicorn|wraith|02#03",
+    "V:wraith_kill_unicorn_03_hero_3d",
+    "V:wraith_kill_unicorn_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": 0,
+   "weight": 3,
+   "zh": "很想跟他赌杀人数，又怕他为了刷数字不肯收尾，只好作罢。坦白说自己已经够怕他了。",
+   "ev": [
+    "C:drifter|wraith|01#02",
+    "C:drifter|wraith|01#04",
+    "C:drifter|wraith|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 0,
+   "weight": 3,
+   "zh": "奇能警告她别占他学生的便宜，她回一句“好的老爸”。嘴上打趣，联手时很可靠。",
+   "ev": [
+    "C:dynamo|wraith|01#02",
+    "C:dynamo|wraith|01#04",
+    "C:dynamo|wraith|03#10"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 1,
+   "weight": 3,
+   "zh": "早就打听过格瑞墓，请她去问一个死掉的庄家把公寓备用钥匙藏哪了。欣赏她有胆，但庆幸索菲没跟她搅在一起。",
+   "ev": [
+    "C:necro|wraith|01#03",
+    "C:necro|wraith|01#09",
+    "V:wraith_kill_necro_02_hero_3d",
+    "V:wraith_kill_necro_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 1,
+   "weight": 2,
+   "zh": "听说过他是拜克斯特协会退下来的头号杀手，想知道是不是真的。对他家人的事表示遗憾，说这跟自己无关。",
+   "ev": [
+    "C:orion|wraith|02#03",
+    "V:wraith_kill_orion_02_hero_3d",
+    "V:wraith_kill_orion_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": -1,
+   "weight": 3,
+   "zh": "先确认岚梦不是冲自己来的才松口气。她怕的是惹上联邦探员以后生意难做。",
+   "ev": [
+    "C:haze|wraith|01#01",
+    "C:haze|wraith|01#03",
+    "V:wraith_kill_haze_02_hero_3d",
+    "V:wraith_kill_haze_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": -2,
+   "weight": 3,
+   "zh": "看不起乡下来的警长，说没被这种警察吓过。被劝趁早收手，她说你才是个笑话。",
+   "ev": [
+    "C:astro|wraith|01#04",
+    "C:astro|wraith|03#06",
+    "C:astro|wraith|03#08",
+    "V:wraith_kill_astro_01_hero_3d",
+    "V:wraith_kill_astro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 2,
+   "weight": 4,
+   "zh": "老搭档，叫他阿焱（老朋友才用的小名）。总想把他拉回道上，说他天生就该干这个，还认定他嘴硬、其实想她。",
+   "ev": [
+    "V:wraith_ally_inferno_burns_down_objective_01_hero_3d",
+    "V:wraith_ally_inferno_burns_down_objective_02_hero_3d",
+    "C:inferno|wraith|03#03",
+    "C:inferno|wraith|03#05",
+    "V:wraith_kill_inferno_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 0,
+   "weight": 3,
+   "zh": "谁让门多萨不好过她就喜欢谁，想跟青藤合作。被警告离东哈勒姆远点，说只是去看朋友；逼急了就放话把下一家店开到那里。",
+   "ev": [
+    "C:tengu|wraith|01#03",
+    "C:tengu|wraith|02#06",
+    "V:wraith_kill_tengu_03_hero_3d",
+    "V:wraith_ally_tengu_take_objective_with_teather_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 0,
+   "weight": 2,
+   "zh": "被说看不起人，她说那叫降低期望。觉得高尚的人总会害死别人。",
+   "ev": [
+    "C:kelvin|wraith|01#04",
+    "C:kelvin|wraith|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": 0,
+   "weight": 2,
+   "zh": "嫌她的钱是别人递到手里的。但聊起帽子和趁人动不了下手，两人很投机。",
+   "ev": [
+    "C:ghost|wraith|01#03",
+    "C:ghost|wraith|02#06",
+    "C:ghost|wraith|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -1,
+   "weight": 4,
+   "zh": "因为押他会放水，赔了一大笔，记恨到现在。老拿他输给比波普那一次戳他，说输一次就够当输家了。",
+   "ev": [
+    "C:lash|wraith|01#03",
+    "C:lash|wraith|02#02",
+    "C:lash|wraith|02#04",
+    "C:lash|wraith|03#02",
+    "V:wraith_enemy_lash_mid_air_kill_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 1,
+   "weight": 2,
+   "zh": "想托麦金妮引见菲尔法克斯，说错话叫她“菲尔法克斯养的天才”，立刻认错。爱拿她的炮台打赌。",
+   "ev": [
+    "C:forge|wraith|01#01",
+    "C:forge|wraith|01#03",
+    "C:forge|wraith|01#05",
+    "C:forge|wraith|02#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": 1,
+   "weight": 3,
+   "zh": "米娜说自己有钱，用不着她。她搬出时装编辑和模特的人脉，三两句就把人变成了朋友。",
+   "ev": [
+    "C:vampirebat|wraith|01#03",
+    "C:vampirebat|wraith|01#07",
+    "C:vampirebat|wraith|01#09"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 2,
+   "weight": 4,
+   "zh": "真朋友，又是欠她钱的人。用欠条把他们叫来参加仪式，还说“这么多人里我选了你们”。对莫的喜欢是真的。",
+   "ev": [
+    "C:krill|wraith|01#03",
+    "C:krill|wraith|03#04",
+    "V:wraith_kill_krill_02_hero_3d",
+    "V:wraith_kill_krill_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": 2,
+   "weight": 3,
+   "zh": "欣赏悖论不光要赢，还要赢得有派头。一直等着悖论组织下一场展会。",
+   "ev": [
+    "C:chrono|wraith|02#01",
+    "C:chrono|wraith|03#01",
+    "C:chrono|wraith|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 1,
+   "weight": 2,
+   "zh": "想招口袋事后给自己干活。觉得小孩子该在台球厅混日子，不该来挨枪子。",
+   "ev": [
+    "C:synth|wraith|01#01",
+    "V:wraith_kill_synth_02_hero_3d",
+    "V:wraith_ally_synth_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 2,
+   "weight": 3,
+   "zh": "答应雷姆，只要他保住她的命，帽子就归他，还说自己说话算话。",
+   "ev": [
+    "C:familiar|wraith|02#02",
+    "C:familiar|wraith|02#04",
+    "C:familiar|wraith|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -1,
+   "weight": 3,
+   "zh": "出五十块想把他的帽子改成轮盘，算准他在逃亡、手头紧。敌对时说“谁也别想吓唬我的朋友”。",
+   "ev": [
+    "C:gigawatt|wraith|01#01",
+    "C:gigawatt|wraith|01#03",
+    "V:wraith_kill_gigawatt_04_hero_3d",
+    "V:wraith_kill_gigawatt_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 1,
+   "weight": 3,
+   "zh": "觉得她替自己报仇杀人太可惜，想让她收钱杀人，名单都备好了。",
+   "ev": [
+    "C:hornet|wraith|01#05",
+    "C:hornet|wraith|01#07",
+    "V:wraith_kill_hornet_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -1,
+   "weight": 4,
+   "zh": "不肯雇蝰邪，因为她打过自己一间牌室的主意，想抢没抢成。答应一起完成仪式就算扯平，转头蝰邪又开口借一千块。",
+   "ev": [
+    "C:viper|wraith|02#02",
+    "C:viper|wraith|02#04",
+    "C:viper|wraith|03#03",
+    "C:viper|wraith|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -1,
+   "weight": 4,
+   "zh": "想跟第七月讲和、事后合作，被大和当面拒绝。不怕她，也不向第七月低头，打倒她时说“我们本可以做朋友”。",
+   "ev": [
+    "C:yamato|wraith|02#03",
+    "C:yamato|wraith|03#04",
+    "V:wraith_kill_yamato_02_hero_3d",
+    "V:wraith_kill_yamato_04_hero_3d",
+    "V:wraith_kill_yamato_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": 0,
+   "weight": 3,
+   "zh": "以为跟卡厉可有约在先，还讲究一点同行礼数，杀她时怪她先毁约。",
+   "ev": [
+    "V:wraith_kill_nano_02_hero_3d",
+    "V:wraith_kill_nano_03_hero_3d",
+    "V:wraith_ally_nano_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "shiv",
+   "score": 1,
+   "weight": 2,
+   "zh": "夸他身手好、长得俊，还想打听他的发型师是谁。同时不许拜克斯特协会挡她的路。",
+   "ev": [
+    "V:wraith_kill_shiv_02_hero_3d",
+    "V:wraith_kill_shiv_03_hero_3d",
+    "V:wraith_kill_shiv_05_hero_3d",
+    "V:wraith_ally_shiv_multikill_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": 0,
+   "weight": 3,
+   "zh": "直接叫她莉拉，让她把自己收拾利索。也提醒她别打主意，自己不是她的悬赏对象。",
+   "ev": [
+    "V:wraith_kill_werewolf_01_hero_3d",
+    "V:wraith_kill_werewolf_04_hero_3d",
+    "V:wraith_kill_werewolf_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 1,
+   "weight": 1,
+   "zh": "觉得他傻得有点可爱，开枪打一团黏液还会内疚。",
+   "ev": [
+    "V:wraith_kill_viscous_01_hero_3d",
+    "V:wraith_kill_viscous_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": -1,
+   "weight": 2,
+   "zh": "说没有什么比有信念的男人更可怕，她不喜欢狂热分子。",
+   "ev": [
+    "V:wraith_kill_warden_01_hero_3d",
+    "V:wraith_kill_warden_02_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "wraith",
+   "b": "krill",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "他们当着她的面说，能算她的朋友是荣幸，她说彼此彼此。",
+   "ev": [
+    "C:krill|wraith|03#03",
+    "C:krill|wraith|03#04",
+    "V:wraith_kill_krill_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "wraith",
+   "type": "pact",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "莫克双雄打牌欠她钱，她拿欠条把他们“征召”进仪式。",
+   "ev": [
+    "C:krill|wraith|01#02",
+    "C:krill|wraith|01#03",
+    "C:atlas|krill|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "wraith",
+   "b": "inferno",
+   "type": "work",
+   "dir": "both",
+   "weight": 4,
+   "zh": "以前一起做事的搭档。灵魅想拉他回来，炽焱躲着她，怕自己会答应。",
+   "ev": [
+    "V:wraith_ally_inferno_burns_down_objective_01_hero_3d",
+    "C:inferno|krill|01#02",
+    "C:inferno|krill|01#04",
+    "V:wraith_kill_inferno_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "wraith",
+   "b": "atlas",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "亚伯兰是她牌局的常客，周日有牌局。两人还当场赌五十块比谁杀得多。",
+   "ev": [
+    "C:atlas|wraith|01#01",
+    "C:atlas|wraith|02#04",
+    "V:atlas_kill_wraith_04_hero_3d",
+    "V:wraith_kill_atlas_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:lenny",
+   "b": "wraith",
+   "type": "pact",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "莱尼欠了赌债，卖掉部分灵魂来还。赛凌说钱她已经拿到了，她说自己提醒过莱尼。",
+   "ev": [
+    "C:unicorn|wraith|01#01",
+    "C:unicorn|wraith|02#02",
+    "C:unicorn|atlas|01#03",
+    "L:unicorn::sold part of their soul in order to cover a gambling debt"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "wraith",
+   "b": "unicorn",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "赛凌为了替莱尼赎回灵魂才参加仪式，这笔赌债牵着灵魅。两人还能好好说话，灵魅托她向铁德问好。",
+   "ev": [
+    "C:unicorn|wraith|02#02",
+    "C:unicorn|wraith|02#03",
+    "C:unicorn|wraith|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "viper",
+   "b": "wraith",
+   "type": "pact",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "蝰邪欠她钱，还想抢她的牌室。她答应完成仪式后一笔勾销。",
+   "ev": [
+    "C:viper|wraith|02#03",
+    "C:viper|wraith|02#04",
+    "V:viper_kill_wraith_01_hero_3d",
+    "V:viper_select_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "wraith",
+   "b": "yamato",
+   "type": "rival",
+   "dir": "both",
+   "weight": 4,
+   "zh": "两个抢纽约的黑道头子。灵魅提议合作，大和说是你需要我；灵魅不许第七月在纽约站稳脚跟。",
+   "ev": [
+    "C:yamato|wraith|02#03",
+    "C:yamato|wraith|02#04",
+    "V:wraith_kill_yamato_01_hero_3d",
+    "V:wraith_kill_yamato_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "wraith",
+   "b": "npc:sophia",
+   "type": "work",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "索菲亚在她手下工作，瞒着姐姐青藤。未上线的青藤视觉小说里说是帮她记账，她出钱供索菲亚读大学。",
+   "ev": [
+    "C:viper|tengu|03#05",
+    "C:viper|tengu|03#06",
+    "N:ivy::financing a smart girl's dreams of higher education"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "wraith",
+   "b": "lash",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "门多萨说劳什会输，她照着下注，劳什偏偏赢了，害她赔了一大笔。",
+   "ev": [
+    "C:lash|wraith|01#01",
+    "C:lash|wraith|01#03",
+    "C:lash|wraith|01#04",
+    "V:lash_kill_wraith_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:mendoza",
+   "b": "wraith",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "她信了门多萨的消息，结果赔钱，谁整门多萨她就捧谁的场。蝰邪杀她时捎了句“门多萨向你问好”。",
+   "ev": [
+    "C:lash|wraith|01#01",
+    "C:tengu|wraith|01#03",
+    "V:viper_kill_wraith_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "wraith",
+   "b": "bebop",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她是比波普拳赛的老主顾，常买他赢，还想招他干活。",
+   "ev": [
+    "C:lash|wraith|02#01",
+    "C:bebop|wraith|01#01",
+    "C:bebop|wraith|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "tengu",
+   "b": "wraith",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "青藤发现她在东哈勒姆转悠，警告她别想接门多萨的盘子。",
+   "ev": [
+    "C:tengu|wraith|02#01",
+    "C:tengu|wraith|02#03",
+    "C:tengu|wraith|02#05",
+    "V:tengu_kill_wraith_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "wraith",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "哈雷黛劝她关掉赌场，否则墨菲会替她关。",
+   "ev": [
+    "C:astro|wraith|03#03",
+    "C:astro|wraith|03#07",
+    "C:astro|wraith|03#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "wraith",
+   "b": "org:nypd",
+   "type": "use",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "长期贿赂警察，让自己的生意没人查。",
+   "ev": [
+    "L:wraith::thanks to a non-trivial amount of bribes, shakedowns, and blackmail",
+    "V:wraith_kill_astro_01_hero_3d",
+    "V:shopkeeper_hotdog_seasonal_t4_wraith_02_shopkeeper"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "wraith",
+   "b": "vampirebat",
+   "type": "ally",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她拿时尚圈和名流的人脉打动米娜，两人说好做朋友。",
+   "ev": [
+    "C:vampirebat|wraith|01#07",
+    "C:vampirebat|wraith|01#08",
+    "C:vampirebat|wraith|01#09"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "wraith",
+   "b": "chrono",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "悖论办赃物展，她是盼着开门的客人，两人都欣赏对方赢得漂亮。",
+   "ev": [
+    "C:chrono|wraith|02#01",
+    "C:chrono|wraith|02#02",
+    "C:chrono|wraith|03#01",
+    "C:chrono|wraith|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "wraith",
+   "b": "necro",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她请格瑞墓去问死掉的庄家备用钥匙放哪，格瑞墓答应了。",
+   "ev": [
+    "C:necro|wraith|01#09",
+    "C:necro|wraith|01#10"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "wraith",
+   "b": "familiar",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "雷姆保她不死，她就把帽子送他，两人当场成交。",
+   "ev": [
+    "C:familiar|wraith|02#02",
+    "C:familiar|wraith|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "wraith",
+   "b": "nano",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "灵魅说两人有约在先，没说约定内容；卡厉可也说原以为能交上朋友。",
+   "ev": [
+    "V:wraith_kill_nano_03_hero_3d",
+    "V:nano_kill_wraith_02_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "werewolf",
+   "b": "wraith",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "西尔芙是她扑克局的牌友，还开玩笑说该给自己发工钱。",
+   "ev": [
+    "V:werewolf_kill_wraith_04_hero_3d",
+    "V:werewolf_kill_wraith_03_hero_3d",
+    "V:wraith_kill_werewolf_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "dynamo",
+   "b": "wraith",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "奇能听说有学生常去她的赌场，警告她敢占便宜就跟她没完。",
+   "ev": [
+    "C:dynamo|wraith|01#01",
+    "C:dynamo|wraith|01#03",
+    "V:dynamo_kill_wraith_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "wraith",
+   "type": "friend",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "门侍说她给小费大方，把她算作朋友。",
+   "ev": [
+    "V:doorman_kill_wraith_01_hero_3d",
+    "V:doorman_kill_wraith_02_hero_3d",
+    "V:doorman_kill_wraith_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "wraith",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "鼠王被她的赌场赶出来过，一直记仇。",
+   "ev": [
+    "V:ratking_kill_wraith_02_hero_3d",
+    "V:ratking_kill_wraith_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_spencer_fontaine",
+   "b": "wraith",
+   "type": "pact",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "阿波罗的同学，欠她钱。",
+   "ev": [
+    "C:fencer|wraith|01#03",
+    "C:fencer|wraith|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_jermaine",
+   "b": "wraith",
+   "type": "pact",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "排队很长的帽匠，她手里有他的欠条，所以不用等。",
+   "ev": [
+    "C:ghost|wraith|02#04",
+    "C:ghost|wraith|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_dutch",
+   "b": "wraith",
+   "type": "pact",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "赛凌的熟人，也欠她钱。赛凌说免了达奇的欠条就不揍她。",
+   "ev": [
+    "V:unicorn_kill_wraith_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:dealer",
+   "b": "wraith",
+   "type": "pact",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "奇物商人是她的牌友，过节时求她免一张欠条。",
+   "ev": [
+    "V:shopkeeper_hotdog_seasonal_t4_wraith_01_shopkeeper",
+    "V:shopkeeper_hotdog_seasonal_t4_wraith_03_shopkeeper",
+    "V:shopkeeper_hotdog_t4_wraith_01_shopkeeper"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "lenny",
+   "en": "Blockhead Lenny",
+   "zh": "木头人莱尼",
+   "who_zh": "赛凌的朋友，为还赌债卖掉部分灵魂。灵魅说提醒过他。",
+   "ev": [
+    "C:unicorn|wraith|01#01",
+    "C:unicorn|wraith|01#03"
+   ]
+  },
+  {
+   "id": "sophia",
+   "en": "Sophia Arroyo",
+   "zh": "索菲亚·阿若悠",
+   "who_zh": "青藤的妹妹，瞒着姐姐在灵魅手下做事。",
+   "ev": [
+    "C:viper|tengu|03#05",
+    "V:wraith_kill_necro_02_hero_3d"
+   ]
+  },
+  {
+   "id": "mendoza",
+   "en": "Mendoza",
+   "zh": "门多萨",
+   "who_zh": "跟她说劳什会放水，害她赔了钱。",
+   "ev": [
+    "C:lash|wraith|01#01",
+    "C:tengu|wraith|01#03"
+   ]
+  },
+  {
+   "id": "molenzo",
+   "en": "Molly Molenzo",
+   "zh": "莫莉·莫伦佐",
+   "who_zh": "灵魅打听过她在牢里被蝰邪捅的事，说她不是朋友。",
+   "ev": [
+    "C:viper|wraith|01#01",
+    "C:viper|wraith|01#03"
+   ]
+  },
+  {
+   "id": "new_spencer_fontaine",
+   "en": "Spencer Fontaine",
+   "zh": "斯潘塞·方丹",
+   "who_zh": "布莱克莫学院的学生，欠她钱。",
+   "ev": [
+    "C:fencer|wraith|01#03"
+   ]
+  },
+  {
+   "id": "new_jermaine",
+   "en": "Jermaine",
+   "zh": "杰梅因",
+   "who_zh": "给她做帽子的帽匠，手里有欠条，插了队。",
+   "ev": [
+    "C:ghost|wraith|02#04",
+    "C:ghost|wraith|02#06"
+   ]
+  },
+  {
+   "id": "new_dutch",
+   "en": "Dutch",
+   "zh": "达奇",
+   "who_zh": "赛凌替他求情，要灵魅免掉他的欠条。",
+   "ev": [
+    "V:unicorn_kill_wraith_02_hero_3d"
+   ]
+  },
+  {
+   "id": "dealer",
+   "en": "Curiosity Dealer",
+   "zh": "奇物商人",
+   "who_zh": "她的崇拜者兼牌友，也欠她钱，新年牌局问她还开不开。",
+   "ev": [
+    "V:shopkeeper_hotdog_t4_wraith_01_shopkeeper",
+    "V:shopkeeper_hotdog_seasonal_t4_wraith_01_shopkeeper",
+    "V:shopkeeper_hotdog_seasonal_t4_wraith_03_shopkeeper"
+   ]
+  },
+  {
+   "id": "mikhail",
+   "en": "Mikhail",
+   "zh": "米哈伊尔（阿波罗之父）",
+   "who_zh": "灵魅想见阿波罗的父亲，台词里没提名字，被阿波罗挡回去。",
+   "ev": [
+    "C:fencer|wraith|02#01",
+    "C:fencer|wraith|02#04"
+   ]
+  },
+  {
+   "id": "new_dead_bookie",
+   "en": "Her dead bookie",
+   "zh": "死掉的庄家",
+   "who_zh": "替她管赌账的人，死前没交代公寓备用钥匙放哪，她托格瑞墓去问。",
+   "ev": [
+    "C:necro|wraith|01#09"
+   ]
+  },
+  {
+   "id": "murphy",
+   "en": "Captain Murphy",
+   "zh": "墨菲警监",
+   "who_zh": "哈雷黛说他会来关掉灵魅的赌场，她不当回事。",
+   "ev": [
+    "C:astro|wraith|03#07",
+    "C:astro|wraith|03#08"
+   ]
+  },
+  {
+   "id": "ted",
+   "en": "Ted",
+   "zh": "铁德",
+   "who_zh": "赛凌的同事，灵魅认识他，让赛凌代问好。",
+   "ev": [
+    "C:unicorn|wraith|03#01",
+    "C:unicorn|wraith|03#05"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:wraith_select_01_hero_3d",
+   "zh": "谁要是觉得犯罪不划算，那只能说明他犯罪犯得烂透了。"
+  },
+  {
+   "ev": "V:wraith_select_07_hero_3d",
+   "zh": "“敲诈”多难听啊，我更喜欢叫“信息保管服务”。"
+  },
+  {
+   "ev": "V:wraith_select_08_hero_3d",
+   "zh": "所谓朋友，就是你勒索他的时候会觉得过意不去的熟人。"
+  },
+  {
+   "ev": "C:haze|wraith|02#04",
+   "zh": "我赌的就是这个。会紧张，才知道自己还活着。"
+  },
+  {
+   "ev": "C:necro|wraith|03#06",
+   "zh": "因为我公道。你公道待人，锤子落下来的时候，他们就知道怪不了别人，只能怪自己。"
+  },
+  {
+   "ev": "C:atlas|wraith|03#04",
+   "zh": "不，这叫想得聪明。许愿这种事越简单越好，省得让人钻空子。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "两条机械臂从名牌左右伸出来，一只洗牌一只端汤普森冲锋枪，她自己的手始终插在口袋里。悬停时机械手把牌拉成扇形飞出去。",
+   "ev": [
+    "C:familiar|wraith|01#04",
+    "V:familiar_kill_wraith_02_hero_3d",
+    "V:spirit_jar_holder_stalls_wraith_03_idol"
+   ]
+  },
+  {
+   "zh": "一叠写着人名的欠条：莫克双雄、蝰邪、杰梅因、达奇、斯潘塞、奇物商人。悬停时逐张翻开，点亮对应连线。",
+   "ev": [
+    "C:krill|wraith|01#03",
+    "C:ghost|wraith|02#06",
+    "V:viper_kill_wraith_01_hero_3d",
+    "V:unicorn_kill_wraith_02_hero_3d"
+   ]
+  },
+  {
+   "zh": "一顶带紫色扑克牌的帽子，点亮和雷姆的连线时帽子飞过去扣在雷姆头上。",
+   "ev": [
+    "C:familiar|wraith|02#02",
+    "C:familiar|wraith|02#06"
+   ]
+  },
+  {
+   "zh": "柒的帽子在她手里变成轮盘转起来，旁边压一张五十块。",
+   "ev": [
+    "C:gigawatt|wraith|01#01"
+   ]
+  },
+  {
+   "zh": "盘口小黑板，写今晚的赔率：“谁先死”。每次悬停数字跳一下。",
+   "ev": [
+    "V:wraith_ping_pre_game_04_ping_2d",
+    "V:shopkeeper_hotdog_t4_wraith_02_shopkeeper"
+   ]
+  },
+  {
+   "zh": "裁缝铺的门帘，悬停时掀开露出后面的牌桌。出自未上线的青藤视觉小说。",
+   "ev": [
+    "N:ivy::Social clubs are common in lots of tailor shops."
+   ]
+  },
+  {
+   "zh": "把人吊到半空的念力光圈，点中谁谁就离地晃一下。",
+   "ev": [
+    "V:wraith_upgrade_power4_03_hero_3d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 说她每周日办牌局。官方台词里亚伯兰说周日，炽焱说周五，看来不止一场。",
+  "wiki 说灵魅跟门多萨集团做过生意。官方只有一次押注失败的消息往来，没有合作证据。",
+  "wiki 说灵魅付索菲亚学费、让她管账，依据是还没上线的青藤视觉小说。已上线的语音只确认索菲亚替她做事，奇能提到索菲亚打工熬夜。",
+  "wiki 说她旧背景里在找失踪的父亲，那是删掉的内容，本档案没有采用。"
+ ],
+ "open_questions": [
+  "本名没有公布。",
+  "莱尼的灵魂卖给了谁、赌债是不是直接欠灵魅的，没有一句话说死。根据赛凌那句“你拿到钱了”推断是她的债主。",
+  "阿波罗对话里她说“有个跟你差不多大的人替我干活”，大概是索菲亚，没有点名。",
+  "她和卡厉可的“约定”是什么没有交代。",
+  "她和米娜那段对话缺第一句字幕。"
+ ]
+}

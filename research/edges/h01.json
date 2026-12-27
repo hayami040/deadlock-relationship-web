@@ -1,0 +1,1279 @@
+[
+ {
+  "id": "synth|vampirebat",
+  "a": "synth",
+  "b": "vampirebat",
+  "tier": 1,
+  "type": "love",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "没办成的婚礼",
+  "tag_ab": "前未婚妻",
+  "tag_ba": "诈死的前任",
+  "story_zh": "家里给两人定过婚约，婚礼前口袋中枪，都以为人没了，米娜的豪门梦也跟着泡汤。如今人活着回来，米娜怪TA不报平安、毁了自己一辈子；口袋说你爱的只是我的姓，她自己也说不准。",
+  "view_ab": {
+   "score": -1,
+   "zh": "认定米娜爱的是自己的姓，觉得她比记忆里还糟，但也为当年的事道过歉"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "气TA装死、毁了自己一辈子，又说过自己爱过TA，被反问就没了底气"
+  },
+  "quotes": [
+   {
+    "ev": "C:vampirebat|synth|02#03",
+    "zh": "因为我爱过你。"
+   },
+   {
+    "ev": "C:vampirebat|synth|02#04",
+    "zh": "你爱的不是我，是我的姓。"
+   },
+   {
+    "ev": "C:vampirebat|synth|02#05",
+    "zh": "是不是这样，我也不知道。"
+   }
+  ],
+  "note": "米娜说口袋“诈死”是她的气话，背景故事和口袋都说是真中枪。口袋只告诉她“我爸想杀我”，没提枪手是卡厉可，三方口径与 nano|synth、nano|vampirebat 一致。"
+ },
+ {
+  "id": "krill|synth",
+  "a": "krill",
+  "b": "synth",
+  "tier": 1,
+  "type": "family",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "地底下的一家人",
+  "tag_ab": "自家孩子",
+  "tag_ba": "鼹鼠老爸一家",
+  "story_zh": "口袋中枪后躲了五年，和莫克双雄住在一起，由他们护着。TA劝两人别来参加仪式，他们不肯让TA一个人扛，说要以一家人的身份面对。双方当面说过我爱你。",
+  "view_ab": {
+   "score": 3,
+   "zh": "当自家孩子疼，说照顾TA是荣幸；真打起来会伤心地问TA为什么背叛"
+  },
+  "view_ba": {
+   "score": 3,
+   "zh": "真正的家人，当面说过爱他们两个；对他们下手会骂自己是怪物"
+  },
+  "quotes": [
+   {
+    "ev": "C:krill|synth|01#04",
+    "zh": "我知道。所以我们才要一家人一起面对。"
+   },
+   {
+    "ev": "C:krill|synth|02#03",
+    "zh": "我爱你们俩。"
+   },
+   {
+    "ev": "C:krill|synth|02#04",
+    "zh": "我们也爱你。"
+   }
+  ],
+  "note": "“鼹鼠老爸”出自赛凌的 your mole dad（C:unicorn|synth|03#04）；同住出自 synth_kill_werewolf_02；躲在他们那里出自 C:gigawatt|synth|03#01、#02。"
+ },
+ {
+  "id": "nano|synth",
+  "a": "nano",
+  "b": "synth",
+  "tier": 1,
+  "type": "kill",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "生日那天的一枪",
+  "tag_ab": "命大的目标",
+  "tag_ba": "开枪的人",
+  "story_zh": "口袋18岁生日那天，卡厉可朝TA胸口开了一枪，只差四分之一英寸就正中心脏。她认了开枪，却说没想杀TA，还说真正该防的另有其人。口袋追问是谁，她不肯讲。",
+  "view_ab": {
+   "score": 0,
+   "zh": "说没想杀TA，也叫TA放聪明点，可打倒TA时又说喜欢把没了结的事收尾"
+  },
+  "view_ba": {
+   "score": -3,
+   "zh": "不信她没想杀自己，提防她回来补枪，见面就叫她下地狱"
+  },
+  "quotes": [
+   {
+    "ev": "C:nano|synth|02#02",
+    "zh": "我是朝你开了枪，但没想杀你。"
+   },
+   {
+    "ev": "C:nano|synth|02#03",
+    "zh": "少来。那颗子弹再往右偏四分之一英寸，就正中我心脏了。"
+   },
+   {
+    "ev": "C:nano|synth|03#04",
+    "zh": "你该担心的人不是我。"
+   }
+  ],
+  "note": "按“谋杀未遂”归 kill；是失手还是留手，她自己的话前后打架，没有定论。买凶的人官方没说：口袋认定是父亲（synth_select_04），背景故事却写TA不知道是谁，所以这条不写雇主。生日这一点来自背景和 synth_select_04，两人对话里只认了开枪。"
+ },
+ {
+  "id": "chrono|synth",
+  "a": "chrono",
+  "b": "synth",
+  "tier": 2,
+  "type": "hunt",
+  "dir": "a>b",
+  "implied": false,
+  "also": "admire",
+  "branch": null,
+  "title_zh": "盯上那只箱子",
+  "tag_ab": "改名的继承人",
+  "tag_ba": "塌房的偶像",
+  "story_zh": "口袋以前是悖论的忠实粉丝。如今悖论一口叫破TA就是艾伦·菲尔法克斯，张嘴就要TA交出手提箱。口袋看清了，说她打扮得再花哨，也不过又是个有钱混蛋。",
+  "view_ab": {
+   "score": -1,
+   "zh": "知道TA是菲尔法克斯家的继承人，改名也没用，只想让TA赶紧交出箱子"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "从前是铁粉，现在觉得她就是个有钱混蛋，甚至想承认父亲说对了"
+  },
+  "quotes": [
+   {
+    "ev": "V:chrono_kill_synth_03_hero_3d",
+    "zh": "我要那只箱子，口袋。"
+   },
+   {
+    "ev": "V:synth_kill_chrono_03_hero_3d",
+    "zh": "我以前可是铁粉。"
+   },
+   {
+    "ev": "V:synth_kill_chrono_02_hero_3d",
+    "zh": "随你怎么打扮，说到底也就是又一个有钱混蛋。"
+   }
+  ],
+  "note": "两边档案一个写 know、一个写 enemy，改为 hunt（要箱子）。没有对话，全靠击杀台词。口袋是悖论（可能指整个组织）的粉丝，不是两人认识，所以给 2。"
+ },
+ {
+  "id": "dynamo|synth",
+  "a": "dynamo",
+  "b": "synth",
+  "tier": 1,
+  "type": "family",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "教父和教子",
+  "tag_ab": "没吭声的教子",
+  "tag_ba": "信不过的教父",
+  "story_zh": "奇能是口袋的教父。口袋中枪后躲起来，没告诉他自己还活着；他怪TA不说，说自己本来会帮忙。口袋道了歉，说当时不知道能信谁。奇能还替TA父亲说话，这事成了疙瘩。",
+  "view_ab": {
+   "score": 3,
+   "zh": "一直叫TA艾伦，怪TA没报平安，庆幸现在总算能陪在身边"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "为没报平安道过歉，可心里没底，总觉得他会站到父亲那边"
+  },
+  "quotes": [
+   {
+    "ev": "C:dynamo|synth|03#03",
+    "zh": "我是你教父，我会帮你的。"
+   },
+   {
+    "ev": "C:dynamo|synth|03#04",
+    "zh": "对不起，我只是……不确定能相信谁。"
+   },
+   {
+    "ev": "V:synth_kill_dynamo_04_hero_3d",
+    "zh": "早该知道你会站在我爸那边。"
+   }
+  ],
+  "note": "奇能和马克西米利安的交情是“这阵子说朋友有点勉强”，不能写成现任好友。"
+ },
+ {
+  "id": "synth|unicorn",
+  "a": "synth",
+  "b": "unicorn",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "知根知底的熟人",
+  "tag_ab": "跟来的保姆",
+  "tag_ba": "不听劝的小鬼",
+  "story_zh": "赛凌知道口袋的真名，也知道TA这些年躲在下水道、由莫克双雄照看。她劝TA接着躲，说这一露面什么都会变。口袋嫌她跟来当保姆，她说自己有自己的麻烦，没空替TA的鼹鼠老爸操心。",
+  "view_ab": {
+   "score": 0,
+   "zh": "嫌她管太多，不许她告诉自己该待在哪儿，也不会让她拦路"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "觉得TA跟着莫克双雄日子挺好，不该出来冒险，但不承认是来看着TA的"
+  },
+  "quotes": [
+   {
+    "ev": "C:unicorn|synth|01#07",
+    "zh": "你错了，孩子。什么都会变。"
+   },
+   {
+    "ev": "C:unicorn|synth|03#03",
+    "zh": "你是跟着我来的。"
+   },
+   {
+    "ev": "C:unicorn|synth|03#04",
+    "zh": "不是什么事都围着你转，艾伦。"
+   }
+  ],
+  "note": "档案写“莫派她来看孩子”，原文只是口袋的猜疑，赛凌当场否认，标签里的“保姆”是口袋的视角。"
+ },
+ {
+  "id": "forge|synth",
+  "a": "forge",
+  "b": "synth",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": "work",
+  "branch": null,
+  "title_zh": "中间隔着老爹",
+  "tag_ab": "未来的老板",
+  "tag_ba": "父亲的帮凶",
+  "story_zh": "麦金妮替口袋的父亲管军工研发。口袋问是不是父亲派她来的，她说当然是，却不肯说为什么；她自己盘算的是口袋接班后还能保住饭碗。口袋说她根本没有良心，是父亲的帮凶。",
+  "view_ab": {
+   "score": 0,
+   "zh": "叫TA小鬼，指望TA接班后留住自己的工作，不爱听TA把家事算到她头上"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "骂她是帮凶，说她本可以让世界变好；可还是叫她麦吉，向她打听家里人"
+  },
+  "quotes": [
+   {
+    "ev": "C:forge|synth|02#02",
+    "zh": "你早晚要接你爸的公司，我想保住工作。"
+   },
+   {
+    "ev": "C:forge|synth|02#05",
+    "zh": "麦吉，你压根没有良心，哪来的脏不脏。我只想知道是不是我爸派你来的。"
+   },
+   {
+    "ev": "V:synth_kill_forge_04_hero_3d",
+    "zh": "你也是帮凶，麦金妮。"
+   }
+  ],
+  "note": "口袋对她的分数从 -3 改成 -2：恨她做的事，但会叫小名、会向她打听家里。仇视是口袋单方面的，麦金妮不当回事，所以方向 b>a。"
+ },
+ {
+  "id": "ghost|synth",
+  "a": "ghost",
+  "b": "synth",
+  "tier": 2,
+  "type": "use",
+  "dir": "a>b",
+  "implied": true,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "基金会的摆拍",
+  "tag_ab": "摆拍的野孩子",
+  "tag_ba": "吃人的贵妇",
+  "story_zh": "盖斯特夫人觉得口袋眼熟，认定TA是自家基金会当年拉出去摆拍的流浪儿，还要TA领情。口袋顺着说被你认出来了。她始终没看出这是菲尔法克斯家的人，还以为TA的名牌外套是抢来的。",
+  "view_ab": {
+   "score": -1,
+   "zh": "当TA是街头野孩子，怀疑TA抢衣服，打倒了还觉得眼熟"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "当面懒得辩解只想躲开，背后说不能让她拿自己人当猎物，必须有人拦住她"
+  },
+  "quotes": [
+   {
+    "ev": "C:ghost|synth|01#03",
+    "zh": "你是我基金会带出去博好名声的那批野孩子之一，对吧。"
+   },
+   {
+    "ev": "C:ghost|synth|01#04",
+    "zh": "被你认出来了。"
+   },
+   {
+    "ev": "V:synth_kill_ghost_04_hero_3d",
+    "zh": "我不能让她拿我的人当猎物。"
+   }
+  ],
+  "note": "档案把“被基金会拿去宣传”当成事实。口袋只有一句 You got me，更像顺水推舟、不想暴露身份，也可能是真的，没有旁证，所以标 implied 并降到 2。"
+ },
+ {
+  "id": "atlas|synth",
+  "a": "atlas",
+  "b": "synth",
+  "tier": 2,
+  "type": "know",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "帮不上的忙",
+  "tag_ab": "有麻烦的孩子",
+  "tag_ba": "帮不上的侦探",
+  "story_zh": "亚伯兰知道口袋是谁，想跟TA聊聊TA的老爹，被一句别装得跟我很熟顶了回来。他问TA是不是有麻烦，口袋说是，但帮得上忙的人不是你。他还是劝TA带着箱子离开这座城市。",
+  "view_ab": {
+   "score": 1,
+   "zh": "觉得是个好孩子，不该过这种日子，告诉TA害怕也没关系"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "不讨厌他，也谢过他帮忙，但不许他套近乎，认定他解决不了自己的事"
+  },
+  "quotes": [
+   {
+    "ev": "C:atlas|synth|01#04",
+    "zh": "对，但能帮我的人不是你。"
+   },
+   {
+    "ev": "C:atlas|synth|02#02",
+    "zh": "别用一副跟我很熟的口气说话。"
+   },
+   {
+    "ev": "V:atlas_kill_synth_03_hero_3d",
+    "zh": "拿上箱子离开这座城市吧，口袋……"
+   }
+  ],
+  "note": "没有证据说两人以前认识，亚伯兰只是查得到TA的底细，所以从权重 4 降到 2。"
+ },
+ {
+  "id": "kelvin|synth",
+  "a": "kelvin",
+  "b": "synth",
+  "tier": 2,
+  "type": "admire",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "偶像的忠告",
+  "tag_ab": "想接班的孩子",
+  "tag_ba": "小时候的偶像",
+  "story_zh": "口袋小时候把开尔文当偶像，如今见他成了冰封的活死人，说他不该落得这个下场。开尔文反过来担心TA：接父亲的班没那么容易，也别太依赖那只手提箱。",
+  "view_ab": {
+   "score": 1,
+   "zh": "叫TA年轻的朋友，担心TA没准备好接班，劝TA别指望那只箱子"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "小时候的偶像，对他现在的样子又惋惜又不自在，说死人就该好好埋着"
+  },
+  "quotes": [
+   {
+    "ev": "V:synth_kill_kelvin_01_hero_3d",
+    "zh": "我小时候把他当偶像。"
+   },
+   {
+    "ev": "C:kelvin|synth|01#01",
+    "zh": "你确定准备好接替你父亲了？当领导没你想的那么简单。"
+   }
+  ],
+  "note": "三段对话都缺口袋的台词。#03 那句 That was a tragedy 不知道指什么，没写进故事。"
+ },
+ {
+  "id": "necro|synth",
+  "a": "necro",
+  "b": "synth",
+  "tier": 2,
+  "type": "friend",
+  "dir": "b>a",
+  "implied": false,
+  "also": "hunt",
+  "branch": null,
+  "title_zh": "两件危险行李",
+  "tag_ab": "菲家的人",
+  "tag_ba": "想拉一把的人",
+  "story_zh": "口袋觉得自己和格瑞墓很像，都带着危险的东西，没资格教训她，还叫她等事情结束来找自己，想帮她一把。格瑞墓不领情，说TA全家都烂，改不了姓菲尔法克斯，还惦记TA的箱子。",
+  "view_ab": {
+   "score": -1,
+   "zh": "直呼艾伦，讨厌TA一家，说一日姓菲尔法克斯就一辈子姓，还要TA交出箱子"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "觉得两人有很多共同点，不想说教，等仪式结束想帮她"
+  },
+  "quotes": [
+   {
+    "ev": "V:synth_kill_necro_03_hero_3d",
+    "zh": "格瑞墓，等事情结束来找我：我想帮你。"
+   },
+   {
+    "ev": "V:necro_kill_synth_02_hero_3d",
+    "zh": "你们全家都烂透了，艾伦。"
+   },
+   {
+    "ev": "V:necro_kill_synth_05_hero_3d",
+    "zh": "把箱子给我，口袋。"
+   }
+  ],
+  "note": "档案写 ally，其实只有口袋单方面示好，没有约定，全是击杀台词。“都带着危险的东西”是对 I'd be a hypocrite if I lectured her 的理解。"
+ },
+ {
+  "id": "deadpack|synth",
+  "a": "deadpack",
+  "b": "synth",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "a>b",
+  "implied": false,
+  "also": "hunt",
+  "branch": null,
+  "title_zh": "公司财产之争",
+  "tag_ab": "老板家的孩子",
+  "tag_ba": "公司的试飞员",
+  "story_zh": "丹尼替菲尔法克斯实业卖命，知道口袋就是老板的孩子艾伦。口袋要从父亲手里拿回公司，他说理解TA有情绪，但不能让TA毁了自己的饭碗，还要收回那件公司财产。打倒TA之后，他又发愁怎么跟老板交代。",
+  "view_ab": {
+   "score": -1,
+   "zh": "理解TA心里有气，但公司比TA大，不许TA砸自己饭碗；又怕伤了TA没法交差"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:deadpack_kill_synth_04_hero_3d",
+    "zh": "艾伦，我懂你心里有很多情绪，但我不能让你毁了我的工作。"
+   },
+   {
+    "ev": "V:deadpack_kill_synth_03_hero_3d",
+    "zh": "我得好好想想，这事怎么跟马克西米利安解释。"
+   },
+   {
+    "ev": "V:deadpack_use_power4_on_synth_01_ult_3d",
+    "zh": "把公司财产还给我！"
+   }
+  ],
+  "note": "口袋对他只有一句队友阵亡报点，叫他试飞员，所以 view_ba 为 null。丹尼怕老板怪罪，只能说明丹尼以为老板在乎这孩子，不能拿来证明马克西米利安没买凶。公司财产多半指手提箱，原文没点名。"
+ },
+ {
+  "id": "fencer|synth",
+  "a": "fencer",
+  "b": "synth",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": "rival",
+  "branch": null,
+  "title_zh": "父亲的影子",
+  "tag_ab": "丢下家业的人",
+  "tag_ba": "活成父亲的人",
+  "story_zh": "两人都上过布莱克莫学院，头上都压着个分量很重的父亲。口袋劝阿波罗别活成他父亲的样子，阿波罗叫TA别把自己的问题往别人身上套，也看不起TA丢下家族责任逃跑。",
+  "view_ab": {
+   "score": -2,
+   "zh": "看不起TA逃避责任，说TA父亲了不起，世界本来唾手可得，全被TA糟蹋了"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "懂他背着的压力，劝他别过父亲的人生，也觉得他该学点谦虚"
+  },
+  "quotes": [
+   {
+    "ev": "C:fencer|synth|01#01",
+    "zh": "你不必活成你父亲。"
+   },
+   {
+    "ev": "C:fencer|synth|01#02",
+    "zh": "别把你的问题往我身上套。"
+   },
+   {
+    "ev": "V:fencer_kill_synth_01_hero_3d",
+    "zh": "逃避责任的人，我一个都看不起。"
+   }
+  ],
+  "note": "两人在学校并不认识：阿波罗是看到口袋夸他外套才问你也上过布莱克莫。"
+ },
+ {
+  "id": "doorman|synth",
+  "a": "doorman",
+  "b": "synth",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "巴隆妮斯的小客人",
+  "tag_ab": "没家的小客人",
+  "tag_ba": "变瘆人的门侍",
+  "story_zh": "口袋小时候很爱去巴隆妮斯酒店，那时觉得门侍没这么瘆人。现在门侍用幻觉劝TA回家，说爸妈爱你，说到一半自己先笑场，因为TA根本没有家。",
+  "view_ab": {
+   "score": 0,
+   "zh": "嘴上叫可怜的孩子、注意安全，施法时却拿TA没家、家人盼TA死来取乐"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "童年的好印象没了，觉得他瘆人，总像还待在自己脑子里"
+  },
+  "quotes": [
+   {
+    "ev": "V:synth_kill_doorman_01_hero_3d",
+    "zh": "我小时候你可没这么瘆人。"
+   },
+   {
+    "ev": "V:doorman_power4_on_synth_ability_3d",
+    "zh": "艾伦，你爸妈爱你，很乐意看到你回……（大笑）抱歉，我努力了，但实在绷不住，你根本没有家。"
+   }
+  ],
+  "note": "门侍大招里那句“照你家人的意思死掉不就好了”是扰乱人心的话，不能当作家人买凶的证据，只记在这里。"
+ },
+ {
+  "id": "inferno|vampirebat",
+  "a": "inferno",
+  "b": "vampirebat",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": "know",
+  "branch": null,
+  "title_zh": "一张假证的仇",
+  "tag_ab": "用假证的小鬼",
+  "tag_ba": "查证件的酒保",
+  "story_zh": "米娜16岁生日那天，拿一张写着 Rosita Lopez 的假证混进炽焱的酒吧，被他查出来赶走，塞钱也没用。她记仇到现在，咒他关门；炽焱说那是他见过最烂的假证，她这辈子别想进门。",
+  "view_ab": {
+   "score": -1,
+   "zh": "拿假证的事取笑她，觉得她被爸妈惯坏了，劝她对人好点"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "为16岁生日那次记恨到现在，见面就让他下地狱，咒他的小破酒吧倒闭"
+  },
+  "quotes": [
+   {
+    "ev": "C:vampirebat|inferno|01#03",
+    "zh": "这辈子没见过这么烂的假证。"
+   },
+   {
+    "ev": "V:vampirebat_kill_inferno_02_hero_3d",
+    "zh": "这是报你在我16岁生日查我证件的仇。"
+   }
+  ],
+  "note": "一边档案写 know，一边写 enemy。恨的只有米娜，炽焱当笑话看，定为 enemy 加 b>a。被赶出门和行贿出自 C:necro|inferno|01#01 到 #04。"
+ },
+ {
+  "id": "nano|vampirebat",
+  "a": "nano",
+  "b": "vampirebat",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "游艇派对旧识",
+  "tag_ab": "欣赏的设计师",
+  "tag_ba": "有点眼熟的人",
+  "story_zh": "几年前两人在 凯尔西·埃文斯 的游艇派对上见过。卡厉可喜欢米娜的设计，还想订条裙子。朝米娜未婚夫开枪的就是她，可她没跟米娜提过，米娜也没有一句话显示自己知道。",
+  "view_ab": {
+   "score": 1,
+   "zh": "喜欢她的衣服和她本人，想请她做裙子，也客气地点出去年时装周口碑不好"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "只觉得眼熟，当她是体面客人，说换个活法她能当自己的酷阿姨"
+  },
+  "quotes": [
+   {
+    "ev": "C:vampirebat|nano|03#01",
+    "zh": "你看着有点眼熟。"
+   },
+   {
+    "ev": "C:vampirebat|nano|03#02",
+    "zh": "好像是几年前在 凯尔西·埃文斯 的派对上见过。"
+   },
+   {
+    "ev": "V:vampirebat_kill_nano_01_hero_3d",
+    "zh": "可惜了，换个活法，你说不定能当我的酷阿姨什么的。"
+   }
+  ],
+  "note": "枪手身份由 C:nano|synth|02#02 坐实，遇刺的未婚夫由 L:vampirebat 坐实，两段拼起来不算推断。卡厉可知不知道米娜就是目标的未婚妻，同样没有台词。"
+ },
+ {
+  "id": "frank|vampirebat",
+  "a": "frank",
+  "b": "vampirebat",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "缝线换走秀",
+  "tag_ab": "嘴毒的裁缝",
+  "tag_ba": "预定的模特",
+  "story_zh": "米娜嫌维克多身上的缝线手艺太烂，说自己能缝得更好。两人当场谈妥：仪式之后她给他重新缝，他替她走一场秀。他答应得太痛快，连米娜都愣了一下。",
+  "view_ab": {
+   "score": 0,
+   "zh": "嫌她话多欠教训，但走秀换缝线这笔买卖答应得很干脆"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "叫他尸体小子，却看上他当模特，还夸他撑得起皮裤"
+  },
+  "quotes": [
+   {
+    "ev": "C:frank|vampirebat|02#06",
+    "zh": "那等仪式结束，你来给我修。"
+   },
+   {
+    "ev": "C:frank|vampirebat|02#07",
+    "zh": "你替我走一场秀，就行。"
+   },
+   {
+    "ev": "C:frank|vampirebat|02#08",
+    "zh": "行。"
+   }
+  ],
+  "note": "维克多的分数从 -1 调到 0：骂她的都是击杀台词，对话里相处得不错。"
+ },
+ {
+  "id": "necro|vampirebat",
+  "a": "necro",
+  "b": "vampirebat",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "互相看不上",
+  "tag_ab": "人生赢家混蛋",
+  "tag_ba": "哥特怪小孩",
+  "story_zh": "格瑞墓还在布莱克莫读书，米娜是早几年的校友。格瑞墓受不了她人生都赢了还那么混蛋，听说她被赶出炽焱的酒吧，只恨没亲眼看到她的表情。米娜笑她是老套的哥特小孩，死灵术土透了。",
+  "view_ab": {
+   "score": -2,
+   "zh": "说她人生都赢了还当混蛋，连带讨厌所有布莱克莫校友"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "当她是玩僵尸的哥特怪小孩，老套又古怪"
+  },
+  "quotes": [
+   {
+    "ev": "V:necro_kill_vampirebat_02_hero_3d",
+    "zh": "你人生都赢了，米娜，能不能别再当混蛋了？"
+   },
+   {
+    "ev": "V:vampirebat_kill_necro_01_hero_3d",
+    "zh": "哟，那个哥特怪小孩在玩僵尸，真叫人意外。"
+   },
+   {
+    "ev": "C:necro|inferno|01#05",
+    "zh": "天啊，真想看看她当时的表情。"
+   }
+  ],
+  "note": "两人没有对话，互相看不惯都来自击杀台词，没到势不两立，所以归 know，第二层写 enemy。“早几年”据 alumni 一词和年龄推得。"
+ },
+ {
+  "id": "vampirebat|viper",
+  "a": "vampirebat",
+  "b": "viper",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "时装周不速之客",
+  "tag_ab": "最恶心的女人",
+  "tag_ba": "三流名媛",
+  "story_zh": "蝰邪说自己不过闯了一次时装周，米娜就盘算着要她的命。米娜确实恨透了她，脸、态度、中西部口音样样讨厌。蝰邪不当回事，看上她的手包就要抢，转头又说要做姐妹，伸手讨20块。",
+  "view_ab": {
+   "score": -3,
+   "zh": "见过最恶心的女人，从头到脚都讨厌，只承认她杀人有一手"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "笑她是三流名媛、四流吸血鬼，但包不错，想抢，也想蹭她20块钱"
+  },
+  "quotes": [
+   {
+    "ev": "V:vampirebat_kill_viper_05_hero_3d",
+    "zh": "我讨厌你那张蠢脸，讨厌你那副蠢样，还讨厌你那口蠢中西部口音。"
+   },
+   {
+    "ev": "V:viper_kill_vampirebat_04_hero_3d",
+    "zh": "不就闯了一次时装周嘛，回头人家就盘算着要你的命了。"
+   },
+   {
+    "ev": "C:vampirebat|viper|01#05",
+    "zh": "这样吧：把包给我，不然我捅你。"
+   }
+  ],
+  "note": "闯时装周只有蝰邪一面之词，原文说的是 the lady，按语境指米娜。对话里米娜的台词全部缺失。恨意是单方面的，方向 a>b。"
+ },
+ {
+  "id": "drifter|vampirebat",
+  "a": "drifter",
+  "b": "vampirebat",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": "admire",
+  "branch": null,
+  "title_zh": "撤掉追猎令",
+  "tag_ab": "做梦的小丫头",
+  "tag_ba": "惹不起的传奇",
+  "story_zh": "现任子爵对孤猎下了追猎令。米娜没照办，还许诺自己当上子爵就撤令，反正他也不会理，留着只显得她弱。她又要给这位传奇做件定制外套，孤猎点了头。",
+  "view_ab": {
+   "score": -1,
+   "zh": "当面夸她聪明，背后说她不配当血族，绝对当不上子爵"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "又怕又敬，知道他能把自己撕成两半，还想拿给传奇做外套当招牌"
+  },
+  "quotes": [
+   {
+    "ev": "C:drifter|vampirebat|01#01",
+    "zh": "等我当上子爵，就撤掉对你的追猎令。"
+   },
+   {
+    "ev": "C:drifter|vampirebat|03#07",
+    "zh": "因为我想跟人说，我给一位传奇做过定制外套。"
+   },
+   {
+    "ev": "V:drifter_kill_vampirebat_02_hero_3d",
+    "zh": "你这种小孩，永远当不上子爵。"
+   }
+  ],
+  "note": "猎杀令官方没有解释，“追猎令”沿用档案译法，据 C:drifter|vampirebat|02#03 的 following Simon's orders 推得。"
+ },
+ {
+  "id": "vampirebat|wraith",
+  "a": "vampirebat",
+  "b": "wraith",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": "pact",
+  "branch": null,
+  "title_zh": "人脉换交情",
+  "tag_ab": "有人脉的新贵",
+  "tag_ba": "未来的子爵",
+  "story_zh": "灵魅想跟即将当上子爵的米娜搭上关系，米娜说自己有钱，用不着她。灵魅搬出手里的时装编辑和模特人脉，米娜立刻道歉改口，说我们应该做朋友。",
+  "view_ab": {
+   "score": 1,
+   "zh": "冲着时尚圈人脉交的朋友，心里嫌她是暴发户，但帽子确实好看"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "看中她将来的子爵身份，三两句话就把人哄成了朋友"
+  },
+  "quotes": [
+   {
+    "ev": "C:vampirebat|wraith|01#06",
+    "zh": "我有钱。你没有我想要的东西。"
+   },
+   {
+    "ev": "C:vampirebat|wraith|01#08",
+    "zh": "真是太对不起了，我们应该做朋友。"
+   },
+   {
+    "ev": "C:vampirebat|wraith|01#09",
+    "zh": "听着真不错。"
+   }
+  ],
+  "note": "对话缺第 1 句。说是朋友，其实是互相用得上，第二层写 pact。"
+ },
+ {
+  "id": "punkgoat|vampirebat",
+  "a": "punkgoat",
+  "b": "vampirebat",
+  "tier": 2,
+  "type": "pact",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "帮忙不交友",
+  "tag_ab": "有钱混蛋",
+  "tag_ba": "暴躁的羊小子",
+  "story_zh": "比利把话说在前头：米娜是个目中无人的有钱混蛋，但她要扳倒的血族长老更老、更有钱、更混蛋，所以这次帮她。至于做朋友，免谈。",
+  "view_ab": {
+   "score": -1,
+   "zh": "讨厌她爸妈什么都给她买好，只因有更老更有钱的混蛋要除才帮她"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "看他就是个羊小子，火气太大，劝他找个爱好"
+  },
+  "quotes": [
+   {
+    "ev": "C:punkgoat|vampirebat|01#01",
+    "zh": "我再怎么讨厌有钱混蛋，你就是一个，这次也帮你，因为有个更老、更有钱的混蛋得滚蛋。"
+   },
+   {
+    "ev": "C:punkgoat|vampirebat|01#03",
+    "zh": "大小姐，我可不想跟你做朋友。"
+   },
+   {
+    "ev": "V:vampirebat_kill_punkgoat_04_hero_3d",
+    "zh": "你很愤怒，我们知道了，去找个爱好吧。"
+   }
+  ],
+  "note": "档案写 ally，但比利明说不做朋友，改成 pact；方向表示帮忙的是比利。米娜在对话里的台词缺失。第一句引文是节译。"
+ },
+ {
+  "id": "ghost|vampirebat",
+  "a": "ghost",
+  "b": "vampirebat",
+  "tier": 2,
+  "type": "admire",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "头号粉丝",
+  "tag_ab": "像自己的姑娘",
+  "tag_ba": "头号偶像",
+  "story_zh": "米娜是盖斯特夫人的狂热粉丝，做梦都想替她做大都会晚宴的礼服，生怕自己没给她留下印象。盖斯特夫人觉得这姑娘有潜力，有自己当年的野心，可惜没有自己的天赋。",
+  "view_ab": {
+   "score": 1,
+   "zh": "有潜力也有野心，差在天赋，还劝她离身边那帮不像样的朋友远点"
+  },
+  "view_ba": {
+   "score": 3,
+   "zh": "完美偶像，被她追杀也照样崇拜，只操心她有没有注意到自己"
+  },
+  "quotes": [
+   {
+    "ev": "V:vampirebat_kill_ghost_02_hero_3d",
+    "zh": "她想杀我又怎样，盖斯特夫人就是了不起。"
+   },
+   {
+    "ev": "V:vampirebat_kill_ghost_05_hero_3d",
+    "zh": "完了，给她做大都会晚宴礼服的机会怕是没了。"
+   },
+   {
+    "ev": "V:ghost_kill_vampirebat_04_hero_3d",
+    "zh": "她有我的野心，可惜没有我的天赋。"
+   }
+  ],
+  "note": "两人没有对话，也没有证据说以前见过，全是单句台词。"
+ },
+ {
+  "id": "krill|vampirebat",
+  "a": "krill",
+  "b": "vampirebat",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "山寨裙子嫌疑",
+  "tag_ab": "刻薄的小姑娘",
+  "tag_ba": "卖仿货的鼹鼠",
+  "story_zh": "米娜觉得，卖她裙子仿货的多半就是莫克双雄，又嫌鼹鼠又臭又脏。莫克双雄也不喜欢她，说她是个刻薄的小姑娘，设计的衣服用力过猛。",
+  "view_ab": {
+   "score": -2,
+   "zh": "直说不喜欢她，觉得她为人刻薄，时装也花哨过头"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "嫌他们又脏又臭，怀疑仿她裙子的货就是他们在卖"
+  },
+  "quotes": [
+   {
+    "ev": "V:vampirebat_kill_krill_01_hero_3d",
+    "zh": "我敢肯定，卖我裙子仿货的就是那帮家伙。"
+   },
+   {
+    "ev": "V:krill_kill_vampirebat_05_hero_3d",
+    "zh": "她是个刻薄狠心的小姑娘……"
+   },
+   {
+    "ev": "V:krill_kill_vampirebat_04_hero_3d",
+    "zh": "我个人觉得她的时装太堆砌了，不过我算老几，哪轮得到我评价？"
+   }
+  ],
+  "note": "卖仿货只有米娜一句话，莫克双雄没有回应，所以 implied。互相讨厌是明说的。两人之间没有对话，也没人提过莫克双雄藏了她未婚夫这件事。"
+ },
+ {
+  "id": "fencer|vampirebat",
+  "a": "fencer",
+  "b": "vampirebat",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": "pact",
+  "branch": null,
+  "title_zh": "布莱克莫校友",
+  "tag_ab": "自命不凡的人",
+  "tag_ba": "请不动的模特",
+  "story_zh": "两人都出自布莱克莫学院。米娜想拉阿波罗走秀，被一口回绝；她又说仪式后自己要当子爵，该谈一谈，他应下了，还祝她长久在位。背地里他说米娜被惯坏了，总高估自己。",
+  "view_ab": {
+   "score": -1,
+   "zh": "觉得她被宠坏了，没自以为的一半厉害，但场面上肯给未来子爵面子"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "认他是号人物，想给他做衣服走秀，也想当上子爵后跟他打交道"
+  },
+  "quotes": [
+   {
+    "ev": "C:fencer|vampirebat|01#05",
+    "zh": "你这是在拒绝我？"
+   },
+   {
+    "ev": "C:fencer|vampirebat|01#06",
+    "zh": "坚决拒绝。"
+   },
+   {
+    "ev": "C:fencer|vampirebat|03#05",
+    "zh": "愿您长久在位。"
+   }
+  ],
+  "note": "仪式后谈一谈只是口头应了句 Very well，没有具体内容，够不上 pact 主类型，放第二层。"
+ },
+ {
+  "id": "haze|nano",
+  "a": "haze",
+  "b": "nano",
+  "tier": 1,
+  "type": "hunt",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "今天之内取命",
+  "tag_ab": "躲太久的目标",
+  "tag_ba": "来取命的睡魔",
+  "story_zh": "岚梦追了卡厉可很久。两人眼下站在一边，她照样当面说今天结束之前会杀了她，没必要闲聊。卡厉可不慌，笑说这就是睡魔的老派魅力，还拿岚梦的上司马洛打趣，说自己喜欢她。",
+  "view_ab": {
+   "score": -2,
+   "zh": "清楚她是谁，懒得寒暄，说自己没当场动手已经是超人的克制"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "明知她要杀自己还觉得有趣，很欣赏她杀人的手艺，但要OSIC少管闲事"
+  },
+  "quotes": [
+   {
+    "ev": "C:nano|haze|01#04",
+    "zh": "今天之内我就会杀了你，闲聊没什么意义。"
+   },
+   {
+    "ev": "C:nano|haze|01#05",
+    "zh": "这就是睡魔的老派魅力。"
+   },
+   {
+    "ev": "C:nano|haze|02#03",
+    "zh": "你挺有意思的，我喜欢你。"
+   }
+  ],
+  "note": "卡厉可说的上一个睡魔是在活儿上碰到的，身份和下场都没交代。马洛是岚梦上司一说沿用档案，本对材料里只有名字。"
+ },
+ {
+  "id": "mirage|nano",
+  "a": "mirage",
+  "b": "nano",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "科隆峰会刺杀案",
+  "tag_ab": "没荣誉的杀手",
+  "tag_ba": "爱说教的保镖",
+  "story_zh": "去年科隆峰会上两人都在场。卡厉可认出了蜃景，蜃景也反应过来刺杀齐格弗里德的就是她，她只说那是据称遇刺。蜃景骂她从前救人、现在为钱杀人，已经没救；她却约他杀完人去逛博物馆。",
+  "view_ab": {
+   "score": -2,
+   "zh": "说她没有荣誉，背叛了信过的一切，给世上添了太多苦难，但也承认她挺随和"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "挨骂也不恼，约他逛博物馆，巴不得自己的目标都请他当保镖"
+  },
+  "quotes": [
+   {
+    "ev": "C:nano|mirage|03#04",
+    "zh": "对，你怎么知……刺杀齐格弗里德的就是你，对不对？"
+   },
+   {
+    "ev": "C:nano|mirage|03#05",
+    "zh": "齐格弗里德只是据称遇刺。又没有目击者，谁知道呢，说不定是刮胡子割了喉。"
+   },
+   {
+    "ev": "C:nano|mirage|01#05",
+    "zh": "你从前救人，现在为钱杀人。"
+   }
+  ],
+  "note": "档案说她“暗笑他在科隆没看住人”，原文说的是他眼下的雇主那沙拉，已改。齐格弗里德是不是蜃景当时保护的人，没有证据。"
+ },
+ {
+  "id": "nano|orion",
+  "a": "nano",
+  "b": "orion",
+  "tier": 1,
+  "type": "work",
+  "dir": "both",
+  "implied": false,
+  "also": "friend",
+  "branch": null,
+  "title_zh": "协会老同事",
+  "tag_ab": "老同事卫斯理",
+  "tag_ba": "走歪的旧同事",
+  "story_zh": "两人在拜克斯特协会共过事。卡厉可转行收钱杀人，灰爪很失望，却仍在别人面前夸她。灰爪家的葬礼，她觉得自己不便露面就没去；这次当面道歉，他说你现在来了更要紧。",
+  "view_ab": {
+   "score": 2,
+   "zh": "私下叫他卫斯理，为没去葬礼过意不去，真杀了他也会哀悼"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "可惜她为了钱丢掉理想，不想跟她打，也没力气再管她的事"
+  },
+  "quotes": [
+   {
+    "ev": "C:nano|orion|01#03",
+    "zh": "抱歉我没去葬礼，我觉得自己去不太合……"
+   },
+   {
+    "ev": "C:nano|orion|01#04",
+    "zh": "我明白。你现在来了，更要紧。"
+   },
+   {
+    "ev": "V:orion_kill_nano_04_hero_3d",
+    "zh": "她放弃了理想，就为了钱这种没意义的东西。"
+   }
+  ],
+  "note": "对话没说是谁的葬礼，按灰爪背景应是他儿子一家的，故事里只写“灰爪家的葬礼”。同事和“夸她”出自 C:nano|hornet|02#02 到 #05。"
+ },
+ {
+  "id": "nano|werewolf",
+  "a": "nano",
+  "b": "werewolf",
+  "tier": 1,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "逮不着的悬赏",
+  "tag_ab": "不够格的猎人",
+  "tag_ba": "装腔的悬赏犯",
+  "story_zh": "西尔芙是赏金猎人，盯着卡厉可的悬赏，恨不得抢在别人前头逮到她。卡厉可说你抓小混混，我杀国家元首，压根不是一个档次。两人连艾娃算不算宠物都能吵起来。",
+  "view_ab": {
+   "score": -1,
+   "zh": "说收赏金和收钱杀人差不多，只是她档次太低，想领自己的悬赏是做梦"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "骂她装腔作势，说她不是猎食者，只是寄生虫，一心要亲手逮到她"
+  },
+  "quotes": [
+   {
+    "ev": "C:werewolf|nano|01#04",
+    "zh": "你抓小混混，我杀国家元首。咱俩的维恩图可没重合成一个圆。"
+   },
+   {
+    "ev": "V:werewolf_kill_nano_01_hero_3d",
+    "zh": "总算逮到你了，卡厉可。"
+   },
+   {
+    "ev": "V:nano_kill_werewolf_03_hero_3d",
+    "zh": "亲爱的，你要是以为能领到我的悬赏，那可大错特错了。"
+   }
+  ],
+  "note": "两人这次才第一次见面（C:werewolf|nano|01#01）。悬赏由卡厉可亲口提到。卡厉可的分数从 -2 改到 -1，她是瞧不起，不是敌视。"
+ },
+ {
+  "id": "frank|nano",
+  "a": "frank",
+  "b": "nano",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": true,
+  "also": "pact",
+  "branch": null,
+  "title_zh": "有块零件眼熟",
+  "tag_ab": "知道内情的人",
+  "tag_ba": "眼熟的尸体",
+  "story_zh": "维克多是用死人拼起来的，不知道自己身上都有谁。卡厉可拐弯抹角地问他：要是有一部分来自我杀的人，你介意吗？她没说是不是真的，又说他的处境比他想的更危险，两人约好仪式后谈。",
+  "view_ab": {
+   "score": -1,
+   "zh": "怕她的猫扯掉缝线，被她吊着话头很不痛快，要她仪式后说清楚"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "觉得他有块地方眼熟，主动说要帮他，又嫌他苦大仇深"
+  },
+  "quotes": [
+   {
+    "ev": "C:frank|nano|02#03",
+    "zh": "假设啊，要是你身上有一部分属于我杀掉的人，你会介意吗？"
+   },
+   {
+    "ev": "C:frank|nano|02#06",
+    "zh": "仪式之后我们谈谈。"
+   },
+   {
+    "ev": "C:frank|nano|03#05",
+    "zh": "仪式之后来找我……你的处境比你知道的更危险。"
+   }
+  ],
+  "note": "卡厉可没有承认，只说看不到你的腿我怎么知道，所以 implied。她说的危险指什么、那个人是谁，都没有下文。"
+ },
+ {
+  "id": "nano|necro",
+  "a": "nano",
+  "b": "necro",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "圣诞派对命案",
+  "tag_ab": "带巫妖手的人",
+  "tag_ba": "派对上的杀手",
+  "story_zh": "去年格瑞墓父母律所办圣诞派对，卡厉可也去了，上甜点之前杀了律所的一个客户。格瑞墓认出她就是在那儿见过，半点不介意，还想仪式之后跟她保持联系。",
+  "view_ab": {
+   "score": 0,
+   "zh": "说带着巫妖的手是个糟糕主意，但不拦别人自毁"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "觉得她确实危险，仍想以后保持联系，也喜欢她那只丑猫"
+  },
+  "quotes": [
+   {
+    "ev": "C:necro|nano|01#05",
+    "zh": "不不，他们还活着……我想起来了：你去年来过他们的圣诞派对。"
+   },
+   {
+    "ev": "C:necro|nano|01#08",
+    "zh": "没错，上甜点之前我杀了他们一个客户。世界真小。"
+   },
+   {
+    "ev": "V:necro_kill_nano_01_hero_3d",
+    "zh": "等这事结束，我很想跟你保持联系。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "krill|nano",
+  "a": "krill",
+  "b": "nano",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "没说完的道谢",
+  "tag_ab": "养猫的老相识",
+  "tag_ba": "信得过的鼹鼠",
+  "story_zh": "双方是老相识，见面互相问候，莫克双雄还夸她的猫是女王。卡厉可谢他们照顾了某个人，名字没出口就被接过话头，他们说那是荣幸。听着很像口袋，可谁也没点名。",
+  "view_ab": {
+   "score": 1,
+   "zh": "客客气气的老朋友，真心夸她的猫，打起来才说她自大"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "叫得出莫里斯的名字，说他们是好人，感激他们照顾过某个人"
+  },
+  "quotes": [
+   {
+    "ev": "C:nano|krill|02#01",
+    "zh": "谢谢你们照顾——"
+   },
+   {
+    "ev": "C:nano|krill|02#02",
+    "zh": "那是我们的荣幸。抱歉没能做得更多。"
+   },
+   {
+    "ev": "C:nano|krill|02#05",
+    "zh": "你们是好人。"
+   }
+  ],
+  "note": "说的是口袋只是推断：莫克双雄对口袋也说过一模一样的 It was a privilege（C:krill|synth|02#02）。不要据此写成卡厉可把口袋托付给他们，也不能说莫克双雄知道是她开的枪，都没有台词。"
+ },
+ {
+  "id": "doorman|nano",
+  "a": "doorman",
+  "b": "nano",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "托猫之交",
+  "tag_ab": "带猫的老主顾",
+  "tag_ba": "能托付猫的人",
+  "story_zh": "卡厉可是巴隆妮斯的老主顾，跟门侍见面就互相打趣。她托他在自己出事后照顾艾娃，他答应让这只猫在酒店过女王的日子。真成了对手，他也不忘说等你烂了猫归我。",
+  "view_ab": {
+   "score": 2,
+   "zh": "一直喜欢她，答应照看艾娃，对这只猫也惦记得很"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "肯把最宝贝的猫托给他，挨他打也说巴隆妮斯是曼哈顿最好的酒店"
+  },
+  "quotes": [
+   {
+    "ev": "C:doorman|nano|03#01",
+    "zh": "我要是出了事，你能照顾艾娃吗？"
+   },
+   {
+    "ev": "C:doorman|nano|03#02",
+    "zh": "万一真有那么一天，她在巴隆妮斯会享受女王的待遇。"
+   },
+   {
+    "ev": "V:doorman_power4_on_nano_short_ability_3d",
+    "zh": "往好处想，卡厉可，等你的身体烂掉，你的猫有我照顾。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "nano|priest",
+  "a": "nano",
+  "b": "priest",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": "work",
+  "branch": null,
+  "title_zh": "翻脸的旧搭档",
+  "tag_ab": "假清高的神父",
+  "tag_ba": "变怪物的搭档",
+  "story_zh": "两人从前合作得不错。后来卡厉可离开协会收钱杀人，诛邪者就当她是怪物，说价钱合适她连自己的猫都会杀。她回敬说他手上一样有血，没资格讲道德。打倒她时，他说这是替灰爪报的。",
+  "view_ab": {
+   "score": -1,
+   "zh": "觉得他没资格站在道德高地，拿旧交情逗他，叫他去养老院陪灰爪"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "当她是为钱杀人的怪物，连看她宠猫都恶心，不想叙旧"
+  },
+  "quotes": [
+   {
+    "ev": "C:priest|nano|02#03",
+    "zh": "别这样嘛，我们当年合作得挺好。"
+   },
+   {
+    "ev": "C:priest|nano|02#04",
+    "zh": "那是在你变成怪物之前。"
+   },
+   {
+    "ev": "V:priest_kill_nano_05_hero_3d",
+    "zh": "这一下是替灰爪打的。"
+   }
+  ],
+  "note": "两边档案都写 know，改成 enemy 加 b>a：旧交情已经翻脸，恨的主要是诛邪者。两人什么时候、为什么合作没有交代。"
+ }
+]

@@ -1,0 +1,1273 @@
+{
+ "code": "chessmaster",
+ "real_name": null,
+ "identity_zh": "中央公园的下棋老人，谁坐下都能聊两句",
+ "life": [
+  {
+   "zh": "常年在中央公园摆棋。坐到他对面的有游客、罪犯，也有行业大亨，他都一样听人说话、给人出主意。",
+   "ev": [
+    "L:chessmaster::tourists, criminals, and titans of industry",
+    "C:chessmaster|unicorn|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "对他来说下棋是聊天的由头，棋盘两边人人平等。",
+   "ev": [
+    "L:chessmaster::to connect to people from all walks of life on an even playing field",
+    "C:chessmaster|familiar|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "下棋也赌钱，专赢轻敌的人。亚伯兰和婆婆都说他在公园里坑游客。",
+   "ev": [
+    "C:chessmaster|punkgoat|01#04",
+    "C:chessmaster|punkgoat|01#06",
+    "V:atlas_kill_chessmaster_05_hero_3d",
+    "V:baba_kill_chessmaster_04_hero_3d",
+    "V:chessmaster_desperation_power4_03_ult_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "说自己活得很久，也活得不错。年纪比孤猎小。",
+   "ev": [
+    "C:chessmaster|haze|03#02",
+    "V:chessmaster_kill_drifter_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "人脉很广：有个从苏维埃帝国来的老朋友，在欧洲能讨到五星酒店的人情。",
+   "ev": [
+    "V:chessmaster_unselect_04_hero_3d",
+    "C:chessmaster|atlas|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "来历不简单。亥芮护士说他和长椅上的老太婆一样在掩饰本性，他只回了句“你很敏锐”。源祖使者也提醒手下，他不像看上去那样。",
+   "ev": [
+    "C:chessmaster|nurse|03#01",
+    "C:chessmaster|nurse|03#02",
+    "V:patron_female_enemy_chessmaster_killing_streak_low_01_announcer"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "使者说他背着很重的担子，也拿“不再怕年老迟钝”来打动他。他自己感叹过，年轻时要是有魔液的方块就好了。具体经历过什么没说。",
+   "ev": [
+    "V:patron_female_ally_chessmaster_start_01_announcer",
+    "V:patron_female_ally_chessmaster_start_04_announcer",
+    "V:chessmaster_ally_viscous_clutch_cube_02_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "平时只看着，不出手，觉得年轻人的麻烦该自己解决，除非真要出大事。",
+   "ev": [
+    "V:chessmaster_unselect_01_hero_3d",
+    "V:chessmaster_unselect_02_hero_3d",
+    "V:chessmaster_unselect_07_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "这次他放下棋摊参加仪式，说守护神们需要大人看着。",
+   "ev": [
+    "V:chessmaster_select_01_hero_3d",
+    "V:chessmaster_select_10_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "下棋赢了比利的钱。比利骂他下套，他说是比利自己把他当肥羊。",
+   "ev": [
+    "C:chessmaster|punkgoat|01#02",
+    "C:chessmaster|punkgoat|01#03",
+    "C:chessmaster|punkgoat|01#04",
+    "C:chessmaster|punkgoat|01#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "麦金妮喜欢跟他聊天，会去找他讨主意。",
+   "ev": [
+    "C:chessmaster|deadpack|02#03",
+    "V:deadpack_kill_chessmaster_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "看口气，他也常和麦金妮下棋，麦金妮还没赢过。",
+   "ev": [
+    "V:chessmaster_kill_forge_01_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "给奇物商人出过主意，商人说自己和太太的关系好多了。商人还说，难得轮到自己赚他的钱。",
+   "ev": [
+    "V:shopkeeper_hotdog_t4_chessmaster_04_shopkeeper",
+    "V:shopkeeper_hotdog_t4_chessmaster_02_shopkeeper"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "从铁德那里听说了莱尼惹的麻烦，一点也不意外。赛凌说有他在很高兴。",
+   "ev": [
+    "C:chessmaster|unicorn|01#03",
+    "C:chessmaster|unicorn|01#04",
+    "C:chessmaster|unicorn|01#05",
+    "C:chessmaster|unicorn|01#06"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "当面劝柒收手。柒不听，他就提醒对方：自己可以牺牲愿望，换柒的愿望作废。",
+   "ev": [
+    "C:chessmaster|gigawatt|01#01",
+    "C:chessmaster|gigawatt|01#03",
+    "C:chessmaster|gigawatt|01#05",
+    "C:chessmaster|gigawatt|03#02",
+    "C:chessmaster|gigawatt|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "提醒维克多，就算赢了也别轻信守护神的话，对方可能只说一半真话。",
+   "ev": [
+    "C:chessmaster|frank|02#01",
+    "C:chessmaster|frank|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "答应比波普不向雪莉小姐透露，也想去探望她。",
+   "ev": [
+    "C:chessmaster|bebop|01#01",
+    "C:chessmaster|bebop|01#03",
+    "C:chessmaster|bebop|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "答应难过的雷姆，会帮他找到办法。",
+   "ev": [
+    "C:chessmaster|familiar|03#01",
+    "C:chessmaster|familiar|03#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "愿意动用人情，给甩掉宝书后的亚伯兰安排欧洲的五星住宿。",
+   "ev": [
+    "C:chessmaster|atlas|03#01",
+    "C:chessmaster|atlas|03#03",
+    "C:chessmaster|atlas|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "主动教人下棋：鼠王当场答应学，雷姆一口拒绝。",
+   "ev": [
+    "C:chessmaster|ratking|01#03",
+    "C:chessmaster|ratking|01#04",
+    "C:chessmaster|ratking|01#07",
+    "C:chessmaster|familiar|01#01",
+    "C:chessmaster|familiar|01#02"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "怕守护神的力量落到坏人手里，要亲自下场保住纽约。他说自己对抢权力没兴趣。具体许什么愿没说，只提过可以拿它去取消柒的愿望。",
+  "ev": [
+   "V:chessmaster_select_02_hero_3d",
+   "V:chessmaster_select_10_hero_3d",
+   "V:chessmaster_killstreak_start_02_hero_announcer",
+   "V:chessmaster_unselect_08_hero_3d",
+   "C:chessmaster|gigawatt|03#04"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "沉得住气，爱听人说话，劝人直说但不伤人。棋桌上不让人，嘴上还爱调侃两句。",
+  "ev": [
+   "C:chessmaster|viscous|03#02",
+   "C:chessmaster|viscous|03#04",
+   "C:chessmaster|viscous|03#06",
+   "V:chessmaster_kill_anyhero_08_hero_3d",
+   "C:artist|chessmaster|03#04",
+   "C:artist|chessmaster|03#06"
+  ]
+ },
+ "affiliations": [],
+ "stances": [
+  {
+   "to": "baba",
+   "score": 2,
+   "weight": 4,
+   "zh": "公园里的老朋友，清楚她的底细，也敢拿米尔德丽德逗她。成了对手就说咱俩不该打，还觉得她下手时犹豫了。",
+   "ev": [
+    "C:baba|chessmaster|01#01",
+    "C:baba|chessmaster|01#03",
+    "C:baba|chessmaster|03#01",
+    "C:baba|chessmaster|03#03",
+    "C:baba|chessmaster|03#05",
+    "V:chessmaster_kill_baba_01_hero_3d",
+    "V:chessmaster_kill_baba_04_hero_3d",
+    "V:chessmaster_kill_baba_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 2,
+   "weight": 4,
+   "zh": "惦记他和雪莉小姐，说他是个好儿子。劝他别光顾着忙，有时候得慢下来。真打起来最不想碰上他。",
+   "ev": [
+    "C:chessmaster|bebop|01#01",
+    "C:chessmaster|bebop|01#03",
+    "C:chessmaster|bebop|03#01",
+    "C:chessmaster|bebop|03#03",
+    "V:chessmaster_kill_bebop_01_hero_3d",
+    "V:chessmaster_kill_bebop_02_hero_3d",
+    "V:chessmaster_kill_bebop_04_hero_3d",
+    "V:chessmaster_kill_bebop_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 2,
+   "weight": 4,
+   "zh": "叫她 Maggie，说她总有一天能赢自己。劝她多为自己打算：做得到不等于应该做。看不惯菲尔法克斯。",
+   "ev": [
+    "V:chessmaster_kill_forge_01_hero_3d",
+    "V:chessmaster_kill_forge_02_hero_3d",
+    "V:chessmaster_kill_forge_05_hero_3d",
+    "V:chessmaster_enemy_forge_destroy_turrets_02_hero_3d",
+    "V:chessmaster_ally_forge_clutch_heal_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 2,
+   "weight": 4,
+   "zh": "熟到她叫他 Sol。莱尼惹麻烦的事他已经听说了，还答应仪式后一起吃披萨。劝她：别人的麻烦你替不了，莱尼永远是莱尼。",
+   "ev": [
+    "C:chessmaster|unicorn|01#01",
+    "C:chessmaster|unicorn|01#03",
+    "C:chessmaster|unicorn|01#04",
+    "C:chessmaster|unicorn|01#06",
+    "C:chessmaster|unicorn|03#01",
+    "C:chessmaster|unicorn|03#04",
+    "V:chessmaster_kill_unicorn_01_hero_3d",
+    "V:chessmaster_kill_unicorn_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -2,
+   "weight": 4,
+   "zh": "认定他邪恶又危险，手上有罪要还。劝他别走成神这条路，说他失去的会比想的多，再有力量也不会满足。",
+   "ev": [
+    "C:chessmaster|gigawatt|01#01",
+    "C:chessmaster|gigawatt|01#03",
+    "C:chessmaster|gigawatt|01#05",
+    "C:chessmaster|gigawatt|02#06",
+    "C:chessmaster|gigawatt|03#02",
+    "C:chessmaster|gigawatt|03#04",
+    "V:chessmaster_kill_gigawatt_02_hero_3d",
+    "V:chessmaster_kill_gigawatt_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": 0,
+   "weight": 4,
+   "zh": "赢过他的钱，劝他从输棋里学点东西，别把青春浪费在跟世界怄气上。对那颗羊头很有意见。",
+   "ev": [
+    "C:chessmaster|punkgoat|01#02",
+    "C:chessmaster|punkgoat|01#04",
+    "C:chessmaster|punkgoat|01#06",
+    "C:chessmaster|punkgoat|03#01",
+    "C:chessmaster|punkgoat|03#03",
+    "V:chessmaster_kill_punkgoat_01_hero_3d",
+    "V:chessmaster_kill_punkgoat_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 1,
+   "weight": 4,
+   "zh": "以前一起下过棋，很喜欢。恨守护神让他们对打，说今天是敌人，明天就没事了。",
+   "ev": [
+    "V:chessmaster_kill_krill_03_hero_3d",
+    "V:chessmaster_kill_krill_04_hero_3d",
+    "V:chessmaster_kill_krill_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -1,
+   "weight": 4,
+   "zh": "高兴她回来，又对她很失望，说她当初不该离开拜克斯特协会。劝她：世界不是围着你转的。",
+   "ev": [
+    "C:chessmaster|nano|01#04",
+    "C:chessmaster|nano|02#02",
+    "C:chessmaster|nano|02#04",
+    "C:chessmaster|nano|03#04",
+    "C:chessmaster|nano|03#06",
+    "V:chessmaster_kill_nano_02_hero_3d",
+    "V:chessmaster_kill_nano_03_hero_3d",
+    "V:chessmaster_kill_nano_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 1,
+   "weight": 3,
+   "zh": "可怜她跟错了师父，恨自己没先遇到她。提醒她处境比她知道的更危险，自己不会让巫妖回来。",
+   "ev": [
+    "V:chessmaster_kill_necro_01_hero_3d",
+    "V:chessmaster_kill_necro_02_hero_3d",
+    "V:chessmaster_kill_necro_03_hero_3d",
+    "V:chessmaster_kill_necro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 2,
+   "weight": 3,
+   "zh": "知道深海那位恶魔的威胁，为此和他并肩作战。告诉他勇敢不是不害怕，是知道有事比害怕更要紧。",
+   "ev": [
+    "C:chessmaster|viscous|01#01",
+    "C:chessmaster|viscous|01#03",
+    "C:chessmaster|viscous|02#01",
+    "C:chessmaster|viscous|02#03",
+    "V:chessmaster_kill_viscous_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 2,
+   "weight": 3,
+   "zh": "哄小孩一样陪他说话，看他难过就答应帮他想办法。要教他下棋，被拒绝也不生气。",
+   "ev": [
+    "C:chessmaster|familiar|01#01",
+    "C:chessmaster|familiar|01#03",
+    "C:chessmaster|familiar|03#01",
+    "C:chessmaster|familiar|03#07",
+    "V:chessmaster_kill_familiar_01_hero_3d",
+    "V:chessmaster_kill_familiar_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": 2,
+   "weight": 3,
+   "zh": "觉得把宝书交给他的人没选错，佩服他撑到现在。劝他甩掉书以后去度个假，酒店自己来安排。",
+   "ev": [
+    "C:chessmaster|atlas|01#01",
+    "C:chessmaster|atlas|01#03",
+    "C:chessmaster|atlas|03#01",
+    "C:chessmaster|atlas|03#03",
+    "C:chessmaster|atlas|03#05",
+    "V:chessmaster_kill_atlas_01_hero_3d",
+    "V:chessmaster_kill_atlas_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ratking",
+   "score": 1,
+   "weight": 3,
+   "zh": "客客气气喊他“我的国王”，要教他下棋，好应付外国贵宾。动手时又说他不过是个想当暴君的，想要的东西有更好的办法拿。",
+   "ev": [
+    "C:chessmaster|ratking|01#01",
+    "C:chessmaster|ratking|01#03",
+    "C:chessmaster|ratking|01#07",
+    "C:chessmaster|ratking|03#01",
+    "C:chessmaster|ratking|03#05",
+    "V:chessmaster_kill_ratking_03_hero_3d",
+    "V:chessmaster_kill_ratking_04_hero_3d",
+    "V:chessmaster_kill_ratking_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 1,
+   "weight": 3,
+   "zh": "读他的探险书，盼着下一本。安慰他谁都会失败，早点认了才能往前走。也直说探险队是被他的傲慢害死的。",
+   "ev": [
+    "C:chessmaster|kelvin|01#01",
+    "C:chessmaster|kelvin|01#03",
+    "C:chessmaster|kelvin|01#07",
+    "C:chessmaster|kelvin|02#01",
+    "C:chessmaster|kelvin|02#03",
+    "V:chessmaster_kill_kelvin_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 1,
+   "weight": 3,
+   "zh": "敬重他敢去弄清自己的来历，说他选了难走的路。提醒他别全信守护神，也劝他别活在过去里。",
+   "ev": [
+    "C:chessmaster|frank|01#03",
+    "C:chessmaster|frank|01#05",
+    "C:chessmaster|frank|02#01",
+    "C:chessmaster|frank|02#03",
+    "C:chessmaster|frank|03#01",
+    "C:chessmaster|frank|03#03",
+    "V:chessmaster_kill_frank_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nurse",
+   "score": 0,
+   "weight": 3,
+   "zh": "提醒她碰的是危险的魔法，追问从病人身上抽走的痛苦去了哪，没问出来。承认她看人很准。",
+   "ev": [
+    "C:chessmaster|nurse|01#01",
+    "C:chessmaster|nurse|01#03",
+    "C:chessmaster|nurse|02#01",
+    "C:chessmaster|nurse|02#03",
+    "C:chessmaster|nurse|02#05",
+    "C:chessmaster|nurse|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "deadpack",
+   "score": -2,
+   "weight": 3,
+   "zh": "受不了他的推销腔，让他别演了，也别拿两人相提并论。打倒他以后承认自己不该这么开心。",
+   "ev": [
+    "C:chessmaster|deadpack|01#02",
+    "C:chessmaster|deadpack|01#04",
+    "C:chessmaster|deadpack|02#04",
+    "C:chessmaster|deadpack|02#06",
+    "C:chessmaster|deadpack|03#01",
+    "C:chessmaster|deadpack|03#03",
+    "V:chessmaster_kill_deadpack_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": 1,
+   "weight": 3,
+   "zh": "欣赏对方的手艺，说彼此没有过节，只是挡了路。两人聊过仪式后下一盘棋。",
+   "ev": [
+    "C:chessmaster|chrono|03#01",
+    "C:chessmaster|chrono|03#03",
+    "C:chessmaster|chrono|03#06",
+    "V:chessmaster_kill_chrono_01_hero_3d",
+    "V:chessmaster_kill_chrono_02_hero_3d",
+    "V:chessmaster_kill_chrono_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 2,
+   "weight": 3,
+   "zh": "叫他阿焱，知道他花了大力气才走上正路，劝他别毁在今天，不然汉克会很失望。",
+   "ev": [
+    "V:chessmaster_kill_inferno_01_hero_3d",
+    "V:chessmaster_kill_inferno_02_hero_3d",
+    "V:chessmaster_kill_inferno_03_hero_3d",
+    "V:chessmaster_enemy_inferno_killed_mid_ult_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 2,
+   "weight": 3,
+   "zh": "敬她是东哈勒姆的救星，从没想过会和她动手。劝她回阿若悠家去，卡洛斯不会想看她这样。",
+   "ev": [
+    "V:chessmaster_ally_tengu_take_objective_with_teather_01_hero_3d",
+    "V:chessmaster_kill_tengu_01_hero_3d",
+    "V:chessmaster_kill_tengu_02_hero_3d",
+    "V:chessmaster_kill_tengu_03_hero_3d",
+    "V:chessmaster_kill_tengu_04_hero_3d",
+    "V:chessmaster_kill_tengu_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": 1,
+   "weight": 3,
+   "zh": "私下对他评价很高，也早看出他藏着本性。见他下场参战，问他说好的不偏不倚去哪了。",
+   "ev": [
+    "C:baba|doorman|02#01",
+    "V:chessmaster_kill_doorman_02_hero_3d",
+    "V:chessmaster_kill_doorman_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -2,
+   "weight": 3,
+   "zh": "不怕他，也不许他拿纽约人当猎物。",
+   "ev": [
+    "V:chessmaster_kill_drifter_01_hero_3d",
+    "V:chessmaster_kill_drifter_03_hero_3d",
+    "V:chessmaster_kill_drifter_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 0,
+   "weight": 2,
+   "zh": "信不过 OSIC，说哪个超级大国都不该拿到守护神的恩赐。问她当初为什么穿上这身制服，劝她别光听命令。",
+   "ev": [
+    "C:chessmaster|haze|02#04",
+    "V:chessmaster_kill_haze_01_hero_3d",
+    "V:chessmaster_kill_haze_02_hero_3d",
+    "V:chessmaster_kill_haze_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": 2,
+   "weight": 2,
+   "zh": "看过她在公园画画，说好就是好，别假谦虚。喜欢她的脾气，但更想让她回学校去。",
+   "ev": [
+    "C:artist|chessmaster|01#03",
+    "C:artist|chessmaster|01#05",
+    "C:artist|chessmaster|02#01",
+    "C:artist|chessmaster|02#03",
+    "V:chessmaster_kill_artist_01_hero_3d",
+    "V:chessmaster_kill_artist_02_hero_3d",
+    "V:chessmaster_kill_artist_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 2,
+   "zh": "当他是朋友，但说他参加仪式为的是自尊心，不是为妻子，劝他回妻子身边。",
+   "ev": [
+    "V:chessmaster_ally_dynamo_clutch_heal_02_hero_3d",
+    "V:chessmaster_kill_dynamo_02_hero_3d",
+    "V:chessmaster_kill_dynamo_03_hero_3d",
+    "V:chessmaster_kill_dynamo_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -2,
+   "weight": 2,
+   "zh": "清楚她丈夫和守誓者的事，说丈夫已经认不出现在的她了，不是谁都配有好结局。",
+   "ev": [
+    "V:chessmaster_kill_ghost_01_hero_3d",
+    "V:chessmaster_kill_ghost_03_hero_3d",
+    "V:chessmaster_kill_ghost_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": -1,
+   "weight": 2,
+   "zh": "说他从前高尚，现在只是个杀人犯。告诉他仇恨止不住仇恨，儿子也回不来。",
+   "ev": [
+    "V:chessmaster_kill_orion_01_hero_3d",
+    "V:chessmaster_kill_orion_02_hero_3d",
+    "V:chessmaster_kill_orion_03_hero_3d",
+    "V:chessmaster_kill_orion_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得她被怒气冲昏了头，盼她找到平静，趁早回麦库姆。",
+   "ev": [
+    "V:chessmaster_kill_astro_01_hero_3d",
+    "V:chessmaster_kill_astro_02_hero_3d",
+    "V:chessmaster_kill_astro_04_hero_3d",
+    "V:chessmaster_kill_astro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 2,
+   "zh": "说他被自负拖累，太小看人类，他父亲不会想看到他这样。劝他学着谦虚。",
+   "ev": [
+    "V:chessmaster_kill_fencer_01_hero_3d",
+    "V:chessmaster_kill_fencer_02_hero_3d",
+    "V:chessmaster_kill_fencer_03_hero_3d",
+    "V:chessmaster_kill_fencer_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": 0,
+   "weight": 2,
+   "zh": "说他打架靠本能，不靠策略。觉得他吹出来的传奇远没有他本人有意思。",
+   "ev": [
+    "V:chessmaster_kill_lash_04_hero_3d",
+    "V:chessmaster_kill_lash_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 1,
+   "weight": 2,
+   "zh": "说 TA 迷了路，该打的人不是自己，盼 TA 找回来，变得更强。",
+   "ev": [
+    "V:chessmaster_kill_synth_02_hero_3d",
+    "V:chessmaster_kill_synth_03_hero_3d",
+    "V:chessmaster_kill_synth_04_hero_3d",
+    "V:chessmaster_kill_synth_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": -1,
+   "weight": 2,
+   "zh": "让他收手别再流血，说拜克斯特协会值得更好的人。",
+   "ev": [
+    "V:chessmaster_kill_shiv_01_hero_3d",
+    "V:chessmaster_kill_shiv_02_hero_3d",
+    "V:chessmaster_kill_shiv_03_hero_3d",
+    "V:chessmaster_kill_shiv_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": 0,
+   "weight": 2,
+   "zh": "可怜她，说她浑身都是走投无路的味道，但这条路是她自己选的。",
+   "ev": [
+    "V:chessmaster_kill_werewolf_02_hero_3d",
+    "V:chessmaster_kill_werewolf_04_hero_3d",
+    "V:chessmaster_kill_werewolf_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 2,
+   "zh": "说世界不欠她什么，她够有才华了，用不着对人刻薄。还说她比不了帕多纳子爵。",
+   "ev": [
+    "V:chessmaster_kill_vampirebat_01_hero_3d",
+    "V:chessmaster_kill_vampirebat_04_hero_3d",
+    "V:chessmaster_kill_vampirebat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 0,
+   "weight": 2,
+   "zh": "敬他高尚，但说把那沙拉拖进战场可不算保护她，也不能拿守护神去摆布国际局势。",
+   "ev": [
+    "V:chessmaster_kill_mirage_02_hero_3d",
+    "V:chessmaster_kill_mirage_04_hero_3d",
+    "V:chessmaster_kill_mirage_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": 0,
+   "weight": 2,
+   "zh": "劝他自己做选择，别为别人的选择送命。",
+   "ev": [
+    "V:chessmaster_kill_warden_01_hero_3d",
+    "V:chessmaster_kill_warden_02_hero_3d",
+    "V:chessmaster_kill_warden_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -1,
+   "weight": 2,
+   "zh": "说她贪心，永远不知足，最后就栽在这上面。倒也等着下次再碰面。",
+   "ev": [
+    "V:chessmaster_kill_wraith_01_hero_3d",
+    "V:chessmaster_kill_wraith_02_hero_3d",
+    "V:chessmaster_kill_wraith_03_hero_3d",
+    "V:chessmaster_kill_wraith_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -2,
+   "weight": 2,
+   "zh": "纽约欢迎她来，但不会向她低头。第七月要来找他，他也不怕。",
+   "ev": [
+    "V:chessmaster_kill_yamato_01_hero_3d",
+    "V:chessmaster_kill_yamato_03_hero_3d",
+    "V:chessmaster_kill_yamato_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -2,
+   "weight": 2,
+   "zh": "嫌她烦人，警告她别抢自己的朋友。说她不想改好，只想不用承担后果。",
+   "ev": [
+    "V:chessmaster_kill_viper_01_hero_3d",
+    "V:chessmaster_kill_viper_02_hero_3d",
+    "V:chessmaster_kill_viper_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": -1,
+   "weight": 2,
+   "zh": "说她被复仇吞掉了，盼她这次别再爬起来。",
+   "ev": [
+    "V:chessmaster_kill_hornet_01_hero_3d",
+    "V:chessmaster_kill_hornet_04_hero_3d",
+    "V:chessmaster_kill_hornet_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -1,
+   "weight": 2,
+   "zh": "告诉他枪解决不了所有问题，说自己不是他的敌人。要是放任他，他能把全城烧了。",
+   "ev": [
+    "V:chessmaster_kill_priest_01_hero_3d",
+    "V:chessmaster_kill_priest_03_hero_3d",
+    "V:chessmaster_kill_priest_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 1,
+   "weight": 2,
+   "zh": "说她有心气，将来能成大事，只是不是今天。劝她先待在图书馆里。",
+   "ev": [
+    "V:chessmaster_kill_bookworm_01_hero_3d",
+    "V:chessmaster_kill_bookworm_03_hero_3d",
+    "V:chessmaster_kill_bookworm_04_hero_3d",
+    "V:chessmaster_kill_bookworm_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": 0,
+   "weight": 1,
+   "zh": "说魔术师就是有掌声的骗子，还看出这两人问题不小，把他们归为年轻人谈恋爱犯的傻。",
+   "ev": [
+    "V:chessmaster_kill_magician_01_hero_3d",
+    "V:chessmaster_kill_magician_02_hero_3d",
+    "V:chessmaster_kill_magician_04_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "chessmaster",
+   "b": "baba",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "两人都常年待在中央公园。婆婆管他叫下棋的朋友，说不能让他一个人玩得开心，也跟着参加了仪式。",
+   "ev": [
+    "V:baba_select_03_hero_3d",
+    "C:baba|chessmaster|01#01",
+    "C:baba|chessmaster|02#01",
+    "C:baba|chessmaster|02#03",
+    "C:baba|chessmaster|02#05",
+    "V:chessmaster_kill_baba_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chessmaster",
+   "b": "bebop",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "比波普以前常去公园，所罗门叫他铁朋友。他替比波普瞒着雪莉小姐。",
+   "ev": [
+    "C:chessmaster|bebop|03#01",
+    "C:chessmaster|bebop|02#02",
+    "V:chessmaster_ally_bebop_uppercut_towards_boss_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chessmaster",
+   "b": "npc:shelly",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "认识比波普的“母亲”雪莉小姐，关心她的病情，想上门探望，动手时还托比波普代他问好。",
+   "ev": [
+    "C:chessmaster|bebop|01#01",
+    "C:chessmaster|bebop|01#03",
+    "C:chessmaster|bebop|02#02",
+    "V:chessmaster_kill_bebop_01_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "chessmaster",
+   "b": "forge",
+   "type": "mentor",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "麦金妮喜欢跟他聊天，会去找他讨主意，丹尼对此很不服气。两人大概也下棋。",
+   "ev": [
+    "V:chessmaster_kill_forge_01_hero_3d",
+    "C:chessmaster|deadpack|02#03",
+    "V:deadpack_kill_chessmaster_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chessmaster",
+   "b": "unicorn",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "赛凌叫他 Sol。莱尼又惹麻烦，他已经知道。赛凌很高兴有他在，说好仪式后一起吃披萨。",
+   "ev": [
+    "C:chessmaster|unicorn|01#01",
+    "C:chessmaster|unicorn|01#03",
+    "C:chessmaster|unicorn|01#04",
+    "C:chessmaster|unicorn|01#05",
+    "C:chessmaster|unicorn|01#06",
+    "C:chessmaster|unicorn|03#01",
+    "C:chessmaster|unicorn|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chessmaster",
+   "b": "npc:ted",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "莱尼惹麻烦的事，多半是铁德告诉他的。",
+   "ev": [
+    "C:chessmaster|unicorn|01#03",
+    "C:chessmaster|unicorn|01#04"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "chessmaster",
+   "b": "krill",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "老棋友。所罗门说喜欢跟“他”下棋，没说是莫还是克里尔。",
+   "ev": [
+    "V:chessmaster_kill_krill_03_hero_3d",
+    "V:chessmaster_kill_krill_04_hero_3d",
+    "V:chessmaster_kill_krill_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chessmaster",
+   "b": "punkgoat",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "比利在公园跟他赌棋，以为碰上肥羊，结果输了钱，到现在还说他下套。",
+   "ev": [
+    "C:chessmaster|punkgoat|01#02",
+    "C:chessmaster|punkgoat|01#03",
+    "C:chessmaster|punkgoat|01#04",
+    "C:chessmaster|punkgoat|01#05",
+    "C:chessmaster|punkgoat|01#06",
+    "V:punkgoat_kill_chessmaster_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chessmaster",
+   "b": "gigawatt",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "劝柒收手不成，就警告他：自己可以牺牲愿望，让柒的愿望作废。",
+   "ev": [
+    "C:chessmaster|gigawatt|01#01",
+    "C:chessmaster|gigawatt|01#03",
+    "C:chessmaster|gigawatt|01#05",
+    "C:chessmaster|gigawatt|03#01",
+    "C:chessmaster|gigawatt|03#02",
+    "C:chessmaster|gigawatt|03#03",
+    "C:chessmaster|gigawatt|03#04",
+    "C:chessmaster|gigawatt|03#05",
+    "C:chessmaster|gigawatt|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chessmaster",
+   "b": "npc:adversary",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "知道深海的恶魔威胁所有人，说这就是他今天和魔液站在一起的原因。",
+   "ev": [
+    "C:chessmaster|viscous|02#01",
+    "C:chessmaster|viscous|02#02",
+    "C:chessmaster|viscous|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chessmaster",
+   "b": "viscous",
+   "type": "ally",
+   "dir": "both",
+   "weight": 3,
+   "zh": "为了对付恶魔并肩作战。",
+   "ev": [
+    "C:chessmaster|viscous|02#01",
+    "C:chessmaster|viscous|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chessmaster",
+   "b": "npc:lich",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "说绝不能让巫妖回来，觉得格瑞墓跟错了师父。他和巫妖以前有没有交集没说。",
+   "ev": [
+    "V:chessmaster_kill_necro_02_hero_3d",
+    "V:chessmaster_kill_necro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chessmaster",
+   "b": "nano",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "以前就认识。高兴她回来，也直说对她失望，认为她不该离开拜克斯特协会。",
+   "ev": [
+    "C:chessmaster|nano|01#04",
+    "C:chessmaster|nano|02#02",
+    "C:chessmaster|nano|02#04",
+    "V:chessmaster_kill_nano_02_hero_3d",
+    "V:chessmaster_kill_nano_03_hero_3d",
+    "V:chessmaster_kill_nano_04_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "chessmaster",
+   "b": "doorman",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "婆婆转告门侍：所罗门对你评价很高。所罗门清楚门侍藏着本性。",
+   "ev": [
+    "C:baba|doorman|02#01",
+    "C:baba|doorman|02#03",
+    "V:chessmaster_kill_doorman_02_hero_3d",
+    "V:chessmaster_kill_doorman_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chessmaster",
+   "b": "npc:dealer",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "奇物商人照他的主意修好了和太太的关系，平时钱都是往所罗门那边流，商人难得赚他一回。",
+   "ev": [
+    "V:shopkeeper_hotdog_t4_chessmaster_04_shopkeeper",
+    "V:shopkeeper_hotdog_t4_chessmaster_02_shopkeeper",
+    "V:shopkeeper_hotdog_t4_chessmaster_05_shopkeeper"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:marlowe",
+   "b": "chessmaster",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "岚梦的上司马洛很看重所罗门，岚梦想不通为什么。",
+   "ev": [
+    "V:haze_kill_chessmaster_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chessmaster",
+   "b": "ratking",
+   "type": "mentor",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "主动提出教他下棋，说当了长岛的王总要接待贵宾。鼠王答应了。",
+   "ev": [
+    "C:chessmaster|ratking|01#03",
+    "C:chessmaster|ratking|01#04",
+    "C:chessmaster|ratking|01#05",
+    "C:chessmaster|ratking|01#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chrono",
+   "b": "chessmaster",
+   "type": "rival",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "悖论约他仪式后下一盘，还想加点赌注。他当时怎么回答的，文本里缺。",
+   "ev": [
+    "C:chessmaster|chrono|03#01",
+    "C:chessmaster|chrono|03#03",
+    "C:chessmaster|chrono|03#05",
+    "C:chessmaster|chrono|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chessmaster",
+   "b": "familiar",
+   "type": "ally",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "看雷姆难过，答应帮他找到解决办法。",
+   "ev": [
+    "C:chessmaster|familiar|03#01",
+    "C:chessmaster|familiar|03#07"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "shelly",
+   "en": "Miss Shelly",
+   "zh": "雪莉小姐",
+   "who_zh": "比波普的制造者。所罗门认识她，想去探病。",
+   "ev": [
+    "C:chessmaster|bebop|01#01",
+    "C:chessmaster|bebop|01#03",
+    "V:chessmaster_kill_bebop_01_hero_3d"
+   ]
+  },
+  {
+   "id": "ted",
+   "en": "Ted",
+   "zh": "铁德",
+   "who_zh": "赛凌的伙伴，多半是他把莱尼惹的麻烦告诉了所罗门。",
+   "ev": [
+    "C:chessmaster|unicorn|01#03"
+   ]
+  },
+  {
+   "id": "lenny",
+   "en": "Blockhead Lenny",
+   "zh": "木头人莱尼",
+   "who_zh": "又惹了麻烦。所罗门一点不意外，说莱尼永远是莱尼。",
+   "ev": [
+    "C:chessmaster|unicorn|01#04",
+    "V:chessmaster_kill_unicorn_02_hero_3d"
+   ]
+  },
+  {
+   "id": "marlowe",
+   "en": "Agent Marlowe",
+   "zh": "马洛探员",
+   "who_zh": "岚梦的上司，很看重所罗门。",
+   "ev": [
+    "V:haze_kill_chessmaster_04_hero_3d"
+   ]
+  },
+  {
+   "id": "adversary",
+   "en": "The Adversary",
+   "zh": "恶魔",
+   "who_zh": "深海里的威胁。所罗门说它威胁的是所有人。",
+   "ev": [
+    "C:chessmaster|viscous|02#01",
+    "C:chessmaster|viscous|02#03"
+   ]
+  },
+  {
+   "id": "lich",
+   "en": "The Lich",
+   "zh": "巫妖",
+   "who_zh": "格瑞墓的师父。所罗门要阻止她回来。",
+   "ev": [
+    "V:chessmaster_kill_necro_02_hero_3d",
+    "V:chessmaster_kill_necro_05_hero_3d"
+   ]
+  },
+  {
+   "id": "dealer",
+   "en": "Curiosity Dealer",
+   "zh": "奇物商人",
+   "who_zh": "听了他的劝，夫妻关系好转，也难得赚到他的钱。",
+   "ev": [
+    "V:shopkeeper_hotdog_t4_chessmaster_04_shopkeeper",
+    "V:shopkeeper_hotdog_t4_chessmaster_02_shopkeeper"
+   ]
+  },
+  {
+   "id": "hank",
+   "en": "Hank",
+   "zh": "汉克",
+   "who_zh": "所罗门说炽焱要是走回头路，汉克会失望。",
+   "ev": [
+    "V:chessmaster_kill_inferno_03_hero_3d"
+   ]
+  },
+  {
+   "id": "mildred",
+   "en": "Mildred",
+   "zh": "米尔德丽德",
+   "who_zh": "婆婆的死对头。所罗门专门提她来激婆婆的火气。",
+   "ev": [
+    "C:baba|chessmaster|03#01",
+    "C:baba|chessmaster|03#02",
+    "C:baba|chessmaster|03#03"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:chessmaster_select_01_hero_3d",
+   "zh": "我本来想舒舒服服坐着过这一天，看样子守护神那边得有个大人看着。"
+  },
+  {
+   "ev": "C:chessmaster|viscous|03#06",
+   "zh": "善意比冷漠更费力气。"
+  },
+  {
+   "ev": "C:chessmaster|gigawatt|03#04",
+   "zh": "你猜猜，要是我牺牲自己的愿望，换你的作废，守护神会怎么做？"
+  },
+  {
+   "ev": "V:chessmaster_unselect_09_hero_3d",
+   "zh": "如果今天就是末日，我想在中央公园过完。如果不是末日，我还是更想待在中央公园。"
+  },
+  {
+   "ev": "V:chessmaster_desperation_power4_03_ult_3d",
+   "zh": "下套第一条：让他们以为自己快赢了。"
+  },
+  {
+   "ev": "C:chessmaster|haze|03#02",
+   "zh": "我活了很久，活得挺好。要是为了让世界好一点而死，也不算太糟的死法。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "名牌底座是一块悬空的棋盘，悬停时棋盘歪斜晃动，棋子一颗也不掉。灵瓮专门夸过这件事。",
+   "ev": [
+    "V:spirit_jar_holder_stalls_chessmaster_05_idol"
+   ]
+  },
+  {
+   "zh": "光标每停一次，棋盘就按他的习惯走三步，走完亮出一句“Your move”，等下一次悬停再走。",
+   "ev": [
+    "V:chessmaster_select_10_hero_3d",
+    "V:chessmaster_use_power1_10_ability_3d"
+   ]
+  },
+  {
+   "zh": "皇后棋子最后出场：其他棋子让开，她落到正中，名牌边框亮一圈。他说过不管到哪都得护着皇后。",
+   "ev": [
+    "V:chessmaster_upgrade_power4_01_hero_3d",
+    "V:chessmaster_use_power4_01_ult_3d"
+   ]
+  },
+  {
+   "zh": "棋盘底下压着几张赌资钞票，边上露出一角欠条，写着比利的名字。和比利的关系线高亮时弹出来。",
+   "ev": [
+    "C:chessmaster|punkgoat|01#04",
+    "V:shopkeeper_hotdog_t4_chessmaster_02_shopkeeper"
+   ]
+  },
+  {
+   "zh": "对面永远留一把空椅子。选中有关系的英雄时，对方头像坐到椅子上，中间隔着棋盘。",
+   "ev": [
+    "L:chessmaster::sitting across the chess table"
+   ]
+  },
+  {
+   "zh": "中央公园的长椅和落叶做背景，椅背上停一只婆婆的鸽子。",
+   "ev": [
+    "C:baba|chessmaster|01#01",
+    "V:chessmaster_kill_baba_02_hero_3d"
+   ]
+  },
+  {
+   "zh": "两只并排的象棋主教一样的小炮塔，悬停时斜着滑过去，其中一只后面跟着一句“比麦金妮的强”。",
+   "ev": [
+    "V:chessmaster_enemy_forge_destroy_turrets_03_hero_3d",
+    "V:chessmaster_upgrade_power3_06_hero_3d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 用出场动画台词（“I'll make sure this isn't the end of New York.”等）说明他的动机。这批台词 wiki 自己归在“已移除或未使用”里，官方文本里也没有，本档案改用选人和连杀台词。",
+  "wiki 说他认识制造雷姆的人，还联系到岚梦。官方只有一句“What a fantastic imagination she had…”，没说“她”是谁，属于猜测。",
+  "wiki 说苏维埃帝国的老朋友可能指 Raven，没有台词支持。",
+  "wiki 根据亥芮护士的话说他不是特级大师，源祖使者却称他为“a grandmaster like Solomon”，两边都是别人说的。",
+  "wiki 提到奇物商人是他的神秘圣诞老人，这句在官方语音文本里没找到。",
+  "wiki 给鼠王对话的转写是“Mine is just more benign”，官方文本是“mine is just benign”。"
+ ],
+ "open_questions": [
+  "他到底是什么人。能确认的只有：他掩饰本性，活得很久，懂巫妖和深海恶魔的危险，有底气拿自己的愿望跟守护神讨价还价。台词没有给出身份。",
+  "他和拜克斯特协会是什么关系。他替协会抱不平（希弗、卡厉可），但没有台词说他是成员，所以势力留空。",
+  "他有没有自己的愿望。只说过准备好做出牺牲，没说许愿内容。",
+  "和卡厉可、比波普、亚伯兰的对话缺对方的台词，和悖论的对话缺他自己的台词，雷姆后两段也缺雷姆的台词。卡厉可说的“回家”指纽约还是别处，不能确定。",
+  "魔液击杀他时说“他一定不太擅长保护纽约”（V:viscous_kill_chessmaster_03_hero_3d），暗示他以保护纽约自居，但没有具体事迹。",
+  "他为什么认识这么多人的私事（盖斯特夫人的丈夫、阿波罗的父亲、奇能的妻子），没有解释。"
+ ]
+}

@@ -1,0 +1,1271 @@
+{
+ "code": "gigawatt",
+ "real_name": null,
+ "identity_zh": "从永寂黑渊死刑现场杀出来的越狱术士",
+ "life": [
+  {
+   "zh": "从小就得像老鼠一样东躲西藏过日子。具体经历没交代。",
+   "ev": [
+    "V:gigawatt_upgrade_power4_06_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "研究星际大门。他说是奇能教授的研究给自己铺了路，偶尔怀疑自己时，会想没有教授就没有今天的自己。",
+   "ev": [
+    "C:dynamo|gigawatt|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他爱过人。源祖使者说，那位恋人想把属于他的命运抢走。他也说过自己才是被背叛的那个，但没点名是谁。",
+   "ev": [
+    "C:dynamo|gigawatt|01#03",
+    "V:patron_female_ally_gigawatt_start_05_announcer",
+    "C:nano|gigawatt|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "被抓进永寂黑渊，一个专门关最危险术士的地牢。抓他的据称是苏格兰场的头号玄冥警探。他究竟犯了什么事，外面只有传言。",
+   "ev": [
+    "L:gigawatt::There are many rumors about what Seven did to land himself in Lost Whisper",
+    "L:gigawatt::the one who allegedly captured Seven"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "被判处决。七个国家最强的仪式师布下结界，既要防人干扰行刑，也要把他的灵魂一起抹掉，让谁也别想再联系或复活他。",
+   "ev": [
+    "L:gigawatt::Wards placed by the most powerful ritualists of 7 different nations",
+    "L:gigawatt::simultaneously obliterate Seven's soul"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "行刑当晚结界失效。美军最强的心灵术士脑袋像葡萄一样爆开，苏格兰场那位警探化成灰。柒被怪异的电流灼烧却没死，大笑着挣断束缚，杀光了折磨他的人。",
+   "ev": [
+    "L:gigawatt::employed by the US Army's head popped like a grape",
+    "L:gigawatt::crumbled to ash",
+    "L:gigawatt::He laughed as he massacred his tormentors"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "逃到纽约，躲在废弃的地铁隧道里避开联邦探员。",
+   "ev": [
+    "L:gigawatt::once he reached New York City",
+    "C:gigawatt|krill|01#01",
+    "C:unicorn|gigawatt|01#03"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "越狱时屠杀了永寂黑渊的看守和行刑的人。他自己的说法是：他们想抹掉我的灵魂，我只毁了他们的身体，已经够大度了。",
+   "ev": [
+    "L:gigawatt::He laughed as he massacred his tormentors",
+    "C:punkgoat|gigawatt|02#04",
+    "C:baba|gigawatt|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "杀过诛邪者的一位朋友，还当面说对方既然肯合作，那顶多算死了个“工作上的熟人”。",
+   "ev": [
+    "C:priest|gigawatt|02#01",
+    "C:priest|gigawatt|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "多半杀了驻永寂黑渊的比利时人埃德蒙·沃尔克，他和亥芮护士师出同门。柒认得这门能力，说不会假惺惺地致哀，击杀亥芮时还叫她下去陪朋友。",
+   "ev": [
+    "C:nurse|gigawatt|01#03",
+    "C:nurse|gigawatt|01#05",
+    "V:gigawatt_kill_nurse_05_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "没打招呼就占了地道暗鼠地盘上的旧地铁隧道，又跟莫克双雄约好，仪式之后付高价请他们挖新隧道。",
+   "ev": [
+    "C:gigawatt|krill|01#04",
+    "C:gigawatt|krill|02#03",
+    "C:gigawatt|krill|02#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "和鼠王有一笔交易。鼠王催他兑现自己那一半，他保证说话算话。交易内容没有说。",
+   "ev": [
+    "C:ratking|gigawatt|03#02",
+    "C:ratking|gigawatt|03#03",
+    "V:gigawatt_kill_ratking_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "想请悖论办一件事，没说是什么，只约了以后再谈。",
+   "ev": [
+    "C:gigawatt|chrono|03#03",
+    "C:gigawatt|chrono|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "拿雪莉小姐的命威胁比波普：真把比波普当成威胁的话，他会先对雪莉下手。",
+   "ev": [
+    "C:bebop|gigawatt|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "警告雷姆：仪式失败后落了单，千万躲开任何提到 OSIC 的人，他们不会送你回家。",
+   "ev": [
+    "C:familiar|gigawatt|03#03",
+    "C:familiar|gigawatt|03#05"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "想成神。在他眼里守护神只是可以利用的资源，等他飞升，连守护神都要向他低头，纽约也得归他。他明说愿望不会浪费在报复政府上。",
+  "ev": [
+   "C:gigawatt|viscous|02#02",
+   "C:frank|gigawatt|01#03",
+   "C:baba|gigawatt|03#02",
+   "C:punkgoat|gigawatt|02#04",
+   "V:gigawatt_ping_post_game_01_ping_2d",
+   "V:gigawatt_ping_post_game_04_ping_2d",
+   "V:gigawatt_select_09_hero_3d"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "自视极高，说话文雅刻薄，记仇。不以杀人为乐，也完全不当回事，看不得有本事的人埋没自己。",
+  "ev": [
+   "V:gigawatt_select_03_hero_3d",
+   "C:gigawatt|inferno|02#05",
+   "C:necro|gigawatt|01#05"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "lost_whisper",
+   "role_zh": "越狱的死囚",
+   "status": "prisoner",
+   "ev": [
+    "L:gigawatt::an oubliette for the most dangerous of occultists",
+    "V:patron_male_ally_gigawatt_start_03_announcer",
+    "C:fencer|gigawatt|02#01"
+   ]
+  },
+  {
+   "org": "osic",
+   "role_zh": "在逃通缉对象",
+   "status": "target",
+   "ev": [
+    "C:gigawatt|krill|02#04",
+    "C:gigawatt|krill|02#05",
+    "C:gigawatt|shiv|01#04"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "kelvin",
+   "score": -3,
+   "weight": 5,
+   "zh": "恨到要亲手杀他。队友时替他保命，只因为开尔文只能死在自己手里。原因不肯说，只说守护神会揭晓一切。他还认定现在的开尔文只是当年那个人的拙劣仿品。",
+   "ev": [
+    "C:gigawatt|kelvin|01#02",
+    "C:gigawatt|kelvin|01#04",
+    "C:gigawatt|kelvin|02#03",
+    "C:gigawatt|kelvin|03#02",
+    "V:gigawatt_ally_kelvin_clutch_heal_02_hero_3d",
+    "V:gigawatt_enemy_kelvin_kill_on_ice_path_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 2,
+   "weight": 4,
+   "zh": "难得真心敬重的人，说教授的星际大门研究成就了自己。教授问他怎么保住灵魂的，他嘴上说你未必懂，最后答应考虑。",
+   "ev": [
+    "C:dynamo|gigawatt|02#03",
+    "C:dynamo|gigawatt|03#02",
+    "C:dynamo|gigawatt|03#06",
+    "V:gigawatt_kill_dynamo_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": -1,
+   "weight": 4,
+   "zh": "清楚她是 OSIC 的人，和自己并肩一定很难受，偏爱拿这事逗她，也承认她有本事。两人说好召唤守护神之后先停火 16 小时再翻脸。",
+   "ev": [
+    "C:gigawatt|haze|01#01",
+    "C:gigawatt|haze|02#01",
+    "C:gigawatt|haze|03#04",
+    "C:gigawatt|haze|03#05",
+    "V:gigawatt_kill_haze_03_hero_3d",
+    "V:gigawatt_ally_haze_interrupt_with_finesse_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": -1,
+   "weight": 4,
+   "zh": "说话客气，其实没把她放在眼里。她说仪式后要把他送交法办，他回答你要送命我乐意收下。",
+   "ev": [
+    "C:gigawatt|astro|03#01",
+    "C:gigawatt|astro|03#02",
+    "C:gigawatt|astro|02#03",
+    "V:gigawatt_kill_astro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -2,
+   "weight": 4,
+   "zh": "骂他是梵蒂冈的狗，只会听命行事。杀了对方的朋友也毫无歉意。",
+   "ev": [
+    "C:priest|gigawatt|02#02",
+    "C:priest|gigawatt|01#01",
+    "V:gigawatt_kill_priest_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nurse",
+   "score": -2,
+   "weight": 4,
+   "zh": "不信任她，说医生都是想当上帝的小心眼。从她的能力认出她和永寂黑渊里那个比利时人是一路的。",
+   "ev": [
+    "C:nurse|gigawatt|01#01",
+    "C:nurse|gigawatt|01#03",
+    "C:nurse|gigawatt|03#02",
+    "V:gigawatt_kill_nurse_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -1,
+   "weight": 4,
+   "zh": "嫌她们把本事浪费在作秀上。她拿他的藏身处要挟，他反过来拿她的命威胁。可他又想托她办件事。",
+   "ev": [
+    "C:gigawatt|chrono|01#01",
+    "C:gigawatt|chrono|02#01",
+    "C:gigawatt|chrono|02#02",
+    "C:gigawatt|chrono|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 0,
+   "weight": 4,
+   "zh": "占了人家的隧道不打招呼，但愿意出高价请他们再挖新的。更看重莫，觉得克里尔在拖后腿。",
+   "ev": [
+    "C:gigawatt|krill|01#04",
+    "C:gigawatt|krill|02#07",
+    "V:gigawatt_kill_krill_01_hero_3d",
+    "V:gigawatt_kill_krill_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ratking",
+   "score": -1,
+   "weight": 4,
+   "zh": "当面叫陛下，背后嫌他是垃圾和害虫。两人有交易在身，他答应会兑现。也不在乎自己的雷暴会不会伤到小老鼠。",
+   "ev": [
+    "C:ratking|gigawatt|03#01",
+    "C:ratking|gigawatt|03#03",
+    "C:ratking|gigawatt|02#02",
+    "V:gigawatt_kill_ratking_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 0,
+   "weight": 4,
+   "zh": "当她是还有用的书术师。她刚提到弟弟，他就直接说出布莱斯的名字，让她仪式后来找自己。",
+   "ev": [
+    "C:bookworm|gigawatt|01#03",
+    "C:bookworm|gigawatt|02#06",
+    "C:bookworm|gigawatt|02#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": 1,
+   "weight": 3,
+   "zh": "对他手里的宝书很着迷，但说自己有分寸，不会去抢。劝他小心，那本书正把他往深水里拖。",
+   "ev": [
+    "C:atlas|gigawatt|01#03",
+    "C:atlas|gigawatt|01#05",
+    "C:atlas|gigawatt|02#01",
+    "V:gigawatt_kill_atlas_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "baba",
+   "score": -1,
+   "weight": 3,
+   "zh": "被她骂不可原谅，他说自己已经够大度了。反过来提醒她：暴露实力之后，当局迟早会来管她。",
+   "ev": [
+    "C:baba|gigawatt|01#02",
+    "C:baba|gigawatt|02#03",
+    "V:gigawatt_kill_baba_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": -1,
+   "weight": 3,
+   "zh": "说他对雪莉小姐的牵挂是弱点，暗示必要时会从她下手。只当他是台机器。",
+   "ev": [
+    "C:bebop|gigawatt|01#01",
+    "C:bebop|gigawatt|01#03",
+    "V:gigawatt_kill_bebop_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": -1,
+   "weight": 3,
+   "zh": "觉得 TA 的正义感幼稚好笑。大概猜到箱子里是什么，但说仪式成功后就用不着这种小把戏，所以不抢。",
+   "ev": [
+    "C:gigawatt|synth|01#03",
+    "C:gigawatt|synth|01#05",
+    "C:gigawatt|synth|02#05",
+    "V:gigawatt_kill_synth_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 1,
+   "weight": 3,
+   "zh": "佩服她看不惯这个世界就动手去改。但警告她，要是逞英雄拦路，会让她吃苦头。",
+   "ev": [
+    "C:gigawatt|tengu|02#03",
+    "C:gigawatt|tengu|02#05",
+    "V:gigawatt_ally_tengu_take_objective_with_teather_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 0,
+   "weight": 3,
+   "zh": "看好她的天分，提醒她别信自己的巫妖导师，说导师只是借年轻人去圆自己圆不了的梦。但她的死活他不管。",
+   "ev": [
+    "C:necro|gigawatt|01#05",
+    "C:necro|gigawatt|02#03",
+    "C:necro|gigawatt|03#04",
+    "V:gigawatt_kill_necro_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 1,
+   "weight": 3,
+   "zh": "料定他动过出卖自己的念头，却欣赏他的狠劲，说他赢得了自己的敬意。",
+   "ev": [
+    "C:gigawatt|shiv|01#03",
+    "C:gigawatt|shiv|03#01",
+    "V:gigawatt_ally_shiv_multikill_01_hero_3d",
+    "V:gigawatt_ally_shiv_multikill_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 1,
+   "weight": 3,
+   "zh": "嘴上嫌小家伙考验耐心，却主动警告他躲开 OSIC。杀了他之后居然有点内疚，自己都觉得稀奇。",
+   "ev": [
+    "C:familiar|gigawatt|03#03",
+    "V:gigawatt_kill_familiar_02_hero_3d",
+    "V:gigawatt_kill_familiar_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": -1,
+   "weight": 3,
+   "zh": "知道她是赏金猎人，会盯着自己。嫌她浪费天赋、沉溺酒精，还丢下一句“你不了解你爸”。",
+   "ev": [
+    "C:werewolf|gigawatt|01#01",
+    "C:werewolf|gigawatt|02#02",
+    "C:werewolf|gigawatt|03#03",
+    "C:werewolf|gigawatt|03#05",
+    "V:gigawatt_kill_werewolf_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chessmaster",
+   "score": -1,
+   "weight": 3,
+   "zh": "不听劝，也看不上他整天在公园下棋。所罗门暗示可能牺牲自己的愿望来抵消他的，他赌对方不敢。",
+   "ev": [
+    "C:chessmaster|gigawatt|01#02",
+    "C:chessmaster|gigawatt|02#03",
+    "C:chessmaster|gigawatt|03#04",
+    "C:chessmaster|gigawatt|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": 0,
+   "weight": 3,
+   "zh": "清楚他不是凡物，说不怕他，只是犯不着惹一个会发脾气的天灾。想挖出他的秘密，私下还挺欣赏。",
+   "ev": [
+    "C:doorman|gigawatt|01#04",
+    "C:doorman|gigawatt|01#06",
+    "V:gigawatt_kill_doorman_02_hero_3d",
+    "V:gigawatt_kill_doorman_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -1,
+   "weight": 3,
+   "zh": "知道她和守誓者的事，说这种和魔鬼做的买卖很少有好下场。瞧不起她为青春美貌折腾。",
+   "ev": [
+    "C:gigawatt|ghost|01#01",
+    "C:gigawatt|ghost|01#03",
+    "C:gigawatt|ghost|03#01",
+    "V:gigawatt_kill_ghost_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 0,
+   "weight": 3,
+   "zh": "可惜她给菲尔法克斯卖命，说她是大师级工匠，算不上有远见的人。他头上的装置摘不掉，她让他仪式后去找自己，像是想帮忙拆。",
+   "ev": [
+    "C:gigawatt|forge|01#01",
+    "C:gigawatt|forge|03#05",
+    "C:gigawatt|forge|02#02",
+    "C:gigawatt|forge|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": -1,
+   "weight": 3,
+   "zh": "当面叫他那沙拉的棋子，笑他听话。那沙拉让蜃景信任柒，蜃景自己并不乐意。",
+   "ev": [
+    "C:gigawatt|mirage|01#01",
+    "C:gigawatt|mirage|03#04",
+    "V:gigawatt_kill_mirage_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -2,
+   "weight": 3,
+   "zh": "最烦别人拿她和自己相提并论，直说厌恶她。只有一次例外：她说能帮他离开纽约，他承认这提议挺有用。",
+   "ev": [
+    "C:viper|gigawatt|01#02",
+    "C:viper|gigawatt|02#04",
+    "V:gigawatt_kill_viper_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 0,
+   "weight": 2,
+   "zh": "惋惜他收起一身本事去当酒保，问他想不想念从前。欣赏归欣赏，不认为他和自己是一个档次。",
+   "ev": [
+    "C:gigawatt|inferno|01#01",
+    "C:gigawatt|inferno|02#03",
+    "V:gigawatt_kill_inferno_03_hero_3d",
+    "V:gigawatt_enemy_inferno_killed_mid_ult_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 1,
+   "weight": 2,
+   "zh": "祝他复仇顺利，说心胸狭窄的人就该被清掉。灰爪说高兴有他在，他头一回听到这种话。",
+   "ev": [
+    "C:gigawatt|orion|02#01",
+    "C:gigawatt|orion|03#02",
+    "C:gigawatt|orion|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 1,
+   "weight": 2,
+   "zh": "说两人都是国家的受害者，乐意和一个甩掉道德包袱的人并肩。薇妲并不想被他拉作同类。",
+   "ev": [
+    "C:gigawatt|hornet|01#01",
+    "C:gigawatt|hornet|02#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": 1,
+   "weight": 2,
+   "zh": "听她说复仇顺其自然、先建功业，直接说“我喜欢你”。",
+   "ev": [
+    "C:yamato|gigawatt|02#05",
+    "C:yamato|gigawatt|01#02",
+    "V:gigawatt_ally_yamato_kills_with_hook_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 1,
+   "weight": 2,
+   "zh": "赞他的身体造得精妙。维克多说两人也许有共同点，他反问：政府也想抹掉你的灵魂吗。",
+   "ev": [
+    "C:frank|gigawatt|01#01",
+    "C:frank|gigawatt|03#02",
+    "V:gigawatt_kill_frank_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": 0,
+   "weight": 2,
+   "zh": "认为她有才气，劝她别指望这个世界，作品真说出点什么政府就会来找她。也拿她让父母失望这事扎她。",
+   "ev": [
+    "C:artist|gigawatt|01#01",
+    "C:artist|gigawatt|01#05",
+    "C:artist|gigawatt|03#01",
+    "V:gigawatt_kill_artist_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 0,
+   "weight": 2,
+   "zh": "一开始嫌弃这坨会说话的胶水，听他讲起深海里的恶魔后，说他比想象中有内容。",
+   "ev": [
+    "C:gigawatt|viscous|01#02",
+    "C:gigawatt|viscous|03#05",
+    "V:gigawatt_ally_viscous_clutch_cube_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 2,
+   "zh": "说他的家族责任是自己套上的枷锁，被追问狱中经历时让他闭嘴。会对他说一句伊克斯亚语。",
+   "ev": [
+    "C:fencer|gigawatt|01#04",
+    "C:fencer|gigawatt|02#06",
+    "V:gigawatt_kill_fencer_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 2,
+   "zh": "赞同他看不起人类，但说他只靠情绪做事，永远是别人眼里的笑话。",
+   "ev": [
+    "C:punkgoat|gigawatt|01#01",
+    "C:punkgoat|gigawatt|01#03",
+    "V:gigawatt_kill_punkgoat_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -1,
+   "weight": 2,
+   "zh": "拿她被拜克斯特协会当成害群之马这件事刺她，说她撒谎的本事一流。她说两人都是叛徒，他当场翻脸。",
+   "ev": [
+    "C:nano|gigawatt|02#01",
+    "C:nano|gigawatt|02#03",
+    "C:nano|gigawatt|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌她把力量藏在马戏团里，没出息。也看出她的实力比表现出来的强。",
+   "ev": [
+    "C:unicorn|gigawatt|01#01",
+    "V:gigawatt_kill_unicorn_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "deadpack",
+   "score": -1,
+   "weight": 2,
+   "zh": "说他信任菲尔法克斯是犯傻，迟早会被一脚踢开。见他执迷不悟，直接骂可悲。",
+   "ev": [
+    "C:deadpack|gigawatt|02#01",
+    "C:deadpack|gigawatt|02#03",
+    "C:deadpack|gigawatt|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -1,
+   "weight": 2,
+   "zh": "孤猎说以前和他一样，也说他不过是个人。他不服气，让对方等着看。背后叫他没脑子的野兽。",
+   "ev": [
+    "C:drifter|gigawatt|01#02",
+    "C:drifter|gigawatt|02#04",
+    "V:gigawatt_kill_drifter_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -2,
+   "weight": 2,
+   "zh": "嫌他自大又烦人。劳什叫他荧光棒，他说再叫一次就把你眼珠子像葡萄一样捏爆。",
+   "ev": [
+    "C:gigawatt|lash|03#07",
+    "V:gigawatt_kill_lash_03_hero_3d",
+    "V:gigawatt_kill_lash_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 2,
+   "zh": "笑她最近两季的时装是灾难，说宁可穿自己的囚服。觉得吸血鬼天生停滞，做不了一直在变的行当。",
+   "ev": [
+    "C:vampirebat|gigawatt|02#05",
+    "C:vampirebat|gigawatt|03#03",
+    "V:gigawatt_kill_vampirebat_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -1,
+   "weight": 2,
+   "zh": "被她开玩笑说要拿他的头盔当轮盘，很不高兴。发现她真的只图钱，很失望。",
+   "ev": [
+    "C:gigawatt|wraith|01#02",
+    "C:gigawatt|wraith|03#03",
+    "V:gigawatt_kill_wraith_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": -1,
+   "weight": 2,
+   "zh": "没有对话。佩服他胆子大，也笑他为这一刻练了一辈子，承诺一大堆却兑现不了。",
+   "ev": [
+    "V:gigawatt_ally_warden_big_ult_02_hero_3d",
+    "V:gigawatt_kill_warden_01_hero_3d",
+    "V:gigawatt_kill_warden_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": -1,
+   "weight": 2,
+   "zh": "没有对话。叹一句年轻人谈恋爱真傻，说自己的下场都比他俩强。",
+   "ev": [
+    "V:gigawatt_kill_magician_01_hero_3d",
+    "V:gigawatt_kill_magician_02_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "gigawatt",
+   "b": "kelvin",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "柒恨开尔文，说好仪式之后再来杀他。开尔文完全不知道为什么，只觉得这人有点眼熟。",
+   "ev": [
+    "C:gigawatt|kelvin|01#01",
+    "C:gigawatt|kelvin|01#04",
+    "C:gigawatt|kelvin|02#03",
+    "V:gigawatt_ping_see_kelvin_02_ping_2d",
+    "V:kelvin_kill_gigawatt_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:ettrick",
+   "b": "gigawatt",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "多句台词暗示柒可能就是开尔文失踪的老朋友埃特里克。官方从没证实，不能当事实。",
+   "ev": [
+    "C:gigawatt|kelvin|02#03",
+    "V:kelvin_revenge_kill_hero_3d",
+    "V:gigawatt_ally_kelvin_clutch_heal_02_hero_3d",
+    "V:kelvin_kill_gigawatt_02_hero_3d",
+    "C:ghost|kelvin|03#04"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "npc:new_seven_lover",
+   "b": "gigawatt",
+   "type": "love",
+   "dir": "both",
+   "weight": 5,
+   "zh": "柒从前的恋人。源祖使者说，这人想把本该属于柒的命运据为己有。姓名和下落都没说。",
+   "ev": [
+    "V:patron_female_ally_gigawatt_start_05_announcer",
+    "C:dynamo|gigawatt|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_scotland_yard_investigator",
+   "b": "gigawatt",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "苏格兰场头号玄冥警探，据称就是他抓住了柒。处决失败当晚化成了灰。",
+   "ev": [
+    "L:gigawatt::Scotland Yard's premiere occult investigator, the one who allegedly captured Seven, crumbled to ash"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "gigawatt",
+   "b": "npc:new_lost_whisper_captors",
+   "type": "kill",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "永寂黑渊里关押、折磨并处决他的人。他越狱时把他们屠杀了。",
+   "ev": [
+    "L:gigawatt::He laughed as he massacred his tormentors",
+    "C:punkgoat|gigawatt|02#04",
+    "V:patron_male_ally_gigawatt_start_03_announcer"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:osic",
+   "b": "gigawatt",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "OSIC 还在找他。他躲在隧道里，也打算继续躲下去。",
+   "ev": [
+    "C:gigawatt|krill|02#04",
+    "C:gigawatt|krill|02#05",
+    "C:unicorn|gigawatt|01#03",
+    "C:gigawatt|shiv|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "haze",
+   "b": "gigawatt",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "岚梦盯了他很久，做梦都想亲手解决他。两人约定召唤守护神之后停火 16 小时，再互相动手。",
+   "ev": [
+    "V:haze_kill_gigawatt_02_hero_3d",
+    "V:haze_kill_gigawatt_03_hero_3d",
+    "V:haze_kill_gigawatt_04_hero_3d",
+    "C:gigawatt|haze|03#01",
+    "C:gigawatt|haze|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "gigawatt",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "哈雷黛眼下和他并肩，但说清楚仪式结束就要把他送交法办。柒说那就等着收她的命。",
+   "ev": [
+    "C:gigawatt|astro|03#01",
+    "C:gigawatt|astro|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "gigawatt",
+   "b": "npc:new_venator_friend",
+   "type": "kill",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "诛邪者当面说你杀了我一个朋友，柒没有否认。",
+   "ev": [
+    "C:priest|gigawatt|02#01",
+    "C:priest|gigawatt|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "gigawatt",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "柒杀了诛邪者的朋友。诛邪者为了仪式暂时忍着，说他早就没有灵魂可救了。",
+   "ev": [
+    "C:priest|gigawatt|02#01",
+    "C:priest|gigawatt|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "gigawatt",
+   "b": "npc:new_edmund_volker",
+   "type": "kill",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "沃尔克是驻永寂黑渊的比利时人，看台词多半死在柒手上，但柒没有直接承认。",
+   "ev": [
+    "C:nurse|gigawatt|01#03",
+    "C:nurse|gigawatt|01#04",
+    "C:nurse|gigawatt|01#05",
+    "V:gigawatt_kill_nurse_05_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "nurse",
+   "b": "gigawatt",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "亥芮的同门沃尔克多半死在柒手里。柒不致哀，她冷冷地谢他体贴。",
+   "ev": [
+    "C:nurse|gigawatt|01#04",
+    "C:nurse|gigawatt|01#05",
+    "C:nurse|gigawatt|01#06"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "gigawatt",
+   "b": "dynamo",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "柒的星际大门研究建立在奇能的成果上。教授听完只觉得毛骨悚然。",
+   "ev": [
+    "C:dynamo|gigawatt|02#01",
+    "C:dynamo|gigawatt|02#03",
+    "C:dynamo|gigawatt|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "gigawatt",
+   "type": "pact",
+   "dir": "both",
+   "weight": 4,
+   "zh": "莫克双雄答应仪式后替他挖新隧道躲 OSIC，价钱要往上加，柒认了。",
+   "ev": [
+    "C:gigawatt|krill|02#03",
+    "C:gigawatt|krill|02#06",
+    "C:gigawatt|krill|02#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "gigawatt",
+   "type": "pact",
+   "dir": "both",
+   "weight": 4,
+   "zh": "两人做了交易，鼠王已经帮了忙，等着柒兑现。内容没有说明。",
+   "ev": [
+    "C:ratking|gigawatt|03#01",
+    "C:ratking|gigawatt|03#02",
+    "C:ratking|gigawatt|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chrono",
+   "b": "gigawatt",
+   "type": "pact",
+   "dir": "both",
+   "weight": 4,
+   "zh": "悖论知道他的藏身处，开价要他付封口费，期限到仪式结束。柒另有委托想请她考虑，双方都还没谈妥。",
+   "ev": [
+    "C:gigawatt|chrono|02#01",
+    "C:gigawatt|chrono|02#05",
+    "C:gigawatt|chrono|03#03",
+    "C:gigawatt|chrono|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "gigawatt",
+   "b": "bookworm",
+   "type": "pact",
+   "dir": "both",
+   "weight": 4,
+   "zh": "佩吉刚说到自己有个弟弟，他就叫出布莱斯的名字，让她仪式后来找自己。具体要谈什么没有说。",
+   "ev": [
+    "C:bookworm|gigawatt|02#05",
+    "C:bookworm|gigawatt|02#06",
+    "C:bookworm|gigawatt|02#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "gigawatt",
+   "b": "npc:bryce",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "柒知道布莱斯是谁，怎么知道的没有说。佩吉怕弟弟变成第二个柒。",
+   "ev": [
+    "C:bookworm|gigawatt|02#06",
+    "C:bookworm|gigawatt|02#07",
+    "V:bookworm_kill_gigawatt_01_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "forge",
+   "b": "gigawatt",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "柒头上的刑具摘不下来。麦金妮让他仪式结束后去找她，看样子是想帮他拆。",
+   "ev": [
+    "C:gigawatt|forge|02#02",
+    "C:gigawatt|forge|02#05"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "npc:dion",
+   "b": "gigawatt",
+   "type": "ally",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "镇尼大使那沙拉要求手下蜃景信任柒。她和柒之间有什么打算没有说。",
+   "ev": [
+    "C:gigawatt|mirage|03#04"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "werewolf",
+   "b": "gigawatt",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "柒身上有一大笔悬赏，西尔芙盯着他。仪式期间她只想赢，暂时不动手。",
+   "ev": [
+    "V:werewolf_kill_gigawatt_01_hero_3d",
+    "V:werewolf_kill_gigawatt_03_hero_3d",
+    "C:werewolf|gigawatt|01#01",
+    "C:werewolf|gigawatt|01#02"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "chessmaster",
+   "b": "gigawatt",
+   "type": "rival",
+   "dir": "both",
+   "weight": 3,
+   "zh": "所罗门劝他别成神，还暗示可能牺牲自己的愿望去抵消他的。柒说他不敢。",
+   "ev": [
+    "C:chessmaster|gigawatt|01#01",
+    "C:chessmaster|gigawatt|01#03",
+    "C:chessmaster|gigawatt|03#04",
+    "C:chessmaster|gigawatt|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "gigawatt",
+   "b": "bebop",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "柒威胁说会从雪莉小姐下手，比波普叫他离她远点，一直盯着他。",
+   "ev": [
+    "C:bebop|gigawatt|01#03",
+    "C:bebop|gigawatt|01#04",
+    "C:bebop|gigawatt|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "gigawatt",
+   "b": "npc:maximilian",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "柒断定马克西米利安翻脸不认人，谁碍事、谁有自己的想法就甩掉谁。他为什么这么了解，没有说。",
+   "ev": [
+    "C:deadpack|gigawatt|02#01",
+    "C:deadpack|gigawatt|02#03",
+    "V:gigawatt_kill_deadpack_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:kinkaid",
+   "b": "gigawatt",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "《纽约神谕报》记者艾莉说下一篇采访会“电力十足”。她还有个“见解独特”的线人，自称知道游吟杀手下一步去哪。两处都没点名，看起来像在说柒。",
+   "ev": [
+    "V:newscaster_seasonal_headline_16_newscaster",
+    "N:holliday::He's someone with a... unique insight."
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "new_seven_lover",
+   "en": "Seven's lover (unnamed)",
+   "zh": "柒的旧恋人（无名）",
+   "who_zh": "柒爱过的人，后来想抢走他的命运。他从此认定爱只会拖累人。",
+   "ev": [
+    "V:patron_female_ally_gigawatt_start_05_announcer",
+    "C:artist|gigawatt|02#02"
+   ]
+  },
+  {
+   "id": "new_scotland_yard_investigator",
+   "en": "Scotland Yard's premiere occult investigator",
+   "zh": "苏格兰场头号玄冥警探（无名）",
+   "who_zh": "据称抓住柒的人，处决当晚化成灰。",
+   "ev": [
+    "L:gigawatt::Scotland Yard's premiere occult investigator"
+   ]
+  },
+  {
+   "id": "new_lost_whisper_captors",
+   "en": "Seven's captors and executioners",
+   "zh": "永寂黑渊的看守和行刑者",
+   "who_zh": "关押并处决柒的人，包括美军最强的心灵术士。七国仪式师负责布下结界。柒越狱时大开杀戒。",
+   "ev": [
+    "L:gigawatt::Wards placed by the most powerful ritualists of 7 different nations",
+    "L:gigawatt::He laughed as he massacred his tormentors"
+   ]
+  },
+  {
+   "id": "new_edmund_volker",
+   "en": "Edmund Volker",
+   "zh": "埃德蒙·沃尔克",
+   "who_zh": "驻永寂黑渊的比利时人，和亥芮护士是同一位导师教出来的，多半死在柒手里。",
+   "ev": [
+    "C:nurse|gigawatt|01#03",
+    "C:nurse|gigawatt|01#04"
+   ]
+  },
+  {
+   "id": "new_venator_friend",
+   "en": "Venator's friend (unnamed)",
+   "zh": "诛邪者的朋友（无名）",
+   "who_zh": "被柒杀死的人，身份没有说明。",
+   "ev": [
+    "C:priest|gigawatt|02#01"
+   ]
+  },
+  {
+   "id": "ettrick",
+   "en": "Ettrick",
+   "zh": "埃特里克",
+   "who_zh": "开尔文失踪的老朋友。台词多处暗示他可能就是柒，没有定论。",
+   "ev": [
+    "C:ghost|kelvin|03#04",
+    "C:gigawatt|kelvin|02#03"
+   ]
+  },
+  {
+   "id": "bryce",
+   "en": "Bryce",
+   "zh": "布莱斯",
+   "who_zh": "佩吉的弟弟，柒一口叫出了他的名字。",
+   "ev": [
+    "C:bookworm|gigawatt|02#06"
+   ]
+  },
+  {
+   "id": "dion",
+   "en": "Nashala Dion",
+   "zh": "那沙拉·迪昂",
+   "who_zh": "镇尼大使，让蜃景信任柒。",
+   "ev": [
+    "C:gigawatt|mirage|03#04"
+   ]
+  },
+  {
+   "id": "maximilian",
+   "en": "Maximilian Fairfax",
+   "zh": "马克西米利安·菲尔法克斯",
+   "who_zh": "柒说他会随手抛弃任何碍事的手下。",
+   "ev": [
+    "C:deadpack|gigawatt|02#03"
+   ]
+  },
+  {
+   "id": "kinkaid",
+   "en": "Allie Kinkaid",
+   "zh": "艾莉·金凯德",
+   "who_zh": "《纽约神谕报》记者，预告过一篇“电力十足”的采访。",
+   "ev": [
+    "V:newscaster_seasonal_headline_16_newscaster"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:gigawatt_select_10_hero_3d",
+   "zh": "我挣脱了过去的枷锁，未来一片光明。"
+  },
+  {
+   "ev": "C:baba|gigawatt|01#02",
+   "zh": "得了吧。他们想抹掉我的灵魂，我不过毁了他们的身体。要说起来，我已经够宽宏大量了。"
+  },
+  {
+   "ev": "C:gigawatt|inferno|02#05",
+   "zh": "别误会，我不喜欢杀人。我只是无所谓。"
+  },
+  {
+   "ev": "C:gigawatt|kelvin|02#03",
+   "zh": "我是恨你。但要杀你，也只能由我来杀。"
+  },
+  {
+   "ev": "V:gigawatt_upgrade_power4_06_hero_3d",
+   "zh": "我从小就像老鼠一样东躲西藏……现在该轮到他们跑了。"
+  },
+  {
+   "ev": "V:gigawatt_ping_post_game_04_ping_2d",
+   "zh": "用不了多久，守护神也要向我低头。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "名牌上方扣一圈处决用的金属头环，平时偶尔冒小火花。悬停时电流沿头环跑一圈。灵魅出 50 块想把它改成轮盘，可以做成连点后头环真的像轮盘一样转起来，停在 7。",
+   "ev": [
+    "C:gigawatt|wraith|01#01",
+    "C:gigawatt|forge|02#01",
+    "C:gigawatt|forge|02#02"
+   ]
+  },
+  {
+   "zh": "悬停时名牌四周的束缚皮带一根根崩断，同时一句句闪出“He laughed”，每断一根多一句。背景故事里连着写了六次他在笑，莫克双雄也说那笑声忘不掉。",
+   "ev": [
+    "L:gigawatt::He laughed as he tore himself free from his bondage",
+    "V:krill_ally_gigawatt_multi_kill_ult_02_hero_3d"
+   ]
+  },
+  {
+   "zh": "荧光棒彩蛋：劳什给他起外号 glowstick。点名牌时名字短暂变成 GLOWSTICK，马上被一道雷劈回 SEVEN。",
+   "ev": [
+    "C:gigawatt|lash|03#06",
+    "C:gigawatt|lash|03#07"
+   ]
+  },
+  {
+   "zh": "通缉令底纹：阿紫说给他的画像盖上“wanted”就能领政府的钱。悬停时盖下一个红色 WANTED 章。",
+   "ev": [
+    "V:artist_portrait_gigawatt_02_ability_3d",
+    "V:werewolf_kill_gigawatt_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "和岚梦那条线上挂一只 16 小时倒计时表，两人名牌任意一个被悬停就开始走。",
+   "ev": [
+    "C:gigawatt|haze|03#04",
+    "C:gigawatt|haze|03#05"
+   ]
+  },
+  {
+   "zh": "名牌选中后头顶聚起雷云，附近的名牌微微往外躲，对应各人喊的“找掩护”。",
+   "ev": [
+    "V:gigawatt_use_power4_04_ult_3d",
+    "V:gigawatt_upgrade_power4_07_hero_3d"
+   ]
+  },
+  {
+   "zh": "和开尔文的连线旁放一个小果篮。队友开尔文被人杀了，他说回头要给凶手送果篮。",
+   "ev": [
+    "V:gigawatt_ally_kelvin_killed_in_lane_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "雷姆说他闻起来像邪恶的烤棉花糖。可以在角落放一块冒电火花的烤焦棉花糖，和开尔文名牌上“好闻的烤棉花糖”配成一对。",
+   "ev": [
+    "V:familiar_kill_gigawatt_03_hero_3d",
+    "V:familiar_kill_kelvin_03_hero_3d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 写柒就是金凯德的线人，依据是哈雷黛视觉小说解锁的三段语音（How do you know Allie? She's writing a story about me 等）。官方字幕文件里没有这几句，视觉小说文字稿也没点名，所以这里只写 implied。",
+  "wiki 写岚梦奉命刺杀柒。官方台词只说她盯了很久、做梦都想动手、莫克双雄说 OSIC 在找他，没有出现刺杀命令。",
+  "wiki 暗指被抓是柒计划的一部分，依据只有他回炽焱的一句“Sure they did.”，更像反讽，不足以当事实。",
+  "wiki 说诛邪者死的那位朋友应该也是诛邪者，官方只说“a friend of mine”。",
+  "wiki 猜 Seven 这个名字来自七名仪式师。背景原文是七个不同国家的仪式师，没有说人数是七，也没解释名字。",
+  "wiki 引用小时候那句写作 scurry with the rats，官方字幕是 scurry like a rat。",
+  "官方简中把 wards 译成“护卫”，原意是结界。"
+ ],
+ "open_questions": [
+  "柒是不是埃特里克：没有证实。较强的暗示：（1）柒对开尔文说要杀你只能由我来（C:gigawatt|kelvin|02#03），开尔文自己说要杀我的只会是埃特里克（V:kelvin_revenge_kill_hero_3d），两句几乎对上；（2）柒被开尔文救时说“像从前一样，是吧”（V:gigawatt_ally_kelvin_clutch_heal_02_hero_3d）；（3）柒说现在的开尔文是当年那个人的拙劣仿品，说明早就认识他（C:gigawatt|kelvin|03#02）；（4）开尔文杀掉柒后说他有点眼熟（V:kelvin_kill_gigawatt_02_hero_3d）。",
+  "同上，中等强度：埃特里克失踪找不到人（C:ghost|kelvin|03#04）；开尔文因为埃特里克的野心推开了他（V:doorman_power4_on_kelvin_short_ability_3d），柒的特点正是野心，隐王使者和门侍都这么说（V:patron_male_ally_gigawatt_start_04_announcer、V:doorman_power4_on_gigawatt_short_ability_3d）；埃特里克比开尔文更不计后果（C:kelvin|synth|03#07）；柒说恨意的原因守护神会揭晓（C:gigawatt|kelvin|01#02）；两人都研究或寻找星际大门（C:dynamo|gigawatt|02#03 和开尔文的背景故事）。",
+  "同上，较弱，只能证明两人有旧怨：“终归是你我之间的事”（V:gigawatt_kill_kelvin_05_hero_3d）、“他们有开尔文的运气”（V:gigawatt_near_miss_05_hero_3d）、“开尔文拦不住我”（V:gigawatt_kill_haze_05_hero_3d）、拿劳什的自大和开尔文比（V:gigawatt_kill_lash_01_hero_3d）、“我的梦想实现了”（V:gigawatt_enemy_kelvin_kill_on_ice_path_02_hero_3d）。骂导师利用年轻人（C:necro|gigawatt|02#03）和说自己被背叛（C:nano|gigawatt|03#02）没有指名开尔文。",
+  "反面或不利的证据：开尔文当面问你为什么恨我，说明他认不出柒（C:gigawatt|kelvin|01#01）；背景说柒被关了好几年（the fresh air that was denied to him for years），开尔文只离开一年到一年半，而盖斯特在募款会上见过埃特里克，那场募款会必须早得多，时间才对得上，官方没有给募款会的日期。",
+  "谁把他关进永寂黑渊：抓捕者据称是苏格兰场警探，处决由七国仪式师和美军心灵术士参与，他自己说是政府（The government's taken enough from me）。官方没说永寂黑渊归谁管，也没说 OSIC 是否参与。",
+  "他犯了什么罪：背景只说传言很多。他说是得罪了小心眼的蠢人，源祖使者说是因为追求知识，比利说是因为黑魔法被捕。",
+  "旧恋人是谁，和“我才是被背叛的那个”是不是同一件事，没有说明。没有台词把恋人和开尔文联系起来。",
+  "他说多亏自己，雪莉小姐才有机会过完余生（C:bebop|gigawatt|03#02），是指帮忙赢仪式还是别的，没有说明。",
+  "他对西尔芙说你不了解你爸（C:werewolf|gigawatt|03#05），像是知道什么内情，也可能只是还嘴。",
+  "和鼠王、悖论的交易内容，那沙拉为什么要蜃景信任他，都没有说明。",
+  "“I didn't escape the program just to die here”（V:gigawatt_sad_01_hero_3d）里的 program 指什么不清楚，wiki 把这组情绪语音列为未使用。",
+  "门侍三段对话的字幕里缺门侍那几句，只能看到柒的一半，“That will never happen again”指什么不确定。"
+ ]
+}

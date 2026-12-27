@@ -1,0 +1,1309 @@
+[
+ {
+  "id": "astro|ghost",
+  "a": "astro",
+  "b": "ghost",
+  "tier": 2,
+  "type": "hunt",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "排在后面的案子",
+  "tag_ab": "下一个要查的",
+  "tag_ba": "乡下来的警长",
+  "story_zh": "哈雷黛当面叫盖斯特夫人怪物，说她干过可怕的事，等拦下游吟杀手就回头查清楚。盖斯特夫人只回了句“祝你好运”，转头嫌她衣服难看。",
+  "view_ab": {
+   "score": -2,
+   "zh": "认定她是怪物，不比游吟杀手强多少，早晚要查她"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "瞧不上她的打扮和出身，也不信她查得出什么"
+  },
+  "quotes": [
+   {
+    "ev": "C:astro|ghost|03#05",
+    "zh": "你干过不少可怕的事。等我拦下游吟杀手，就来查清楚都是些什么。"
+   },
+   {
+    "ev": "C:astro|ghost|03#06",
+    "zh": "祝你好运。"
+   },
+   {
+    "ev": "V:ghost_kill_astro_05_hero_3d",
+    "zh": "在你老家那个无足轻重的农业小镇上，你肯定算个人物。"
+   }
+  ],
+  "note": "两边档案都给权重 4。原文是“之后要查”，还没动手，两人也没有过去，所以定 tier 2。"
+ },
+ {
+  "id": "ghost|kelvin",
+  "a": "ghost",
+  "b": "kelvin",
+  "tier": 1,
+  "type": "pact",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "北极远征的金主",
+  "tag_ab": "赔本的投资",
+  "tag_ba": "远征队的金主",
+  "story_zh": "开尔文的北极远征是盖斯特夫人掏钱办的，结果队伍没能回来，只捞回他一个，还什么都不记得。他当面道谢，说会查清出了什么事；她记着这笔打水漂的钱，警告他这回别再让她失望。",
+  "view_ab": {
+   "score": 0,
+   "zh": "愿意听他说远征的事，但那笔赔掉的钱一直记着"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "真心谢她出钱，也看不惯她；成了对手就说她比守誓者更像怪物"
+  },
+  "quotes": [
+   {
+    "ev": "C:ghost|kelvin|01#03",
+    "zh": "我是认真的。远征显然没按计划走，可要不是您出钱，我们连出发的机会都没有。"
+   },
+   {
+    "ev": "V:ghost_ally_kelvin_pass_on_zipline_01_hero_3d",
+    "zh": "这次别再让我失望，开尔文。"
+   },
+   {
+    "ev": "V:ghost_kill_kelvin_03_hero_3d",
+    "zh": "就当是我正式撤资了。"
+   }
+  ],
+  "note": "开尔文档案写成对等，这里改为单向：她出钱，他欠人情。远征队其他人的下落以开尔文的背景为准（They never returned，之后只找到他）。"
+ },
+ {
+  "id": "ghost|necro",
+  "a": "ghost",
+  "b": "necro",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "听得见守誓者",
+  "tag_ab": "听见恶灵的人",
+  "tag_ba": "养恶灵的贵妇",
+  "story_zh": "格瑞墓的父母给盖斯特夫人的基金会捐过钱，她本人写过论文研究约翰的画。可她一开口就说出守誓者的名字，说它一直在尖叫着想对人做什么。盖斯特夫人吓了一跳，要她之后好好谈谈。",
+  "view_ab": {
+   "score": 0,
+   "zh": "得罪不起她父母，更没想到这孩子听得见守誓者"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "喜欢她亡夫的画，讨厌她这种人，说和守誓者做交易太蠢"
+  },
+  "quotes": [
+   {
+    "ev": "C:necro|ghost|03#03",
+    "zh": "就是，他一直在尖叫，说想对人做些什么，停都停不下来。"
+   },
+   {
+    "ev": "C:necro|ghost|03#06",
+    "zh": "这件事我们之后再谈。"
+   },
+   {
+    "ev": "V:necro_kill_ghost_04_hero_3d",
+    "zh": "跟守誓者做交易，你真够蠢的，盖斯特。"
+   }
+  ],
+  "note": "两人都和寄在手上的邪物打交道。盖斯特夫人还评过一句“她让巫妖手控制了自己，本该由她来做主人”（V:ghost_kill_necro_02_hero_3d），做彩蛋很合适。"
+ },
+ {
+  "id": "chrono|ghost",
+  "a": "chrono",
+  "b": "ghost",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "被偷走的那幅画",
+  "tag_ab": "好逗的失主",
+  "tag_ba": "偷画的贼",
+  "story_zh": "悖论组织偷走了盖斯特夫人亡夫的一幅画。她当面讨还，悖论先装傻，后来干脆承认，叫她自己去找。她说这一天等了50年，要让整个组织垮掉；悖论只觉得逗她很好玩。",
+  "view_ab": {
+   "score": -1,
+   "zh": "偷都偷过了，正好拿来逗；嫌她太把自己当回事"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "偷了亡夫的画还拿她寻开心，展览也俗不可耐"
+  },
+  "quotes": [
+   {
+    "ev": "C:ghost|chrono|01#06",
+    "zh": "夫人，我们早就偷过你了，你正是最适合拿来逗的人。想要回那幅画，我建议你自己去找。祝你好运。"
+   },
+   {
+    "ev": "V:ghost_kill_chrono_01_hero_3d",
+    "zh": "先是我丈夫，现在又是我……悖论什么时候才肯放过我！"
+   },
+   {
+    "ev": "V:ghost_kill_chrono_04_hero_3d",
+    "zh": "这一天我等了50年。"
+   }
+  ],
+  "note": "只有盖斯特夫人记仇，悖论是拿她取乐，所以写单向。原文说的是“我们偷过你”，动手的是组织，没说就是眼前这位悖论。失窃时间没有明说，只有“等了50年”。"
+ },
+ {
+  "id": "ghost|inferno",
+  "a": "ghost",
+  "b": "inferno",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "耶洗别的老主顾",
+  "tag_ab": "我的酒保",
+  "tag_ba": "危险的老主顾",
+  "story_zh": "盖斯特夫人是耶洗别的常客，叫炽焱“阿焱”，说只有他会调像样的金汤力。汉克的店被炼金局找麻烦，她问能帮什么，炽焱说这场仪式就是在帮。他也会问起约翰，夸那是个好孩子。",
+  "view_ab": {
+   "score": 2,
+   "zh": "全纽约只有他会调金汤力，觉得他站吧台是浪费本事"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "处得来的熟客，但很清楚这女人有多危险"
+  },
+  "quotes": [
+   {
+    "ev": "C:ghost|inferno|02#03",
+    "zh": "有什么我能帮忙的吗？"
+   },
+   {
+    "ev": "C:ghost|inferno|02#04",
+    "zh": "您现在就在帮了。"
+   },
+   {
+    "ev": "V:ghost_kill_inferno_01_hero_3d",
+    "zh": "唉，只有他知道金汤力该怎么调。可惜了。"
+   }
+  ],
+  "note": "视觉小说 3b 里也有一段“老位置？”，和正式语音一致，关系本身不靠分支。"
+ },
+ {
+  "id": "drifter|ghost",
+  "a": "drifter",
+  "b": "ghost",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "放不放守誓者",
+  "tag_ab": "关老友的狱卒",
+  "tag_ba": "守誓者的旧识",
+  "story_zh": "孤猎和守誓者是老相识，见面先跟她的手臂打招呼。他要她放了守誓者，还说封印撑不了多久，她该害怕。她叫他闭嘴，绝不放人，却也替守誓者捎过一句话：“回头见。”",
+  "view_ab": {
+   "score": -2,
+   "zh": "居然把守誓者这么有意思的家伙锁起来，要她放人"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "嫌他下作，嘴上说不怕，被说中封印的事就叫他闭嘴"
+  },
+  "quotes": [
+   {
+    "ev": "C:drifter|ghost|01#03",
+    "zh": "我是在跟你的手臂说话。"
+   },
+   {
+    "ev": "V:drifter_kill_ghost_04_hero_3d",
+    "zh": "结束了，盖斯特。放了守誓者。"
+   },
+   {
+    "ev": "V:ghost_kill_drifter_03_hero_3d",
+    "zh": "你别想放走守誓者，孤猎。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "ghost|priest",
+  "a": "ghost",
+  "b": "priest",
+  "tier": 1,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "只差一道命令",
+  "tag_ab": "要砍我胳膊的",
+  "tag_ba": "漏网的猎物",
+  "story_zh": "两人早就认识，她叫他罗克，他叫她吉安娜。这次梵蒂冈派他来却不是为了杀她，他说是她买通了人。他放话事后要砍掉她那条胳膊，她说到那时胳膊就不成问题了。",
+  "view_ab": {
+   "score": -2,
+   "zh": "和他同队都怕背后挨枪，笑他毫无自知之明"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "认定她靠吸别人的命活着，只恨这次目标不是她"
+  },
+  "quotes": [
+   {
+    "ev": "C:priest|ghost|01#03",
+    "zh": "没派你来杀我，你心里很不痛快吧。"
+   },
+   {
+    "ev": "C:priest|ghost|02#01",
+    "zh": "等这事完了，我就砍掉你的胳膊。"
+   },
+   {
+    "ev": "C:priest|ghost|02#02",
+    "zh": "等这事完了，我的胳膊就不再是问题了。"
+   }
+  ],
+  "note": "“买通了人”是诛邪者的指控，她只回“也许是你看错我了”，没承认也没否认。“这次不是来杀她”由两人对话说明，梵蒂冈一词来自诛邪者的背景。"
+ },
+ {
+  "id": "atlas|ghost",
+  "a": "atlas",
+  "b": "ghost",
+  "tier": 2,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "宝书和守誓者",
+  "tag_ab": "养守誓者的人",
+  "tag_ba": "带宝书的蛮汉",
+  "story_zh": "亚伯兰的宝书吸人性命，她的手臂也一样。盖斯特夫人嘴上叫他蛮汉，打倒他就要书；亚伯兰说拼了命也要阻止守誓者。未上线的视觉小说有条分支，两人联手把守誓者封进宝书，他还搬进她家，不算正史。",
+  "view_ab": {
+   "score": -1,
+   "zh": "说她是怪物，冷静全靠盲目自信，决不让守誓者吃饱"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "嫌他粗鲁，跟他共事很憋屈，却惦记着他手里的书"
+  },
+  "quotes": [
+   {
+    "ev": "V:ghost_kill_atlas_03_hero_3d",
+    "zh": "把那本宝书给我，亚伯兰！"
+   },
+   {
+    "ev": "V:atlas_kill_ghost_03_hero_3d",
+    "zh": "哪怕这是我做的最后一件事，我也要阻止守誓者……"
+   },
+   {
+    "ev": "C:atlas|ghost|02#02",
+    "zh": "这是个恶灵。你的书也不错。"
+   }
+  ],
+  "note": "推翻两边档案的 ally 权重 4：联手封印和同住只在《守誓者的束缚》4b、5b（结局 B）。主关系改用正式语音里的“要书”和“阻止守誓者”，所以 branch 留空，分支剧情在 story 里标明。游戏文件里有三句对应分支的 atlas_kill_ghost_vn 台词，没当正史证据。她为什么要书，正式语音没说；宝书曾用来召出守誓者，只见于视觉小说。"
+ },
+ {
+  "id": "dynamo|ghost",
+  "a": "dynamo",
+  "b": "ghost",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "快失效的封印",
+  "tag_ab": "封印要破的人",
+  "tag_ba": "提醒封印的人",
+  "story_zh": "奇能一眼看出她手臂上的封印快撑不住，劝她早点找人看看。她客气道谢，说自己很清楚。背后他说世上没她会安全一点。视觉小说有条分支，她花钱请他找学者办晚宴修封印，不算正史。",
+  "view_ab": {
+   "score": -1,
+   "zh": "当面客气提醒，背后说她是个邪恶的女人"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "嫌他外套寒碜，对他的提醒倒是客气"
+  },
+  "quotes": [
+   {
+    "ev": "C:dynamo|ghost|02#01",
+    "zh": "你那道束缚结界看着情况不太妙。"
+   },
+   {
+    "ev": "C:dynamo|ghost|02#02",
+    "zh": "这一点我非常清楚。"
+   },
+   {
+    "ev": "V:dynamo_kill_ghost_02_hero_3d",
+    "zh": "世上少了你，会安全那么一点，盖斯特……"
+   }
+  ],
+  "note": "推翻档案的 pact 权重 4：每位专家 25 万美元的约定只在《守誓者的束缚》2a 和 3a 晚宴线。正式语音只有提醒封印和背后的评价，所以改成 know。"
+ },
+ {
+  "id": "bebop|ghost",
+  "a": "bebop",
+  "b": "ghost",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "约翰医生的熟人",
+  "tag_ab": "医生的家里人",
+  "tag_ba": "懂法语的机器",
+  "story_zh": "比波普认识约翰医生，一眼看出她和约翰眼睛一样，问她是不是他姐妹。她嫌他是台自动机，听他回了句法语，马上道歉改口。视觉小说有条分支，她扑向雪莉小姐，被他砸碎封印，不算正史。",
+  "view_ab": {
+   "score": 0,
+   "zh": "好奇她和约翰医生的关系，被叫自动机就用法语回敬"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "起初嫌他是机器，发现他会法语又不太在乎人命，很满意"
+  },
+  "quotes": [
+   {
+    "ev": "C:bebop|ghost|02#01",
+    "zh": "盖斯特……你是约翰医生的姐妹吗？"
+   },
+   {
+    "ev": "C:bebop|ghost|02#04",
+    "zh": "是他的眼睛像我。"
+   },
+   {
+    "ev": "C:bebop|ghost|01#03",
+    "zh": "抱歉，没想到跟我共事的是位有教养的先生。"
+   }
+  ],
+  "note": "砸碎封印只在《守誓者的束缚》5d 结局 D，所以不写 enemy。那句法语官方字幕只写 Speaks French；wiki 听写大意是“太好了，我得跟个资产阶级搭档”，其实在损她，她却当成有教养。"
+ },
+ {
+  "id": "ghost|orion",
+  "a": "ghost",
+  "b": "orion",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": "know",
+  "branch": null,
+  "title_zh": "协会不知道的事",
+  "tag_ab": "当年的美男子",
+  "tag_ba": "真正的怪物",
+  "story_zh": "灰爪认得她手臂上的封印，也知道她和守誓者的交易。他是拜克斯特协会的创始人之一，说协会要是知道，多半早把她埋了，还说真正失控的怪物不是守誓者。她嘴硬说一切尽在掌握，又记得他年轻时很英俊。",
+  "view_ab": {
+   "score": -1,
+   "zh": "记得他当年很帅，如今专拿他的关节炎和胆固醇开玩笑"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "说她跟守誓者做交易是犯傻，她才是那头失控的怪物"
+  },
+  "quotes": [
+   {
+    "ev": "C:ghost|orion|03#01",
+    "zh": "你运气不错。拜克斯特协会要是知道你和守誓者的约定，多半已经把你埋了。"
+   },
+   {
+    "ev": "C:ghost|orion|03#03",
+    "zh": "失控的怪物可不是守誓者。"
+   },
+   {
+    "ev": "V:ghost_kill_orion_01_hero_3d",
+    "zh": "我还记得他英俊的时候……"
+   }
+  ],
+  "note": "“记得他英俊的时候”说明她早年见过他或听过他的名声，两人当年有没有来往没有说。"
+ },
+ {
+  "id": "frank|ghost",
+  "a": "frank",
+  "b": "ghost",
+  "tier": 2,
+  "type": "friend",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "别说出去的好意",
+  "tag_ab": "介绍医生的人",
+  "tag_ba": "需要保养的人",
+  "story_zh": "盖斯特夫人先说维克多是一堆蹒跚的烂肉，转头又说他没人维护只会越来越糟，答应仪式后介绍当医生的约翰给他。维克多问她为什么对自己这么好，她说不知道，只叮嘱他别讲出去，她还要名声。",
+  "view_ab": {
+   "score": 0,
+   "zh": "想不通她为什么突然对自己好；站到对面也不怕她"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "嫌他难看又丧气，却主动想帮他保住身体"
+  },
+  "quotes": [
+   {
+    "ev": "C:frank|ghost|03#04",
+    "zh": "你为什么对我这么好……"
+   },
+   {
+    "ev": "C:frank|ghost|03#05",
+    "zh": "我也不知道。不过别跟任何人说，我还得顾着名声。"
+   }
+  ],
+  "note": "她在这里说约翰是“我儿子”，对青藤又说有孙子，视觉小说里约翰是孙子，官方自己对不上，story 里只写“当医生的约翰”。"
+ },
+ {
+  "id": "ghost|viper",
+  "a": "ghost",
+  "b": "viper",
+  "tier": 2,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "抢耳环的预告",
+  "tag_ab": "想抢我的贼",
+  "tag_ba": "戴耳环的肥羊",
+  "story_zh": "蝰邪看上了盖斯特夫人的耳环，听她说自己买不起，当场放话仪式一结束就去抢她。盖斯特夫人说等不及看她来试，还断定她迟早死在阴沟里。蝰邪另外打听过她有没有儿子，想嫁进有钱人家再谋财害命。",
+  "view_ab": {
+   "score": -2,
+   "zh": "嫌她下三滥，不是进监狱就是进停尸房"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "有钱人一个，耳环真好看，抢定了"
+  },
+  "quotes": [
+   {
+    "ev": "C:viper|ghost|01#05",
+    "zh": "夫人，你是傻子吗，这当然是威胁。等仪式完了，我要把你抢个底朝天。"
+   },
+   {
+    "ev": "C:viper|ghost|01#06",
+    "zh": "亲爱的蝰邪，我等不及看你来试了。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "ghost|tengu",
+  "a": "ghost",
+  "b": "tengu",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "活下来就开支票",
+  "tag_ab": "孙子的偶像",
+  "tag_ba": "答应捐款的人",
+  "story_zh": "青藤替卡洛斯的竞选拉捐款。盖斯特夫人本来说政客不值得投资，听她讲完阿若悠一家怎么收留她，答应活下来就开支票。她的孙子还是青藤的粉丝。",
+  "view_ab": {
+   "score": 1,
+   "zh": "被她对阿若悠一家的感情打动；翻脸时又说她是尊花园雕像"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "敢开口找她拉捐款，心里仍觉得她这种人让世界更糟"
+  },
+  "quotes": [
+   {
+    "ev": "C:tengu|ghost|03#03",
+    "zh": "要不是阿若悠一家，我现在还在街上游荡。他们收留了我，把我当成家里人。"
+   },
+   {
+    "ev": "C:tengu|ghost|03#06",
+    "zh": "要是我们都活下来，我就给你开张支票。"
+   },
+   {
+    "ev": "V:tengu_kill_ghost_04_hero_3d",
+    "zh": "她这种人只会让世界变得更糟……"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "ghost|punkgoat",
+  "a": "ghost",
+  "b": "punkgoat",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "顶层公寓和罐头",
+  "tag_ab": "叫威廉的羊头",
+  "tag_ba": "纽约的毒瘤",
+  "story_zh": "盖斯特夫人说有自尊的男人不会叫比利，坚持喊他威廉。比利盼着她的象牙塔塌下来把她压在底下；她回嘴说自己晚上照样睡顶层公寓，他只能啃着罐头想这辈子错在哪。",
+  "view_ab": {
+   "score": -2,
+   "zh": "嫌他聒噪又爱唱反调，连比利这个名字都不肯叫"
+  },
+  "view_ba": {
+   "score": -3,
+   "zh": "恨透她这种俯视别人的纽约权贵，说她是城市的毒瘤"
+  },
+  "quotes": [
+   {
+    "ev": "C:punkgoat|ghost|02#01",
+    "zh": "等你的象牙塔塌下来，我希望你正好在底下。"
+   },
+   {
+    "ev": "C:punkgoat|ghost|01#05",
+    "zh": "相信我，威廉，我也巴不得不认识你。"
+   },
+   {
+    "ev": "V:punkgoat_kill_ghost_04_hero_3d",
+    "zh": "我受够了你这种人瞧不起我，盖斯特。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "baba|ghost",
+  "a": "baba",
+  "b": "ghost",
+  "tier": 2,
+  "type": "know",
+  "dir": "a>b",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "瞒不过婆婆",
+  "tag_ab": "装嫩的吉安娜",
+  "tag_ba": "公园的鸽婆婆",
+  "story_zh": "婆婆直呼她吉安娜，说她谁也骗不了，脸多半动过，约翰会对她很失望。看样子早就清楚她的底细和守誓者的事。盖斯特夫人只管她叫鸽子老太太，没说过别的看法。",
+  "view_ab": {
+   "score": -1,
+   "zh": "看穿她装年轻，也替约翰对她失望"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:baba_kill_ghost_02_hero_3d",
+    "zh": "你骗不了谁，吉安娜。"
+   },
+   {
+    "ev": "V:baba_kill_ghost_03_hero_3d",
+    "zh": "约翰会对你非常失望的。"
+   },
+   {
+    "ev": "V:baba_kill_ghost_04_hero_3d",
+    "zh": "死在我手里，总好过死在守誓者手里。"
+   }
+  ],
+  "note": "只有击杀台词，没有对话。约翰指亡夫还是孙子没有说明。两人以前认识是按“叫得出本名”推断的。"
+ },
+ {
+  "id": "ghost|hornet",
+  "a": "ghost",
+  "b": "hornet",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "真怪物与冤死鬼",
+  "tag_ab": "来复仇的冤魂",
+  "tag_ba": "逍遥的真怪物",
+  "story_zh": "薇妲生前被当成盖斯特夫人这种人，丢了性命；真怪物却像舞会女王一样风光。盖斯特夫人回她：因为我就是舞会女王。不过听说薇妲要复仇，她也劝了一句别浪费机会。",
+  "view_ab": {
+   "score": 0,
+   "zh": "不把指责当回事，倒劝她别浪费复仇的机会"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "自己替这种人枉死，真怪物却逍遥自在，气不过"
+  },
+  "quotes": [
+   {
+    "ev": "C:ghost|hornet|02#01",
+    "zh": "真是难以置信……人们以为我是你这种人，就把我杀了。你是真的怪物，却能像舞会女王一样到处风光。"
+   },
+   {
+    "ev": "C:ghost|hornet|02#02",
+    "zh": "因为我就是舞会女王。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "ghost|warden",
+  "a": "ghost",
+  "b": "warden",
+  "tier": 3,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "苦瓜脸和吸命的",
+  "tag_ab": "整天苦脸的人",
+  "tag_ba": "吸命的水蛭",
+  "story_zh": "沃督打倒她时骂她怪胎、水蛭，要守誓者陪她一起死；她嫌他整天苦着脸，问他为什么还替那些人打仗。没有往来，也没有约定，只是互相看不惯，不画线。",
+  "view_ab": {
+   "score": -1,
+   "zh": "嫌他整天苦着脸，烦他逞英雄"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "骂她是怪胎和吸命的水蛭，要守誓者陪葬"
+  },
+  "quotes": [
+   {
+    "ev": "C:ghost|warden|02#01",
+    "zh": "你这人还真是一脸苦相，对吧？"
+   },
+   {
+    "ev": "V:warden_kill_ghost_02_hero_3d",
+    "zh": "守誓者会跟你一起死。"
+   }
+  ],
+  "note": "档案给权重 3。沃督在三段对话里的台词官方全没收录，只剩她的半边，敌意只见于击杀台词，所以降到 tier 3；想多留一条线的话可以升到 2。"
+ },
+ {
+  "id": "ghost|shiv",
+  "a": "ghost",
+  "b": "shiv",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": "admire",
+  "branch": null,
+  "title_zh": "仪式后喝一杯",
+  "tag_ab": "飞机头的帅哥",
+  "tag_ba": "约我喝酒的人",
+  "story_zh": "盖斯特夫人夸希弗连飞机头都能梳得好看，主动约他仪式后去耶洗别喝酒。希弗听说她很危险，还是说“那就算约会了”，她让他先别想太远。成了对手，他又骂她是专挑弱者下手的水蛭。",
+  "view_ab": {
+   "score": 2,
+   "zh": "觉得他帅又有趣，只嫌他刚进拜克斯特协会，是个新手"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "乐意跟她调情喝酒，但也说她死了对社会是好事"
+  },
+  "quotes": [
+   {
+    "ev": "C:ghost|shiv|01#01",
+    "zh": "仪式之后，愿意跟我喝一杯吗？"
+   },
+   {
+    "ev": "C:ghost|shiv|01#06",
+    "zh": "那就算约会了。"
+   },
+   {
+    "ev": "V:shiv_ally_ghost_killed_in_lane_02_hero_3d",
+    "zh": "盖斯特死了。对我是坏事，对社会多半算好事。"
+   }
+  ],
+  "note": "档案写 admire。两人是互相调情加约酒，还没到恋人，主类型用 pact，附带 admire。"
+ },
+ {
+  "id": "atlas|werewolf",
+  "a": "atlas",
+  "b": "werewolf",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "一起疯过的老友",
+  "tag_ab": "宿醉的老朋友",
+  "tag_ba": "变无趣的亚伯",
+  "story_zh": "两人是老交情，她叫他亚伯，他叫她莉拉。西尔芙约他仪式后像从前那样再干点糊涂事，他说怕不是好主意，被嫌越来越无趣。真打起来，她也说回头喝着威士忌笑谈这事。",
+  "view_ab": {
+   "score": 2,
+   "zh": "知道她爱喝酒惹事，也知道她清醒时有多厉害"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "嫌他变得没劲，还是最想拉他一起胡闹"
+  },
+  "quotes": [
+   {
+    "ev": "C:werewolf|atlas|01#03",
+    "zh": "等仪式完了，要不要为了旧日情分，再干点糊涂事？"
+   },
+   {
+    "ev": "C:werewolf|atlas|01#06",
+    "zh": "我一直都很无趣，只是我太帅了，你从来没注意到。"
+   },
+   {
+    "ev": "V:werewolf_kill_atlas_05_hero_3d",
+    "zh": "回头咱们喝点威士忌，笑话笑话这事，亚伯。"
+   }
+  ],
+  "note": "make some bad decisions for old times sake 有暧昧意味，但没有明说谈过恋爱，所以不写 love。"
+ },
+ {
+  "id": "atlas|chrono",
+  "a": "atlas",
+  "b": "chrono",
+  "tier": 1,
+  "type": "hunt",
+  "dir": "both",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "互相盯梢",
+  "tag_ab": "盯宝书的飞贼",
+  "tag_ba": "乱打听的侦探",
+  "story_zh": "亚伯兰一直在打听悖论组织，悖论也一直在关注他办案，当面叫他别再问了。他则防着她看宝书的眼神，警告她敢碰就没好下场。她说仪式当前不找他麻烦，可一打倒他就要书，说那该归悖论。",
+  "view_ab": {
+   "score": -2,
+   "zh": "防着她偷书，嫌她没自己想的那么聪明"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "欣赏他挖秘密的本事，但不许挖到悖论头上，书也要拿走"
+  },
+  "quotes": [
+   {
+    "ev": "C:atlas|chrono|01#03",
+    "zh": "我警告你，悖论……敢碰我的东西，后果你不会喜欢。"
+   },
+   {
+    "ev": "C:atlas|chrono|02#05",
+    "zh": "我们喜欢秘密，你好像很会找秘密。但给你个建议：有些事不该被揭开。别再打听我们了。"
+   },
+   {
+    "ev": "V:chrono_kill_atlas_05_hero_3d",
+    "zh": "那本宝书会归悖论所有。"
+   }
+  ],
+  "note": "两边档案一个写 know、一个写 enemy。他查她的组织，她盯他的书，合成双向的 hunt。悖论要书是当藏品，标签用“飞贼”区分。宝书和悖论手里的 The Tome of Anubis 不是一回事。"
+ },
+ {
+  "id": "atlas|inferno",
+  "a": "atlas",
+  "b": "inferno",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "酒保和老酒客",
+  "tag_ab": "给我倒酒的人",
+  "tag_ba": "久没来的熟客",
+  "story_zh": "亚伯兰是炽焱吧台前的熟客，叫他“阿焱”，说今天救他几次命，下回倒好酒时要记得。为了手上的案子他很久没露面，炽焱先问他还好吗，他说过了今天就好了。真要动手，两边都会内疚。",
+  "view_ab": {
+   "score": 2,
+   "zh": "挺喜欢这家伙，打倒他还想着以后补偿"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "看他被案子熬得不轻，会关心；最不想打自己的熟客"
+  },
+  "quotes": [
+   {
+    "ev": "C:atlas|inferno|01#01",
+    "zh": "嘿，阿焱，记着我今天救了你多少次，下回倒好酒的时候别忘了。"
+   },
+   {
+    "ev": "C:atlas|inferno|03#01",
+    "zh": "有阵子没见你了，兄弟。"
+   },
+   {
+    "ev": "V:inferno_kill_atlas_05_hero_3d",
+    "zh": "真不想干掉自己的熟客……"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "atlas|krill",
+  "a": "atlas",
+  "b": "krill",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": "pact",
+  "branch": null,
+  "title_zh": "周日牌局的牌友",
+  "tag_ab": "催债的牌友",
+  "tag_ba": "欠五十块的人",
+  "story_zh": "上周打牌，亚伯兰输给莫克双雄50块，还没给。召唤守护神的当口他们还来催，因为自己也欠着灵魅的钱。他答应打完就结清。两边联手时都懒得定计划，冲上去揍就行。",
+  "view_ab": {
+   "score": 2,
+   "zh": "处得来的牌友，打倒他们就想着去耶洗别请一轮酒"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "并肩打架很痛快，就是那50块得还"
+  },
+  "quotes": [
+   {
+    "ev": "C:atlas|krill|02#02",
+    "zh": "咱们都要召唤守护神了，你还惦记那50块？"
+   },
+   {
+    "ev": "C:atlas|krill|02#03",
+    "zh": "我们欠灵魅钱。"
+   },
+   {
+    "ev": "V:atlas_kill_krill_03_hero_3d",
+    "zh": "周日牌局见，克里尔。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "atlas|wraith",
+  "a": "atlas",
+  "b": "wraith",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "牌局上的老熟人",
+  "tag_ab": "劝我卖书的人",
+  "tag_ba": "抓了烂牌的人",
+  "story_zh": "亚伯兰是灵魅周日牌局的常客，最近为了宝书没去。她不图那本书，只劝他赶紧卖掉，说他不是什么天选之人，不过是抓了一手烂牌。他说今天就是为了这个，又跟她赌50块比谁杀得多。",
+  "view_ab": {
+   "score": 1,
+   "zh": "牌桌老熟人，打倒她还怕以后被踢出牌局"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "替他着急，盼他甩掉那本书，把日子过回来"
+  },
+  "quotes": [
+   {
+    "ev": "C:atlas|wraith|01#05",
+    "zh": "知道知道，落到坏人手里巴拉巴拉。亚伯，你不是什么天选之人，你就是抓了一手烂牌。把书扔了，把日子过回来。"
+   },
+   {
+    "ev": "C:atlas|wraith|01#06",
+    "zh": "今天就是为了这个。"
+   },
+   {
+    "ev": "V:atlas_kill_wraith_04_hero_3d",
+    "zh": "可别因为这个把我踢出周日的牌局。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "atlas|ratking",
+  "a": "atlas",
+  "b": "ratking",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": "hunt",
+  "branch": null,
+  "title_zh": "下水道禁令",
+  "tag_ab": "管不着我的王",
+  "tag_ba": "闯下水道的人",
+  "story_zh": "亚伯兰以前进过下水道，鼠王下过令不许他再露面。这回又撞见，鼠王叫他别钻字眼，嘴上放他一马，说会一直盯着。亚伯兰不认这个国王，但承认他很能打。",
+  "view_ab": {
+   "score": -1,
+   "zh": "这里不是沃伦斯，他也不是我的王；不过确实能打"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "蓝皮大个子，少管我的事，我盯着你呢"
+  },
+  "quotes": [
+   {
+    "ev": "C:ratking|atlas|03#01",
+    "zh": "我不是说过，不许你再在下水道里露脸吗？"
+   },
+   {
+    "ev": "C:ratking|atlas|03#05",
+    "zh": "行吧，你这蓝皮大混球，这次算了……但我会盯着你。"
+   },
+   {
+    "ev": "V:atlas_kill_ratking_02_hero_3d",
+    "zh": "这儿不是沃伦斯，你也不是我的王。"
+   }
+  ],
+  "note": "对话里亚伯兰的台词官方没收录，他当初为什么进下水道不知道，钻了什么字眼也不知道。"
+ },
+ {
+  "id": "atlas|unicorn",
+  "a": "atlas",
+  "b": "unicorn",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "康尼岛的老朋友",
+  "tag_ab": "不求助的朋友",
+  "tag_ba": "爱操心的侦探",
+  "story_zh": "亚伯兰认识赛凌，也清楚木头人莱尼借债的麻烦，夸她肯帮朋友。发现她站到对面，他气的是她没来找自己。她连逛文艺复兴集市都告诉过他，转头就后悔了。在她看来，他那本书迟早要了他的命。",
+  "view_ab": {
+   "score": 2,
+   "zh": "心疼她为莱尼冒险，怪她不先来找自己"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "什么都跟他聊的朋友，觉得那本书迟早害死他"
+  },
+  "quotes": [
+   {
+    "ev": "V:atlas_kill_unicorn_03_hero_3d",
+    "zh": "该死，赛凌，你该来找我帮忙的。"
+   },
+   {
+    "ev": "C:unicorn|atlas|02#06",
+    "zh": "我就不该把那事告诉你。"
+   },
+   {
+    "ev": "V:unicorn_kill_atlas_01_hero_3d",
+    "zh": "那本书早晚会要了你的命，亚伯兰。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "atlas|priest",
+  "a": "atlas",
+  "b": "priest",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": "hunt",
+  "branch": null,
+  "title_zh": "褐石老宅的旧账",
+  "tag_ab": "没拦住的神父",
+  "tag_ba": "手软的好人",
+  "story_zh": "两人一起经历过褐石老宅那件事。诛邪者下了狠手，说自己救了人；亚伯兰认为本可以救更多，后悔没拦住他。诛邪者把这笔账揽在自己身上，仍说他是好人，但认定宝书邪恶，逼他交出来。",
+  "view_ab": {
+   "score": -1,
+   "zh": "本来希望再也别见到他，跟这种人讲不通道理"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "当他是好人，不怪他手软，只怪他不肯交书"
+  },
+  "quotes": [
+   {
+    "ev": "C:priest|atlas|03#07",
+    "zh": "我当时就该拦住你。"
+   },
+   {
+    "ev": "C:priest|atlas|03#08",
+    "zh": "你是个好人，侦探。如果这是我最后一战，我很高兴是和你并肩。"
+   },
+   {
+    "ev": "V:priest_kill_atlas_04_hero_3d",
+    "zh": "那本宝书是邪物，侦探。"
+   }
+  ],
+  "note": "诛邪者要书的理由是书邪恶、早该上交；说成“交给梵蒂冈”的是亚伯兰。褐石老宅死了谁、哪一年都没说，也没说两人当时算不算搭档，所以不写 work。"
+ },
+ {
+  "id": "atlas|yamato",
+  "a": "atlas",
+  "b": "yamato",
+  "tier": 2,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": true,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "救不了哥哥的书",
+  "tag_ab": "为亡兄夺书的",
+  "tag_ba": "还没砍的侦探",
+  "story_zh": "亚伯兰认定大和想为死去的哥哥拿走宝书。他说很遗憾，可这本书帮不了她，想拿就先跨过他的尸体，还放话要终结第七月。大和没说过要书，只说他欠她人情，因为她还没当场砍了他。",
+  "view_ab": {
+   "score": -1,
+   "zh": "同情她失去哥哥，但书不给，第七月也要收拾"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "嫌他爱搭话，不过承认这侦探很耐打"
+  },
+  "quotes": [
+   {
+    "ev": "V:atlas_kill_yamato_04_hero_3d",
+    "zh": "你哥哥的事我很遗憾，但这本书帮不了你。"
+   },
+   {
+    "ev": "C:yamato|atlas|02#03",
+    "zh": "我还没当场砍了你。"
+   },
+   {
+    "ev": "V:atlas_kill_yamato_03_hero_3d",
+    "zh": "想拿这本书，除非我死，大和……"
+   }
+  ],
+  "note": "夺书只有亚伯兰一面之词，大和的正式台词没提过书，也没说要复活哥哥。“嫌他爱搭话”“耐打”出自日语台词，官方字幕只写 Speaks Japanese，据 wiki 听写。"
+ },
+ {
+  "id": "atlas|frank",
+  "a": "atlas",
+  "b": "frank",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "先仪式后查案",
+  "tag_ab": "求查身世的人",
+  "tag_ba": "答应查案的人",
+  "story_zh": "维克多不知道自己是谁造的，听说亚伯兰爱查悬案，请他帮忙。亚伯兰开的条件是先一起把守护神召唤出来，之后再看能做什么。两人都一副见过大风大浪的样子，也都不想聊。",
+  "view_ab": {
+   "score": 1,
+   "zh": "愿意帮他查，自己也好奇到底是谁造了他"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "盼他能查出自己的来历，也佩服他耐打"
+  },
+  "quotes": [
+   {
+    "ev": "C:frank|atlas|01#03",
+    "zh": "能帮我查查我的谜团吗？"
+   },
+   {
+    "ev": "C:frank|atlas|01#04",
+    "zh": "帮我把守护神召唤出来，我看看能做点什么……"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "atlas|familiar",
+  "a": "atlas",
+  "b": "familiar",
+  "tier": 2,
+  "type": "friend",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "护送走丢的孩子",
+  "tag_ab": "走丢的小孩",
+  "tag_ba": "大块头保镖",
+  "story_zh": "雷姆看亚伯兰个子大，问他能不能保护自己，他说会尽力。听说这孩子走丢了，他又说想办法送人回家。雷姆问他做什么梦，他说梦见甩掉那本书，雷姆嫌这梦太蠢，叫他做点好的。",
+  "view_ab": {
+   "score": 1,
+   "zh": "当成走丢的孩子照看，只纳闷父母在哪"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "个子大，能保护我；就是别再念那本书了"
+  },
+  "quotes": [
+   {
+    "ev": "C:familiar|atlas|01#05",
+    "zh": "你能保护我吗？"
+   },
+   {
+    "ev": "C:familiar|atlas|01#06",
+    "zh": "我尽力。"
+   },
+   {
+    "ev": "C:familiar|atlas|03#03",
+    "zh": "好蠢的梦，做点好的梦吧。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "atlas|necro",
+  "a": "atlas",
+  "b": "necro",
+  "tier": 1,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "替导师讨宝书",
+  "tag_ab": "替导师要书的",
+  "tag_ba": "拿着书的肉盾",
+  "story_zh": "格瑞墓的导师巫妖要宝书，她就来伸手，说亚伯兰在摆弄自己不懂的力量。他坚决不给，说她不是第一个来抢的死灵法师。可同队时他仍把她当孩子护着，她也乐得躲在他后面。",
+  "view_ab": {
+   "score": 1,
+   "zh": "当孩子照看，劝她别玩尸体，书绝不给"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "躲他后面很安心，但导师要那本书，她也想要"
+  },
+  "quotes": [
+   {
+    "ev": "V:necro_kill_atlas_03_hero_3d",
+    "zh": "我导师说她需要那本宝书。"
+   },
+   {
+    "ev": "V:atlas_kill_necro_05_hero_3d",
+    "zh": "你以为你是第一个想从我手里抢走它的死灵法师？"
+   },
+   {
+    "ev": "C:necro|atlas|03#02",
+    "zh": "你开玩笑吧？那帮人想杀我们，有多少保护我都要。"
+   }
+  ],
+  "note": "导师即巫妖，出自格瑞墓的背景故事。巫妖为什么需要宝书没有说。"
+ },
+ {
+  "id": "atlas|lash",
+  "a": "atlas",
+  "b": "lash",
+  "tier": 2,
+  "type": "rival",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "赢了就揍你",
+  "tag_ab": "欠揍的自恋狂",
+  "tag_ba": "记不住的小蓝",
+  "story_zh": "劳什一口一个“小蓝”，说亚伯兰的名字多半记不住。亚伯兰说赢了以后要往他脸上来一拳，看他记不记得住，劳什说欢迎来试。劳什问站在伟人身边什么感觉，他答：恶心。",
+  "view_ab": {
+   "score": -2,
+   "zh": "受不了他的自恋，打倒他时格外痛快"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "懒得记名字的蓝皮大块头，想挨揍随时奉陪"
+  },
+  "quotes": [
+   {
+    "ev": "C:atlas|lash|01#04",
+    "zh": "等咱们赢了，我要往你脸上来一拳，这你记得住吧？"
+   },
+   {
+    "ev": "C:atlas|lash|01#05",
+    "zh": "小蓝，等这事完了，你要是想让劳什送你去梦乡，欢迎来试。"
+   },
+   {
+    "ev": "C:atlas|lash|03#04",
+    "zh": "恶心。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "atlas|fencer",
+  "a": "atlas",
+  "b": "fencer",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "同族不同路",
+  "tag_ab": "象牙塔小暴君",
+  "tag_ba": "忘了本的同族",
+  "story_zh": "两人都是伊克斯亚人，见面用家乡话寒暄。阿波罗庆幸搭档不是人类，还说赢了就让他进米哈伊尔的圈子。亚伯兰不吃这套，说用不着象牙塔里的人教他做人，敢动他的人照样揍。",
+  "view_ab": {
+   "score": -1,
+   "zh": "听不惯他瞧不起人类，管他是不是王储"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "当他是同族兄弟，痛心他忘了从哪来"
+  },
+  "quotes": [
+   {
+    "ev": "C:fencer|atlas|03#04",
+    "zh": "只在象牙塔里看过世界的人，轮不到你来教我怎么活。"
+   },
+   {
+    "ev": "V:fencer_kill_atlas_03_hero_3d",
+    "zh": "你为什么不站在我这边，兄弟？！"
+   },
+   {
+    "ev": "V:atlas_kill_fencer_05_hero_3d",
+    "zh": "我不管你是不是王储，阿波罗。敢动我的人，我就揍趴你。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "atlas|bookworm",
+  "a": "atlas",
+  "b": "bookworm",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "不给看的宝书",
+  "tag_ab": "书店家的女儿",
+  "tag_ba": "捂着书的侦探",
+  "story_zh": "亚伯兰为查宝书的来历，最早去的几家里就有佩吉父母的珍本书店，还托她父亲叮嘱女儿离书远点。佩吉一见面就想借来看，被一口回绝。她发现他连达西先生的名字都知道，兴奋得要跟他聊《爱玛》。",
+  "view_ab": {
+   "score": 1,
+   "zh": "觉得是个好孩子，正因为这样更不能让她碰书"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "对他和那本书都好奇，发现他懂奥斯汀更来劲"
+  },
+  "quotes": [
+   {
+    "ev": "C:bookworm|atlas|01#01",
+    "zh": "好酷的宝书，能给我看看吗？"
+   },
+   {
+    "ev": "V:atlas_kill_bookworm_01_hero_3d",
+    "zh": "你爸本该告诉你，离宝书远点的。"
+   },
+   {
+    "ev": "C:bookworm|atlas|03#06",
+    "zh": "天哪，你居然知道他的名字，我太喜欢了。你是奥斯汀的书迷吗？能聊聊《爱玛》吗？"
+   }
+  ],
+  "note": "他打过交道的是她父母，两人像是头一次见面，所以定 tier 2。她要书只是好奇，和其他想拿走书的人不同，不写 hunt。"
+ },
+ {
+  "id": "inferno|viper",
+  "a": "inferno",
+  "b": "viper",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "门多萨的前后任",
+  "tag_ab": "丢人的接班人",
+  "tag_ba": "被驯服的前任",
+  "story_zh": "炽焱不给门多萨干了，位子由蝰邪顶上。她怀念当年放火杀人的他，嫌他现在只会调酒；他想不通怎么换成这种人，还禁止她进耶洗别。她说要捅青藤、绑阿若悠一家，他立刻叫她别干。",
+  "view_ab": {
+   "score": -2,
+   "zh": "嫌她丢人，不让进酒吧，更不许她动阿若悠一家"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "佩服当年的疯子，看不起现在的酒保，又怕他听见"
+  },
+  "quotes": [
+   {
+    "ev": "C:viper|inferno|01#01",
+    "zh": "今天来的是哪个炽焱？连环纵火犯，还是专调无酒精甜饮料的大师？"
+   },
+   {
+    "ev": "V:inferno_kill_viper_03_hero_3d",
+    "zh": "真不敢相信，门多萨居然找她这种人来顶替我。"
+   },
+   {
+    "ev": "V:viper_kill_inferno_04_hero_3d",
+    "zh": "他们把你驯得服服帖帖的，是吧，炽焱？"
+   }
+  ],
+  "note": "mentor 在这里只取“前任和继任”，两人没有师徒情分。蝰邪现在还替不替门多萨做事，她自己的说法前后不一，story 没写死。"
+ }
+]

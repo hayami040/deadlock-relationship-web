@@ -1,0 +1,2173 @@
+{
+ "intro_zh": "故事发生在被诅咒的纽约。大约 50 年前，一次日食引来异度涡旋，中央公园裂开一道传送门，亡魂和异界来客进入人间，大众这才相信超自然是真的。半个世纪后，吸血鬼、女巫、活过来的石像和普通人住在同一座城里，政府立法管着魔法，军火商卖着用灵魂驱动的武器。\n\n现在第二次涡旋来了。隐王和源祖是两位被称作守护神的古神，都想趁这个机会降临。两边各召集一队人在曼哈顿街头开战，先毁掉对方守护神的一队就完成了仪式，把自己这边的守护神请到人间，再向祂讨一个愿望。仪式期间死亡只是暂时的，不过不少人仍然担心自己回不来。\n\n来的人各有所求：救命、报仇、寻亲、回家、出名、当神，也有人只是想拦住守护神。守护神挑人不管私交，仇人可能同队，朋友可能对打。至于祂们降临之后要做什么，两边的使者只说会有一个新时代，具体内容官方还没有交代。",
+ "timeline": [
+  {
+   "when": "仪式前几百年，具体年份不明",
+   "en": "The Patrons begin their wait",
+   "zh": "按门侍的说法，两位守护神为了等人召唤，已经等了几个世纪。门侍称祂们为“城市之母”和“琥珀王”，还把这次见面叫作重逢。",
+   "who": [
+    "npc:hidden_king",
+    "npc:archmother",
+    "doorman"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "V:doorman_power4_generic_09_ability_3d",
+    "V:doorman_ping_pre_game_03_ping_2d"
+   ]
+  },
+  {
+   "when": "年份不明，“很久以前”",
+   "en": "The Tome conjures Oathkeeper",
+   "zh": "有人用亚伯兰现在带着的那本宝书召来了守誓者。这句话是视觉小说一条分支结局里守护神亲口说的。",
+   "who": [
+    "npc:oathkeeper",
+    "npc:tome",
+    "atlas"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "N:oath::Long ago, the Tome was used to conjure Oathkeeper."
+   ]
+  },
+  {
+   "when": "仪式前几百年，具体年份不明",
+   "en": "Drifter among the vampire aristocracy",
+   "zh": "孤猎已经活了几个世纪。他早年也玩过权力游戏，穿蕾丝、说漂亮话，后来看透了，和血族的礼法翻了脸。他和守誓者是老相识。",
+   "who": [
+    "drifter",
+    "npc:oathkeeper",
+    "org:vampires"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "V:doorman_power4_on_drifter_ability_3d",
+    "C:drifter|gigawatt|01#03",
+    "C:drifter|ghost|01#05"
+   ]
+  },
+  {
+   "when": "仪式前约 250 年（17 世纪）",
+   "en": "Salem Witch Trials",
+   "zh": "塞勒姆审巫案。法官约翰·霍桑把薇妲送上死路，当时她还是个孩子，同案遇害的还有 18 人。今天人类之友的约翰·霍桑和这位法官同名，人类之友由法官的后代创立，所以今天这位多半也是后代。背景故事只说审巫案，格瑞墓和她的对话提到 1600 年代；她自己对开尔文说离开人世“200 年”，加上回来后的 50 年，约 250 年。",
+   "who": [
+    "hornet",
+    "npc:new_hathorne_judge"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "L:hornet::A victim of John Hathorne during the Salem Witch Trials",
+    "V:hornet_select_06_hero_3d",
+    "C:necro|hornet|02#01",
+    "C:necro|hornet|02#04",
+    "C:kelvin|hornet|03#03",
+    "C:punkgoat|hornet|01#03",
+    "V:patron_female_ally_hornet_start_05_announcer"
+   ]
+  },
+  {
+   "when": "约三代人以前起",
+   "en": "The Drifter torments the Jeffries family",
+   "zh": "孤猎把折磨杰弗里斯（Jeffries）一家当成消遣，到现在已经是第三代。",
+   "who": [
+    "drifter"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "C:drifter|nano|02#01",
+    "C:drifter|nano|02#03"
+   ]
+  },
+  {
+   "when": "1805 年至 1880 年（墓碑年份，换算不出仪式前多少年）",
+   "en": "The Geist family tombstone",
+   "zh": "盖斯特一家的生卒年：画家约翰生于 1805 年，死于 1880 年；吉安娜（盖斯特夫人）生于 1815 年；儿子沃尔特生于 1850 年。年份来自视觉小说一条分支结局里的家族墓碑画面，由 wiki 转录。",
+   "who": [
+    "npc:johann",
+    "npc:new_walter_geist",
+    "ghost"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "W:Minor_characters::Born in 1805 and dying in 1880, Johann Geist was a German painter",
+    "W:Storyline::1815 |{{HeroIcon|Lady Geist|l1=Jeanne (Lady Geist)}} is born",
+    "W:Minor_characters::Born in 1850 and died sometime in the 1900s",
+    "V:newscaster_headline_69_newscaster"
+   ]
+  },
+  {
+   "when": "仪式前 50 年以上",
+   "en": "The Doorman takes a job at The Baroness",
+   "zh": "门侍原本只打算来这个世界体验几个星期，结果从巴隆妮斯酒店开业起一直干到今天。奇能还有肉身、能吃东西的时候就常去那里吃周日早午餐，所以酒店开在第一次涡旋之前。",
+   "who": [
+    "doorman",
+    "dynamo",
+    "org:baroness"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "L:doorman::While he had only planned to experience life on this plane for a few weeks",
+    "C:bookworm|doorman|02#02",
+    "C:doorman|dynamo|02#01"
+   ]
+  },
+  {
+   "when": "仪式前约 50 年",
+   "en": "The first Maelstrom",
+   "zh": "一次日食引来第一次异度涡旋，中央公园开了传送门。超自然一直都在，但从这时起大众才知道它是真的。",
+   "who": [],
+   "certainty": "stated",
+   "ev": [
+    "L:warden::Most people think the supernatural came into the world 50 years ago.",
+    "V:newscaster_headline_03_newscaster",
+    "L:hornet::the event that introduced the supernatural to the public at large"
+   ]
+  },
+  {
+   "when": "仪式前约 50 年",
+   "en": "Dynamo loses his body",
+   "zh": "中央公园的裂隙一开，奇能第一个赶去调查，身体当场化为原子，只剩一颗濒死的小恒星。他说自己可以“再等 50 年”。",
+   "who": [
+    "dynamo"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "L:dynamo::when a rift in space and time opened up in central park he was first on the scene to investigate",
+    "L:warden::When the portal opened in Central Park",
+    "V:dynamo_lose_late_02_hero_3d"
+   ]
+  },
+  {
+   "when": "仪式前约 50 年",
+   "en": "Vindicta returns from the dead",
+   "zh": "第一次涡旋把薇妲的魂带回人间，此后她一直待在纽约，后来向霍桑的后代和人类之友开战。",
+   "who": [
+    "hornet",
+    "org:foh",
+    "npc:hathorne"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "L:hornet::her spirit was brought back to the mortal plane during the first Maelstrom",
+    "C:atlas|hornet|03#02"
+   ]
+  },
+  {
+   "when": "仪式前约 50 年",
+   "en": "Warden's family is caught unprepared",
+   "zh": "沃督家世代练武，等着神秘灾难来临，几代之后却只把它当作老人家的故事。传送门打开时，沃督的父母发现自己毫无准备。沃督说这是家族辜负了这座城市。",
+   "who": [
+    "warden",
+    "org:warden_family"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "L:warden::Warden's parents realized not only was everything they were told was true, they were unprepared",
+    "V:warden_select_02_hero_3d",
+    "V:warden_select_03_hero_3d"
+   ]
+  },
+  {
+   "when": "仪式前约 50 年",
+   "en": "Baba lives through the first Maelstrom",
+   "zh": "婆婆经历过第一次涡旋。传说她 50 年来每天都坐在中央公园同一张长椅上，背景故事对此只回了一句“也许吧”。",
+   "who": [
+    "baba"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "C:artist|baba|02#01",
+    "C:artist|baba|02#02",
+    "L:baba::she's sat at the same bench every day for the past 50 years"
+   ]
+  },
+  {
+   "when": "仪式前约 50 年",
+   "en": "Lady Geist binds Oathkeeper",
+   "zh": "盖斯特夫人在养老院里答应了守誓者的交易，用别人的命换自己的青春，同时造了结界把它锁在手臂里。约翰以为只有 30 年，她纠正说将近 50 年。",
+   "who": [
+    "ghost",
+    "npc:oathkeeper"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "L:ghost::after making a pact with Oathkeeper she would bind and ward him",
+    "N:oath::Closer to f... 50.",
+    "N:oath::Well, after 50 years, it looks like Oathkeeper got better at multitasking."
+   ]
+  },
+  {
+   "when": "仪式前约 50 年",
+   "en": "Paradox robs Lady Geist",
+   "zh": "悖论组织偷走了盖斯特夫人亡夫的一幅画。她击倒悖论时说自己等了 50 年，时间由此推断。",
+   "who": [
+    "ghost",
+    "chrono",
+    "org:paradox_org",
+    "npc:johann"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "V:ghost_kill_chrono_04_hero_3d",
+    "C:ghost|chrono|01#01",
+    "C:ghost|chrono|01#06"
+   ]
+  },
+  {
+   "when": "年份不明，早于这次仪式",
+   "en": "Lionel McKlusky tries to contact the Patrons",
+   "zh": "莱昂内尔·麦克拉斯基试过召唤守护神。婆婆说那件事很蠢，灵瓮说那是个糟透了的主意。亥芮护士则以为这次才是头一回。",
+   "who": [
+    "npc:mcklusky",
+    "baba",
+    "npc:urn",
+    "nurse"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "V:baba_unselect_10_hero_3d",
+    "V:spirit_jar_holder_stalls_baba_04_idol",
+    "C:baba|nurse|03#02",
+    "C:baba|nurse|03#03"
+   ]
+  },
+  {
+   "when": "仪式前约 40 年或更早",
+   "en": "The Baxter Society is founded",
+   "zh": "灰爪和其他人一起创立拜克斯特协会，随后猎了将近 40 年怪物才退休。",
+   "who": [
+    "orion",
+    "org:baxter"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "L:orion::A founding member of \"The Baxter Society\", Wesley Grey Talon spent close to 40 years hunting monsters"
+   ]
+  },
+  {
+   "when": "仪式前约 31 年",
+   "en": "Dynamo marries Marla",
+   "zh": "奇能和玛拉结婚，下一个纪念日就在眼前，他想送的礼物是自己的身体。",
+   "who": [
+    "dynamo",
+    "npc:marla"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "C:dynamo|kelvin|03#02",
+    "C:dynamo|kelvin|03#04",
+    "C:dynamo|kelvin|03#06"
+   ]
+  },
+  {
+   "when": "仪式前约 23 年",
+   "en": "Arin Fairfax is born",
+   "zh": "艾伦·菲尔法克斯，也就是后来的口袋，出生。由“18 岁生日中枪”加“躲了 5 年”算出。",
+   "who": [
+    "synth",
+    "npc:maximilian",
+    "org:fairfax"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "L:synth::has been living in hiding for the past 5 years after being shot and left for dead on their 18th birthday"
+   ]
+  },
+  {
+   "when": "仪式前 20 年以上",
+   "en": "The New York Oracle starts publishing",
+   "zh": "《纽约神谕报》创办。报童吆喝的广告词说它“二十多年来把未来带到现在”。",
+   "who": [
+    "org:oracle"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "V:newscaster_headline_06_newscaster"
+   ]
+  },
+  {
+   "when": "仪式前约 18 年，一说约 20 年",
+   "en": "Ivy comes to life",
+   "zh": "一尊石像鬼活了过来，赶跑了正在袭击阿若悠一家的门多萨手下。小女孩索菲亚给她取名青藤。背景故事写的是 18 年，视觉小说里她自己说清理东哈勒姆用了 20 年。",
+   "who": [
+    "tengu",
+    "npc:sophia",
+    "npc:carlos",
+    "npc:mendoza",
+    "org:mendoza_syndicate"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "L:tengu::18 years have passed since the day",
+    "N:ivy::For the past 20 years I was so focused on cleaning up Spanish Harlem"
+   ]
+  },
+  {
+   "when": "仪式前约 18 年",
+   "en": "Apollo is born",
+   "zh": "阿波罗出生在北伊克斯亚的权贵家庭，如今 18 岁。他说回刺这一招从 5 岁就开始练。",
+   "who": [
+    "fencer",
+    "npc:mikhail",
+    "org:ixia_north"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "C:unicorn|fencer|03#01",
+    "C:unicorn|fencer|03#02",
+    "V:fencer_upgrade_power3_09_hero_3d",
+    "V:patron_female_ally_fencer_start_02_announcer"
+   ]
+  },
+  {
+   "when": "仪式前十多年，具体年份不明",
+   "en": "McGinnis builds her soul-refining machine",
+   "zh": "麦金妮 15 岁造出一台提炼亡者灵魂的机器，后来进了菲尔法克斯实业。她说自己“十多年前”还是个孩子。",
+   "who": [
+    "forge",
+    "org:fairfax"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "L:forge::At 15 she designed a machine that refined the souls of the dead",
+    "C:lash|forge|01#02"
+   ]
+  },
+  {
+   "when": "仪式前 5 年以上",
+   "en": "Cadenza becomes the 50th state",
+   "zh": "菲尔法克斯实业原先握着卡登扎岛（Cadenza）的主权，后来岛成了美国第 50 个州。麦金妮当时年纪还小，已在公司做事，怕丢工作，马克西米利安却很平静。它排在第 52 州南伊克斯亚之前，所以至少早于 5 年前。",
+   "who": [
+    "forge",
+    "npc:maximilian",
+    "org:fairfax"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "C:haze|forge|02#04",
+    "V:newscaster_headline_78_newscaster",
+    "V:newscaster_headline_63_newscaster"
+   ]
+  },
+  {
+   "when": "年份不明，在米娜成为血族之前",
+   "en": "Infernus cards Mina",
+   "zh": "炽焱在耶洗别台球厅识破了米娜的假证件，把她拦在门外。那天是她 16 岁生日，她记恨到现在。",
+   "who": [
+    "inferno",
+    "vampirebat",
+    "org:jezebels"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "V:vampirebat_kill_inferno_02_hero_3d",
+    "C:vampirebat|inferno|01#01",
+    "C:vampirebat|inferno|01#03"
+   ]
+  },
+  {
+   "when": "年份不明",
+   "en": "Infernus leaves the Mendoza Syndicate",
+   "zh": "炽焱年轻时替门多萨做事，纵火、杀人、毁证据，后来洗手不干，去汉克的酒吧调酒。门多萨找了蝰邪来接替他。",
+   "who": [
+    "inferno",
+    "viper",
+    "npc:mendoza",
+    "npc:hank",
+    "org:mendoza_syndicate"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "L:inferno::his youth was filled with no small amount of arson, murder, and evidence disposal",
+    "C:lash|inferno|02#01",
+    "V:inferno_kill_viper_03_hero_3d",
+    "V:doorman_power4_on_inferno_ability_3d"
+   ]
+  },
+  {
+   "when": "仪式前 5 年以上，具体年份不明",
+   "en": "Calico leaves the Baxter Society",
+   "zh": "卡厉可曾是协会里受过表彰的成员，后来发现杀人比免费杀怪赚钱，就走了。那时希弗还没入会。她 5 年前向口袋开枪，因此离会很可能更早。",
+   "who": [
+    "nano",
+    "shiv",
+    "org:baxter"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "L:nano::Calico left the august order once she realized that killing monsters for free was less profitable than killing people for money",
+    "C:nano|shiv|01#02",
+    "C:nano|synth|02#02"
+   ]
+  },
+  {
+   "when": "仪式前约 5 年",
+   "en": "Arin Fairfax is shot",
+   "zh": "口袋 18 岁生日那天中枪，凶手是卡厉可。子弹偏了四分之一英寸，口袋活了下来，从此隐姓埋名。口袋认定是父亲下的手；卡厉可只说该提防的另有其人，不肯讲名字。",
+   "who": [
+    "synth",
+    "nano",
+    "npc:maximilian",
+    "org:fairfax"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "L:synth::has been living in hiding for the past 5 years after being shot and left for dead on their 18th birthday",
+    "C:nano|synth|02#02",
+    "C:nano|synth|02#03",
+    "V:synth_select_04_hero_3d",
+    "C:nano|synth|03#06"
+   ]
+  },
+  {
+   "when": "口袋中枪之后，仪式前 5 年以内",
+   "en": "Mo & Krill take Pocket in",
+   "zh": "口袋躲进地下，和莫克双雄住在一起。三个人把彼此当家人，这次仪式也是一起来的。",
+   "who": [
+    "synth",
+    "krill",
+    "org:tunnel_rats"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "C:gigawatt|synth|03#01",
+    "C:gigawatt|synth|03#04",
+    "C:krill|synth|01#04",
+    "C:krill|synth|02#03"
+   ]
+  },
+  {
+   "when": "口袋中枪之后，仪式前 5 年以内",
+   "en": "Mina becomes a vampire",
+   "zh": "米娜以为未婚夫口袋死了，嫁入菲尔法克斯家的打算落空。父母花重金找到一位愿意转化她的血族，补给她一份永生。",
+   "who": [
+    "vampirebat",
+    "synth",
+    "org:vampires"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "L:vampirebat::Then her betrothed was assassinated.",
+    "L:vampirebat::eventually they found a vampire who was willing to turn her",
+    "C:vampirebat|synth|03#02"
+   ]
+  },
+  {
+   "when": "仪式前约 5 年",
+   "en": "South Ixia joins the United States",
+   "zh": "南伊克斯亚成为美国第 52 个州。报上说下星期就是 5 周年。",
+   "who": [
+    "org:ixia_south"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "V:newscaster_headline_63_newscaster"
+   ]
+  },
+  {
+   "when": "仪式前约 5 年",
+   "en": "Oathkeeper's ward is renewed",
+   "zh": "约翰·盖斯特医生给祖母手臂上的结界做了最近一次加固。关于守誓者的研究笔记是他父亲沃尔特留下的。如今它又开始松动，他说造不出更好的。",
+   "who": [
+    "ghost",
+    "npc:johann_jr",
+    "npc:oathkeeper"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "N:oath::You reapplied the ward 5 years ago!",
+    "N:oath::The notes dad kept on him were meticulous"
+   ]
+  },
+  {
+   "when": "仪式前几年",
+   "en": "Grey Talon retires, Shiv joins",
+   "zh": "灰爪退休陪家人，亲自挑了希弗接班。希弗说自己入会“没几年”。",
+   "who": [
+    "orion",
+    "shiv",
+    "org:baxter"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "L:orion::before finally deciding to find a replacement and lay down his bow",
+    "C:atlas|shiv|01#02",
+    "V:orion_kill_shiv_02_hero_3d"
+   ]
+  },
+  {
+   "when": "仪式前几年",
+   "en": "Bryce disappears",
+   "zh": "佩吉的弟弟布莱斯被赶出家门，父母不肯说原因。日子从几天变成几年，她一直没找到人。",
+   "who": [
+    "bookworm",
+    "npc:bryce"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "L:bookworm::she came home from the library to find her brother gone and her parents crying",
+    "L:bookworm::Days turned to weeks, to months, to years."
+   ]
+  },
+  {
+   "when": "仪式前几年",
+   "en": "Mirage enters Nashala's service",
+   "zh": "镇尼主动找上蜃景，请他当那沙拉·迪昂的护卫。",
+   "who": [
+    "mirage",
+    "npc:dion",
+    "org:djinn"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "C:atlas|mirage|03#02",
+    "C:atlas|mirage|03#04"
+   ]
+  },
+  {
+   "when": "仪式前几年",
+   "en": "The Municipal Coven nearly exterminates the rats",
+   "zh": "市政女巫团想过把纽约的老鼠全灭掉。灵瓮自称是它替老鼠求的情。",
+   "who": [
+    "ratking",
+    "npc:urn",
+    "org:coven"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "V:spirit_jar_holder_stalls_ratking_03_idol"
+   ]
+  },
+  {
+   "when": "仪式前几年",
+   "en": "Dynamo meets Father Julian",
+   "zh": "奇能在黑堡（The Black Chateau）遇到诛邪者的同僚朱利安神父。",
+   "who": [
+    "dynamo",
+    "priest",
+    "npc:julian",
+    "org:venators"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "C:priest|dynamo|01#01",
+    "C:priest|dynamo|01#02"
+   ]
+  },
+  {
+   "when": "仪式前约 3 年",
+   "en": "Violet's parents go silent",
+   "zh": "阿紫的父母从 3 年前起再没联系过她，她也没有主动找他们。她 12 岁移民到纽约，拿全额奖学金上了艺术学院。",
+   "who": [
+    "artist"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "C:artist|bebop|01#04",
+    "L:artist::Violet immigrated to The Cursed Apple when she was 12"
+   ]
+  },
+  {
+   "when": "仪式前约 3 年",
+   "en": "Harrow treats the Curiosity Dealer's child",
+   "zh": "亥芮护士治好了奇物商人被附身的孩子，3 年来没有复发。",
+   "who": [
+    "nurse",
+    "npc:dealer",
+    "org:marblehill"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "V:shopkeeper_hotdog_t4_nurse_02_shopkeeper"
+   ]
+  },
+  {
+   "when": "仪式前约 3 年",
+   "en": "Lash's moment of fame",
+   "zh": "比利说劳什“三年前红过二十分钟”。",
+   "who": [
+    "lash",
+    "punkgoat"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "V:punkgoat_select_06_hero_3d"
+   ]
+  },
+  {
+   "when": "仪式前约 2 年",
+   "en": "A Paradox pop-up on blackmail",
+   "zh": "悖论组织办了一场以勒索材料为主题的快闪展，格瑞墓去看过，说是她最喜欢的一场。",
+   "who": [
+    "chrono",
+    "necro",
+    "org:paradox_org"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "C:necro|chrono|01#03",
+    "C:necro|chrono|01#04"
+   ]
+  },
+  {
+   "when": "仪式前一年半以上",
+   "en": "Kelvin's Arctic expedition vanishes",
+   "zh": "开尔文组队去北极寻找传闻中的第 8 道星际大门，菲尔法克斯出了钱，全队再没回来。",
+   "who": [
+    "kelvin",
+    "npc:maximilian"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "L:kelvin::when rumors surfaced regarding an 8th astral gate hidden in the arctic",
+    "L:kelvin::They never returned.",
+    "C:deadpack|kelvin|02#01"
+   ]
+  },
+  {
+   "when": "仪式前约 1 年（“去年”）",
+   "en": "Calico kills a client at a Christmas party",
+   "zh": "卡厉可在格瑞墓父母的律师行圣诞派对上，赶在甜点上桌前杀了他们的一位客户。",
+   "who": [
+    "nano",
+    "necro"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "C:necro|nano|01#05",
+    "C:necro|nano|01#07",
+    "C:necro|nano|01#08"
+   ]
+  },
+  {
+   "when": "仪式前约 1 年（“去年”）",
+   "en": "Calico and Mirage at a summit in Cologne",
+   "zh": "卡厉可认出蜃景：去年科隆的一场峰会上，两人都在。",
+   "who": [
+    "nano",
+    "mirage"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "C:nano|mirage|03#03"
+   ]
+  },
+  {
+   "when": "仪式前约 1 年（“去年”）",
+   "en": "Mina's bad Fashion Week",
+   "zh": "米娜去年在时装周上失手，卡厉可和柒都拿这事刺她。",
+   "who": [
+    "vampirebat",
+    "nano",
+    "gigawatt"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "C:vampirebat|nano|01#05",
+    "C:vampirebat|gigawatt|02#05"
+   ]
+  },
+  {
+   "when": "仪式前不到 1 年",
+   "en": "Grey Talon's family is murdered",
+   "zh": "灰爪的儿子内森一家葬身火海，警方说是意外。儿媳是伊克斯亚人，动念就能灭火，他断定一家人在起火前已经被杀，重新拿起了弓。时间由奇物商人那句“今年的节日对你来说一定很难熬”推断。",
+   "who": [
+    "orion",
+    "npc:talon_family",
+    "org:foh",
+    "npc:hathorne"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "L:orion::the fire consumed his son's house before anyone got a chance to escape",
+    "L:orion::they had to be dead long before there was a fire",
+    "C:haze|orion|01#03",
+    "V:shopkeeper_hotdog_seasonal_t4_orion_01_shopkeeper",
+    "V:patron_female_ally_orion_start_04_announcer"
+   ]
+  },
+  {
+   "when": "仪式前约 6 个月",
+   "en": "The Troubadour strikes Macomb",
+   "zh": "游吟杀手在伊利诺伊州中部连环杀人。哈雷黛追到他面前，他炸成一群乌鸦飞走。她断定他往纽约去了。",
+   "who": [
+    "astro",
+    "npc:troubadour"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "L:astro::That was 6 months ago, and while the murders in central Illinois have stopped, Holliday's investigation has not",
+    "V:astro_select_08_hero_3d",
+    "V:newscaster_headline_45_newscaster"
+   ]
+  },
+  {
+   "when": "仪式前不久，具体时间不明",
+   "en": "Kelvin is pulled from the ice",
+   "zh": "渔船捞起开尔文冻僵的尸体，他却睁开了眼，没有脉搏，也不记得探险时出过什么事。背景故事说他失踪了一年半，他自己说离开了一年。",
+   "who": [
+    "kelvin"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "L:kelvin::A year and a half later the frozen body of Kelvin was found by a fishing trawler",
+    "C:kelvin|hornet|03#02",
+    "V:kelvin_unselect_06_hero_3d"
+   ]
+  },
+  {
+   "when": "仪式前不久，具体时间不明",
+   "en": "Seven escapes Lost Whisper",
+   "zh": "柒在永寂黑渊关了好几年。处决当晚，七国高手布下的结界失灵，他杀光行刑的人，直奔纽约。报纸还在追问越狱是不是真的。亥芮的同门埃德蒙·沃尔克（Edmund Volker）曾在那里任职，从两人的对话看，他死在柒手里。诛邪者也说柒杀过他的朋友，柒没有否认。",
+   "who": [
+    "gigawatt",
+    "nurse",
+    "priest",
+    "org:lost_whisper"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "L:gigawatt::He laughed as he tasted the fresh air that was denied to him for years.",
+    "L:gigawatt::he laughed when he thought about what he was going to do once he reached New York City",
+    "V:newscaster_headline_67_newscaster",
+    "C:nurse|gigawatt|01#01",
+    "C:nurse|gigawatt|01#04",
+    "C:nurse|gigawatt|01#05",
+    "C:priest|gigawatt|02#01",
+    "C:priest|gigawatt|02#02"
+   ]
+  },
+  {
+   "when": "仪式前不久，具体时间不明",
+   "en": "Ivy drives Mendoza out",
+   "zh": "青藤打垮了门多萨集团，把门多萨赶出东哈勒姆，之后一时不知道该做什么。",
+   "who": [
+    "tengu",
+    "npc:mendoza",
+    "org:mendoza_syndicate"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "L:tengu::she made it her mission to dismantle the Mendoza Syndicate",
+    "C:tengu|krill|01#01",
+    "V:newscaster_headline_60_newscaster"
+   ]
+  },
+  {
+   "when": "仪式前不久",
+   "en": "OSIC opens a New York office",
+   "zh": "玄冥力量安全和调查委员会在纽约设了新办公室。岚梦估计仪式之后它会长期留下。",
+   "who": [
+    "haze",
+    "org:osic"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "V:newscaster_headline_57_newscaster",
+    "C:haze|forge|01#02"
+   ]
+  },
+  {
+   "when": "仪式前不久",
+   "en": "Nashala Dion arrives in New York",
+   "zh": "镇尼大使那沙拉·迪昂到纽约，谈买下怀俄明一部分土地的事，蜃景随行护卫。",
+   "who": [
+    "mirage",
+    "npc:dion",
+    "org:djinn"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "V:newscaster_headline_51_newscaster",
+    "L:mirage::negotiate with the US government for a sale of part of Wyoming"
+   ]
+  },
+  {
+   "when": "仪式前不久",
+   "en": "An attempt on John Hathorne's life",
+   "zh": "有人行刺人类之友的领头人约翰·霍桑，没有成功。他原定近期到哥伦比亚学院演讲。报上没说凶手是谁。",
+   "who": [
+    "npc:hathorne",
+    "org:foh",
+    "hornet",
+    "dynamo"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "V:newscaster_headline_54_newscaster",
+    "C:dynamo|hornet|03#03"
+   ]
+  },
+  {
+   "when": "仪式前不久（限期两周）",
+   "en": "Jezebel's is ordered to close",
+   "zh": "检查员查封耶洗别台球厅，给炽焱和汉克两周时间整改。出自未完成的炽焱视觉小说第一章，离仪式还有多久是推断。",
+   "who": [
+    "inferno",
+    "npc:hank",
+    "org:jezebels"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "N:infernus::You have two weeks to fix this.",
+    "C:ghost|inferno|02#02"
+   ]
+  },
+  {
+   "when": "仪式前不久",
+   "en": "Miss Shelly falls ill",
+   "zh": "比波普的创造者雪莉小姐病倒，他瞒着她，夜里去打架挣药钱。",
+   "who": [
+    "bebop",
+    "npc:shelly"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "L:bebop::But now, Bebop's creator has fallen ill",
+    "L:bebop::wouldn't approve of the activities that Bebop does at night to pay for her medicine",
+    "V:bebop_select_03_hero_3d",
+    "V:patron_male_ally_bebop_start_02_announcer"
+   ]
+  },
+  {
+   "when": "仪式前不久",
+   "en": "Lenny pawns part of his soul",
+   "zh": "木头人莱尼为还赌债卖掉了一部分灵魂，赛凌决定出面讨回来。灵魅事先警告过他，钱也已经到了她手里。",
+   "who": [
+    "unicorn",
+    "npc:lenny",
+    "wraith",
+    "org:coney"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "L:unicorn::one of her own sold part of their soul in order to cover a gambling debt",
+    "C:unicorn|wraith|01#01",
+    "C:unicorn|wraith|01#03",
+    "C:unicorn|wraith|02#02"
+   ]
+  },
+  {
+   "when": "仪式前不久",
+   "en": "The Adversary comes to The Deep",
+   "zh": "一个叫“恶魔”的东西开始在深海杀戮，魔液造了一副黏液身体上岸求助。",
+   "who": [
+    "viscous",
+    "npc:adversary",
+    "org:the_deep"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "L:viscous::now something dark and predatory known only as The Adversary hunts the seas",
+    "C:gigawatt|viscous|03#04"
+   ]
+  },
+  {
+   "when": "仪式前不久",
+   "en": "The Drifter returns to New York",
+   "zh": "孤猎隔了一代人的时间回到曼哈顿。他说自己来纽约另有原因，不是为了帮守护神。",
+   "who": [
+    "drifter"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "V:drifter_select_07_hero_3d",
+    "V:drifter_unselect_05_hero_3d",
+    "V:patron_male_ally_drifter_start_04_announcer"
+   ]
+  },
+  {
+   "when": "年份不明",
+   "en": "Yamato dies protecting Kaori",
+   "zh": "第七月的部下叛变，哥哥大和为保护香织而死。香织带着几名亲信逃到美国，从此用哥哥的名字。官方英文版的背景故事本身就是日文。",
+   "who": [
+    "yamato",
+    "npc:yamato_bro",
+    "org:seventh_moon"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "L:yamato::大和は花桜梨を",
+    "V:patron_male_ally_yamato_start_05_announcer",
+    "V:patron_male_ally_yamato_start_03_announcer"
+   ]
+  },
+  {
+   "when": "年份不明",
+   "en": "Henry and Savannah die on stage",
+   "zh": "亨利和莎瓦娜高中毕业后结婚，请血法师把两人的灵魂绑在一起。后来舞台事故让两人双双丧命，灵魂分不开，谁也走不了。",
+   "who": [
+    "magician"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "L:magician::having a blood mystic bind their souls for eternity",
+    "L:magician::When an on-stage accident claimed both their lives"
+   ]
+  },
+  {
+   "when": "年份不明",
+   "en": "The Tome lands on Abrams' desk",
+   "zh": "亚伯兰推开办公室的门，发现宝书放在桌上，附着一张用黑血写的字条：别让他们拿到。之后他家里被撬、办公室被翻了 3 次、车被烧。",
+   "who": [
+    "atlas",
+    "npc:tome"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "L:atlas::found The Tome sitting on his desk",
+    "L:atlas::Don't let them have it"
+   ]
+  },
+  {
+   "when": "年份不明，上高中期间",
+   "en": "Graves digs up the lich's hand",
+   "zh": "格瑞墓跟着墓地里的低语，在范科特兰公园挖出一只封在铅盒里的巫妖断手，拜它为师。",
+   "who": [
+    "necro",
+    "npc:lich"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "L:necro::it guided her to a lead-lined box buried in Van Cortlandt Park"
+   ]
+  },
+  {
+   "when": "年份不明",
+   "en": "Victor wakes on a mortuary table",
+   "zh": "维克多在停尸台上醒来，不知道谁造了他，也不知道自己由谁拼成。",
+   "who": [
+    "frank"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "L:frank::he woke up on a mortuary table with no knowledge of his creator"
+   ]
+  },
+  {
+   "when": "年份不明，应当不久",
+   "en": "Rem is stranded in New York",
+   "zh": "雷姆不小心从梦的世界跟了出来，困在纽约。背景故事称他是这座城最新的居民之一。",
+   "who": [
+    "familiar"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "L:familiar::An accidental stowaway from the world of dreams",
+    "L:familiar::one of the Cursed Apple's newest denizens"
+   ]
+  },
+  {
+   "when": "年份不明",
+   "en": "The possessed Wendigo at The Baroness",
+   "zh": "巴隆妮斯酒店困住过一只被附身的温迪戈，由拜克斯特协会和门侍处理掉。所罗门和婆婆都听说过，婆婆觉得用不着自己出面。",
+   "who": [
+    "doorman",
+    "baba",
+    "chessmaster",
+    "org:baxter",
+    "org:baroness"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "C:baba|chessmaster|01#03",
+    "C:baba|chessmaster|01#04",
+    "C:doorman|orion|02#02"
+   ]
+  },
+  {
+   "when": "年份不明",
+   "en": "Vyper is convicted of thirteen murders",
+   "zh": "蝰邪替门多萨杀人，被判 13 项罪名成立，她说真实数字还要多。三州地区的大监狱她几乎坐遍，每次都逃得出来。",
+   "who": [
+    "viper",
+    "npc:mendoza",
+    "tengu"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "C:viper|tengu|02#03",
+    "C:viper|tengu|02#06",
+    "L:viper::Having done time in every major prison in the tri-state area",
+    "L:viper::it's escaping out of jail"
+   ]
+  },
+  {
+   "when": "年份不明",
+   "en": "Maximilian takes over Fairfax Industries",
+   "zh": "马克西米利安接掌菲尔法克斯实业，约 10 年后父亲沃尔特去世。婆婆一直以为当家的还是沃尔特。",
+   "who": [
+    "npc:maximilian",
+    "npc:new_walter_fairfax",
+    "baba",
+    "deadpack",
+    "org:fairfax"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "C:baba|deadpack|03#03",
+    "C:baba|deadpack|03#04",
+    "C:baba|deadpack|03#06"
+   ]
+  },
+  {
+   "when": "年份不明",
+   "en": "Haze serves in North Ixia",
+   "zh": "岚梦在北伊克斯亚执行过任务，见识过菲尔法克斯旗下雇佣兵的做派，丹尼一听就不再推销。",
+   "who": [
+    "haze",
+    "deadpack",
+    "org:ixia_north"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "C:deadpack|haze|01#02",
+    "C:deadpack|haze|01#04",
+    "C:deadpack|haze|01#05"
+   ]
+  },
+  {
+   "when": "年份不明",
+   "en": "Danny's safety record",
+   "zh": "空骨丹尼在菲尔法克斯做产品演示，中枪、被刺、被炸、被化为原子，头被砍掉的次数多到他自造了一个词来数。",
+   "who": [
+    "deadpack",
+    "org:fairfax"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "L:deadpack::I have been shot, stabbed, impaled, defenestrated, blown up, atomized, and decapitated"
+   ]
+  },
+  {
+   "when": "年份不明",
+   "en": "Silver and Abrams, old times",
+   "zh": "西尔芙和亚伯兰以前混过一阵，她想在仪式后重温旧事，他没答应。",
+   "who": [
+    "werewolf",
+    "atlas"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "C:werewolf|atlas|01#03",
+    "C:werewolf|atlas|01#04"
+   ]
+  },
+  {
+   "when": "年份不明",
+   "en": "Billy and the Soul Urn",
+   "zh": "灵瓮认识比利，叫他威廉，说他一向半途而废。两人以前打过什么交道，没有交代。",
+   "who": [
+    "punkgoat",
+    "npc:urn"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "V:spirit_jar_holder_stalls_punkgoat_02_idol",
+    "V:spirit_jar_holder_stalls_punkgoat_05_idol"
+   ]
+  },
+  {
+   "when": "仪式当天",
+   "en": "The second Maelstrom and the ritual",
+   "zh": "日食开始，第二次异度涡旋降临，双方在纽约街头争夺仪式。好几位参加者都说大约 40 分钟见分晓。",
+   "who": [
+    "npc:hidden_king",
+    "npc:archmother"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "V:patron_female_match_start_05_announcer",
+    "V:newscaster_headline_17_newscaster",
+    "C:vampirebat|wraith|01#02",
+    "C:chessmaster|unicorn|03#03"
+   ]
+  },
+  {
+   "when": "仪式后 16 小时",
+   "en": "Haze and Seven's truce ends",
+   "zh": "岚梦和柒说好，召唤成功后隔 16 小时再翻脸。",
+   "who": [
+    "haze",
+    "gigawatt"
+   ],
+   "certainty": "stated",
+   "ev": [
+    "C:gigawatt|haze|03#01",
+    "C:gigawatt|haze|03#04",
+    "C:gigawatt|haze|03#05"
+   ]
+  },
+  {
+   "when": "仪式后约 5 年（门侍的预言）",
+   "en": "An Arroyo will die",
+   "zh": "门侍告诉青藤，五年后阿若悠家会有一个人死去，她拦不住。真假不明。",
+   "who": [
+    "doorman",
+    "tengu",
+    "org:arroyos"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "V:doorman_power4_on_tengu_ability_3d"
+   ]
+  },
+  {
+   "when": "仪式后约 50 年（估计）",
+   "en": "The next Maelstrom",
+   "zh": "盖斯特夫人估计下一次涡旋还要等 50 年。奇能说下一次日食也许来得更早。",
+   "who": [
+    "ghost",
+    "dynamo"
+   ],
+   "certainty": "implied",
+   "ev": [
+    "N:oath::It will likely be 50 years before there's another maelstrom.",
+    "V:dynamo_lose_02_hero_3d"
+   ]
+  }
+ ],
+ "patrons": [
+  {
+   "id": "hidden_king",
+   "en": "The Hidden King",
+   "zh": "隐王",
+   "look_zh": "一团长着鹿角的黑影，眼睛发黄光，被绑在一座燃烧的柳条人像上，长长的黄色利爪从影子里伸出来。被打残后缩成一颗开裂的焦木球，裂缝里透出余烬的光，四周是木刺。",
+   "base_zh": "一座废旧工厂，里面摆满大喇叭和麦克风。他这一侧的街区标作“下城”，多是工人住的红砖楼。",
+   "followers": "The Hidden King's Court（隐王之庭）",
+   "wants_zh": "明说的只有“回来”。使者称源祖是暴君，要把纽约从她手里解放出来，还说会有隐王的新时代。降临之后具体做什么，没有交代。",
+   "pitch_zh": "使者是男声，几乎每个人的心病他都说得出来，然后许诺隐王能解决。他常用的说法是世人看不见你，隐王看得见你。对莫克双雄讲被逼到边缘的委屈，对鼠王讲神授的王权，对比波普讲雪莉小姐时间不多了，对诛邪者和西尔芙则把矛头引向源祖。只有沃督他看不透，只看出对方怕失败。",
+   "others_say": [
+    {
+     "who": "doorman",
+     "zh": "叫他“琥珀王”，说能再见到他和“城市之母”真让人兴奋。",
+     "ev": [
+      "V:doorman_ping_pre_game_03_ping_2d"
+     ]
+    },
+    {
+     "who": "npc:archmother",
+     "zh": "源祖的使者说他威胁所有人，要结束他的统治，把他的空王冠戴到鼠王头上。她还提醒西尔芙，隐王只想把她变成战争玩偶。",
+     "ev": [
+      "V:patron_female_ally_priest_start_02_announcer",
+      "V:patron_female_ally_priest_start_05_announcer",
+      "V:patron_female_ally_ratking_start_02_announcer",
+      "V:patron_female_ally_werewolf_start_03_announcer"
+     ]
+    },
+    {
+     "who": "warden",
+     "zh": "不分隐王还是源祖，沃督认为守护神都必须拦下来，不计代价。",
+     "ev": [
+      "V:warden_select_01_hero_3d",
+      "V:warden_ping_pre_game_01_ping_2d"
+     ]
+    },
+    {
+     "who": "gigawatt",
+     "zh": "柒说两位守护神很快会向他低头。",
+     "ev": [
+      "V:gigawatt_ping_post_game_04_ping_2d"
+     ]
+    },
+    {
+     "who": "werewolf",
+     "zh": "西尔芙不想参加时说，召唤这种古神，对方多半会在愿望上动手脚。说的是两位守护神。",
+     "ev": [
+      "V:werewolf_unselect_05_hero_3d",
+      "V:werewolf_unselect_09_hero_3d"
+     ]
+    }
+   ],
+   "symbols_zh": [
+    "鹿角",
+    "燃烧的柳条人像",
+    "发黄光的眼睛",
+    "黄色利爪",
+    "琥珀色和橙色",
+    "喇叭和麦克风",
+    "红砖楼",
+    "王冠",
+    "摩天楼拉长的影子"
+   ],
+   "ev": [
+    "W:Hidden_King::appears as a shadowy figure with antlers and glowing yellow eyes, bound to a burning",
+    "W:Hidden_King::Long, claw-like yellow hands extend from the shadows. His base is a factory filled with large speakers and microphones",
+    "W:Patron::The Hidden King's orb appears as a cracked sphere of charred wood and burning debris",
+    "W:Hidden_King::His followers are The Hidden King's Court",
+    "W:Hidden_King::working-class red brick buildings labeled \"Downtown\"",
+    "W:Hidden_King::The Hidden King exists in the cracks of the city, waiting for his followers to usher him into the light.",
+    "V:patron_male_ally_gigawatt_start_03_announcer",
+    "V:patron_male_ally_forge_start_03_announcer",
+    "V:patron_male_ally_priest_start_05_announcer",
+    "V:patron_male_ally_necro_killing_streak_03_announcer",
+    "V:patron_male_ally_krill_start_01_announcer",
+    "V:patron_male_ally_ratking_start_05_announcer",
+    "V:patron_male_ally_bebop_start_02_announcer",
+    "V:patron_male_ally_werewolf_start_02_announcer",
+    "V:patron_male_ally_priest_start_01_announcer",
+    "V:patron_male_ally_warden_start_05_announcer"
+   ]
+  },
+  {
+   "id": "archmother",
+   "en": "The Archmother",
+   "zh": "源祖",
+   "look_zh": "戴一张开裂的面具，形状像自由女神的头，身躯被绑在一座烧着蓝火的水晶像上。被打残后缩成一颗蓝水晶球，碎石围成一张人脸的样子。",
+   "base_zh": "一座新古典风格的博物馆。她这一侧的街区标作“上城”，多是富人住的白砖楼。",
+   "followers": "The Guided Hand（引导之手）",
+   "wants_zh": "明说的只有降临，以及除掉隐王。官方更新页说她一直引导着城市奠基者的手，如今该迎她回家。使者也许诺一个新世界，内容同样没有交代。",
+   "pitch_zh": "使者是女声，常把源祖叫作“母亲”，说她会帮你、不会评判你。她许诺保护、安慰和归宿：带雷姆回家，替维克多止痛，保住阿若悠一家的将来，给镇尼一个家园。她知道沃督恨源祖，就说源祖是他除掉隐王的路。动手时她同样要血，孤猎的杀戮被她当作献给源祖的礼物。",
+   "others_say": [
+    {
+     "who": "doorman",
+     "zh": "叫她“城市之母”，把这次见面当作老友重聚。",
+     "ev": [
+      "V:doorman_ping_pre_game_03_ping_2d"
+     ]
+    },
+    {
+     "who": "npc:hidden_king",
+     "zh": "隐王的使者称她是暴君，说纽约握在她手里，她威胁所有人。他告诉所罗门提防她是对的，又对西尔芙说，源祖想把她变成战争玩偶。",
+     "ev": [
+      "V:patron_male_ally_priest_start_01_announcer",
+      "V:patron_male_ally_priest_start_02_announcer",
+      "V:patron_male_ally_priest_start_05_announcer",
+      "V:patron_male_ally_chessmaster_start_01_announcer",
+      "V:patron_male_ally_werewolf_start_03_announcer"
+     ]
+    },
+    {
+     "who": "warden",
+     "zh": "沃督说守护神一旦进来，就是人类的终结。说的是两位守护神。",
+     "ev": [
+      "V:warden_select_06_hero_3d"
+     ]
+    },
+    {
+     "who": "chessmaster",
+     "zh": "所罗门说守护神需要有个大人看着。说的是两位守护神。",
+     "ev": [
+      "V:chessmaster_select_01_hero_3d"
+     ]
+    },
+    {
+     "who": "baba",
+     "zh": "婆婆觉得召唤守护神这事以前蠢，现在也蠢。说的是两位守护神。",
+     "ev": [
+      "V:baba_unselect_10_hero_3d"
+     ]
+    }
+   ],
+   "symbols_zh": [
+    "自由女神式的裂面具",
+    "蓝色火焰",
+    "水晶像",
+    "宝蓝色",
+    "新古典风格的博物馆",
+    "白砖楼",
+    "伸出的手",
+    "玻璃、钢和石头"
+   ],
+   "ev": [
+    "W:Archmother::The Archmother wears a cracked mask that resembles the head of the",
+    "W:Archmother::her form bound to a crystalline effigy burning with blue flames.",
+    "W:Patron::The Archmother's orb appears as a crystalline blue sphere surrounded by jagged rock shards",
+    "W:Archmother::Her base is a museum with a",
+    "W:Archmother::Her followers are The Guided Hand",
+    "W:Archmother::upper-class white brick buildings and is labeled \"Uptown\"",
+    "W:Archmother::The Archmother has always guided the founders' hands, and now it is time for them to welcome her home.",
+    "V:patron_female_enemy_core_exposed_02_announcer",
+    "V:patron_female_ally_doorman_start_04_announcer",
+    "V:patron_female_ally_necro_killing_streak_03_announcer",
+    "V:patron_female_ally_nano_start_04_announcer",
+    "V:patron_female_ally_bookworm_start_02_announcer",
+    "V:patron_female_ally_familiar_start_03_announcer",
+    "V:patron_female_ally_frank_start_04_announcer",
+    "V:patron_female_ally_tengu_start_03_announcer",
+    "V:patron_female_ally_mirage_start_04_announcer",
+    "V:patron_female_ally_drifter_killing_streak_03_announcer",
+    "V:patron_female_ally_warden_start_05_announcer",
+    "V:patron_female_ally_drifter_start_02_announcer"
+   ]
+  }
+ ],
+ "ritual": [
+  {
+   "zh": "怎么算完成：两队人各保一位守护神，在纽约街头开战。先毁掉对方的守护神，自己这边的才能降临。",
+   "ev": [
+    "V:guide_the_base_alt_newscaster",
+    "V:patron_female_enemy_core_exposed_02_announcer",
+    "V:patron_male_ally_core_exposed_02_announcer"
+   ]
+  },
+  {
+   "zh": "奖赏是一个愿望。使者说，召来守护神，你的梦想就会实现。柒和所罗门谈到它时都说“我的愿望”，看来是一人一个。",
+   "ev": [
+    "V:patron_female_match_start_02_announcer",
+    "C:punkgoat|gigawatt|02#04",
+    "C:chessmaster|gigawatt|03#04"
+   ]
+  },
+  {
+   "zh": "愿望可能只按字面兑现。视觉小说一条分支里，亚伯兰问了一个问题，守护神答完一句就算兑现，还回他：提问要问得周全。灵魅因此打算只要钱，越简单漏洞越少。",
+   "ev": [
+    "N:oath::Detective. You already received your boon.",
+    "N:oath::When asking a question, it pays to be thorough.",
+    "C:atlas|wraith|03#04"
+   ]
+  },
+  {
+   "zh": "时机是日食和异度涡旋。错过这次，盖斯特夫人估计要再等 50 年，奇能说也许会更早。",
+   "ev": [
+    "V:patron_female_match_start_05_announcer",
+    "N:oath::It will likely be 50 years before there's another maelstrom.",
+    "V:dynamo_lose_02_hero_3d"
+   ]
+  },
+  {
+   "zh": "持续多久说法不一。麦金妮见过的估计从 20 分钟到 2 小时，柒、米娜和赛凌都按 40 分钟算。",
+   "ev": [
+    "N:oath::I've seen estimates as low as 20 minutes and as high as 2 hours",
+    "C:vampirebat|gigawatt|01#02",
+    "C:vampirebat|wraith|01#02",
+    "C:chessmaster|unicorn|03#03"
+   ]
+  },
+  {
+   "zh": "仪式期间死亡是暂时的，倒下的人还会回来，越强的人回来得越慢。所以亚伯兰击倒炽焱时说以后补偿他，炽焱击倒莫克双雄时说希望明天大家能笑着聊这事。",
+   "ev": [
+    "V:patron_female_tutorial_combat_death_info_announcer_tutorial",
+    "V:atlas_kill_inferno_02_hero_3d",
+    "V:inferno_kill_krill_05_hero_3d",
+    "V:forge_kill_shiv_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "参加者并不都放心。奇能担心活不过仪式，赛凌要假设自己能活下来才安心，灰爪对魔液说，失败的话大家多半已经死了。",
+   "ev": [
+    "V:dynamo_upgrade_power3_10_hero_3d",
+    "C:chessmaster|unicorn|03#03",
+    "C:orion|viscous|02#04"
+   ]
+  },
+  {
+   "zh": "队伍由守护神凑，不看私交。盖斯特夫人说人不是她选的，比波普发现自己和劳什同队，所罗门和莫克双雄则被迫对打。",
+   "ev": [
+    "V:ghost_ping_pre_game_03_ping_2d",
+    "C:bebop|lash|02#01",
+    "V:chessmaster_kill_krill_05_hero_3d"
+   ]
+  },
+  {
+   "zh": "同队只是临时停战。岚梦和柒约好隔 16 小时再翻脸，西尔芙对希弗说仪式一结束你就归我。",
+   "ev": [
+    "C:gigawatt|haze|03#01",
+    "C:gigawatt|haze|03#04",
+    "C:gigawatt|haze|03#05",
+    "C:werewolf|shiv|01#04"
+   ]
+  },
+  {
+   "zh": "守护神自己不露面，由使者传话。使者看得透大多数参加者的心事，每次开场都拿来劝说。",
+   "ev": [
+    "V:patron_female_choose_item_15_announcer",
+    "V:patron_male_choose_item_15_announcer",
+    "V:patron_female_ally_viper_start_02_announcer",
+    "V:patron_female_tutorial_welcome_announcer_tutorial"
+   ]
+  },
+  {
+   "zh": "反对者：沃督从出生起就受训，任务是不让守护神进入这个世界。他认定祂们会带来人类的终结。盖斯特夫人问他，那你为什么替祂们打仗。",
+   "ev": [
+    "L:warden::stopping the Patrons from ever entering our world",
+    "V:warden_select_06_hero_3d",
+    "V:warden_ping_pre_game_01_ping_2d",
+    "C:ghost|warden|01#02"
+   ]
+  },
+  {
+   "zh": "反对者：诛邪者奉梵蒂冈之命来纽约。两边的使者都知道他不信任守护神，只能劝他另一位更危险。",
+   "ev": [
+    "V:priest_select_03_hero_3d",
+    "V:patron_male_ally_priest_start_01_announcer",
+    "V:patron_female_ally_priest_start_02_announcer"
+   ]
+  },
+  {
+   "zh": "看守者：所罗门怕这份力量落进错的人手里，亲自下场盯着。他警告柒，自己可以牺牲愿望去抵消柒的愿望，也提醒维克多别全信守护神的话。",
+   "ev": [
+    "V:chessmaster_select_02_hero_3d",
+    "C:chessmaster|gigawatt|03#04",
+    "C:chessmaster|frank|02#01",
+    "C:chessmaster|frank|02#03"
+   ]
+  },
+  {
+   "zh": "看守者：婆婆为纽约而来，不许一群外地人为了力量拆了曼哈顿。她觉得召唤守护神这事从头就蠢。",
+   "ev": [
+    "L:baba::she's not going to sit back and watch a bunch of tourists tear apart Manhattan in pursuit of power",
+    "V:baba_unselect_10_hero_3d"
+   ]
+  },
+  {
+   "zh": "本该中立的人：门侍是守护神的旧识，婆婆和所罗门都说他应该不偏不倚，这次他却下了场，还说插手守护神的事总是很痛快。",
+   "ev": [
+    "V:baba_kill_doorman_04_hero_3d",
+    "V:chessmaster_kill_doorman_02_hero_3d",
+    "V:doorman_ping_post_game_06_ping_2d",
+    "V:patron_male_ally_doorman_start_02_announcer"
+   ]
+  },
+  {
+   "zh": "怀疑者：比利赌守护神不会守约，亚伯兰担心最后一刻被坑。开尔文劝他，这时候需要的是希望。",
+   "ev": [
+    "V:punkgoat_ping_post_game_02_ping_2d",
+    "C:atlas|kelvin|03#01",
+    "C:atlas|kelvin|03#02"
+   ]
+  },
+  {
+   "zh": "想反客为主的人：柒把守护神看成可以利用的资源，要的是自己成神，还说很快会让守护神向他低头。",
+   "ev": [
+    "C:baba|gigawatt|03#02",
+    "C:frank|gigawatt|01#03",
+    "C:gigawatt|viscous|02#02",
+    "V:gigawatt_ping_post_game_04_ping_2d"
+   ]
+  },
+  {
+   "zh": "政府机构：玄冥力量安全和调查委员会劝市民待在家里，探员岚梦却在场上。柒问上司知不知道她在帮他，她不肯谈。",
+   "ev": [
+    "V:newscaster_headline_17_newscaster",
+    "C:gigawatt|haze|02#01",
+    "C:gigawatt|haze|02#02",
+    "V:haze_select_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "以前有人试过：莱昂内尔·麦克拉斯基试着联系守护神，婆婆和灵瓮都说那是坏主意。亥芮护士以为这次才是头一回，可见知道的人不多。",
+   "ev": [
+    "V:baba_unselect_10_hero_3d",
+    "V:spirit_jar_holder_stalls_baba_04_idol",
+    "C:baba|nurse|03#02"
+   ]
+  },
+  {
+   "zh": "代价要看你怎么许愿。视觉小说的几条分支里，盖斯特夫人可以献祭孙子换守誓者 200 年的服从，也可以拿自己的命把它逐出人间，还可以和它好聚好散、变回老人。这些是互斥的结局，没有哪个算定论。",
+   "ev": [
+    "N:oath::One life in exchange for 200 years of complete obedience.",
+    "N:oath::One life... in exchange for mine, Oathkeeper is banished from this plane!",
+    "N:oath::Free me of his influence and let us all walk away prosperously!"
+   ]
+  },
+  {
+   "zh": "仪式之外，两边的人也在街头小规模交手，胜负反复。打平时隐王的使者会说一句 We are deadlocked（我们僵持住了）。",
+   "ev": [
+    "V:patron_male_street_brawl_draw_02_announcer",
+    "V:patron_male_street_brawl_draw_01_announcer",
+    "V:patron_male_street_brawl_loss_01_announcer"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "id": "ritual",
+   "en": "The Ritual",
+   "zh": "仪式",
+   "desc_zh": "趁异度涡旋召唤守护神的争夺战，场地是整个纽约。两队人马各为一位守护神而战，毁掉对方的守护神就算完成。",
+   "ev": [
+    "V:patron_female_match_start_08_announcer",
+    "V:guide_the_base_alt_newscaster"
+   ]
+  },
+  {
+   "id": "patron",
+   "en": "Patron",
+   "zh": "守护神",
+   "desc_zh": "来自另一个位面的古神，参加者常直接叫祂们“上古神”。这次想进入人间的是隐王和源祖。",
+   "ev": [
+    "V:dynamo_ping_pre_game_02_ping_2d",
+    "L:warden::stopping the Patrons from ever entering our world",
+    "V:patron_male_ally_vampirebat_start_04_announcer"
+   ]
+  },
+  {
+   "id": "herald",
+   "en": "The Patrons' heralds",
+   "zh": "守护神的使者",
+   "desc_zh": "替守护神说话的人，隐王一方是男声，源祖一方是女声。玩家听到的播报都是他们说的，提到守护神时用第三人称。",
+   "ev": [
+    "V:patron_female_choose_item_15_announcer",
+    "V:patron_male_choose_item_15_announcer",
+    "V:patron_male_ally_mirage_start_03_announcer"
+   ]
+  },
+  {
+   "id": "maelstrom",
+   "en": "Maelstrom",
+   "zh": "异度涡旋",
+   "desc_zh": "日食引发的天象，会把超自然的东西带进人间。第一次在约 50 年前，第二次就是仪式当天。期间神秘能量极强，鬼魂也特别多。",
+   "ev": [
+    "V:newscaster_headline_03_newscaster",
+    "L:hornet::during the first Maelstrom",
+    "N:oath::with the Maelstrom upon us, the amount of mystic energy you'll be able to store in that thing will be obscene",
+    "V:spirit_jar_idol_waiting_on_bridge_19_idol"
+   ]
+  },
+  {
+   "id": "astral_gate",
+   "en": "Astral Gate",
+   "zh": "星际大门",
+   "desc_zh": "通往其他位面的裂隙。报上说欧洲发现了第 7 道，还在沉睡；开尔文去北极找的是传闻中的第 8 道。已知的有纽约中央公园和百慕大海底，奇能是这方面的权威。",
+   "ev": [
+    "V:newscaster_headline_40_newscaster",
+    "L:kelvin::an 8th astral gate hidden in the arctic",
+    "L:viscous::the things that escaped this astral gate were benign",
+    "L:dynamo::a rift in space and time opened up in central park",
+    "C:dynamo|gigawatt|02#03"
+   ]
+  },
+  {
+   "id": "outer_planes",
+   "en": "Outer Planes",
+   "zh": "异域空间",
+   "desc_zh": "人间之外的各个位面，伊克斯亚是其中之一。大都会博物馆要办异域文物展，报纸还登旅行指南。",
+   "ev": [
+    "V:newscaster_headline_24_newscaster",
+    "V:newscaster_headline_66_newscaster"
+   ]
+  },
+  {
+   "id": "ixia",
+   "en": "Ixia",
+   "zh": "伊克斯亚",
+   "desc_zh": "炽焱父母和阿波罗的故乡，居民长角，有些人会驾驭火焰。南伊克斯亚 5 年前并入美国，成了第 52 州；北伊克斯亚仍由军阀治理，战火不断。被叫作“恶魔”会惹恼阿波罗。",
+   "ev": [
+    "V:newscaster_headline_63_newscaster",
+    "L:fencer::North Ixia is no stranger to brutal political violence",
+    "C:fencer|necro|03#04",
+    "L:orion::His son's wife was an Ixian who could snuff out flame with a thought",
+    "C:fencer|inferno|04#06",
+    "V:punkgoat_upgrade_power2_07_hero_3d",
+    "C:fencer|priest|02#02"
+   ]
+  },
+  {
+   "id": "ixian_war",
+   "en": "The Ixian War",
+   "zh": "伊克斯亚战争",
+   "desc_zh": "北伊克斯亚的战事。美国向异域空间送援助，人类之友上街反对，菲尔法克斯旗下的雇佣兵被指犯下战争罪，丹尼拿它推销喷气背包。",
+   "ev": [
+    "V:newscaster_headline_64_newscaster",
+    "V:newscaster_headline_65_newscaster",
+    "V:deadpack_select_08_hero_3d",
+    "V:newscaster_seasonal_headline_15_newscaster"
+   ]
+  },
+  {
+   "id": "cursed_apple",
+   "en": "The Cursed Apple",
+   "zh": "被诅咒的纽约",
+   "desc_zh": "纽约的外号，两位守护神争夺的地方。地上有百老汇和中央公园，地下有老鼠、莫克双雄和下水道里的怪物。百老汇、约克和格林威治三条大街是主战场。",
+   "ev": [
+    "V:guide_the_map_welcome_alt_newscaster",
+    "V:patron_female_broadway_attacked_01_announcer",
+    "V:patron_female_york_attacked_01_announcer",
+    "V:patron_female_greenwich_attacked_01_announcer"
+   ]
+  },
+  {
+   "id": "lost_whisper",
+   "en": "Lost Whisper",
+   "zh": "永寂黑渊",
+   "desc_zh": "专关最危险玄术师的地牢，号称无法攻破。已知逃出来的只有柒，报纸仍在求证。",
+   "ev": [
+    "L:gigawatt::an oubliette for the most dangerous of occultists",
+    "V:newscaster_headline_67_newscaster"
+   ]
+  },
+  {
+   "id": "djinn",
+   "en": "The Djinn",
+   "zh": "镇尼",
+   "desc_zh": "力量极强的族群，维持实体最多 48 分钟，之后要回容器里休息，所以多半雇人类护卫。他们没有自己的国家，想买下怀俄明的一部分。",
+   "ev": [
+    "L:mirage::Djinn are incapable of maintaining corporeal form for longer than 48 minutes without resting within a vessel",
+    "V:newscaster_headline_51_newscaster"
+   ]
+  },
+  {
+   "id": "the_deep",
+   "en": "The Deep",
+   "zh": "深海秘境",
+   "desc_zh": "百慕大三角海底的居住地，旁边有一道星际大门。以前从门里出来的多半无害，尼斯湖水怪就是一例，现在来的恶魔正在屠杀居民。",
+   "ev": [
+    "L:viscous::it was a shadowline nexus deep underneath the Atlantic Ocean",
+    "L:viscous::now something dark and predatory known only as The Adversary hunts the seas"
+   ]
+  },
+  {
+   "id": "soul_urn",
+   "en": "Soul Urn",
+   "zh": "灵瓮",
+   "desc_zh": "市政女巫团的公务员，自称 Earnest，负责收走街上的游魂，要人送到指定地点。它话多、爱面子，认得很多英雄，抱怨仪式耽误了自己上班。",
+   "ev": [
+    "V:spirit_jar_holder_stalls_forge_01_idol",
+    "V:spirit_jar_holder_stalls_ratking_03_idol",
+    "V:spirit_jar_idol_picked_up_on_street_09_idol",
+    "V:spirit_jar_idol_dropping_08_idol"
+   ]
+  },
+  {
+   "id": "souls",
+   "en": "Souls",
+   "zh": "灵魂",
+   "desc_zh": "这座城里的硬通货。能在商店买东西，能抵赌债，能当燃料，有人拿八分之一个灵魂换音乐剧门票。麦金妮靠提炼亡魂的机器成名。",
+   "ev": [
+    "V:newscaster_headline_39_newscaster",
+    "V:patron_female_tutorial_shop_info_announcer_tutorial",
+    "L:forge::she designed a machine that refined the souls of the dead",
+    "L:unicorn::sold part of their soul in order to cover a gambling debt",
+    "V:deadpack_select_10_hero_3d"
+   ]
+  },
+  {
+   "id": "tome",
+   "en": "The Tome",
+   "zh": "宝书",
+   "desc_zh": "有人放在亚伯兰桌上的书，会散发恶意，很多人想要。视觉小说里说守誓者当年就是用它召来的，书还缺了几页。",
+   "ev": [
+    "L:atlas::found The Tome sitting on his desk",
+    "C:atlas|mirage|02#01",
+    "N:oath::Long ago, the Tome was used to conjure Oathkeeper.",
+    "N:oath::Restore the missing pages of the Tome"
+   ]
+  },
+  {
+   "id": "ward",
+   "en": "Wards",
+   "zh": "结界",
+   "desc_zh": "用来封锁或防护的法术。盖斯特夫人手臂上的结界锁着守誓者，正在失效；柒的刑场结界由七国高手布下，同样没拦住他。报纸还教人怎么省钱给房子布结界。",
+   "ev": [
+    "N:oath::The lock is still intact, but... the ward is getting weaker.",
+    "L:gigawatt::Wards placed by the most powerful ritualists of 7 different nations",
+    "V:newscaster_headline_15_newscaster"
+   ]
+  },
+  {
+   "id": "occult_law",
+   "en": "Occult regulation",
+   "zh": "魔法管制",
+   "desc_zh": "第一次涡旋后，政府立法管理超自然。玄冥力量安全和调查委员会对付当地警察处理不了的威胁，炼金局（The Hex and Alchemy Bureau）管结界和烈酒的许可，国会还在讨论限制炼金术。",
+   "ev": [
+    "L:gigawatt::And so the government made rules.",
+    "L:haze::sinister forces that are beyond the capabilities of local law enforcement",
+    "V:newscaster_headline_33_newscaster",
+    "N:infernus::Did the Hex and Alchemy Bureau authorize the ward you put by the front entrance?"
+   ]
+  },
+  {
+   "id": "vampire_nation",
+   "en": "The Vampire Nation",
+   "zh": "血族",
+   "desc_zh": "有自己的律法、长老和领地。纽约的首领是子爵西蒙·帕多纳，米娜想取而代之。孤猎不守规矩，各领地都要他的命。",
+   "ev": [
+    "L:drifter::This refusal to toe the line has made him a marked man all over the North American Baronies",
+    "V:shiv_kill_vampirebat_02_hero_3d",
+    "V:vampirebat_select_10_hero_3d"
+   ]
+  },
+  {
+   "id": "undead",
+   "en": "Ghosts and the undead",
+   "zh": "鬼魂与亡者",
+   "desc_zh": "死去的人可能以不同方式留下：薇妲是鬼魂，亨利和莎瓦娜因灵魂绑定走不了，开尔文没有脉搏却能走动，维克多由多具尸体拼成。格瑞墓替墓地里的亡者跑腿了愿。",
+   "ev": [
+    "C:kelvin|hornet|01#03",
+    "L:magician::neither one of them have been able to move on",
+    "L:kelvin::there was no pulse",
+    "L:necro::each of whom have their own unfinished business that they seek her aid in resolving"
+   ]
+  },
+  {
+   "id": "golem",
+   "en": "Golem",
+   "zh": "魔像",
+   "desc_zh": "用手艺、意志和牺牲造出来的活物。比波普就是，由雪莉小姐用废铁打造。青藤是石像鬼，谁造的她、怎么活过来的都不清楚，她自己也不在意。",
+   "ev": [
+    "C:bebop|kelvin|02#05",
+    "L:bebop::Forged by the hands of a widowed junk yard attendant",
+    "L:tengu::The gargoyle didn't know what was happening when it sprang to life",
+    "C:frank|tengu|01#05",
+    "C:frank|tengu|01#06"
+   ]
+  },
+  {
+   "id": "dreams",
+   "en": "The world of dreams",
+   "zh": "梦的世界",
+   "desc_zh": "雷姆的老家，他是不小心跟出来的。岚梦所在的睡魔作战队也走这条路，潜入目标的梦里判断威胁，必要时让人长眠。",
+   "ev": [
+    "L:familiar::An accidental stowaway from the world of dreams",
+    "L:haze::infiltrating the dreams of persons of interest"
+   ]
+  },
+  {
+   "id": "airship",
+   "en": "Airships and Zephyrs",
+   "zh": "飞艇与风精",
+   "desc_zh": "长途出行坐飞艇，靠风精驱动，有人信不过。丹尼背着用灵魂驱动的奇美拉1型喷气背包，想抢它的生意。",
+   "ev": [
+    "V:newscaster_headline_68_newscaster",
+    "V:deadpack_select_05_hero_3d",
+    "V:deadpack_select_10_hero_3d"
+   ]
+  },
+  {
+   "id": "cadenza",
+   "en": "Cadenza",
+   "zh": "卡登扎岛",
+   "desc_zh": "美国第 50 个州，原先归菲尔法克斯实业所有。最高法院将要裁决的一项税法案，可能让公司拿回主权。丹尼说公司还在那里办团建。",
+   "ev": [
+    "V:newscaster_headline_78_newscaster",
+    "C:haze|forge|02#04",
+    "V:deadpack_unselect_04_hero_3d"
+   ]
+  },
+  {
+   "id": "ratannia",
+   "en": "Ratannia",
+   "zh": "拉塔尼亚",
+   "desc_zh": "鼠王设想的老鼠国家，建在长岛上，不肯走的人类一律处死。岚梦告诉他，美国政府不承认这个国家。",
+   "ev": [
+    "L:ratking::Declare Long Island as the new sovereign nation of Ratannia",
+    "C:ratking|haze|03#02"
+   ]
+  },
+  {
+   "id": "black_chateau",
+   "en": "The Black Chateau",
+   "zh": "黑堡",
+   "desc_zh": "一处历史悠久的神秘场所，奇能、开尔文和朱利安神父都去过。它一向不接待报社，最近才头一回让《纽约神谕报》进门。",
+   "ev": [
+    "V:newscaster_headline_56_newscaster",
+    "C:dynamo|kelvin|01#01",
+    "C:priest|dynamo|01#01"
+   ]
+  },
+  {
+   "id": "curiosity_shop",
+   "en": "The Curiosity Shop",
+   "zh": "奇物商店",
+   "desc_zh": "奇物商人在街边卖武器和法器。他的兄弟经纪商卖的是处在灰色地带的诅咒货，骂他是蠢货，嫌他的店只配招待游客。",
+   "ev": [
+    "V:shopkeeper_hotdog_call_out_06_shopkeeper",
+    "V:shopkeeper_mysterious_corrupted_17_shopkeeper",
+    "V:shopkeeper_mysterious_corrupted_02_shopkeeper",
+    "V:shopkeeper_mysterious_corrupted_22_shopkeeper"
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "ev": [
+    "V:newscaster_headline_03_newscaster"
+   ],
+   "zh": "昔年一场日食，天下为之改观！今日天象又将带来何事，无人知晓。",
+   "about": [
+    "org:oracle"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_06_newscaster"
+   ],
+   "zh": "《纽约神谕报》：把未来送到今天，二十余年如一日。",
+   "about": [
+    "org:oracle"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_17_newscaster"
+   ],
+   "zh": "玄冥力量安全和调查委员会告市民书：天象期间，敬请闭户勿出。",
+   "about": [
+    "org:osic"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_57_newscaster"
+   ],
+   "zh": "委员会纽约新署挂牌。本报走访曼哈顿街头：市民是更安心了，还是更担心了？",
+   "about": [
+    "org:osic"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_16_newscaster"
+   ],
+   "zh": "本报独家专访奇能教授，畅谈星际大门、日食，以及没有身体的日子怎么过。",
+   "about": [
+    "dynamo"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_40_newscaster"
+   ],
+   "zh": "国际要闻：欧洲发现第七道星际大门。目前尚在沉睡，专家疑天象或将其唤醒。",
+   "about": []
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_67_newscaster"
+   ],
+   "zh": "永寂黑渊固若金汤，言犹在耳。近日传闻有要犯脱逃，是真是假？本报追查。",
+   "about": [
+    "gigawatt",
+    "org:lost_whisper"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_36_newscaster"
+   ],
+   "zh": "政坛火种，还是新宗教裁判所的开山祖师？约翰·霍桑独家专访，请读者自行评断。",
+   "about": [
+    "npc:hathorne",
+    "org:foh"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_54_newscaster"
+   ],
+   "zh": "约翰·霍桑遇刺未遂！这位争议人物即将莅纽演讲，安保堪忧。",
+   "about": [
+    "npc:hathorne",
+    "org:foh"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_64_newscaster"
+   ],
+   "zh": "伊克斯亚战事未息，争议政团“人类之友”宣布在纽约集会，要求政府停止援助异域。",
+   "about": [
+    "org:foh",
+    "org:ixia_north"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_37_newscaster"
+   ],
+   "zh": "反玄术情绪是否抬头？本报调查。",
+   "about": []
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_63_newscaster"
+   ],
+   "zh": "下星期为南伊克斯亚加入合众国、成为第五十二州五周年。各地如何庆祝，详见本日报。",
+   "about": [
+    "org:ixia_south"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_66_newscaster"
+   ],
+   "zh": "有意赴伊克斯亚度假？本报为您备妥异域旅行须知。",
+   "about": []
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_65_newscaster",
+    "C:deadpack|haze|01#04"
+   ],
+   "zh": "菲尔法克斯实业旗下 Eldritch Tactical Solutions 公司再遭前雇员指控。这批雇佣兵是否犯下战争罪行？本报调查。",
+   "about": [
+    "org:fairfax",
+    "org:ixia_north"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_61_newscaster"
+   ],
+   "zh": "本报记者艾莉·金凯德独家对谈玄术巨头马克西米利安·菲尔法克斯，听他谈家庭、伊克斯亚战争与超自然的将来。",
+   "about": [
+    "npc:maximilian",
+    "npc:kinkaid",
+    "org:fairfax"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_77_newscaster"
+   ],
+   "zh": "环保署再罚菲尔法克斯实业：灵体废料处置不当，不但冒犯自然，更危及自然。",
+   "about": [
+    "org:fairfax"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_78_newscaster"
+   ],
+   "zh": "最高法院下期将裁决菲尔法克斯公平税法案。第五十州能否留在联邦？卡登扎岛主权会否重归菲尔法克斯？且看来日。",
+   "about": [
+    "org:fairfax",
+    "npc:maximilian"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_seasonal_headline_04_newscaster"
+   ],
+   "zh": "马克西米利安·菲尔法克斯本月向纽约各孤儿院捐出巨款。问及善举缘由，他答：“过节时，谁都不该没有家人。”",
+   "about": [
+    "npc:maximilian",
+    "org:fairfax"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_51_newscaster",
+    "L:mirage::Employed by Djinn ambassador Nashala Dion, Mirage is in New York on a diplomatic mission"
+   ],
+   "zh": "镇尼大使那沙拉·迪昂抵达纽约，谈判继续。然则政府当真肯卖怀俄明？",
+   "about": [
+    "npc:dion",
+    "org:djinn",
+    "mirage"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_45_newscaster",
+    "V:astro_select_08_hero_3d"
+   ],
+   "zh": "今日有群鸦飞越香槟-厄巴纳上空，疑即臭名昭著的连环杀手“游吟杀手”。他是否正飞往纽约？",
+   "about": [
+    "npc:troubadour",
+    "astro"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_60_newscaster",
+    "C:tengu|krill|01#01"
+   ],
+   "zh": "门多萨集团虽已被逐出东哈勒姆，其黑道王国果真烟消云散？且听本地警方怎么说。",
+   "about": [
+    "npc:mendoza",
+    "org:mendoza_syndicate",
+    "tengu"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_seasonal_tengu_unlock_01_seasonal_unlock"
+   ],
+   "zh": "东哈勒姆的救星换上节日新装，照旧惩恶扬善，融化全城人心。",
+   "about": [
+    "tengu"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_69_newscaster",
+    "C:ghost|chrono|01#01"
+   ],
+   "zh": "现代艺术博物馆宣布特设专室，展出已故德国画家约翰·盖斯特作品。",
+   "about": [
+    "npc:johann",
+    "ghost"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_23_newscaster",
+    "C:chrono|wraith|03#04"
+   ],
+   "zh": "古籍 The Tome of Anubis 失传已久，传闻近日现身纽约黑市。",
+   "about": [
+    "chrono",
+    "org:paradox_org"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_24_newscaster"
+   ],
+   "zh": "“异域文物展”下月在大都会博物馆开幕，详情见本报。",
+   "about": []
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_56_newscaster",
+    "C:dynamo|kelvin|01#01"
+   ],
+   "zh": "黑堡之谜，君可好奇？该堡历史悠久，今番首度向本报敞开大门。",
+   "about": [
+    "dynamo",
+    "kelvin"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_30_newscaster"
+   ],
+   "zh": "警方严打黑市仪式用料，布朗克斯区上下震动。",
+   "about": [
+    "org:nypd"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_19_newscaster",
+    "V:baba_unselect_01_hero_3d"
+   ],
+   "zh": "赌骰游戏“邦科”：派对消遣，还是仪式材料？苏荷女巫团答：兼而有之。",
+   "about": [
+    "org:soho_coven",
+    "baba"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_49_newscaster",
+    "L:ratking::The cryptid ruler of the New York Warrens"
+   ],
+   "zh": "纽约人本指望魔法治鼠患，可叹老鼠反倒更壮了。",
+   "about": [
+    "ratking"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_seasonal_headline_21_newscaster"
+   ],
+   "zh": "官方证实：上周点灯庆典之祸，系一只巨鼠啃咬接线盒所致。",
+   "about": []
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_38_newscaster",
+    "V:shopkeeper_hotdog_buy_tech_05_shopkeeper"
+   ],
+   "zh": "纽约博克队中锋 Nathan Veiss 昨夜被发现双腿折断。传闻牵涉欠麦迪逊大道某奇物店主的赌债，尚待查证。",
+   "about": [
+    "npc:dealer"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_62_newscaster"
+   ],
+   "zh": "卡登丝与 The Requiem Boys 新曲 Paying the Price 横扫排行榜。有人称歌词美化活人献祭，听众是否该担心？",
+   "about": [
+    "npc:cadence"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_headline_68_newscaster"
+   ],
+   "zh": "飞艇出行快捷无比，但性命托付给风精，未必人人放心。此虑有理，还是错怪？",
+   "about": []
+  },
+  {
+   "ev": [
+    "V:newscaster_seasonal_headline_19_newscaster"
+   ],
+   "zh": "本星期四，耶洗别台球厅每打一局台球，奉送热可可一杯。",
+   "about": [
+    "org:jezebels"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_seasonal_headline_16_newscaster"
+   ],
+   "zh": "本报艾莉·金凯德预告：下一场专访，必定“电”力十足。",
+   "about": [
+    "npc:kinkaid"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_seasonal_headline_22_newscaster"
+   ],
+   "zh": "纽约市政女巫团招募义工，到苏荷收容所陪伴流浪使魔。",
+   "about": [
+    "org:coven"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_seasonal_headline_15_newscaster"
+   ],
+   "zh": "伊克斯亚战争荣登今年节日饭桌最易吵架话题榜首。",
+   "about": [
+    "org:ixia_north"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_seasonal_orion_unlock_01_seasonal_unlock"
+   ],
+   "zh": "灰爪这个节日打算送出的礼物，可是命案？本报消息来源答：正是。",
+   "about": [
+    "orion"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_seasonal_yamato_unlock_01_seasonal_unlock"
+   ],
+   "zh": "突发消息：有人目睹大和头戴圣诞帽。不知何故，比平时更吓人。",
+   "about": [
+    "yamato"
+   ]
+  },
+  {
+   "ev": [
+    "V:newscaster_seasonal_headline_24_newscaster"
+   ],
+   "zh": "《纽约神谕报》恭祝诸位与家人：平安度过涡旋，欢喜过冬。",
+   "about": [
+    "org:oracle"
+   ]
+  }
+ ],
+ "open_questions": [
+  "两位守护神降临之后要做什么，没有定论。使者只说“新时代”“新世界”，沃督说是人类的终结，双方都没有拿出证据。",
+  "使者自报身份的那句“我替隐王说话”出自教程台词，编号却挂在源祖一方（V:patron_female_tutorial_welcome_announcer_tutorial），wiki 说它没有启用、标错了阵营，只能当旁证。",
+  "使者和守护神是不是同一个存在，不能完全确定。绝大多数台词用第三人称称呼守护神，但隐王一方有一句对劳什说“召唤我”（V:patron_male_ally_lash_start_02_announcer），像是旧版台词的残留。",
+  "守护神到底有几位，游戏内没说。wiki 引用过开发者在 Discord 的说法，称不止两位；那不是游戏内容，所以没有采用。波多黎各是第 51 州、世界上没有飞机这两条也只出自开发者发言，同样没有采用。",
+  "仪式发生在哪一年没有官方说法。《南太平洋》正在热演（现实中 1949 年首演）、地图箱子上印着 1934，两者对不上，所以时间线只用“仪式前多少年”。",
+  "青藤活过来多久：背景故事说 18 年，视觉小说说 20 年。",
+  "开尔文失踪多久：背景故事说一年半，他自己说一年。",
+  "死亡是否真的暂时：教程里使者说是，但参加者普遍担心活不下来。仪式结束后还算不算数，没有交代。",
+  "莱昂内尔·麦克拉斯基是哪一年、在什么条件下尝试召唤的，没有说。姓氏在字幕里有 McLusky 和 McKlusky 两种拼法。",
+  "口袋中枪的幕后主使：口袋认定是父亲，卡厉可只说另有其人要提防，没有点名。",
+  "灰爪一家遇害的确切日期没有说，“不到一年”是从奇物商人的节日台词推断的。两边使者暗示凶手是霍桑的人。",
+  "奇能失去身体的时间：背景故事只说中央公园裂隙打开时，按沃督背景里的“50 年前”和奇能“再等 50 年”推断为第一次涡旋。",
+  "门侍是什么东西：他自称神，也说自己才是该担心的守护神（V:doorman_killstreak_high_03_hero_announcer），使者说他“重新取回应有的位置”。他是不是另一位守护神，没有定论。",
+  "“仪式前 5 年”那几件事（口袋遇袭、南伊克斯亚并入美国、结界加固）年份相同，但没有台词把它们联系起来，不要当成因果。",
+  "灵魅、比利、所罗门、西尔芙、空骨丹尼、岚梦没有可以定年的生平，时间线里只收了“年份不明”或“不久前”的事。所罗门只说自己活得很久。",
+  "沃督参与的对话只有对方的台词，他自己的开局对白在官方字幕里缺失，所以他对其他人的回答无法引用。",
+  "隐王一方偶尔自称“破碎王冠”（V:patron_male_street_brawl_loss_10_announcer），那是弃用的旧名，不当作另一个势力。",
+  "约翰·霍桑这个名字出现在两处：塞勒姆审巫案的法官，和今天四处演讲的政治人物。官方只说人类之友由霍桑的后代创立，没有明说今天这位是后代还是别的情况，这里按同名后代处理，属于推断。",
+  "《纽约神谕报》预告的“电力十足”专访，对象没有点名，猜测是柒，只凭双关语。",
+  "诛邪者的名字：使者叫他奎因神父（Father Quinn），门侍叫他诛邪者罗克（Venator Rourke），可能是姓和名，官方没有解释。",
+  "wiki 提到的旧版报童台词（几十年来严禁接触守护神、琥珀之手和蓝宝石之焰教团看守守护神、12 人参加仪式等）已从游戏删除，这里没有采用。"
+ ]
+}

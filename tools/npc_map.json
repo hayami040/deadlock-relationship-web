@@ -1,0 +1,15 @@
+{
+  "_说明": "非英雄人物的归并表：旧 id → 正式 id。正式 id 在 keep 里的上名牌，其余只写进档案。",
+  "merge": {
+    "new_hathorne_judge":"hathorne","new_hathorne_brother":"hathorne",
+    "keruba":"coney_family","chickenwing":"coney_family","ted":"coney_family",
+    "new_paige_father":"paige_parents","new_paige_parents":"paige_parents",
+    "new_edmund_volker":"volker","new_volker":"volker",
+    "new_talon_wife":"talon_family",
+    "new_savannah":"savannah","new_victor_creator":"victor_creator","new_violet_parents":"violet_parents","new_warden_parents":"warden_parents",
+    "new_kelvin_expedition_team":"kelvin_team","new_seven_lover":"seven_lover","new_nick_tsai":"nick_tsai",
+    "new_pocket_mother":"lili_fairfax","new_walter_geist":"walter_geist","new_wizards_sleeve_tattooist":"tattooist","new_soho_tattoo_artist":"tattooist","new_soho_tattooist":"tattooist",
+    "new_alchemy_inspector":"new_inspector","new_romero":"new_romeros","new_seventh_moon_rebels":"yamato_bro"
+  },
+  "keep": ["shelly","johann_jr","oathkeeper","johann","maximilian","hank","sophia","carlos","mendoza","troubadour","murphy","marlowe","lich","bryce","hathorne","talon_family","marla","dion","adversary","yamato_bro","lenny","coney_family","mikhail","pardoner","mira","julian","ettrick","savannah","tome","victor_creator","violet_parents","warden_parents","volker","mildred","kelvin_team","dealer","urn","kinkaid","nick_tsai","molenzo","paige_parents","seven_lover","hidden_king","archmother"]
+}

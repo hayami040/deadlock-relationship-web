@@ -1,0 +1,1099 @@
+{
+ "code": "werewolf",
+ "real_name": {
+  "en": "Lilah Silver",
+  "zh": "莉拉·西尔芙",
+  "ev": [
+   "L:werewolf::Lilah Silver is a mess."
+  ]
+ },
+ "identity_zh": "酒不离手的狼人赏金猎人",
+ "life": [
+  {
+   "zh": "生来就是狼人。格瑞墓问她喜不喜欢当狼人，她说自己从来没当过别的，没法比。",
+   "ev": [
+    "C:necro|werewolf|02#01",
+    "C:necro|werewolf|02#02",
+    "C:necro|werewolf|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "听口音是阿巴拉契亚一带的人，开尔文因此想请她当那边的向导。",
+   "ev": [
+    "C:werewolf|kelvin|03#01",
+    "C:werewolf|kelvin|03#02",
+    "C:werewolf|kelvin|03#03"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "学过钢琴，没坚持下来。她抱怨自己只有抓人这一样拿手。",
+   "ev": [
+    "V:werewolf_select_05_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "当年不想流落街头，什么来钱快就干什么，就这么成了赏金猎人，还干出了名堂。",
+   "ev": [
+    "C:necro|werewolf|03#03",
+    "C:necro|werewolf|03#04",
+    "L:werewolf::carve out a career as a successful bounty hunter"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "曾经想拦住希弗和孤猎杀人，没拦下来，死了人。她一直放不下，总觉得杀了这两个人就能补上。",
+   "ev": [
+    "V:doorman_power4_on_werewolf_ability_3d",
+    "V:shiv_kill_werewolf_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "酒喝得太多，烟也抽得太多，私生活一塌糊涂，朋友也被她自己推开不少。",
+   "ev": [
+    "L:werewolf::She drinks too much, she smokes too much",
+    "V:doorman_power4_on_werewolf_ability_3d",
+    "V:werewolf_upgrade_power2_09_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "一次次把越狱的蝰邪送回赖克斯岛监狱，靠她的赏金交房租。",
+   "ev": [
+    "V:werewolf_kill_viper_02_hero_3d",
+    "V:werewolf_kill_viper_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "手上的目标不少：卡厉可、游吟杀手、悖论，还有逃出永寂黑渊的柒。",
+   "ev": [
+    "V:werewolf_kill_nano_01_hero_3d",
+    "V:werewolf_kill_astro_02_hero_3d",
+    "C:werewolf|chrono|02#02",
+    "C:werewolf|chrono|02#03",
+    "V:werewolf_kill_gigawatt_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "抓人先试着留活口，最后往往还是打死了。",
+   "ev": [
+    "V:werewolf_upgrade_power1_06_hero_3d",
+    "C:werewolf|nano|03#05",
+    "C:werewolf|nano|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "在巴隆妮斯喝畅饮早午餐喝到被门侍禁止入内。",
+   "ev": [
+    "C:werewolf|doorman|01#02",
+    "C:doorman|krill|01#01",
+    "C:doorman|krill|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "喝醉了在莫克双雄家借宿，吐了人家一地，还在婆婆最喜欢的长椅上睡着过。",
+   "ev": [
+    "C:werewolf|krill|03#01",
+    "C:werewolf|krill|03#02",
+    "C:werewolf|krill|03#03",
+    "C:werewolf|krill|03#04",
+    "V:baba_kill_werewolf_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "正被一个送传票的人跟着，还欠着车贷。",
+   "ev": [
+    "V:werewolf_unselect_03_hero_3d",
+    "C:werewolf|bebop|01#05"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "为了钱。守护神答应过她一件事，她要来兑现，赢了就不用再为房租发愁。嘴上不承认，其实也想把日子理顺。",
+  "ev": [
+   "V:werewolf_select_02_hero_3d",
+   "V:werewolf_select_03_hero_3d",
+   "V:werewolf_select_04_hero_3d",
+   "C:werewolf|gigawatt|01#02"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "嘴毒、自嘲、酗酒，把人往外推。说自己只认钱，看见人哭又会心软。",
+  "ev": [
+   "V:werewolf_close_call_05_hero_3d",
+   "V:werewolf_upgrade_power2_09_hero_3d",
+   "C:familiar|werewolf|02#05",
+   "C:familiar|werewolf|02#06",
+   "C:necro|werewolf|01#05"
+  ]
+ },
+ "affiliations": [],
+ "stances": [
+  {
+   "to": "shiv",
+   "score": -3,
+   "weight": 5,
+   "zh": "恨到骨子里。不信他加入拜克斯特协会就算改过自新，说人是不会变的，协会也护不住他。这场先忍着，仪式一结束就要他的命。",
+   "ev": [
+    "C:werewolf|shiv|01#02",
+    "C:werewolf|shiv|01#04",
+    "C:werewolf|shiv|02#01",
+    "C:werewolf|shiv|02#03",
+    "C:werewolf|shiv|02#05",
+    "C:werewolf|shiv|03#01",
+    "C:werewolf|shiv|03#03",
+    "V:werewolf_kill_shiv_01_hero_3d",
+    "V:werewolf_kill_shiv_04_hero_3d",
+    "V:werewolf_kill_shiv_05_hero_3d",
+    "V:werewolf_ping_attack_shiv_alt_ping_2d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -3,
+   "weight": 5,
+   "zh": "只因守护神要她客气点才没动手，等着仪式后算总账。打倒他时说，她做到了拜克斯特协会没做到的事。",
+   "ev": [
+    "C:werewolf|drifter|01#02",
+    "C:werewolf|drifter|01#04",
+    "C:werewolf|drifter|03#02",
+    "V:werewolf_kill_drifter_01_hero_3d",
+    "V:werewolf_kill_drifter_02_hero_3d",
+    "V:werewolf_kill_drifter_04_hero_3d",
+    "V:werewolf_kill_drifter_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -2,
+   "weight": 4,
+   "zh": "抓过太多次的老主顾。蝰邪越狱一次，她就送回去一次，这回也打算仪式一完就拿她领赏金，还说蝰邪比自己更没出息。",
+   "ev": [
+    "C:werewolf|viper|02#01",
+    "C:werewolf|viper|02#03",
+    "C:werewolf|viper|03#04",
+    "V:werewolf_kill_viper_01_hero_3d",
+    "V:werewolf_kill_viper_02_hero_3d",
+    "V:werewolf_kill_viper_03_hero_3d",
+    "V:werewolf_unselect_08_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -2,
+   "weight": 4,
+   "zh": "盯着卡厉可的赏金，恨不得亲手逮到她。当面骂她是装腔作势的贱人，说她算不上猎手，只是寄生虫。",
+   "ev": [
+    "C:werewolf|nano|01#01",
+    "C:werewolf|nano|01#05",
+    "V:werewolf_kill_nano_01_hero_3d",
+    "V:werewolf_kill_nano_02_hero_3d",
+    "V:werewolf_kill_nano_03_hero_3d",
+    "V:werewolf_ally_nano_killed_in_lane_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": 2,
+   "weight": 4,
+   "zh": "叫他Abe，是有过往的老熟人。约他仪式后“像从前那样干点糊涂事”，嫌他越来越无趣，打倒他也说回头喝着威士忌笑谈。",
+   "ev": [
+    "C:werewolf|atlas|01#01",
+    "C:werewolf|atlas|01#03",
+    "C:werewolf|atlas|01#05",
+    "C:werewolf|atlas|02#02",
+    "C:werewolf|atlas|02#06",
+    "V:werewolf_kill_atlas_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 2,
+   "weight": 4,
+   "zh": "喝断片时在他们窝里借宿，还吐了一地。她谢他们收留，叫他们“小伙子们”，说宁可并肩也不想对打。",
+   "ev": [
+    "C:werewolf|krill|01#04",
+    "C:werewolf|krill|03#01",
+    "C:werewolf|krill|03#03",
+    "C:werewolf|krill|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": -1,
+   "weight": 4,
+   "zh": "以前就认识，见面专拿他的岁数开涮。真正过不去的是他替“那种人”撑腰，说他迟早自食其果。",
+   "ev": [
+    "C:werewolf|orion|01#01",
+    "C:werewolf|orion|02#01",
+    "C:werewolf|orion|02#03",
+    "C:werewolf|orion|03#01",
+    "C:werewolf|orion|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 0,
+   "weight": 4,
+   "zh": "同是一团糟的女人，她想跟哈雷黛套近乎，被骂了回来。可游吟杀手的赏金她要定了，不许哈雷黛抢。",
+   "ev": [
+    "C:werewolf|astro|01#01",
+    "C:werewolf|astro|02#01",
+    "C:werewolf|astro|02#03",
+    "C:werewolf|astro|03#02",
+    "C:werewolf|astro|03#04",
+    "C:werewolf|astro|03#06",
+    "V:werewolf_kill_astro_01_hero_3d",
+    "V:werewolf_kill_astro_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 2,
+   "weight": 3,
+   "zh": "叫他阿焱，常去他的吧台喝酒。说汉克有他这个朋友是福气，愿意跟他一起召唤神明、保住酒吧。",
+   "ev": [
+    "C:werewolf|inferno|01#01",
+    "C:werewolf|inferno|01#03",
+    "V:werewolf_kill_inferno_01_hero_3d",
+    "V:werewolf_kill_inferno_02_hero_3d",
+    "V:werewolf_kill_inferno_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -1,
+   "weight": 3,
+   "zh": "嘴上说自己干活只为交房租，能赢就不介意跟他合作。心里清楚他值一大笔赏金，打倒他就说要送他回永寂黑渊。",
+   "ev": [
+    "C:werewolf|gigawatt|01#02",
+    "C:werewolf|gigawatt|02#01",
+    "V:werewolf_kill_gigawatt_01_hero_3d",
+    "V:werewolf_kill_gigawatt_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -1,
+   "weight": 3,
+   "zh": "知道悖论身上挂着赏金，提醒她别惹自己，不然就把她拖去法院。受不了她那副得意样。",
+   "ev": [
+    "C:werewolf|chrono|02#01",
+    "C:werewolf|chrono|02#03",
+    "C:werewolf|chrono|03#06",
+    "V:werewolf_kill_chrono_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": 1,
+   "weight": 3,
+   "zh": "灵魅的牌友，打倒她还说回头牌桌上见。嫌灵魅没早点花钱雇她，也不觉得谁能一直碰不得。",
+   "ev": [
+    "V:werewolf_kill_wraith_02_hero_3d",
+    "V:werewolf_kill_wraith_03_hero_3d",
+    "V:werewolf_kill_wraith_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": -1,
+   "weight": 3,
+   "zh": "因为把早午餐的畅饮喝过头被他赶出巴隆妮斯，一直记仇，打倒他时说“这是还你赶我出来”。又厚着脸皮问他要套房。",
+   "ev": [
+    "C:werewolf|doorman|01#02",
+    "C:werewolf|doorman|02#01",
+    "C:werewolf|doorman|02#03",
+    "C:werewolf|doorman|02#05",
+    "V:werewolf_kill_doorman_02_hero_3d",
+    "V:werewolf_kill_doorman_04_hero_3d",
+    "V:werewolf_kill_doorman_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 1,
+   "weight": 3,
+   "zh": "嫌杂耍班的差事还不如挨枪子，但仪式后一起喝酒她不拒绝。说赛凌像出来抽根烟的童话公主。",
+   "ev": [
+    "C:unicorn|werewolf|01#04",
+    "C:unicorn|werewolf|01#06",
+    "C:unicorn|werewolf|02#02",
+    "C:unicorn|werewolf|02#04",
+    "C:unicorn|werewolf|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": 1,
+   "weight": 3,
+   "zh": "先问他会不会背后捅刀，听他说要用银弹打她，反而觉得对胃口。约好仪式后没死就去喝一轮。",
+   "ev": [
+    "C:werewolf|priest|01#01",
+    "C:werewolf|priest|01#05",
+    "C:werewolf|priest|03#01",
+    "C:werewolf|priest|03#03",
+    "V:werewolf_kill_priest_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 1,
+   "weight": 3,
+   "zh": "干脆的同道中人，约她仪式后喝啤酒、一起说别人坏话。看不惯她给菲尔法克斯打工。",
+   "ev": [
+    "C:werewolf|forge|01#03",
+    "C:werewolf|forge|03#01",
+    "V:werewolf_kill_forge_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 0,
+   "weight": 3,
+   "zh": "他劝她当英雄，她说他都死了，自己可不想落得那样。对他的阿巴拉契亚向导差事有兴趣，但价钱得给够。",
+   "ev": [
+    "C:werewolf|kelvin|01#02",
+    "C:werewolf|kelvin|01#04",
+    "C:werewolf|kelvin|03#02",
+    "C:werewolf|kelvin|03#04",
+    "C:werewolf|kelvin|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 1,
+   "weight": 2,
+   "zh": "嘴上互损，其实挺投缘，两人都承认“好像不讨厌你”。提醒她别跟巫妖打交道。",
+   "ev": [
+    "C:necro|werewolf|01#01",
+    "C:necro|werewolf|01#05",
+    "C:necro|werewolf|01#07",
+    "C:necro|werewolf|03#02",
+    "C:necro|werewolf|03#04",
+    "V:werewolf_kill_necro_01_hero_3d",
+    "V:werewolf_kill_necro_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -2,
+   "weight": 2,
+   "zh": "看不惯她有钱人的做派，被拿狗绳取笑就回敬她会变成漂亮尸体。但骂得好的她也认。",
+   "ev": [
+    "C:werewolf|ghost|01#01",
+    "C:werewolf|ghost|01#03",
+    "C:werewolf|ghost|02#03",
+    "C:werewolf|ghost|03#02",
+    "V:werewolf_kill_ghost_01_hero_3d",
+    "V:werewolf_kill_ghost_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 0,
+   "weight": 2,
+   "zh": "先问清岚梦会不会抢自己的赏金，听说功劳全归她就放心了。对联邦探员本能地防着。",
+   "ev": [
+    "C:werewolf|haze|02#01",
+    "C:werewolf|haze|02#03",
+    "C:werewolf|haze|02#05",
+    "C:werewolf|haze|03#01",
+    "V:werewolf_kill_haze_02_hero_3d",
+    "V:werewolf_kill_haze_04_hero_3d",
+    "V:werewolf_enemy_haze_kill_when_invisible_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -1,
+   "weight": 2,
+   "zh": "对他的搭讪毫无兴趣，再啰唆就要咬掉他胳膊。他以为狼人都互相认识，她骂他白痴。",
+   "ev": [
+    "C:werewolf|lash|01#02",
+    "C:werewolf|lash|01#04",
+    "C:werewolf|lash|02#06",
+    "C:werewolf|lash|02#08",
+    "C:werewolf|lash|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 1,
+   "weight": 2,
+   "zh": "见识到她真像传说中那么好心，笑她白帮忙会抢自己生意。打倒她时心里有点过意不去。",
+   "ev": [
+    "C:werewolf|tengu|01#02",
+    "C:werewolf|tengu|01#04",
+    "C:werewolf|tengu|01#06",
+    "C:werewolf|tengu|03#01",
+    "C:werewolf|tengu|03#05",
+    "V:werewolf_kill_tengu_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌他绷得太紧，更不懂他为什么要拿命去护着别人。",
+   "ev": [
+    "C:werewolf|mirage|01#01",
+    "C:werewolf|mirage|01#03",
+    "C:werewolf|mirage|02#01",
+    "C:werewolf|mirage|02#03",
+    "C:werewolf|mirage|02#05",
+    "V:werewolf_kill_mirage_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 2,
+   "zh": "嘲笑他是含银汤匙长大的公子哥，说布莱克莫的学生一个样。最气的是被他拿来跟比利比。",
+   "ev": [
+    "C:fencer|werewolf|02#01",
+    "C:fencer|werewolf|02#03",
+    "C:fencer|werewolf|02#05",
+    "V:werewolf_kill_fencer_01_hero_3d",
+    "V:werewolf_kill_fencer_03_hero_3d",
+    "V:werewolf_kill_fencer_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -2,
+   "weight": 2,
+   "zh": "烦她高高在上的样子，说青少年本来就够烦了，还要变成永生的。打倒她心里很痛快。",
+   "ev": [
+    "V:werewolf_kill_vampirebat_01_hero_3d",
+    "V:werewolf_kill_vampirebat_02_hero_3d",
+    "V:werewolf_kill_vampirebat_03_hero_3d",
+    "V:werewolf_kill_vampirebat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -1,
+   "weight": 2,
+   "zh": "放话说第七月别想拿下纽约，可私下承认大和有点吓人。",
+   "ev": [
+    "V:werewolf_kill_yamato_01_hero_3d",
+    "V:werewolf_kill_yamato_04_hero_3d",
+    "V:werewolf_kill_yamato_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 1,
+   "weight": 2,
+   "zh": "同样靠打架挣钱，闻得出他身上的肉桂味。惊讶他居然打赢过劳什。",
+   "ev": [
+    "C:werewolf|bebop|01#03",
+    "C:werewolf|bebop|01#05",
+    "C:werewolf|bebop|02#03",
+    "C:werewolf|bebop|02#05",
+    "V:werewolf_enemy_bebop_kill_mid_laser_02_hero_3d",
+    "V:werewolf_kill_bebop_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": -1,
+   "weight": 2,
+   "zh": "被他们变成过兔子，一直记恨，嫌他们的戏法蠢。",
+   "ev": [
+    "V:werewolf_kill_magician_01_hero_3d",
+    "V:werewolf_kill_magician_02_hero_3d",
+    "V:werewolf_kill_magician_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 0,
+   "weight": 1,
+   "zh": "他把狼人体质说成“很有意思的病”，她不太高兴。队友时又会谢谢教授救命。",
+   "ev": [
+    "C:werewolf|dynamo|01#01",
+    "C:werewolf|dynamo|01#03",
+    "C:werewolf|dynamo|02#02",
+    "C:werewolf|dynamo|02#04",
+    "V:werewolf_ally_dynamo_clutch_heal_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 1,
+   "weight": 1,
+   "zh": "本来连帮忙都要问给不给钱，雷姆一哭她就答应了。",
+   "ev": [
+    "C:familiar|werewolf|01#04",
+    "C:familiar|werewolf|02#02",
+    "C:familiar|werewolf|02#06",
+    "V:werewolf_kill_familiar_01_hero_3d",
+    "V:werewolf_kill_familiar_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 1,
+   "zh": "觉得他就是个爱惹事的混蛋，明知打不过还老挑架。",
+   "ev": [
+    "V:werewolf_kill_punkgoat_01_hero_3d",
+    "V:werewolf_kill_punkgoat_04_hero_3d",
+    "V:werewolf_kill_punkgoat_05_hero_3d",
+    "C:fencer|werewolf|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": -1,
+   "weight": 1,
+   "zh": "讨厌狙击手，警告薇妲别想猎她。",
+   "ev": [
+    "V:werewolf_kill_hornet_01_hero_3d",
+    "V:werewolf_kill_hornet_03_hero_3d",
+    "V:werewolf_kill_hornet_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 0,
+   "weight": 1,
+   "zh": "觉得她人太好，不该来，回去当幼儿园老师还差不多。",
+   "ev": [
+    "V:werewolf_kill_bookworm_03_hero_3d",
+    "V:werewolf_kill_bookworm_04_hero_3d",
+    "V:werewolf_kill_bookworm_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 0,
+   "weight": 1,
+   "zh": "说口袋该继续躲着，跑来这儿是犯了大错。",
+   "ev": [
+    "V:werewolf_kill_synth_03_hero_3d",
+    "V:werewolf_kill_synth_04_hero_3d",
+    "V:werewolf_kill_synth_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": -1,
+   "weight": 1,
+   "zh": "听他诉苦听烦了：谁没点毛病，就你特殊。还让他把衣服穿上。",
+   "ev": [
+    "V:werewolf_kill_frank_01_hero_3d",
+    "V:werewolf_kill_frank_02_hero_3d",
+    "V:werewolf_kill_frank_05_hero_3d",
+    "C:werewolf|ghost|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 0,
+   "weight": 1,
+   "zh": "觉得他看着挺和善，不该来这种地方。",
+   "ev": [
+    "V:werewolf_kill_viscous_01_hero_3d",
+    "V:werewolf_kill_viscous_02_hero_3d",
+    "V:werewolf_kill_viscous_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": 0,
+   "weight": 1,
+   "zh": "服他能打，庆幸不用跟他对上，也嫌他该换个爱好。",
+   "ev": [
+    "V:werewolf_ally_warden_big_ult_02_hero_3d",
+    "V:werewolf_ally_warden_big_ult_03_hero_3d",
+    "V:werewolf_kill_warden_01_hero_3d",
+    "V:werewolf_kill_warden_03_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "werewolf",
+   "b": "shiv",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "她当年想杀希弗没杀成，有人因此丧命，这事成了她的心结。希弗如今受拜克斯特协会庇护，她约定仪式一完就动手。",
+   "ev": [
+    "C:werewolf|shiv|01#04",
+    "C:werewolf|shiv|03#01",
+    "C:werewolf|shiv|03#03",
+    "V:shiv_kill_werewolf_04_hero_3d",
+    "V:shiv_kill_werewolf_01_hero_3d",
+    "V:doorman_power4_on_werewolf_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "drifter",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "她没能拦住孤猎杀人，一直想着有一天杀了他来弥补。孤猎叫她“我最喜欢的廉价赏金猎人”，两人都等着仪式后分生死。",
+   "ev": [
+    "C:werewolf|drifter|01#01",
+    "C:werewolf|drifter|01#03",
+    "C:werewolf|drifter|01#04",
+    "C:werewolf|drifter|01#05",
+    "V:werewolf_kill_drifter_04_hero_3d",
+    "V:drifter_kill_werewolf_05_hero_3d",
+    "V:doorman_power4_on_werewolf_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "viper",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "抓了又逃、逃了又抓。她朝蝰邪扔过太多次兽索，蝰邪干脆自己也学着带。蝰邪扬言要捅死她。",
+   "ev": [
+    "C:werewolf|viper|02#01",
+    "C:werewolf|viper|02#03",
+    "C:werewolf|viper|03#03",
+    "C:werewolf|viper|03#04",
+    "V:werewolf_kill_viper_02_hero_3d",
+    "V:werewolf_upgrade_power1_10_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "nano",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "西尔芙追着卡厉可的赏金。卡厉可觉得她只配抓小毛贼，根本不够格。",
+   "ev": [
+    "V:werewolf_kill_nano_01_hero_3d",
+    "C:werewolf|nano|01#01",
+    "C:werewolf|nano|01#04",
+    "V:nano_kill_werewolf_03_hero_3d",
+    "V:nano_kill_werewolf_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "npc:troubadour",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "游吟杀手有悬赏，她要拿这笔钱，不许哈雷黛插手。",
+   "ev": [
+    "V:werewolf_kill_astro_01_hero_3d",
+    "V:werewolf_kill_astro_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "astro",
+   "type": "rival",
+   "dir": "both",
+   "weight": 4,
+   "zh": "抢同一个目标：西尔芙为赏金，哈雷黛要亲手阻止游吟杀手。哈雷黛说自己不抢她的单，她还是放话让对方别挡道。",
+   "ev": [
+    "C:werewolf|astro|02#01",
+    "C:werewolf|astro|02#03",
+    "C:werewolf|astro|02#04",
+    "V:werewolf_kill_astro_01_hero_3d",
+    "V:werewolf_kill_astro_02_hero_3d",
+    "V:astro_kill_werewolf_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "chrono",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "悖论身上有赏金，警告西尔芙别打主意。西尔芙说真想抓她，她也拦不住。",
+   "ev": [
+    "C:werewolf|chrono|02#02",
+    "C:werewolf|chrono|02#03",
+    "V:chrono_kill_werewolf_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "gigawatt",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "柒从永寂黑渊逃出来，值一大笔赏金。西尔芙这场愿意合作，要是成了对手，打倒他就说要把他送回去。",
+   "ev": [
+    "C:werewolf|gigawatt|01#01",
+    "C:werewolf|gigawatt|01#02",
+    "V:werewolf_kill_gigawatt_01_hero_3d",
+    "V:werewolf_kill_gigawatt_03_hero_3d",
+    "V:gigawatt_kill_werewolf_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "atlas",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "认识多年，互叫Abe和莉拉，一起疯过。亚伯兰说她一向是个麻烦，但不宿醉的时候很厉害。",
+   "ev": [
+    "C:werewolf|atlas|01#01",
+    "C:werewolf|atlas|01#02",
+    "C:werewolf|atlas|01#03",
+    "C:werewolf|atlas|01#06",
+    "V:atlas_kill_werewolf_02_hero_3d",
+    "V:atlas_kill_werewolf_03_hero_3d",
+    "V:atlas_kill_werewolf_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "krill",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "她喝醉在他们家过夜，吐脏了沙发和地毯，还欠着人情。他们说跟她合作一向愉快，可惜没能帮上她。",
+   "ev": [
+    "C:werewolf|krill|03#01",
+    "C:werewolf|krill|03#03",
+    "C:werewolf|krill|03#04",
+    "C:werewolf|krill|03#06",
+    "C:doorman|krill|01#01",
+    "C:doorman|krill|01#03",
+    "V:krill_kill_werewolf_04_hero_3d",
+    "V:krill_kill_werewolf_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "orion",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "旧相识。她气灰爪替希弗撑腰，灰爪说不欠她解释。台词没点希弗的名字，但只有他对得上。",
+   "ev": [
+    "C:werewolf|orion|01#02",
+    "C:werewolf|orion|02#01",
+    "C:werewolf|orion|03#01",
+    "C:werewolf|orion|03#02",
+    "C:werewolf|orion|03#03",
+    "V:orion_kill_werewolf_04_hero_3d",
+    "C:orion|shiv|01#05"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "werewolf",
+   "b": "doorman",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她在巴隆妮斯早午餐喝畅饮含羞草鸡尾酒喝过头，被门侍禁止再来。",
+   "ev": [
+    "C:werewolf|doorman|01#01",
+    "C:werewolf|doorman|01#02",
+    "V:werewolf_kill_doorman_02_hero_3d",
+    "C:doorman|krill|01#01",
+    "C:doorman|krill|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "inferno",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "酒客和酒保。她关心汉克和酒吧，炽焱也习惯对付她这种喝多的客人。",
+   "ev": [
+    "C:werewolf|inferno|01#01",
+    "C:werewolf|inferno|01#03",
+    "C:werewolf|inferno|01#04",
+    "V:werewolf_kill_inferno_01_hero_3d",
+    "V:werewolf_kill_inferno_03_hero_3d",
+    "V:inferno_kill_werewolf_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "wraith",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "灵魅牌局的牌友。灵魅叫她莉拉，让她把日子过明白，也提醒自己不是她的悬赏目标。",
+   "ev": [
+    "V:werewolf_kill_wraith_04_hero_3d",
+    "V:wraith_kill_werewolf_01_hero_3d",
+    "V:wraith_kill_werewolf_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "priest",
+   "type": "ally",
+   "dir": "both",
+   "weight": 3,
+   "zh": "狼人和专打怪物的神父。诛邪者说真要杀她就用银弹正面开枪，两人反而约好仪式后喝酒。",
+   "ev": [
+    "C:werewolf|priest|01#01",
+    "C:werewolf|priest|01#04",
+    "C:werewolf|priest|01#05",
+    "C:werewolf|priest|03#03",
+    "C:werewolf|priest|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "forge",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "约好仪式后喝啤酒，一起说人坏话，麦金妮一口答应。",
+   "ev": [
+    "C:werewolf|forge|03#01",
+    "C:werewolf|forge|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "unicorn",
+   "b": "werewolf",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "赛凌请她进杂耍班，她没答应，仪式后去酒吧倒是说好了。",
+   "ev": [
+    "C:unicorn|werewolf|01#03",
+    "C:unicorn|werewolf|01#04",
+    "C:unicorn|werewolf|02#02",
+    "C:unicorn|werewolf|02#03",
+    "C:unicorn|werewolf|02#04",
+    "C:unicorn|werewolf|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "kelvin",
+   "b": "werewolf",
+   "type": "work",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "开尔文想雇她当阿巴拉契亚的向导，价钱还没谈拢。",
+   "ev": [
+    "C:werewolf|kelvin|03#01",
+    "C:werewolf|kelvin|03#03",
+    "C:werewolf|kelvin|03#04",
+    "C:werewolf|kelvin|03#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "org:baxter",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "她不是协会的人。协会收留了希弗，她觉得他们看错了人，也没本事收拾孤猎。",
+   "ev": [
+    "C:werewolf|shiv|03#01",
+    "V:werewolf_kill_shiv_01_hero_3d",
+    "V:werewolf_kill_shiv_04_hero_3d",
+    "V:werewolf_kill_drifter_02_hero_3d"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "troubadour",
+   "en": "The Troubadour",
+   "zh": "游吟杀手",
+   "who_zh": "被悬赏的杀手。西尔芙要拿赏金，哈雷黛要亲手阻止，两人为此较上了劲。",
+   "ev": [
+    "V:werewolf_kill_astro_01_hero_3d",
+    "V:werewolf_kill_astro_02_hero_3d",
+    "C:werewolf|astro|02#04"
+   ]
+  },
+  {
+   "id": "hank",
+   "en": "Hank",
+   "zh": "汉克",
+   "who_zh": "炽焱的朋友，酒吧快保不住了。西尔芙说他有炽焱这样的朋友是福气，愿意帮忙救酒吧。",
+   "ev": [
+    "C:werewolf|inferno|01#01",
+    "C:werewolf|inferno|01#03",
+    "C:werewolf|inferno|02#02"
+   ]
+  },
+  {
+   "id": "new_silver_ex",
+   "en": "Silver's ex",
+   "zh": "西尔芙的前任",
+   "who_zh": "没有名字，只留下一句评价：她最会把人推开。她学踹人时想起了这句话。",
+   "ev": [
+    "V:werewolf_upgrade_power2_09_hero_3d"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:werewolf_select_01_hero_3d",
+   "zh": "我得找点事躲开中城的堵车，要么召唤个古神，要么洗衣服。叠衣服这种破事，我今天真干不动。"
+  },
+  {
+   "ev": "V:werewolf_select_03_hero_3d",
+   "zh": "我干这个是为了钱，还有……呃，就是为了钱。"
+  },
+  {
+   "ev": "V:werewolf_close_call_05_hero_3d",
+   "zh": "我是爱作践自己，又不是傻。"
+  },
+  {
+   "ev": "V:werewolf_upgrade_power2_09_hero_3d",
+   "zh": "我前任老说，我最拿手的就是把人推开。"
+  },
+  {
+   "ev": "V:werewolf_kill_shiv_04_hero_3d",
+   "zh": "拜克斯特协会怎么说我管不着，人是不会变的。"
+  },
+  {
+   "ev": "V:werewolf_select_08_hero_3d",
+   "zh": "今晚我这身毛，可有得洗血了。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "名牌做成赏金公告板，钉着蝰邪、卡厉可、游吟杀手、柒的悬赏单，悬停时一张张翻起来。蝰邪那张盖满“已抓获”和“又跑了”的章。",
+   "ev": [
+    "V:werewolf_upgrade_power3_02_hero_3d",
+    "V:werewolf_kill_viper_02_hero_3d"
+   ]
+  },
+  {
+   "zh": "希弗和孤猎两张单子单独钉在最底下，边角被爪子划烂，没写赏金数目，因为她是自己要杀。",
+   "ev": [
+    "V:doorman_power4_on_werewolf_ability_3d",
+    "V:werewolf_ping_attack_shiv_alt_ping_2d"
+   ]
+  },
+  {
+   "zh": "点一下，照片里的人冒出狼耳和毛，名牌边缘留下三道爪痕，几秒后变回来。月亮不用是满月。",
+   "ev": [
+    "V:werewolf_upgrade_power4_04_hero_3d",
+    "V:werewolf_use_power4_03_ult_3d"
+   ]
+  },
+  {
+   "zh": "半瓶波本倒在名牌一角，悬停时晃一下，旁边滚出一只空的含羞草鸡尾酒杯。",
+   "ev": [
+    "V:familiar_kill_werewolf_03_hero_3d",
+    "C:doorman|krill|01#02"
+   ]
+  },
+  {
+   "zh": "甩出一根兽索，把离得最近的名牌缠住晃两下。蝰邪那边会甩一根回来。",
+   "ev": [
+    "V:werewolf_upgrade_power1_10_hero_3d",
+    "V:werewolf_use_power1_04_ability_3d"
+   ]
+  },
+  {
+   "zh": "角落压着一叠催缴单：房租、车贷、传票，悬停时又多掉下来一张。",
+   "ev": [
+    "C:werewolf|bebop|01#05",
+    "V:werewolf_unselect_03_hero_3d",
+    "C:werewolf|gigawatt|01#02"
+   ]
+  },
+  {
+   "zh": "几个落灰的钢琴键，划过时响一两个音，然后没声了。",
+   "ev": [
+    "V:werewolf_select_05_hero_3d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki把亚伯兰列为老朋友。官方台词只有“像从前那样干点糊涂事”和互称名字，可能不止是朋友，但没有明说。",
+  "wiki说灰爪和她以前共事过。官方台词只能证明两人早就认识，没有提到共事。",
+  "wiki说灵魅的牌局是每周一次。西尔芙的台词只说“牌局上见”。",
+  "wiki收录希弗的一句“替我省事了”，本地语音数据里没有，未采用。"
+ ],
+ "open_questions": [
+  "她不是被咬后变成狼人的，她说自己从来都是。家里有没有别的狼人，官方没提。",
+  "守护神到底答应了她什么，官方没说清。两边使者都说她拒绝过对方、对方想把她变成“战争玩偶”，互相矛盾，不能当真。",
+  "当年希弗和孤猎具体杀了谁、和她有没有私人关系，官方没讲。",
+  "她对哈雷黛说“别想带走我的人”，这些“我的人”指谁不清楚。",
+  "前任只在一句台词里出现，没有名字。她和亚伯兰的旧情只是暗示。",
+  "希弗、劳什、蜃景和她的对话，数据里都缺了对方的台词，只能看到她这半边。",
+  "她自称能控制狼性，开大时又说“我还以为能控制住”。"
+ ]
+}

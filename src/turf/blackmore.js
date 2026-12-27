@@ -1,0 +1,33 @@
+import { halftone } from '../plates/kit/draw.js';
+const CR = '#D9CBAA', IK = '#120f0e', P = s => new Path2D(s);
+// 剪纸三件套：at 摆放，cut 投影加粗边（整组轮廓一起描，内部不留缝），dots 裁在形状里的网点
+const kit = g => { const S = g.getTransform().a; return {
+  at(x, y, s, r, f) { g.save(); g.translate(x, y); g.rotate(r); g.scale(s, Math.abs(s)); f(); g.restore(); },
+  cut(ps, { e = 4, ec = CR, sh = [6, 9], sa = .62 } = {}) { const m = g.getTransform(), k = Math.hypot(m.a, m.b) / S, w = 2 * e / k; g.save(); g.lineJoin = 'round'; g.lineWidth = w; if (sh) { g.setTransform(m.a, m.b, m.c, m.d, m.e + sh[0] * S, m.f + sh[1] * S); g.fillStyle = g.strokeStyle = '#000'; g.globalAlpha = sa; const u = new Path2D(); ps.forEach(p => u.addPath(p)); g.stroke(u); g.fill(u); g.setTransform(m); g.globalAlpha = 1; } g.strokeStyle = ec; ps.forEach(p => g.stroke(p)); g.restore(); },
+  fill(l) { for (const [p, c] of l) { g.fillStyle = c; g.fill(p); } },
+  ln(p, w, c, cap = 'butt') { g.lineWidth = w; g.strokeStyle = c; g.lineCap = cap; g.lineJoin = 'round'; g.stroke(p); },
+  dots(p, [x, y, w, h], f, c, step = 6) { g.save(); g.clip(p); halftone(g, x, y, w, h, f, { step, color: c }); g.restore(); },
+}; };
+// 布莱克莫学院：哥特式的寄宿贵族学校，上沿是城垛，两侧各一座塔楼。塔上的三角旗是拆开的官方校徽（两弯月牙、一个三角，references/org-art/blackmore_crest.png）。
+// 左下是阿波罗的击剑面罩和交叉的花剑（L:fencer 击剑队队长）；右下是格瑞墓的墓碑，绿火从土里烧上来，巫妖的断手扒着碑沿（L:necro::lead-lined box）。
+const S1 = '#2c321a', S2 = '#5c6a2b', S3 = '#a9b35a', SK = '#0f110a', GR = '#C9F25A', RD = '#a8322a', ST = '#77806a', STD = '#464d40', BN = '#e9e2c6';
+export default {
+  base: '#0f110a', edge: 5.5,
+  shape(b) { const x0 = b.x0 + 4, x1 = b.x1 - 4, y0 = b.label.y - 14, y1 = b.y1, T = 78, p = []; const tower = (a, z, y) => { const n = 5, w = (z - a) / n; for (let i = 0; i < n; i++) { const q = i % 2 ? y + 17 : y; p.push([a + i * w, q], [a + (i + 1) * w, q]); } }; tower(x0 - 20, x0 + T, y0 - 62); const a = x0 + T, z = x1 - T, n = 13, w = (z - a) / n; for (let i = 0; i < n; i++) { const q = i % 2 ? y0 - 18 : y0; p.push([a + i * w, q], [a + (i + 1) * w, q]); } tower(x1 - T, x1 + 20, y0 - 62); p.push([x1 + 20, y0 - 18], [x1 + 8, y0 - 8], [x1 + 8, y1 - 70], [x1 + 22, y1 - 54], [x1 + 22, y1 - 3], [(x0 + x1) / 2, y1], [x0 - 22, y1 - 3], [x0 - 22, y1 - 54], [x0 - 8, y1 - 70], [x0 - 8, y0 - 8], [x0 - 20, y0 - 18]); return p; },
+  fill(g, b, K) { const k = kit(g), x0 = b.x0, x1 = b.x1, y0 = b.label.y - 14, W = 104;
+    for (const [X, s] of [[x0, 1], [x1 - W, -1]]) { const t = P(`M${X} ${b.y0}h${W}v${b.h}h${-W}z`); k.fill([[t, S2]]); g.fillStyle = S1; for (let y = b.y0 + 20, i = 0; y < b.y1; y += 23, i++) { g.fillRect(X, y, W, 3); for (let x = X + (i % 2) * 17; x < X + W; x += 34) g.fillRect(x, y, 3, 23); } k.dots(t, [X, b.y0, W, b.h], (x, y) => K.clamp((s > 0 ? x - X : X + W - x) / W * .8 - .1, 0, .8), SK, 7); g.fillStyle = CR; g.fillRect(X, y0 - 26, W, 5); g.fillStyle = S1; g.fillRect(X, y0 - 21, W, 6); }
+    const top = P(`M${x0} ${y0 - 24}H${x1}V${y0 + 46}H${x0}Z`); g.save(); g.beginPath(); g.rect(x0 + W, b.y0, b.w - W * 2, b.h); g.clip(); k.fill([[top, S1]]); g.fillStyle = S2; for (let x = x0; x < x1; x += 30) g.fillRect(x, y0 + 20, 16, 26); g.fillStyle = S3; g.fillRect(x0, y0 + 12, b.w, 4); g.restore();
+    K.halftone(g, x1 - 300, b.y1 - 260, 300, 260, (x, y) => K.clamp(1.1 - Math.hypot(x - x1 + 50, y - b.y1 + 20) / 230, 0, .85), { step: 9, color: '#8fb52f' }); },
+  over(g, b, K) { const k = kit(g), x0 = b.x0, x1 = b.x1, y0 = b.label.y - 14, y1 = b.y1;
+    // 塔楼的尖拱窗，亮着
+    for (const X of [x0 + 52, x1 - 52]) { const w = P(`M${X - 20} ${y0 + 42}V${y0 + 6}Q${X - 18} ${y0 - 10} ${X} ${y0 - 20}Q${X + 18} ${y0 - 10} ${X + 20} ${y0 + 6}V${y0 + 42}Z`); k.cut([w], { e: 3.5, sh: null }); k.fill([[w, '#e6d56a']]); k.ln(P(`M${X} ${y0 - 20}V${y0 + 42}M${X - 20} ${y0 + 12}H${X + 20}`), 4, SK); }
+    // 校徽拆成的两面长旗
+    for (const [X, q] of [[x0 + 50, 0], [x1 - 50, 1]]) { const y = y0 + 66; k.at(X, y, 1, q ? -.015 : .015, () => { const p = P('M-33 0H33V146L0 122L-33 146Z'), r = P('M-42-7H42V3H-42Z'); k.cut([p, r], { e: 4 }); k.fill([[p, q ? '#d9d6bd' : STD]]); if (!q) k.fill([[P('M0 0H33V146L0 122Z'), '#3a4036']]); k.dots(p, [-33, 0, 66, 150], (x, y) => K.clamp((y - 60) / 130, 0, .6), q ? ST : SK, 5.5); k.fill([[r, '#c9a45a']]); if (q) { const t = P('M0 26L25 82H-25Z'); k.fill([[t, STD]]); } else for (const cy of [34, 82]) k.fill([[P(`M-10 ${cy - 22}A23 23 0 1 1-10 ${cy + 22}A27 27 0 0 0-10 ${cy - 22}Z`), '#efe9d2']]); }); }
+    // 花剑和面罩
+    k.at(x0 + 40, y1 - 46, .94, 0, () => { const foil = s => { g.save(); g.scale(s, 1); g.rotate(-.72); const bl = P('M-3-158L3-158L5 34H-5Z'), gd = P('M-21 40Q0 20 21 40L17 50H-17Z'), gp = P('M-6 50H6L8 88L0 97L-8 88Z'); k.cut([bl, gd, gp], { e: 3.4 }); k.fill([[bl, '#d7dccb'], [gd, '#c9a45a'], [gp, RD]]); g.restore(); }; g.save(); g.translate(0, -16); foil(-1); foil(1); g.restore();
+      const m = P('M-38-26C-38-58-20-68 0-68C20-68 38-58 38-26C38 0 22 20 0 28C-22 20-38 0-38-26Z'), bib = P('M-30 4C-20 20-10 28 0 28C10 28 20 20 30 4L38 34L0 56L-38 34Z'); k.cut([bib, m], { e: 4.5 }); k.fill([[bib, BN], [m, '#3c4236']]); g.save(); g.clip(m); const n = []; for (let i = -6; i <= 6; i++) { n.push(`M${i * 10 - 50}-80L${i * 10 + 50} 40M${i * 10 + 50}-80L${i * 10 - 50} 40`); } k.ln(P(n.join('')), 2.8, '#aeb79a'); k.fill([[P('M10-80H50V40H0Q34 0 10-80Z'), 'rgba(15,17,10,.45)']]); g.restore(); k.ln(P('M-38-26C-38-58-20-68 0-68C20-68 38-58 38-26'), 7, BN); k.ln(P('M0-68V26'), 5, BN); k.fill([[P('M-30 6L-38 34L0 56V48L-28 30Z'), '#b9b295']]); });
+    // 墓碑、绿火、断手
+    k.at(x1 - 50, y1 - 6, 1, .05, () => { const fl = P('M-58 10L-62-34L-46-20L-50-74L-30-52L-24-108L-6-76L8-124L20-80L38-102L40-58L58-72L54-28L68-40L60 10Z'); k.cut([fl], { e: 3.5, ec: SK }); k.fill([[fl, '#7fae2c'], [P('M-48 10L-50-16L-38-8L-38-48L-24-30L-16-78L-2-50L10-92L20-54L34-70L36-32L50-46L48 10Z'), GR]]); const s = P('M-42 14V-44C-42-72-20-80 0-80C20-80 42-72 42-44V14Z'); k.cut([s], { e: 4.5 }); k.fill([[s, ST]]); k.dots(s, [-42, -80, 84, 96], (x, y) => K.clamp((x + 14) / 60, 0, .75), STD, 6); k.ln(P('M-32 8V-42C-32-64-14-70 0-70C14-70 32-64 32-42V8'), 3.5, STD); k.ln(P('M30 10L18-10L26-22L12-34'), 4, SK); k.at(-10, -20, 1, 0, () => { const sk = P('M-15-10C-15-26 15-26 15-10L12 2H8V11H-8V2H-12Z'); k.fill([[sk, SK]]); g.fillStyle = GR; g.fillRect(-9, -10, 7, 7); g.fillRect(3, -10, 7, 7); });
+      const hd = P('M-8-68L-12-84L-30-78L-33-58L-40-54L-44-84L-26-98L-36-116L-34-130L-24-116L-13-102L-12-126L-3-144L2-126L2-102L12-120L25-132L22-114L14-96L28-104L40-106L34-94L20-80L16-64Z'); k.cut([hd], { e: 3.5, ec: SK }); k.fill([[hd, BN]]); k.ln(P('M-29-110L-20-104M-12-118L1-118M17-112L8-108M-34-70L-43-74M-14-90L16-86'), 3, ST); });
+  },
+};

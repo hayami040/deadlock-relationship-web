@@ -1,0 +1,34 @@
+import { halftone } from '../plates/kit/draw.js';
+const CR = '#D9CBAA', IK = '#120f0e', P = s => new Path2D(s);
+// 剪纸三件套：at 摆放，cut 投影加粗边（整组轮廓一起描，内部不留缝），dots 裁在形状里的网点
+const kit = g => { const S = g.getTransform().a; return {
+  at(x, y, s, r, f) { g.save(); g.translate(x, y); g.rotate(r); g.scale(s, Math.abs(s)); f(); g.restore(); },
+  cut(ps, { e = 4, ec = CR, sh = [6, 9], sa = .62 } = {}) { const m = g.getTransform(), k = Math.hypot(m.a, m.b) / S, w = 2 * e / k; g.save(); g.lineJoin = 'round'; g.lineWidth = w; if (sh) { g.setTransform(m.a, m.b, m.c, m.d, m.e + sh[0] * S, m.f + sh[1] * S); g.fillStyle = g.strokeStyle = '#000'; g.globalAlpha = sa; const u = new Path2D(); ps.forEach(p => u.addPath(p)); g.stroke(u); g.fill(u); g.setTransform(m); g.globalAlpha = 1; } g.strokeStyle = ec; ps.forEach(p => g.stroke(p)); g.restore(); },
+  fill(l) { for (const [p, c] of l) { g.fillStyle = c; g.fill(p); } },
+  ln(p, w, c, cap = 'butt') { g.lineWidth = w; g.strokeStyle = c; g.lineCap = cap; g.lineJoin = 'round'; g.stroke(p); },
+  dots(p, [x, y, w, h], f, c, step = 6) { g.save(); g.clip(p); halftone(g, x, y, w, h, f, { step, color: c }); g.restore(); },
+}; };
+// 中央公园：左边是绞刑榆树（Hangman's Elm，官方地图里那棵扭曲的枯树），粗枝压过上沿，绳套垂在沃督和所罗门之间。
+// 正中的地上是五十年前裂开的那道口子（L:warden::When the portal opened in Central Park），还透着星光。右边一盏公园灯；婆婆喂的鸽子到处都是（V:baba_upgrade_power4_09、chessmaster_kill_baba_02）。
+const BK = '#2a2320', B2 = '#4d4034', B3 = '#7a684f', G1 = '#183429', G2 = '#36634a', G3 = '#83a577', LIT = '#cfeec0', MINT = '#7fe0b4', PG = '#8a97a0', PD = '#4d5a66';
+export default {
+  base: '#091210', edge: 5.5,
+  fill(g, b, K) { const w = b.plates[0], s = b.plates[2], y1 = b.y1; g.fillStyle = 'rgba(9,18,16,.28)'; g.fillRect(b.x0, b.y0, b.w, b.h);
+    K.halftone(g, s.x - 240, s.y + 90, 480, 220, (x, y) => K.clamp(1.05 - Math.hypot((x - s.x) / 1.7, y - s.y - 215) / 135, 0, .8), { step: 10, color: MINT });
+    const k = kit(g), gr = P(`M${b.x0} ${y1 - 34}L${b.x0 + 120} ${y1 - 26}L${w.x + 170} ${y1 - 20}L${s.x - 90} ${y1}V${y1 + 20}H${b.x0}Z`), g2 = P(`M${b.x1} ${y1 - 40}L${b.x1 - 160} ${y1 - 30}L${s.x + 150} ${y1 - 14}L${s.x + 110} ${y1 + 20}H${b.x1}Z`); k.fill([[gr, G1], [g2, G1]]); },
+  over(g, b, K) { const k = kit(g), w = b.plates[0], s = b.plates[2], ba = b.plates[3], m = b.plates[4], y1 = b.y1;
+    // 裂口：地面掀开，里头是星空
+    k.at(s.x + 2, s.y + 206, 1, 0, () => { const out = P('M-142 14L-96-8L-112-34L-66-26L-60-62L-28-34L-4-70L18-36L56-58L62-24L112-36L98-6L140 10L96 24L108 48L58 36L40 62L8 40L-22 64L-44 38L-92 48L-84 24Z'), inn = P('M-112 11L-74-4L-82-20L-50-14L-46-38L-20-18L-2-46L16-20L42-34L48-10L84-20L74 0L108 9L74 18L78 32L46 24L30 42L6 28L-18 42L-34 26L-68 32L-62 18Z'); k.cut([out], { e: 4.5 }); k.fill([[out, G2]]); k.dots(out, [-142, -70, 284, 136], (x, y) => .55 - (y + 40) / 220, G1, 6); k.ln(inn, 11, LIT); k.ln(inn, 4, IK); k.fill([[inn, '#0b1420']]); g.save(); g.clip(inn); K.halftone(g, -112, -46, 224, 90, (x, y) => K.clamp(.95 - Math.hypot(x / 1.8, y) / 44, 0, 1), { step: 6.5, color: MINT }); g.restore(); const st = (x, y, r) => { g.beginPath(); for (let i = 0; i < 8; i++) { const a = i / 8 * K.TAU - Math.PI / 2, q = i % 2 ? r * .28 : r; g[i ? 'lineTo' : 'moveTo'](x + Math.cos(a) * q, y + Math.sin(a) * q); } g.closePath(); g.fillStyle = '#fffbe6'; g.fill(); }; st(0, 0, 24); st(-46, 6, 12); st(50, 2, 14); st(22, -16, 8); st(-24, -12, 9); st(80, 10, 7); const c = P('M-142 14L-164 8L-176 18M140 10L158 18M-22 64L-30 78M40 62L54 74'); k.ln(c, 8, IK); k.ln(c, 3.5, LIT); });
+    // 绞刑榆树
+    const VS = 1.33, tx = w.x - 146, by = m.y + 74; k.at(tx, by, 1, 0, () => { g.scale(1, VS); const t = P(`M-48 26L-34 2L-24-60L-32-130L-20-214L-30-270L-40-300L-56-330L-46-334L-28-308L-24-342L-14-344L-12-312L2-332L-2-372L8-374L12-334C40-352 74-358 104-350L112-376L98-392L106-398L122-382L128-352C150-352 170-366 190-372L212-392L218-386L204-368L232-368L272-380L298-372L276-368L240-352C200-344 170-330 140-332C96-332 60-326 44-300C30-276 26-240 28-200L36-140L26-80L36-24L58 4L74 28L48 18L26 6L20 30L4 8L-10 30L-20 8Z`); k.cut([t], { e: 4.5, sh: [8, 11] }); k.fill([[t, B2]]); g.save(); g.clip(t); k.fill([[P('M-60 40L-34 2L-24-60L-32-130L-20-214L-30-270L-8-300L-2-250L-12-160L-2-90L-14-20L-22 30Z'), B3]]); g.restore(); k.dots(t, [-60, -400, 360, 440], (x, y) => x < 60 ? K.clamp((x + 6) / 40, 0, .8) : K.clamp((y + 352) / 26, 0, .8), BK, 6); k.ln(P('M4-196C-10-184-10-160 6-150C18-162 18-186 4-196ZM2-110L8-60L0-20M14-250L6-220M40-318L90-338L140-342'), 5, BK, 'round'); });
+    // 绳套
+    const nx = (w.x + s.x) / 2 - 1, ny = by - 352 * VS + 6; k.at(nx, ny, 1, .02, () => { const r = P('M0 0V78'), l = P('M0 104C-28 116-28 170 0 174C28 170 28 116 0 104Z'), wr = P('M-9 62H9V106H-9Z'); g.save(); g.translate(5, 7); k.ln(r, 13, 'rgba(0,0,0,.55)'); k.ln(l, 13, 'rgba(0,0,0,.55)'); g.restore(); for (const [q, c] of [[14, IK], [8.5, '#c9a873']]) { k.ln(r, q, c); k.ln(l, q, c); } k.cut([wr, P('M-13-6H13V10H-13Z')], { e: 3, ec: IK, sh: null }); k.fill([[wr, '#c9a873'], [P('M-13-6H13V10H-13Z'), '#c9a873']]); k.ln(P('M-9 71L9 66M-9 81L9 76M-9 91L9 86M-9 101L9 96M-13 1L13-3'), 3.4, '#6d4f2c'); });
+    // 公园灯
+    const lx = ba.x + 146, ly = y1 - 30; k.at(lx, ly, 1, 0, () => { const po = P('M-6-98H6L9-22H17V0H-17V-22H-9Z'), la = P('M-20-150L-14-108H14L20-150Z'), cp = P('M-26-150L0-172L26-150Z'), fi = P('M-4-170L0-186L4-170Z'); k.cut([po, la, cp, fi], { e: 4 }); k.fill([[po, G2], [la, LIT], [cp, G2], [fi, G2]]); k.ln(P('M0-150V-108M-14-108H14'), 4, G1); });
+    // 鸽子
+    const pig = (x, y, s, r = 0, peck = 0) => { k.at(x, y, 1, r, () => { g.scale(s, 1); const body = P('M-46-10L-20-24C-8-42 12-46 26-38C36-30 34-14 22-6C8 4-14 2-24-4L-44 2Z'), hd = peck ? P('M18-34C30-44 46-34 46-20L56-6L40-10C28-8 18-18 18-34Z') : P('M10-34C10-50 16-64 30-64C40-64 44-58 44-52L56-48L42-44C40-36 36-26 28-22Z'), lg = P('M-2-2L-4 14H-10V18H6V14H3L4-2ZM10-4L12 14H8V18H22V14H18L16-4Z'); k.cut([body, hd, lg], { e: 3.5 }); k.fill([[lg, '#c9603f'], [body, PG], [hd, PD]]); k.fill([[P('M-44-8L-12-26C2-30 14-26 16-18C6-6-10-2-24-6Z'), '#b9c4c4']]); k.ln(P('M-22-20L-10-6M-8-25L6-10'), 5, PD); k.fill([[peck ? P('M20-20L36-10L26-6Z') : P('M14-40L40-38L34-30L16-30Z'), MINT]]); g.beginPath(); peck ? g.arc(36, -24, 4.4, 0, 7) : g.arc(33, -53, 4.4, 0, 7); g.fillStyle = '#F2A03C'; g.fill(); }); };
+    pig(s.x - 88, y1 - 22, 1.05); pig(s.x + 90, y1 - 20, -1.05, 0, 1); pig(lx - 6, ly - 194, -.86); pig(tx + 208, by - 350 * VS - 16, .8);
+    // 飞起来的那只
+    k.at((s.x + ba.x) / 2 + 14, b.y0 + 44, 1, -.12, () => { const wl = P('M-4-2L-22-40L-52-50L-40-38L-54-32L-36-24L-44-14L-16 4Z'), wr = P('M8-4L16-38L42-54L34-40L48-36L34-26L42-18L18 4Z'), bd = P('M-40 14L-18 0C-4-10 14-10 24-4L38-6L48 0L36 6C20 14 0 14-14 10L-38 24Z'); k.cut([wl, wr, bd], { e: 3.5 }); k.fill([[wl, PD], [wr, '#b9c4c4'], [bd, PG], [P('M20-4L30-6L30 7L20 9Z'), MINT]]); g.beginPath(); g.arc(37, -1, 3, 0, 7); g.fillStyle = '#F2A03C'; g.fill(); });
+  },
+};

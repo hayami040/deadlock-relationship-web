@@ -1,0 +1,37 @@
+// 守誓者：锁在盖斯特夫人手臂里的恶灵。铁护臂开了一扇窗，窗里一团绿雾，封印的圆圈和符文照着视觉小说里手背上那枚画
+// 指上去：它在里面越撞越凶，封印迸成几瓣，绿雾探出头来四下打量，锁又猛地合上，把它挤回去
+import { Parts, hash, noise, ease, seg, clamp, lerp, TAU, INK, glow, poly } from '../kit/draw.js';
+const C = [51, 46], R = 37, CYC = 3.8, E = ['#0a4a30', '#1fbf73', '#9dffd0'];
+const CUTS = [-2.5, -1.15, .2, 1.3, 2.55]; // 封印从哪几处裂开
+const arc = (a, b, r) => { const p = q => `${(C[0] + Math.cos(q) * r).toFixed(1)} ${(C[1] + Math.sin(q) * r).toFixed(1)}`; return `M${p(a)}A${r} ${r} 0 0 1 ${p(b)}`; };
+const shard = i => { const a = CUTS[i], b = (CUTS[i + 1] ?? CUTS[0] + TAU); return `<g class="ok-s"><path d="${arc(a, b, R)}" stroke="${INK}" stroke-width="11"/><path d="${arc(a, b, R)}" stroke="#79816b" stroke-width="7"/><path d="${arc(a + .03, b - .03, R + 2)}" stroke="#b9c0a4" stroke-width="1.800"/><path class="ok-l" d="${arc(a + .04, b - .04, R - 6.500)}" stroke="#7dffd0" stroke-width="2.600"/></g>`; };
+// 手背上那枚符文：两竖一横，右边一道弧，顶上几个小点
+const RUNE = 'M42 27L38 66 M57 25L52 68 M34 49L62 43 M66 33Q75 46 65 60 M45 36L55 33 M69 40L75 37';
+const jag = (a, n, sd) => { const p = []; for (let i = 0; i <= n; i++) { const r = lerp(R - 14, R + 17, i / n), q = a + (hash(sd, i) - .5) * .26 * (i ? 1 : 0); p.push([C[0] + Math.cos(q) * r, C[1] + Math.sin(q) * r]); } return p; };
+// 破封程度：0 封死，1 全开
+const brk = t => { const c = t % CYC; return c < 2.35 ? ease.back(seg(c, .62, .84)) : 1 - ease.in(seg(c, 2.35, 2.52)); };
+const shut = t => { const c = t % CYC; return c > 2.52 ? Math.exp(-(c - 2.52) * 6) : 0; };
+export default {
+  id: 'npc:oathkeeper', tilt: -1, bg: '#565e4c', border: INK, borderW: 3, rough: .7,
+  cut: [[2, 24], [16, 8], [36, 3], [206, 4], [214, 12], [227, 13], [228, 36], [221, 46], [228, 56], [227, 79], [214, 80], [206, 88], [36, 89], [16, 84], [2, 68]],
+  inside: ({ svgEl }) => svgEl(`<path d="M0 0H230V20H0Z" fill="#7d866c"/><path d="M0 74H230V92H0Z" fill="#363c30"/><path d="M96 14H206L212 22V70L206 78H96Z" fill="#0b1f17" stroke="${INK}" stroke-width="2.400"/><path d="M96 14H206L212 22L96 24Z" fill="#050f0b"/><circle cx="${C[0]}" cy="${C[1]}" r="${R}" fill="#04110c"/><path d="M96 60Q124 44 138 62T176 60T212 50 M96 34Q112 24 122 36" fill="none" stroke="#1fbf73" stroke-width="2.200" opacity=".55"/><path d="M130 5L138 14M168 88L176 78M112 88L108 78" stroke="${INK}" stroke-width="2"/>`, { w: 230, h: 92 }),
+  art: ({ svgEl, A }) => svgEl([[220, 24], [220, 68], [14, 30], [14, 62]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="4" fill="#2b3026" stroke="${INK}" stroke-width="1.500"/><circle cx="${x - .8}" cy="${y - 1}" r="2" fill="#a6ae92"/>`).join(''), { w: 230, h: 92 })
+    + `<span class="ok-w"><img class="ok-sp" src="${A}npc/oathkeeper.webp" alt=""></span>` + `<svg class="ok-r" style="left:-30px;top:-40px;overflow:visible" width="170" height="170" viewBox="-30 -40 170 170" fill="none" aria-hidden="true"><path class="ok-ru" d="${RUNE}" stroke="${INK}" stroke-width="6" opacity=".55"/><path class="ok-ru" d="${RUNE}" stroke="#7dffd0" stroke-width="2.600" stroke-linecap="round"/>${CUTS.map((_, i) => shard(i)).join('')}</svg>`,
+  name: { x: 153, y: 40, size: 38, max: 112, color: '#c8ffe2', css: 'text-shadow:2px 3px 0 #02120b' }, en: { x: 153, y: 67, size: 13.5, color: '#5fd6a0' },
+  css: `.n-oathkeeper .ok-w{position:absolute}.n-oathkeeper .ok-sp{position:absolute;left:3px;top:4px;width:100px;transform-origin:62px 26px;clip-path:inset(0 0 46% 0)}.n-oathkeeper .ok-w{left:0;top:0;width:0;height:0}.n-oathkeeper .ok-r{z-index:1}.n-oathkeeper .ok-ru{transition:opacity .15s}`,
+  tick(api, s) {
+    const S = s.st; if (!S.s) { S.s = [...api.el.querySelectorAll('.ok-s')]; S.sp = api.$('.ok-sp'); S.w = api.$('.ok-w'); S.ru = [...api.el.querySelectorAll('.ok-ru')]; } if (s.reduced) return; const k = s.k, t = s.t, c = t % CYC, b = brk(t) * k, q = shut(t) * k, sh = (c < .62 ? seg(c, 0, .62) ** 1.5 : 0) * k;
+    S.s.forEach((e, i) => { const a = (CUTS[i] + (CUTS[i + 1] ?? CUTS[0] + TAU)) / 2, d = b * (11 + 5 * hash(i)) + sh * 2.2 * Math.sin(t * 60 + i * 2) - q * 2.4 * Math.cos(t * 50); e.style.transformOrigin = `${C[0] + Math.cos(a) * R}px ${C[1] + Math.sin(a) * R}px`; e.style.transform = k > 0 ? `translate(${(Math.cos(a) * d).toFixed(1)}px,${(Math.sin(a) * d).toFixed(1)}px) rotate(${(b * (hash(i, 4) - .5) * 34).toFixed(1)}deg)` : ''; });
+    S.ru.forEach(e => { e.style.opacity = b > .3 ? .12 : ''; }); const look = Math.sin(seg(c, 1, 2.2) * TAU) * 16; S.w.style.zIndex = b > .35 ? 2 : ''; S.sp.style.transform = k > 0 ? `translate(${(b * (4 + look) + sh * 4 * Math.sin(t * 41)).toFixed(1)}px,${(-b * 37 + 3 * Math.sin(t * 3) * k).toFixed(1)}px) scale(${(1 + b * .62 - q * .3).toFixed(3)})` : '';
+    const u = c > .62 && c < .8 ? 1 : q; api.body.style.setProperty('--nx', (u * k * 3.4 * Math.sin(t * 70)).toFixed(1) + 'px');
+  },
+  world(g, s) { // 从裂缝里钻出来的雾丝：根粗梢细，越往外越打卷
+    const b = clamp(s.reduced ? 0 : brk(s.t), 0, 1) * s.k; if (b < .02) return; for (const [m, c] of [[1.7, E[0]], [1, E[1]], [.34, E[2]]]) { g.fillStyle = c; g.globalAlpha = b; for (let i = 0; i < 9; i++) { const a0 = -Math.PI * .5 + (i - 4) * .56, len = (84 + 60 * noise(i * 3, s.t * .8)) * b, sd = i % 2 ? 1 : -1, n = 16, L = [], Q = []; let x = C[0] + Math.cos(a0) * 24, y = C[1] + Math.sin(a0) * 24, a = a0; for (let j = 0; j <= n; j++) { const u = j / n, w = 7.5 * (1 - u) ** .8 * m + (m > 1 ? 1.2 * (1 - u) : 0); L.push([x - Math.sin(a) * w, y + Math.cos(a) * w]); Q.unshift([x + Math.sin(a) * w, y - Math.cos(a) * w]); a += (Math.sin(u * 5.4 - s.t * 3.2 + i * 1.9) * .34 + sd * u * u * .5); x += Math.cos(a) * len / n; y += Math.sin(a) * len / n; } poly(g, [...L, ...Q]); g.fill(); } } g.globalAlpha = 1; },
+  fx(g, s) {
+    const S = s.st, P = S.p ||= new Parts(40), t = s.reduced ? .5 : s.t, c = t % CYC, k = s.k, cr = s.reduced ? .8 : Math.max(seg(c, .08, .6) * (c < 2.5 ? 1 : 0), shut(t)); glow(g, C[0], C[1], 58, '#1fdc80', (.22 + .4 * clamp(brk(t), 0, 1)) * k);
+    if (cr > .02) CUTS.forEach((a, i) => { const p = jag(a, 5, i * 7 + 1), n = Math.max(2, Math.ceil(p.length * cr)); g.globalAlpha = k * (c > 2.5 ? shut(t) : 1); g.lineJoin = 'miter'; poly(g, p.slice(0, n), false); g.strokeStyle = INK; g.lineWidth = 5; g.stroke(); g.strokeStyle = '#9dffd0'; g.lineWidth = 2; g.stroke(); });
+    const q = s.reduced ? 0 : shut(t); if (q > .05) { const r = R + (1 - q) * 46; g.globalAlpha = q * k; g.strokeStyle = '#9dffd0'; g.lineWidth = 7 * q; g.beginPath(); for (let i = 0; i <= 26; i++) { const a = i / 26 * TAU, z = r + (i % 2 ? 4 : -4) * q; i ? g.lineTo(C[0] + Math.cos(a) * z, C[1] + Math.sin(a) * z) : g.moveTo(C[0] + z, C[1]); } g.stroke(); }
+    if (!s.reduced) { const n = Math.floor(t / CYC), ph = c < .62 ? 0 : c < 2.52 ? 1 : 2; if (S.ph !== ph + n * 3) { S.ph = ph + n * 3; if (ph) for (let i = 0; i < 16; i++) { const a = Math.random() * TAU; P.add({ x: C[0] + Math.cos(a) * R, y: C[1] + Math.sin(a) * R, vx: Math.cos(a) * (60 + Math.random() * 130), vy: Math.sin(a) * (60 + Math.random() * 130) - 40, g: ph === 1 ? 260 : 60, drag: 1, life: .45 + Math.random() * .5, sz: 2 + Math.random() * 3.6, r: Math.random() * 6, vr: 9, m: ph === 1 && Math.random() < .5 }); } } }
+    P.step(s.dt); P.draw((p, u) => { g.save(); g.translate(p.x, p.y); g.rotate(p.r); g.globalAlpha = k * (1 - u * u); g.fillStyle = p.m ? '#79816b' : '#7dffd0'; poly(g, [[-p.sz, -p.sz * .5], [p.sz * .6, -p.sz * .8], [p.sz * .7, p.sz * .6], [-p.sz * .4, p.sz * .6]]); g.fill(); g.restore(); }); g.globalAlpha = 1;
+  },
+};

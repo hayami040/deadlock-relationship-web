@@ -1,0 +1,26 @@
+# 这里列的不放进仓库
+node_modules/
+__pycache__/
+.DS_Store
+# 工具页的打包产物，npm run build 会重新做
+site/platelab.js
+site/platelab.css
+site/bgrender.js
+site/_*
+tools/render/*.bundle.js
+# 只在自己电脑上用的：进度记录、内部说明、旧版本、压缩包
+PROJECT_STATE.md
+docs/*
+!docs/images/
+!docs/glossary.md
+!docs/photos.md
+versions/
+release/
+# 原始素材和游戏原文：版权归 Valve，不成批转载；取回的方法见 README
+references/
+research/raw/
+research/data/
+research/bundles/
+research/pairs/
+research/convo_batches/
+research/art_abilities.json

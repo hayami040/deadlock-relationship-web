@@ -1,0 +1,1240 @@
+[
+ {
+  "id": "gigawatt|kelvin",
+  "a": "gigawatt",
+  "b": "kelvin",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "a>b",
+  "implied": true,
+  "also": "hunt",
+  "branch": null,
+  "title_zh": "没说破的旧账",
+  "tag_ab": "留着亲手杀",
+  "tag_ba": "眼熟的仇家",
+  "story_zh": "柒放话仪式后要来杀开尔文，这会儿反倒护着他：要死也只能死在自己手里。开尔文问他恨什么，他只说守护神会揭晓。开尔文觉得他眼熟，玩家据此怀疑柒就是他失踪的老友埃特里克，官方没有证实。",
+  "view_ab": {
+   "score": -3,
+   "zh": "恨到非亲手杀他不可，还说如今的他只是当年那个人的拙劣仿品"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "骂他是怪物、杀人如麻，却想不通他为什么恨自己，只觉得眼熟"
+  },
+  "quotes": [
+   {
+    "ev": "C:gigawatt|kelvin|02#03",
+    "zh": "是恨。可真要有人杀你，那也得是我。"
+   },
+   {
+    "ev": "C:gigawatt|kelvin|01#01",
+    "zh": "你为什么恨我。"
+   },
+   {
+    "ev": "V:kelvin_kill_gigawatt_02_hero_3d",
+    "zh": "他看着有点眼熟……"
+   }
+  ],
+  "note": "恨意、要亲手杀、早就认识（the man you were）都是明说的；implied 指“为什么恨”和埃特里克的推测。V:gigawatt_ally_kelvin_clutch_heal_02“像从前一样，是吧”也是旧识的旁证，但语气可能是讽刺，没写进正文。两边档案写的 enemy 一致，方向改成单方面。"
+ },
+ {
+  "id": "chrono|gigawatt",
+  "a": "chrono",
+  "b": "gigawatt",
+  "tier": 1,
+  "type": "use",
+  "dir": "a>b",
+  "implied": false,
+  "also": "pact",
+  "branch": null,
+  "title_zh": "安全屋的封口费",
+  "tag_ab": "有把柄的逃犯",
+  "tag_ba": "敲诈我的贼",
+  "story_zh": "悖论拿柒的安全屋位置要挟他，问他肯出什么价封口，柒回了一句：你的命。她给的期限是仪式结束。另一次柒私下问能不能托她办件事，她很好奇，两人约了以后再谈。",
+  "view_ab": {
+   "score": -1,
+   "zh": "承认他名不虚传，也说他疯了，但不怕他，还好奇他想托什么事"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "嫌她们有本事却拿来作秀，反过来拿她的命威胁她，可又想请她办事"
+  },
+  "quotes": [
+   {
+    "ev": "C:gigawatt|chrono|02#01",
+    "zh": "你的安全屋位置不被抖出去，这值多少？"
+   },
+   {
+    "ev": "C:gigawatt|chrono|02#02",
+    "zh": "值你一条命。"
+   },
+   {
+    "ev": "C:gigawatt|chrono|03#04",
+    "zh": "说不好奇那是骗你的。"
+   }
+  ],
+  "note": "两边档案都写 pact，我改成 use：最具体的一件事是她拿安全屋敲他。委托只谈到“以后再说”，内容没说，放进 also。"
+ },
+ {
+  "id": "gigawatt|priest",
+  "a": "gigawatt",
+  "b": "priest",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "杀友之仇",
+  "tag_ab": "梵蒂冈的狗",
+  "tag_ba": "杀我朋友的人",
+  "story_zh": "柒杀过诛邪者的一个朋友。诛邪者当面提起，柒说你还肯跟我合作，那我杀的顶多算个同事。诛邪者这次没拿木桩扎他，只因为有命令在身。",
+  "view_ab": {
+   "score": -2,
+   "zh": "骂他是梵蒂冈的狗，只会听主子的，杀了他朋友也毫无歉意"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "当他是没有灵魂可救的怪物，今天有命令才容他站在自己这边"
+  },
+  "quotes": [
+   {
+    "ev": "C:priest|gigawatt|02#01",
+    "zh": "你杀了我一个朋友。"
+   },
+   {
+    "ev": "C:priest|gigawatt|02#02",
+    "zh": "得了吧，你还肯跟我合作呢，我杀的顶多算你一个同事。"
+   },
+   {
+    "ev": "C:priest|gigawatt|03#04",
+    "zh": "那你得先有个灵魂才行。"
+   }
+  ],
+  "note": "死的朋友是谁、是不是诛邪者同僚，官方没说。"
+ },
+ {
+  "id": "gigawatt|nurse",
+  "a": "gigawatt",
+  "b": "nurse",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "比利时人的死",
+  "tag_ab": "沃尔克的同门",
+  "tag_ba": "同门的凶手",
+  "story_zh": "柒认出亥芮的能力，在永寂黑渊见过，那个比利时人叫埃德蒙·沃尔克，和她是同一位导师教的。柒说不会假惺惺致哀，动手时叫她下去陪朋友。沃尔克多半死在他手里。",
+  "view_ab": {
+   "score": -2,
+   "zh": "认定医生都是想当上帝的小心眼，不信任她，说受够了她这号人"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "冷冷回敬，说他缺的那东西叫职业道德，打倒他后说他罪有应得"
+  },
+  "quotes": [
+   {
+    "ev": "C:nurse|gigawatt|01#04",
+    "zh": "他叫埃德蒙·沃尔克。我们是同一位导师教出来的。"
+   },
+   {
+    "ev": "C:nurse|gigawatt|01#05",
+    "zh": "我就不说节哀来侮辱你了。"
+   },
+   {
+    "ev": "V:gigawatt_kill_nurse_05_hero_3d",
+    "zh": "下地狱去陪你那位朋友吧，亥芮。"
+   }
+  ],
+  "note": "没有台词明说沃尔克是柒杀的，只有“致哀”“陪你朋友”两句加上越狱屠杀的背景，所以 implied。亥芮本人也没有追究，她只是冷。她还说过“真可怜”（kill_gigawatt_02），和“罪有应得”并存。"
+ },
+ {
+  "id": "dynamo|gigawatt",
+  "a": "dynamo",
+  "b": "gigawatt",
+  "tier": 1,
+  "type": "admire",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "星际大门铺路人",
+  "tag_ab": "吓人的崇拜者",
+  "tag_ba": "铺路的前辈",
+  "story_zh": "柒自称是教授的书迷：奇能研究星际大门的成果给他铺了路，没有奇能，他也许成不了今天的柒。奇能听完只剩害怕，却还是忍不住打听他是怎么保住灵魂的，柒答应考虑。",
+  "view_ab": {
+   "score": -1,
+   "zh": "被他崇拜只觉得毛骨悚然，好奇他怎么保住灵魂，但不认两人是同类"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "难得敬重的人，说教授成就了今天的自己，杀他时还说深感荣幸"
+  },
+  "quotes": [
+   {
+    "ev": "C:dynamo|gigawatt|02#03",
+    "zh": "你对星际大门的研究给我铺了路。偶尔自我怀疑的时候，我甚至会想，要是没有你，我还会不会是今天的我。"
+   },
+   {
+    "ev": "C:dynamo|gigawatt|02#04",
+    "zh": "这下我只剩害怕了。"
+   }
+  ],
+  "note": "奇能的分数从档案的 -2 调到 -1：他是怕，不是敌视，还主动请教。柒说“fan of your work”，译作书迷是取崇拜者的意思。"
+ },
+ {
+  "id": "gigawatt|krill",
+  "a": "gigawatt",
+  "b": "krill",
+  "tier": 1,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "仪式后的新隧道",
+  "tag_ab": "替我挖洞的人",
+  "tag_ba": "霸占隧道的人",
+  "story_zh": "柒没打招呼就住进莫克双雄的旧地铁隧道，被问起还说：因为我没问。可 OSIC 还在找他，他又约两人仪式后挖新隧道。两人肯接，价钱要涨，柒说早料到了。",
+  "view_ab": {
+   "score": 0,
+   "zh": "肯出高价请他们挖洞，更看重莫，说克里尔在拖他后腿"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "不满他擅自住进隧道，私下叫他疯子，生意照做但要加价"
+  },
+  "quotes": [
+   {
+    "ev": "C:gigawatt|krill|01#04",
+    "zh": "那是因为我没问。"
+   },
+   {
+    "ev": "C:gigawatt|krill|02#06",
+    "zh": "忙可以帮，但价钱得涨。"
+   },
+   {
+    "ev": "V:gigawatt_kill_krill_01_hero_3d",
+    "zh": "可惜了，克里尔，你们俩我本来还有用。"
+   }
+  ],
+  "note": "两边档案一致。"
+ },
+ {
+  "id": "gigawatt|ratking",
+  "a": "gigawatt",
+  "b": "ratking",
+  "tier": 1,
+  "type": "pact",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "没明说的买卖",
+  "tag_ab": "有用的害虫",
+  "tag_ba": "没付账的罪犯",
+  "story_zh": "鼠王帮过柒的忙，等着他兑现自己那一半，柒保证说话算话，具体是什么交易没人提。鼠王还警告他放雷暴前先打招呼，伤到老鼠，这笔账会记着。",
+  "view_ab": {
+   "score": -1,
+   "zh": "嘴上叫陛下，背地里嫌他是害虫，也不在乎雷暴伤不伤得到小老鼠"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "做了交易但信不过他，嫌他赖在自己的下水道里不上贡"
+  },
+  "quotes": [
+   {
+    "ev": "C:ratking|gigawatt|03#02",
+    "zh": "别谢我，把你答应的那份办了就行。"
+   },
+   {
+    "ev": "C:ratking|gigawatt|03#03",
+    "zh": "我说话算话。"
+   },
+   {
+    "ev": "C:ratking|gigawatt|02#03",
+    "zh": "我在乎。所以你小心点，不然我会记住你没小心。"
+   }
+  ],
+  "note": "方向按“债主>欠债的”写成鼠王>柒：鼠王已经出了力，欠着的是柒。交易内容官方没说，长岛那段对话是另一件事，没有混进来。"
+ },
+ {
+  "id": "bookworm|gigawatt",
+  "a": "bookworm",
+  "b": "gigawatt",
+  "tier": 1,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "关于布莱斯的约",
+  "tag_ab": "知情的怪物",
+  "tag_ba": "布莱斯的姐姐",
+  "story_zh": "佩吉硬着头皮跟柒开口，刚说到自己有个弟弟，柒就叫出了布莱斯的名字。她问他怎么知道，他只说仪式之后来找我。佩吉最怕的，就是弟弟变成柒这样的人。",
+  "view_ab": {
+   "score": -2,
+   "zh": "怕他怕得要命，当他是怪物，可弟弟的线索偏偏在他手里"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "当她是还有用处的书术师，说她的乐观没用，却肯跟她谈布莱斯"
+  },
+  "quotes": [
+   {
+    "ev": "C:bookworm|gigawatt|02#06",
+    "zh": "布莱斯。"
+   },
+   {
+    "ev": "C:bookworm|gigawatt|02#08",
+    "zh": "仪式之后来找我。"
+   },
+   {
+    "ev": "V:bookworm_kill_gigawatt_01_hero_3d",
+    "zh": "我不会让我弟弟落得跟你一样，柒。"
+   }
+  ],
+  "note": "柒的档案把布莱斯写成“哥哥”，错了：佩吉背景故事写的是 little brother，已改成弟弟。一边写 pact 一边写 know，取 pact（约好仪式后见）。柒怎么认识布莱斯没有交代，佩吉那句只说明她害怕，不能当成布莱斯投靠了柒。"
+ },
+ {
+  "id": "chessmaster|gigawatt",
+  "a": "chessmaster",
+  "b": "gigawatt",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "a>b",
+  "implied": false,
+  "also": "rival",
+  "branch": null,
+  "title_zh": "成神路上的变数",
+  "tag_ab": "想成神的狂人",
+  "tag_ba": "爱说教的棋手",
+  "story_zh": "所罗门劝柒别走成神这条路，说他失去的会比想的多，柒不听，还笑他也是帮凶。所罗门反问：我要是牺牲自己的愿望，把你的抵消掉呢？柒赌他不会。",
+  "view_ab": {
+   "score": -2,
+   "zh": "认定他邪恶又危险，有罪要还，就算得到力量也永远不会满足"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "嫌他守着棋盘虚度日子，满嘴幸运饼干里的大道理，赌他不会真牺牲愿望"
+  },
+  "quotes": [
+   {
+    "ev": "C:chessmaster|gigawatt|03#04",
+    "zh": "要是我牺牲自己的愿望来抵消你的，你觉得守护神会怎么做？"
+   },
+   {
+    "ev": "C:chessmaster|gigawatt|03#05",
+    "zh": "你不会的。"
+   }
+  ],
+  "note": "两边档案一个写 rival 一个写 enemy，取 enemy：所罗门说过 That man is evil。他同时说“拦你不是我的事”，所以威胁停在口头，定 tier 2。"
+ },
+ {
+  "id": "gigawatt|necro",
+  "a": "gigawatt",
+  "b": "necro",
+  "tier": 2,
+  "type": "admire",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "别信你的导师",
+  "tag_ab": "被耽误的苗子",
+  "tag_ba": "想跟的狠人",
+  "story_zh": "柒看出格瑞墓有天分，劝她别信自己的巫妖导师，说导师只教想让你学的，拿年轻人去圆自己的梦。她当面顶了回去，私下却服他的本事，还琢磨他收不收实习生。",
+  "view_ab": {
+   "score": 0,
+   "zh": "可惜她的天分，说导师耽误了她，但她是死是活跟自己无关"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "嘴上不服，心里佩服他的力量，还想过去他那里实习"
+  },
+  "quotes": [
+   {
+    "ev": "C:necro|gigawatt|02#03",
+    "zh": "导师只教他们想让你学的东西。他们没胆量，只会借年轻人去挣自己得不到的荣耀。"
+   },
+   {
+    "ev": "V:necro_kill_gigawatt_01_hero_3d",
+    "zh": "不知道他收不收实习生。"
+   }
+  ],
+  "note": "档案写 know，改成 admire：她两句大招队友台词加实习那句都是佩服。实习那句带玩笑成分，佩服的程度别看太重。"
+ },
+ {
+  "id": "bebop|gigawatt",
+  "a": "bebop",
+  "b": "gigawatt",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "离雪莉小姐远点",
+  "tag_ab": "威胁雪莉的人",
+  "tag_ba": "有软肋的机器",
+  "story_zh": "柒说比波普对雪莉小姐的牵挂是弱点，真把他当威胁，会先从她下手。比波普叫他离她远点，一直盯着他。柒反说多亏自己，雪莉小姐才有机会安度余生。",
+  "view_ab": {
+   "score": -2,
+   "zh": "信不过他，盯着他不放，绝不许他靠近雪莉小姐"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "说到底只当他是台机器，还不算威胁，但知道该从哪里下手"
+  },
+  "quotes": [
+   {
+    "ev": "C:bebop|gigawatt|01#03",
+    "zh": "她想必是位可爱的女士。可话说回来，我要是真把你当威胁，就会从她下手来对付你。"
+   },
+   {
+    "ev": "C:bebop|gigawatt|01#04",
+    "zh": "离她远点。"
+   }
+  ],
+  "note": "柒说的是假设（if I considered you a threat），没有真的动过雪莉，所以定 tier 2。“多亏我她才有机会”指什么没说明。"
+ },
+ {
+  "id": "baba|gigawatt",
+  "a": "baba",
+  "b": "gigawatt",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "不可饶恕",
+  "tag_ab": "非拦不可的人",
+  "tag_ba": "碍事的老太婆",
+  "story_zh": "婆婆说柒对那些人做的事不可饶恕，柒说他们想抹掉我的灵魂，我只毁了他们的身体，够大度了。婆婆认定自己得拦住他，柒反过来吓唬她：露了真本事，当局迟早来管你。",
+  "view_ab": {
+   "score": -2,
+   "zh": "说他罪无可恕，非拦下他不可，叫他滚出自己的城市"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "嫌她是个老太婆，觉得杀了她等于替这座城市做好事"
+  },
+  "quotes": [
+   {
+    "ev": "C:baba|gigawatt|01#01",
+    "zh": "你对那些人做的事，不可饶恕。"
+   },
+   {
+    "ev": "C:baba|gigawatt|01#02",
+    "zh": "得了。他们想抹掉我的灵魂，我不过毁了他们的身体。真要说，我够大度了。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "doorman|gigawatt",
+  "a": "doorman",
+  "b": "gigawatt",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "互相看得透",
+  "tag_ab": "学不乖的狂徒",
+  "tag_ba": "休假中的天灾",
+  "story_zh": "柒清楚门侍不是凡人，说他休假爱干什么与自己无关，不怕他，只是不想惹一股爱发脾气的自然之力、赔上仪式。门侍也看得透柒：野心已经害死过你一次，怎么还不长记性。",
+  "view_ab": {
+   "score": 0,
+   "zh": "笑他离想当的神还差得远，又爱看他大开杀戒，祝他的代价值得"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "知道他的来头，不愿招惹，想挖出他的秘密，还挺喜欢他"
+  },
+  "quotes": [
+   {
+    "ev": "C:doorman|gigawatt|01#04",
+    "zh": "我不怕你。只是犯不着惹一股脱缰的自然之力闹脾气，赔上我的仪式。"
+   },
+   {
+    "ev": "V:doorman_power4_on_gigawatt_short_ability_3d",
+    "zh": "柒，你的野心已经害死过你一次，怎么还没学乖？"
+   }
+  ],
+  "note": "三段对话都只剩柒的一半，门侍那边用单句台词补。门侍从 -1 调到 0：他又嘲笑又叫好。柒从 0 调到 +1：有 Oh I like him。两人以前见没见过不知道。"
+ },
+ {
+  "id": "dynamo|kelvin",
+  "a": "dynamo",
+  "b": "kelvin",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": "admire",
+  "branch": null,
+  "title_zh": "一起赢回人生",
+  "tag_ab": "死过的老朋友",
+  "tag_ba": "没带上的老友",
+  "story_zh": "两人是老朋友，上次见面还是在黑堡，后来开尔文就死在了北极。重逢后开尔文先问玛拉好不好，还后悔远征没带上奇能。一个想找回身体，一个想弄清死因，约好今天一起赢。",
+  "view_ab": {
+   "score": 2,
+   "zh": "见他回来很高兴，爱看他的书，偶尔会把他叫成凯文"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "信得过的老朋友，记挂玛拉和他们的结婚纪念日，信他能赢回身体"
+  },
+  "quotes": [
+   {
+    "ev": "C:dynamo|kelvin|02#01",
+    "zh": "这故事都不用编：两个搞科学的，拼了命要夺回自己的人生。"
+   },
+   {
+    "ev": "C:dynamo|kelvin|01#02",
+    "zh": "嗯，毕竟你一直忙着当死人。"
+   },
+   {
+    "ev": "V:kelvin_ally_dynamo_clutch_heal_03_hero_3d",
+    "zh": "真希望远征的时候有你在……"
+   }
+  ],
+  "note": "奇能的分数从 +3 降到 +2，和开尔文一致：是老友，没到家人那一步。“上次见面在黑堡、之后死掉”来自 01#01 和 #02。"
+ },
+ {
+  "id": "chrono|kelvin",
+  "a": "chrono",
+  "b": "kelvin",
+  "tier": 1,
+  "type": "hunt",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "早晚偷到你家",
+  "tag_ab": "值得偷的名人",
+  "tag_ba": "惦记我家的贼",
+  "story_zh": "悖论组织本来就打算趁仪式去偷开尔文家，她说同事可能已经进去过了，还叫他别恼，能被悖论偷是荣幸。开尔文说她的天赋全浪费在小偷小摸上，她回他：探险家不过是专偷死人的贼。",
+  "view_ab": {
+   "score": 0,
+   "zh": "说组织很敬重他，又嫌他假正经，认准他是逗着玩的新对象"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "怀疑家里已经被偷过，嫌她有天赋不用在正道"
+  },
+  "quotes": [
+   {
+    "ev": "C:kelvin|chrono|01#03",
+    "zh": "谁知道呢。我们肯定是打算趁仪式去偷你的，不过我同事说不定已经闯进你家了，也说不定还没。"
+   },
+   {
+    "ev": "C:kelvin|chrono|03#03",
+    "zh": "探险家不过是专偷死人的贼。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "kelvin|krill",
+  "a": "kelvin",
+  "b": "krill",
+  "tier": 1,
+  "type": "admire",
+  "dir": "b>a",
+  "implied": false,
+  "also": "know",
+  "branch": null,
+  "title_zh": "书迷兼销赃人",
+  "tag_ab": "销赃的书迷",
+  "tag_ba": "崇拜的探险家",
+  "story_zh": "克里尔爱读开尔文的探险故事，自己也写东西，想请他看看书稿，开尔文说仪式后再聊。他也坦白：伊克斯亚远征被偷的那些文物，有不少是经他的手运走的。开尔文听了也没翻脸。",
+  "view_ab": {
+   "score": 1,
+   "zh": "羡慕莫和克里尔的交情，得知赃物是他们运的也没翻脸"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "说他的探险故事激励人、扣人心弦，盼他看看自己的书稿"
+  },
+  "quotes": [
+   {
+    "ev": "C:kelvin|krill|01#01",
+    "zh": "您那些历险，读来真叫人振奋，开尔文。"
+   },
+   {
+    "ev": "C:kelvin|krill|03#01",
+    "zh": "其实您那趟伊克斯亚远征的东西，有不少是我经手运走的。"
+   },
+   {
+    "ev": "C:kelvin|krill|03#02",
+    "zh": "被偷的那些？"
+   }
+  ],
+  "note": "档案两边都写 know，改成 admire 加 also know：书迷这层更能说明问题，销赃写进标题和故事。莫克说的 moved 是转运赃物，没说是他们偷的。"
+ },
+ {
+  "id": "baba|kelvin",
+  "a": "baba",
+  "b": "kelvin",
+  "tier": 2,
+  "type": "hunt",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "你不是开尔文",
+  "tag_ab": "冒牌的开尔文",
+  "tag_ba": "起疑的老太太",
+  "story_zh": "婆婆问开尔文，他笔下写过那么多的埃特里克后来怎么样了，他答不上来，拿仪式要开始岔开。她干脆挑明：音符你都有，就是没有音乐，我看你不是开尔文。他说她疯了。",
+  "view_ab": {
+   "score": -1,
+   "zh": "觉得他从前是好人，如今这个壳子里装的未必是开尔文"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "被她训得赶紧道歉，听她说自己不是开尔文，就回她疯了"
+  },
+  "quotes": [
+   {
+    "ev": "C:baba|kelvin|03#03",
+    "zh": "音符你都有，就是没有音乐……"
+   },
+   {
+    "ev": "C:baba|kelvin|03#05",
+    "zh": "我看你不是开尔文。"
+   },
+   {
+    "ev": "C:baba|kelvin|02#03",
+    "zh": "你是不知道，还是不想知道？"
+   }
+  ],
+  "note": "档案写 know，改成 hunt（调查那一层，I am onto you）。他是不是原来的开尔文官方没有答案，正文只写婆婆的说法。两人仪式前没有见过的证据，她只是读过他写的东西。"
+ },
+ {
+  "id": "kelvin|tengu",
+  "a": "kelvin",
+  "b": "tengu",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "见见小书迷",
+  "tag_ab": "想拉进队的人",
+  "tag_ba": "弟弟的偶像",
+  "story_zh": "青藤不好意思地开口：仪式完了，能不能陪我弟弟聊聊，他特别爱看你的探险故事。开尔文一口答应。他也想拉她进远征队，她舍不得离开阿若悠一家那么久，他说改主意了就告诉他。",
+  "view_ab": {
+   "score": 2,
+   "zh": "想拉她进远征队，说宁愿和她并肩也不想跟她打"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "客气地叫他先生，敢托他陪弟弟聊天，喜欢他的大衣"
+  },
+  "quotes": [
+   {
+    "ev": "C:tengu|kelvin|02#03",
+    "zh": "我知道这会儿开口有点尴尬，不过等这事完了，您愿不愿意跟我弟弟聊聊？他可喜欢您的探险故事了。"
+   },
+   {
+    "ev": "C:tengu|kelvin|02#04",
+    "zh": "当然可以，青藤。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "kelvin|viscous",
+  "a": "kelvin",
+  "b": "viscous",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "深海向导之约",
+  "tag_ab": "深海向导",
+  "tag_ba": "新交的朋友",
+  "story_zh": "魔液问开尔文去过深海没有，要是去，能不能让自己当向导，开尔文说是我的荣幸，魔液高兴得宣布交到朋友了。开尔文也跟他坦白，不知道自己还算不算自己。",
+  "view_ab": {
+   "score": 2,
+   "zh": "认下这个朋友，也肯跟他说自己最怕的事"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "说他人好，喜欢他的大衣，就是不认冰穹能比立方强"
+  },
+  "quotes": [
+   {
+    "ev": "C:kelvin|viscous|01#05",
+    "zh": "我交到朋友了！"
+   },
+   {
+    "ev": "C:kelvin|viscous|03#04",
+    "zh": "是另一种迷糊。我不知道自己今天为什么还站着、怎么会这样、能撑多久，甚至不知道我还是不是我。"
+   }
+  ],
+  "note": "魔液的分数从 +3 降到 +2：刚认的朋友。"
+ },
+ {
+  "id": "artist|kelvin",
+  "a": "artist",
+  "b": "kelvin",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "下一本书的封面",
+  "tag_ab": "请我画的作家",
+  "tag_ba": "封面画师",
+  "story_zh": "开尔文打算活下来就写一本书，把今天的事记下来，请阿紫画封面：谁能比亲身经历的人更合适？她说很荣幸。他也劝过她别老跟世界赌气，她不领情，他马上收回。",
+  "view_ab": {
+   "score": 1,
+   "zh": "嫌他爱给建议，可一听要给他的书画封面，说荣幸得很"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "劝她别记仇，她不爱听就收回，认准她画得了这本书"
+  },
+  "quotes": [
+   {
+    "ev": "C:artist|kelvin|03#05",
+    "zh": "谁能比亲身经历过的人更适合画它呢？"
+   },
+   {
+    "ev": "C:artist|kelvin|03#06",
+    "zh": "我很荣幸。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "bookworm|kelvin",
+  "a": "bookworm",
+  "b": "kelvin",
+  "tier": 2,
+  "type": "admire",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "尴尬的签售会",
+  "tag_ab": "签售会的偶像",
+  "tag_ba": "熟人家的女儿",
+  "story_zh": "佩吉是开尔文的书迷。哪怕他刚刚想杀自己，她也说开尔文棒极了，只愁下次签售会见面有点尴尬。开尔文认识她父母，惦记他们过得好不好，还问她带没带自己写的书。",
+  "view_ab": {
+   "score": 2,
+   "zh": "说别见你的偶像，可就算他想杀自己，他还是很棒"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "问候她父母，把她当熟人，盼着明天能做盟友"
+  },
+  "quotes": [
+   {
+    "ev": "V:bookworm_kill_kelvin_01_hero_3d",
+    "zh": "都说别去见自己的偶像，而且他还想杀我，可我不管，开尔文就是棒。"
+   },
+   {
+    "ev": "C:bookworm|kelvin|03#01",
+    "zh": "希望你父母都好，佩吉。"
+   }
+  ],
+  "note": "三段对话里佩吉的话都缺，“认识她父母”只凭一句问候。开尔文没说和她家有多熟，别再往下推。书迷这层是 stated，佩吉的档案写成 implied，已改。"
+ },
+ {
+  "id": "frank|kelvin",
+  "a": "frank",
+  "b": "kelvin",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "活死人抱团",
+  "tag_ab": "穿大衣的死人",
+  "tag_ba": "阴郁的同类",
+  "story_zh": "两具会走路的尸体凑到一起。开尔文劝维克多别浪费这条命，去旅行、写本书、谈场恋爱，维克多说不听一个在纽约穿派克大衣的人的建议。真打起来，两人都惋惜死人没能抱团。",
+  "view_ab": {
+   "score": 1,
+   "zh": "嫌他太乐观，建议懒得听，但认他是同类，受了帮忙会道谢"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "叫他忧郁的朋友，想帮他撑住，也祝他找到想找的答案"
+  },
+  "quotes": [
+   {
+    "ev": "C:frank|kelvin|01#05",
+    "zh": "朋友，我们白得了一条不该有的命。别浪费，去旅行，写本书，谈场恋爱。"
+   },
+   {
+    "ev": "C:frank|kelvin|01#06",
+    "zh": "我不会听一个在纽约穿派克大衣的人的建议。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "kelvin|punkgoat",
+  "a": "kelvin",
+  "b": "punkgoat",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "唯一的幸存者",
+  "tag_ab": "小个子火药桶",
+  "tag_ba": "害死队员的人",
+  "story_zh": "比利看不惯带队的人是唯一的幸存者，说开尔文嘴上肯拿一切换，却不会求守护神拿自己换队员。他还说你比柒更糟：柒杀的是挡路的人，你害死的是信你的人。",
+  "view_ab": {
+   "score": -1,
+   "zh": "被他骂得委屈，觉得他小小个子装了太多怒气"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "当他是装清高的混蛋，宁可信知道自己是混蛋的柒，也不信他"
+  },
+  "quotes": [
+   {
+    "ev": "C:punkgoat|kelvin|01#03",
+    "zh": "是吗？我怎么觉得你可没求守护神拿你的命去换他们的。"
+   },
+   {
+    "ev": "C:punkgoat|kelvin|03#04",
+    "zh": "柒杀的是挡他路的人。你害死的是信你的人……所以没错，知道自己是混蛋的混蛋，我比不知道的那个信得多。"
+   }
+  ],
+  "note": "开尔文没有害死队员的实证，只有比利的说法；他只说愿意付出一切改变这件事，标签写的是比利眼里的他。"
+ },
+ {
+  "id": "dynamo|tengu",
+  "a": "dynamo",
+  "b": "tengu",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "为了索菲亚",
+  "tag_ab": "学生的姐姐",
+  "tag_ba": "妹妹的教授",
+  "story_zh": "索菲亚是奇能的好学生，最近上课老打瞌睡，说是打工班次太长。奇能把这事告诉青藤，青藤才知道妹妹有份工作，答应去谈。奇能还说，她要找正经工作，可以给她当推荐人。",
+  "view_ab": {
+   "score": 2,
+   "zh": "看重她是索菲亚的姐姐，保证不因她影响索菲亚的成绩"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "听妹妹夸过他，信他是最好的教授，打了他还怕连累妹妹"
+  },
+  "quotes": [
+   {
+    "ev": "C:dynamo|tengu|02#04",
+    "zh": "我都不知道索菲亚有工作。"
+   },
+   {
+    "ev": "C:dynamo|tengu|02#05",
+    "zh": "你要是能找她谈谈，肯定大有好处。"
+   },
+   {
+    "ev": "V:tengu_kill_dynamo_04_hero_3d",
+    "zh": "教授，求您别拿这事去为难索菲……"
+   }
+  ],
+  "note": "索菲亚在哪打工，奇能没说；他不知道是灵魅的场子，这段对话里不能写成他已经知情。"
+ },
+ {
+  "id": "dynamo|mirage",
+  "a": "dynamo",
+  "b": "mirage",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "参观哥伦比亚",
+  "tag_ab": "想请教的镇尼",
+  "tag_ba": "好心的教授",
+  "story_zh": "蜃景请奇能带自己和那沙拉参观哥伦比亚，奇能说乐意之至。奇能早就想跟镇尼聊聊，两人还都喜欢纽约的图书馆，蜃景想不起“混蛋”这个词，也是他帮着想出来的。",
+  "view_ab": {
+   "score": 1,
+   "zh": "早想和镇尼聊聊，觉得他们很有意思，乐意带他逛学校"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "觉得他人很善良，打倒他时说你妻子会为你哀悼"
+  },
+  "quotes": [
+   {
+    "ev": "C:dynamo|mirage|02#01",
+    "zh": "教授，您愿意带那沙拉和我参观哥伦比亚吗？"
+   },
+   {
+    "ev": "C:dynamo|mirage|02#02",
+    "zh": "乐意之至。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "dynamo|frank",
+  "a": "dynamo",
+  "b": "frank",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "尸体从哪来",
+  "tag_ab": "追查尸源的人",
+  "tag_ba": "帮忙打听的人",
+  "story_zh": "维克多得知奇能在哥伦比亚教书，追问医学院的尸体是从哪来的。奇能先愣了一下，随后答应：要是咱们活过仪式，我很乐意去问问。两人并肩时也合得来，他劝维克多别拿身体硬拼。",
+  "view_ab": {
+   "score": 1,
+   "zh": "看他是个受折磨的人，抱歉帮不上忙，答应活下来就去打听"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "觉得和这位教授会处得来，被他救了就认欠他一次"
+  },
+  "quotes": [
+   {
+    "ev": "C:frank|dynamo|02#05",
+    "zh": "他们的尸体是从哪来的？"
+   },
+   {
+    "ev": "C:frank|dynamo|02#08",
+    "zh": "说来我还真没打听过。不过要是咱们能活过仪式，我很乐意去问问。"
+   }
+  ],
+  "note": "维克多那边的档案把它记成 ally，只是单方承诺，改成 pact。"
+ },
+ {
+  "id": "chrono|dynamo",
+  "a": "chrono",
+  "b": "dynamo",
+  "tier": 2,
+  "type": "admire",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "下一场留个位",
+  "tag_ab": "懂行的观众",
+  "tag_ba": "快闪展的主人",
+  "story_zh": "奇能对悖论组织着迷，带玛拉看过上一场快闪展，说看得大开眼界。悖论答应下次一定让他进场。他也直接问过她为什么老偷东西，她反问你怎么还在读书，读得还不够多吗。",
+  "view_ab": {
+   "score": 1,
+   "zh": "乐意给这位识货的教授留位子，但时间操控的秘密不白送"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "着迷于她们的组织，迫不及待想看下一场，只是不懂她为什么总偷"
+  },
+  "quotes": [
+   {
+    "ev": "C:dynamo|chrono|02#03",
+    "zh": "上次的快闪展我带玛拉去了，真是叫人大开眼界。"
+   },
+   {
+    "ev": "C:dynamo|chrono|02#04",
+    "zh": "我想你会喜欢我们下一场，我保证让你进场。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "dynamo|viscous",
+  "a": "dynamo",
+  "b": "viscous",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "别捅我的脸",
+  "tag_ab": "想研究的黏液",
+  "tag_ba": "好奇的教授",
+  "story_zh": "奇能说仪式后想跟魔液“掏掏脑子”，魔液求他别捅自己的脸，弄明白是提问之后才说好。奇能也向他打听恶魔的事，魔液警告：恶魔迟早会厌倦深海，上岸来找你们。",
+  "view_ab": {
+   "score": 1,
+   "zh": "觉得他是个迷人的生物，约好仪式后好好问他一堆问题"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "同情他身体被毁，觉得他像是个快乐的人，答应陪他聊"
+  },
+  "quotes": [
+   {
+    "ev": "C:dynamo|viscous|01#03",
+    "zh": "等仪式结束，我很想跟你掏掏脑子。"
+   },
+   {
+    "ev": "C:dynamo|viscous|01#04",
+    "zh": "请别捅我的脸。"
+   }
+  ],
+  "note": "原文 pick your brain 是双关，直译“掏脑子”保住这个梗。魔液的分数从 +2 调到 +1。"
+ },
+ {
+  "id": "bookworm|dynamo",
+  "a": "bookworm",
+  "b": "dynamo",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "图书馆的熟脸",
+  "tag_ab": "有礼貌的教授",
+  "tag_ba": "讲故事的姑娘",
+  "story_zh": "佩吉在图书馆见过奇能，印象里他总是很有礼貌。奇能觉得她是个正派姑娘，庆幸搭档不是杀人狂，也夸她用天赋让孩子们见识故事的力量。真把她打倒，他说自己明天会难受得要命。",
+  "view_ab": {
+   "score": 1,
+   "zh": "印象里他在图书馆总很有礼貌，觉得他会原谅自己"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "觉得她正派又有前途，欣赏她给孩子讲故事"
+  },
+  "quotes": [
+   {
+    "ev": "V:bookworm_kill_dynamo_03_hero_3d",
+    "zh": "他在图书馆总是那么有礼貌。"
+   },
+   {
+    "ev": "C:bookworm|dynamo|03#01",
+    "zh": "你用自己的天赋让孩子们看到故事的力量，我觉得这很了不起。"
+   }
+  ],
+  "note": "对话里佩吉的话都缺。图书馆那句是她亲口说的，算 stated，奇能档案写成 implied。奇能那段“隐居处”像黑堡，没点名，没写进正文。"
+ },
+ {
+  "id": "dynamo|krill",
+  "a": "dynamo",
+  "b": "krill",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "陶艺课和珍本书",
+  "tag_ab": "找珍本的门路",
+  "tag_ba": "陶艺课的门路",
+  "story_zh": "莫想旁听陶艺课，奇能本来说没门路，听说他们打算威胁招生办，立刻改口说能找人问问。奇能也托他们给玛拉找一本买得起的珍本书当结婚纪念日礼物，克里尔一口答应去物色。",
+  "view_ab": {
+   "score": 1,
+   "zh": "肯把纪念日礼物托给他们，也怕他们真去威胁招生办"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "谢他让莫高兴了一天，乐意按教师工资给他找书"
+  },
+  "quotes": [
+   {
+    "ev": "C:dynamo|krill|01#05",
+    "zh": "唉，那就只好按原计划来，去威胁招生办的人了。"
+   },
+   {
+    "ev": "C:dynamo|krill|01#06",
+    "zh": "哎，我想起来了，还真有个人能去问问。"
+   },
+   {
+    "ev": "C:dynamo|krill|03#08",
+    "zh": "那是有点难办，不过这活我乐意接。我去找几本给你挑。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "dynamo|wraith",
+  "a": "dynamo",
+  "b": "wraith",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "别打学生的主意",
+  "tag_ab": "赚学生钱的人",
+  "tag_ba": "护学生的老爸",
+  "story_zh": "奇能听见有个学生说自己常去灵魅的场子，当面警告她：年轻人脑子还没长全，你要是占他们便宜，我会当成私事来算。灵魅回他一句，好的老爸。联手时她倒肯替他补枪。",
+  "view_ab": {
+   "score": -1,
+   "zh": "警告她小心行事，真杀了她也要说一句离我的学生远点"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "嫌他爱管教，打趣叫他老爸，搭手时说有我罩着"
+  },
+  "quotes": [
+   {
+    "ev": "C:dynamo|wraith|01#03",
+    "zh": "是啊，可他们脑子还没长全。要是让我发现你占这个便宜，我就当你是冲我来的。"
+   },
+   {
+    "ev": "C:dynamo|wraith|01#04",
+    "zh": "好的，老爸。"
+   }
+  ],
+  "note": "奇能的档案写 scorn，这里没有对应类型，写 enemy 又过重，两人还能搭手，取 know。他没点名是哪个学生，和索菲亚的打工没有台词相连，别连线。"
+ },
+ {
+  "id": "chrono|nurse",
+  "a": "chrono",
+  "b": "nurse",
+  "tier": 2,
+  "type": "rival",
+  "dir": "both",
+  "implied": false,
+  "also": "hunt",
+  "branch": null,
+  "title_zh": "皮包和蘑菇",
+  "tag_ab": "看紧包的护士",
+  "tag_ba": "霸着药的小偷",
+  "story_zh": "悖论越不让看越想偷亥芮的包，亥芮说想发疯就随你。反过来她听说悖论有一朵拉撒路蘑菇，叫她交出来：你们要锁进玻璃柜，我要拿去救人。悖论说这事不归她做主，被骂没骨气。",
+  "view_ab": {
+   "score": -1,
+   "zh": "迟早要偷到她的包，说她问诊的态度该改改"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "嫌她是个小偷，有本事不拿去做点有用的事"
+  },
+  "quotes": [
+   {
+    "ev": "C:nurse|chrono|01#05",
+    "zh": "打算？女士，我就是要偷。"
+   },
+   {
+    "ev": "C:nurse|chrono|03#05",
+    "zh": "因为你们想把它锁在玻璃柜里，而我想拿它救人。"
+   }
+  ],
+  "note": "互相惦记对方的东西，也有 hunt 的意思，用 also 记一下。"
+ },
+ {
+  "id": "nurse|punkgoat",
+  "a": "nurse",
+  "b": "punkgoat",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "互不关心的搭档",
+  "tag_ab": "管用的刺头",
+  "tag_ba": "说实话的护士",
+  "story_zh": "亥芮明说：我不关心你，也不会装作关心，但也不会装作你没用，要不要合作？比利吃这一套，答应了。他不信医生，说他们都是混蛋，她回说你倒想独占这个名头。",
+  "view_ab": {
+   "score": 0,
+   "zh": "不关心他，也不装，只要他肯砸烂敌人的脑袋就行"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "不信医生，嫌她瘆人，但认她把话说得明白"
+  },
+  "quotes": [
+   {
+    "ev": "C:nurse|punkgoat|03#05",
+    "zh": "比利，我不关心你，也不会装作关心你。但我也不会装作你没用，装作我们不能互相帮着活过仪式。合作还是不合作？"
+   },
+   {
+    "ev": "C:nurse|punkgoat|03#06",
+    "zh": "行，亥芮，我干了。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "baba|nurse",
+  "a": "baba",
+  "b": "nurse",
+  "tier": 3,
+  "type": "know",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "哄不动的老太太",
+  "tag_ab": "像米尔德丽德",
+  "tag_ba": "老巫婆",
+  "story_zh": "基本是斗嘴：亥芮拿哄老人的口气要给她棒棒糖，婆婆叫她闭嘴，嫌她像米尔德丽德，还让她把包拿远点。亥芮叹她成了这副样子，像知道她的从前，但只有一句，撑不起一条线。",
+  "view_ab": {
+   "score": -1,
+   "zh": "受不了她哄小孩的口气，叫她待在病房里、把包拿远点"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "把她当老巫婆逗，又叹她如今成了这副样子"
+  },
+  "quotes": [
+   {
+    "ev": "C:baba|nurse|01#05",
+    "zh": "可我还没来得及给你一根棒棒糖呢。"
+   },
+   {
+    "ev": "V:baba_kill_nurse_05_hero_3d",
+    "zh": "苏荷女巫团向你问好。"
+   }
+  ],
+  "note": "两边档案都给了权重 3、implied，我降到 tier 3：只有“It is a shame what she has become”一句暗示旧识，不足以画线。婆婆那句“第一次召唤守护神？”暗示她知道更早的召唤，可和亥芮无关。"
+ },
+ {
+  "id": "nurse|viscous",
+  "a": "nurse",
+  "b": "viscous",
+  "tier": 2,
+  "type": "admire",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "立方的疗效",
+  "tag_ab": "想收的实习生",
+  "tag_ba": "不友善的护士",
+  "story_zh": "亥芮被魔液的立方罩过一次就上了心，说他必须来当她的实习生，还要研究立方的疗效，打倒他时也叫他完事后来找自己。魔液只坚持一点：立方就是比人类的医术强。",
+  "view_ab": {
+   "score": 1,
+   "zh": "被立方的疗效吸引，想收他当实习生，说这团黏液没恶意，只是笨手笨脚"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "分不清她是真护士还是去化装舞会，嫌陆地上的护士不太友善"
+  },
+  "quotes": [
+   {
+    "ev": "V:nurse_ally_viscous_clutch_cube_01_hero_3d",
+    "zh": "魔液，你必须来当我的实习生……"
+   },
+   {
+    "ev": "V:viscous_kill_nurse_02_hero_3d",
+    "zh": "人类的医术不错，但那不是立方。"
+   }
+  ],
+  "note": "档案写 use、implied，改成 admire、stated：她只想收他和研究立方，没有利用他的台词。亥芮的分数从 +2 调到 +1。对话里亥芮的话都缺。"
+ }
+]

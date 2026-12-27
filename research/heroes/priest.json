@@ -1,0 +1,1270 @@
+{
+ "code": "priest",
+ "real_name": {
+  "en": "Quinn Rourke",
+  "zh": "奎因·罗克",
+  "ev": [
+   "V:patron_female_ally_priest_start_02_announcer",
+   "V:astro_kill_priest_03_hero_3d",
+   "C:priest|chrono|01#02",
+   "C:priest|ghost|01#01"
+  ]
+ },
+ "identity_zh": "梵蒂冈派来纽约除魔的圣本笃诛邪者",
+ "life": [
+  {
+   "zh": "他是天主教神父，但不带教区。",
+   "ev": [
+    "C:priest|tengu|01#05",
+    "C:priest|tengu|01#06",
+    "C:priest|inferno|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "诛邪者只能由另一位诛邪者挑中，选拔手续类似封圣，而且每次总得有人死。",
+   "ev": [
+    "C:priest|tengu|03#02",
+    "C:priest|tengu|03#04",
+    "C:priest|tengu|03#05",
+    "C:priest|tengu|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他立过诛邪者之誓，说自己的命不归自己，归职责。",
+   "ev": [
+    "V:priest_select_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "在世的诛邪者不到24人，他是其中之一，自称“圣本笃之剑”。",
+   "ev": [
+    "V:priest_select_07_hero_3d",
+    "V:priest_select_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "同门里他最特别：心够硬，为了大局付得起可怕的代价。",
+   "ev": [
+    "L:priest::A man whose hardened heart has allowed him to pay terrible prices"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他失手过，那次的事没有细说，只拿来劝哈雷黛别被自责吞掉。",
+   "ev": [
+    "C:priest|astro|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "以前和卡厉可合作过，合作得不错，后来认定她成了怪物。",
+   "ev": [
+    "C:priest|nano|02#03",
+    "C:priest|nano|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "很久以前就见过盖斯特夫人。她说他老了，他说她一点没变。",
+   "ev": [
+    "C:priest|ghost|01#01",
+    "C:priest|ghost|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "和亚伯兰办过一桩案子，在一栋褐石老宅里做了狠事。他说救了人，亚伯兰说本来能救更多。",
+   "ev": [
+    "C:priest|atlas|03#04",
+    "C:priest|atlas|03#05",
+    "C:priest|atlas|03#06",
+    "C:priest|atlas|03#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "那栋老宅大概就在纽约，亚伯兰骂他还有脸回“我的城市”。",
+   "ev": [
+    "V:atlas_kill_priest_01_hero_3d",
+    "C:priest|atlas|03#01",
+    "C:priest|atlas|03#06"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "这次又被派到纽约，所以至少是第二次来。",
+   "ev": [
+    "L:priest::he has once again been dispatched to New York"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "脸上有烧伤，怎么来的没交代。",
+   "ev": [
+    "V:artist_portrait_priest_01_ability_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "在褐石老宅里做了决定，有人因此没救回来。他说这笔账由他一个人背。",
+   "ev": [
+    "C:priest|atlas|03#04",
+    "C:priest|atlas|03#05",
+    "C:priest|atlas|03#06"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "承认有无辜的人死在自己手上，只辩称不是为了钱。",
+   "ev": [
+    "C:priest|nano|01#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "认为附带伤亡可以接受，事后也说“再大的代价都不算高”。",
+   "ev": [
+    "V:priest_upgrade_power1_05_hero_3d",
+    "V:priest_ping_post_game_02_ping_2d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "上场前做过诛邪者狩猎前的“屠夫仪式”（Carnifex Rite）。",
+   "ev": [
+    "C:priest|viscous|02#02",
+    "C:priest|viscous|02#04",
+    "V:priest_unselect_07_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "上场前陪哈雷黛祷告，听青藤忏悔，还替比波普为雪莉小姐念了一段杀气腾腾的祷词。",
+   "ev": [
+    "C:priest|astro|03#01",
+    "C:priest|tengu|02#01",
+    "C:priest|bebop|02#01",
+    "C:priest|bebop|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "宣布仪式一结束就去用木桩钉穿孤猎的心脏。",
+   "ev": [
+    "C:drifter|priest|01#01",
+    "C:drifter|priest|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "说事后要砍掉盖斯特夫人那条寄着守誓者的胳膊。",
+   "ev": [
+    "C:priest|ghost|02#01",
+    "V:priest_kill_ghost_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "向悖论讨还从诛邪者那里偷走的东西，被拒绝。",
+   "ev": [
+    "C:priest|chrono|01#03",
+    "C:priest|chrono|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "伸手向亚伯兰要宝书，向格瑞墓要巫妖手，两边都不给。",
+   "ev": [
+    "C:priest|atlas|01#01",
+    "V:priest_kill_atlas_05_hero_3d",
+    "C:necro|priest|01#03",
+    "C:necro|priest|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "盯上了巴隆妮斯酒店，打算回去和同门商量怎么处理。",
+   "ev": [
+    "C:priest|doorman|02#02",
+    "V:priest_kill_doorman_02_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "梵蒂冈派他来对付在纽约作乱的邪恶，没说要许什么愿。两边使者都承认他本来不和自家一条心，只劝他先联手除掉另一位守护神。看来守护神才是他的猎物。",
+  "ev": [
+   "V:priest_select_03_hero_3d",
+   "V:priest_ping_pre_game_04_ping_2d",
+   "V:patron_female_ally_priest_start_03_announcer",
+   "V:patron_male_ally_priest_start_03_announcer",
+   "V:patron_female_ally_priest_start_05_announcer"
+  ],
+  "certainty": "implied"
+ },
+ "personality": {
+  "zh": "怒气重、手段狠，清楚自己手上不干净。对孩子和受过伤的人倒温和，爱喝威士忌。",
+  "ev": [
+   "V:priest_select_01_hero_3d",
+   "C:priest|hornet|01#06",
+   "C:familiar|priest|01#03",
+   "C:werewolf|priest|03#01",
+   "C:werewolf|priest|03#02"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "venators",
+   "role_zh": "诛邪者，人称“圣本笃之剑”",
+   "status": "member",
+   "ev": [
+    "V:priest_select_05_hero_3d",
+    "V:priest_select_04_hero_3d",
+    "L:priest::The Venators of St. Benedict are a Vatican-sanctioned order"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "drifter",
+   "score": -3,
+   "weight": 5,
+   "zh": "最想杀的人。说自己活在世上就是为了杀孤猎这种东西，约好仪式后动手，下地狱都嫌便宜他。",
+   "ev": [
+    "C:drifter|priest|01#01",
+    "C:drifter|priest|03#06",
+    "V:priest_kill_drifter_02_hero_3d",
+    "V:priest_kill_drifter_04_hero_3d",
+    "V:priest_kill_drifter_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": 1,
+   "weight": 4,
+   "zh": "当他是好人，也体谅他下不了狠手，说最后一战能和他并肩很高兴。但认定宝书邪恶，应该交出来。",
+   "ev": [
+    "C:priest|atlas|03#06",
+    "C:priest|atlas|03#08",
+    "C:priest|atlas|01#01",
+    "V:priest_kill_atlas_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 2,
+   "weight": 4,
+   "zh": "直呼他“卫斯理”，敬重他，担心他盯着深渊走不出来，会为他的家人祷告。",
+   "ev": [
+    "C:priest|orion|01#05",
+    "C:priest|orion|02#04",
+    "C:priest|orion|02#06",
+    "V:priest_kill_orion_02_hero_3d",
+    "V:priest_ally_orion_missile_stops_ult_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -2,
+   "weight": 4,
+   "zh": "认定她作恶，还说她靠行贿躲过了猎杀。她笑他恨这次不是派来杀她的，他没否认。事后要砍她的胳膊。",
+   "ev": [
+    "C:priest|ghost|01#03",
+    "C:priest|ghost|01#04",
+    "C:priest|ghost|01#06",
+    "C:priest|ghost|02#01",
+    "V:priest_kill_ghost_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -2,
+   "weight": 4,
+   "zh": "以前合作得不错，现在当她是为钱杀人的怪物，说价钱合适她连自己的猫都会杀。",
+   "ev": [
+    "C:priest|nano|01#06",
+    "C:priest|nano|01#08",
+    "C:priest|nano|02#04",
+    "C:priest|nano|03#03",
+    "V:priest_kill_nano_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -2,
+   "weight": 4,
+   "zh": "要她交还偷走的东西，骂悖论组织是贼窝。说杀了她，同门会请他喝酒。",
+   "ev": [
+    "C:priest|chrono|01#03",
+    "C:priest|chrono|02#03",
+    "V:priest_kill_chrono_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": -2,
+   "weight": 4,
+   "zh": "知道他干过什么，觉得他早该死，不信他真能改好，等着他露馅。看他打架时又有点懂灰爪为什么选他。",
+   "ev": [
+    "C:priest|shiv|02#01",
+    "C:priest|shiv|03#01",
+    "C:priest|shiv|03#03",
+    "C:priest|orion|03#03",
+    "C:priest|orion|03#05",
+    "V:priest_kill_shiv_02_hero_3d",
+    "V:priest_ally_shiv_multikill_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -2,
+   "weight": 4,
+   "zh": "柒杀过他的朋友。他说柒没有灵魂可救，没动手只因为有命令在身。",
+   "ev": [
+    "C:priest|gigawatt|02#01",
+    "C:priest|gigawatt|01#02",
+    "C:priest|gigawatt|01#03",
+    "C:priest|gigawatt|01#04",
+    "C:priest|gigawatt|03#04",
+    "V:priest_ally_gigawatt_multi_kill_ult_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": -1,
+   "weight": 3,
+   "zh": "不信他只是个仆人，看出他古老又强大。话说得客气，其实已经盯上了巴隆妮斯酒店。",
+   "ev": [
+    "C:priest|doorman|02#02",
+    "C:priest|doorman|02#04",
+    "C:priest|doorman|03#01",
+    "C:priest|doorman|03#03",
+    "V:priest_kill_doorman_01_hero_3d",
+    "V:priest_kill_doorman_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 1,
+   "weight": 3,
+   "zh": "劝她别把马库姆的事揽在自己身上，陪她祷告过。敌对时话就难听了，说那里的人配得上更好的警长。",
+   "ev": [
+    "C:priest|astro|01#01",
+    "C:priest|astro|01#03",
+    "C:priest|astro|01#05",
+    "C:priest|astro|03#02",
+    "V:priest_kill_astro_01_hero_3d",
+    "V:priest_kill_astro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 1,
+   "weight": 3,
+   "zh": "应他请求为雪莉小姐祷告，说他是个好儿子。但也说母亲的命重不过全世界。",
+   "ev": [
+    "C:priest|bebop|02#02",
+    "V:priest_kill_bebop_02_hero_3d",
+    "V:priest_kill_bebop_03_hero_3d",
+    "V:priest_kill_bebop_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 2,
+   "weight": 3,
+   "zh": "听过她长长一段忏悔，说和她并肩是荣幸，敌对时也为动手道歉。",
+   "ev": [
+    "C:priest|tengu|02#02",
+    "V:priest_ally_tengu_take_objective_with_teather_02_hero_3d",
+    "V:priest_kill_tengu_01_hero_3d",
+    "V:priest_kill_tengu_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 0,
+   "weight": 3,
+   "zh": "想拿走她的巫妖手，说巫妖在利用她，话难听但确实是想救她的命。",
+   "ev": [
+    "C:necro|priest|01#03",
+    "C:necro|priest|03#01",
+    "C:necro|priest|03#03",
+    "C:necro|priest|03#07",
+    "V:priest_kill_necro_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 2,
+   "weight": 3,
+   "zh": "佩服她的信念，说看内行干活是享受，也有共同的熟人马洛。但不许 OSIC 管到自己头上。",
+   "ev": [
+    "C:priest|haze|02#05",
+    "V:priest_ally_haze_big_ult_03_hero_3d",
+    "V:priest_kill_haze_02_hero_3d",
+    "V:priest_kill_haze_04_hero_3d",
+    "V:priest_kill_haze_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 2,
+   "weight": 3,
+   "zh": "主动说会护着他，叫他“我的守护天使”。对他同事开课讲浮士德契约则很无语。",
+   "ev": [
+    "C:priest|dynamo|03#01",
+    "C:priest|dynamo|02#02",
+    "C:priest|dynamo|02#04",
+    "V:priest_ally_dynamo_clutch_heal_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 1,
+   "weight": 3,
+   "zh": "当队友时答应护他回家。当敌人时翻脸，说不吃他装可爱那一套。",
+   "ev": [
+    "C:familiar|priest|01#03",
+    "C:familiar|priest|02#08",
+    "V:priest_kill_familiar_02_hero_3d",
+    "V:priest_kill_familiar_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": 1,
+   "weight": 3,
+   "zh": "聊得来的酒友，说好没死就去喝一轮。先声明真要杀她会用银弹，不会背后捅刀。",
+   "ev": [
+    "C:werewolf|priest|01#04",
+    "C:werewolf|priest|03#02",
+    "C:werewolf|priest|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 3,
+   "zh": "知道彼此都想杀对方，先忍着把仪式做完。嫌她是被惯坏的小丫头。",
+   "ev": [
+    "C:priest|vampirebat|01#02",
+    "C:priest|vampirebat|03#04",
+    "C:priest|vampirebat|03#06",
+    "V:priest_kill_vampirebat_03_hero_3d",
+    "V:priest_kill_vampirebat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 0,
+   "weight": 3,
+   "zh": "猜到她杀过人，仍和她搭档，说自己也是个有毛病还爱评判别人的人。觉得她早已分不清复仇和正义。",
+   "ev": [
+    "C:priest|hornet|01#04",
+    "C:priest|hornet|01#06",
+    "C:priest|hornet|02#02",
+    "V:priest_kill_hornet_01_hero_3d",
+    "V:priest_kill_hornet_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": -1,
+   "weight": 3,
+   "zh": "觉得他不自然。他自己都不知道身上出了什么事，诛邪者就没法完全信他。",
+   "ev": [
+    "C:priest|kelvin|01#01",
+    "C:priest|kelvin|01#03",
+    "C:priest|kelvin|01#05",
+    "V:priest_kill_kelvin_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": -1,
+   "weight": 3,
+   "zh": "反对菲尔法克斯实业，问题不在造武器，在怎么造。把她也算在这家公司的贪婪里。",
+   "ev": [
+    "C:priest|forge|01#01",
+    "C:priest|forge|01#03",
+    "V:priest_kill_forge_02_hero_3d",
+    "V:priest_kill_forge_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 0,
+   "weight": 3,
+   "zh": "开局向口袋许过一个保证，内容不明。敌对时把口袋当菲尔法克斯家的继承人，一起清算。",
+   "ev": [
+    "C:priest|synth|01#02",
+    "V:priest_kill_synth_02_hero_3d",
+    "V:priest_kill_synth_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 0,
+   "weight": 3,
+   "zh": "嫌它是坨勉强有意识的黏液，但一听说深海里的恶魔就想问个明白。",
+   "ev": [
+    "C:priest|viscous|01#03",
+    "C:priest|viscous|03#03",
+    "C:priest|viscous|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 0,
+   "weight": 2,
+   "zh": "可怜她为救哥哥搭上性命，认为她哥哥没救了，也不值得。",
+   "ev": [
+    "V:priest_kill_bookworm_02_hero_3d",
+    "V:priest_kill_bookworm_03_hero_3d",
+    "V:priest_kill_bookworm_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": 0,
+   "weight": 2,
+   "zh": "不在乎他的出身和长相，只看他做什么，像怪物就动手。嫌他自负，又可惜这块料。",
+   "ev": [
+    "C:fencer|priest|02#03",
+    "C:fencer|priest|03#04",
+    "C:fencer|priest|03#06",
+    "V:priest_kill_fencer_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 0,
+   "weight": 2,
+   "zh": "看出他被过去缠着，劝他要拼就拼到赢。敌对时管他叫恶魔。",
+   "ev": [
+    "C:priest|inferno|03#01",
+    "C:priest|inferno|03#05",
+    "C:priest|inferno|03#07",
+    "V:priest_enemy_inferno_killed_mid_ult_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -1,
+   "weight": 2,
+   "zh": "当她是没救的人，连祷告都懒得做，说她为五分钱能杀了亲妈。",
+   "ev": [
+    "C:priest|viper|02#02",
+    "V:priest_kill_viper_04_hero_3d",
+    "V:priest_kill_viper_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌他粗俗自大，除了胡子一无是处。听说有人冒充诛邪者打黑拳，要他带路去“纠正”一下。",
+   "ev": [
+    "C:priest|lash|01#04",
+    "C:priest|lash|02#04",
+    "C:priest|lash|02#06",
+    "V:priest_kill_lash_01_hero_3d",
+    "V:priest_kill_lash_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": 1,
+   "weight": 2,
+   "zh": "欣赏她杀人不数数的回答，也认她的刀法，叫她硬起心肠干活。",
+   "ev": [
+    "C:yamato|priest|02#03",
+    "C:yamato|priest|03#01",
+    "V:priest_kill_yamato_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得他们人不坏，只是交错了朋友，打倒他们后说回头送点威士忌就没事了。",
+   "ev": [
+    "C:priest|krill|02#04",
+    "V:priest_kill_krill_02_hero_3d",
+    "V:priest_kill_krill_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 1,
+   "weight": 2,
+   "zh": "敬他有责任有荣誉，说换个活法两人能当朋友。",
+   "ev": [
+    "V:priest_kill_mirage_01_hero_3d",
+    "V:priest_kill_mirage_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": 1,
+   "weight": 2,
+   "zh": "佩服他的决心，说不输自己，也看出这不是他想过的日子。",
+   "ev": [
+    "V:priest_kill_warden_01_hero_3d",
+    "V:priest_kill_warden_04_hero_3d",
+    "V:priest_ally_warden_big_ult_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -1,
+   "weight": 2,
+   "zh": "把她当勒索百姓的赌场老板，说她的好日子到头了。",
+   "ev": [
+    "V:priest_kill_wraith_02_hero_3d",
+    "V:priest_kill_wraith_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌他整天抱怨，说他不是什么叛逆者，只是老套。",
+   "ev": [
+    "V:priest_kill_punkgoat_02_hero_3d",
+    "V:priest_kill_punkgoat_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 0,
+   "weight": 2,
+   "zh": "叫他别再消沉，好好活一次，说他今天找不到想要的答案。",
+   "ev": [
+    "V:priest_kill_frank_02_hero_3d",
+    "V:priest_kill_frank_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": 0,
+   "weight": 2,
+   "zh": "知道一具身体里挤着两个魂，嫌他们吵，说可以帮忙拆开。",
+   "ev": [
+    "V:priest_kill_magician_01_hero_3d",
+    "V:priest_kill_magician_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 0,
+   "weight": 2,
+   "zh": "看她一身马戏团打扮，担心她活不下来。敌对时说杀她有点过意不去。",
+   "ev": [
+    "C:unicorn|priest|01#01",
+    "C:unicorn|priest|01#05",
+    "V:priest_kill_unicorn_03_hero_3d",
+    "V:priest_kill_unicorn_04_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "org:new_vatican",
+   "b": "priest",
+   "type": "work",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "梵蒂冈给他派任务，他说没人拦得住出动的诛邪者。",
+   "ev": [
+    "V:priest_select_03_hero_3d",
+    "V:priest_ping_pre_game_04_ping_2d",
+    "L:priest::Vatican-sanctioned order"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "drifter",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "约好仪式一完就分生死。孤猎杀过不少诛邪者，没把他放在眼里。",
+   "ev": [
+    "C:drifter|priest|01#01",
+    "C:drifter|priest|01#02",
+    "C:drifter|priest|01#04",
+    "C:drifter|priest|02#02",
+    "C:drifter|priest|02#03",
+    "V:drifter_kill_priest_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "atlas",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "一起办过褐石老宅那桩案子。诛邪者下了狠手，亚伯兰至今后悔没拦住他。",
+   "ev": [
+    "C:priest|atlas|03#04",
+    "C:priest|atlas|03#05",
+    "C:priest|atlas|03#06",
+    "C:priest|atlas|03#07",
+    "V:atlas_kill_priest_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "npc:marlowe",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "和 OSIC 的马洛探员是朋友，托岚梦带话：“替我向那混蛋问好。”",
+   "ev": [
+    "C:priest|haze|01#01",
+    "C:priest|haze|01#02",
+    "C:priest|haze|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "npc:julian",
+   "type": "work",
+   "dir": "both",
+   "weight": 4,
+   "zh": "朱利安神父是他的同僚，眼下正被附身。他的口气像是见怪不怪。",
+   "ev": [
+    "C:priest|dynamo|01#01",
+    "C:priest|dynamo|01#02",
+    "C:priest|dynamo|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "orion",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "互相敬重的老交情，两边组织是友好的对手。唯一的疙瘩是灰爪收了希弗当徒弟。",
+   "ev": [
+    "C:priest|orion|01#05",
+    "C:priest|orion|02#03",
+    "C:priest|orion|02#05",
+    "C:priest|orion|03#01",
+    "C:priest|orion|03#03",
+    "C:priest|orion|03#05",
+    "V:orion_kill_priest_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "nano",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "以前合作过，后来她当了杀手，他当她是怪物。打倒她时说这是替灰爪报的。",
+   "ev": [
+    "C:priest|nano|02#01",
+    "C:priest|nano|02#03",
+    "C:priest|nano|02#04",
+    "V:priest_kill_nano_05_hero_3d",
+    "V:priest_kill_nano_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "ghost",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "多年前就认识。他想猎她，可这次没接到命令，他说是她买通了人。事后他要砍掉她的胳膊。",
+   "ev": [
+    "C:priest|ghost|01#01",
+    "C:priest|ghost|01#03",
+    "C:priest|ghost|01#04",
+    "C:priest|ghost|02#01",
+    "C:priest|ghost|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "gigawatt",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "柒杀了他一个朋友，柒说那顶多算同事。他没动手是因为有命令。",
+   "ev": [
+    "C:priest|gigawatt|02#01",
+    "C:priest|gigawatt|02#02",
+    "C:priest|gigawatt|01#02",
+    "C:priest|gigawatt|01#03",
+    "C:priest|gigawatt|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "chrono",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "悖论偷了诛邪者的东西不肯还，她早料到会有诛邪者找上门。",
+   "ev": [
+    "C:priest|chrono|01#03",
+    "C:priest|chrono|01#04",
+    "C:priest|chrono|01#05",
+    "C:priest|chrono|01#06",
+    "V:chrono_kill_priest_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "shiv",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "他盯着希弗，一旦走回老路就动手，明说灰爪和拜克斯特协会都护不住。",
+   "ev": [
+    "C:priest|orion|03#05",
+    "V:priest_kill_shiv_04_hero_3d",
+    "V:shiv_kill_priest_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "npc:hidden_king",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "隐王的使者承认他对隐王没有好感，只是今天不算敌人。源祖一方也拿“终结隐王”来劝他。",
+   "ev": [
+    "V:patron_male_ally_priest_start_01_announcer",
+    "V:patron_male_ally_priest_start_03_announcer",
+    "V:patron_female_ally_priest_start_05_announcer"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "priest",
+   "b": "npc:archmother",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "源祖的使者感谢他明白源祖“今天”不是敌人，话里的意思是平时就是。隐王一方也请他去除掉源祖。",
+   "ev": [
+    "V:patron_female_ally_priest_start_03_announcer",
+    "V:patron_male_ally_priest_start_02_announcer",
+    "V:patron_male_ally_priest_start_05_announcer"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "priest",
+   "b": "org:vampires",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "吸血鬼猎人，米娜一见面就防着他的木桩，还叫他别来惹血族。",
+   "ev": [
+    "C:priest|vampirebat|03#01",
+    "C:priest|vampirebat|03#02",
+    "C:priest|vampirebat|01#01",
+    "V:vampirebat_kill_priest_05_hero_3d",
+    "V:orion_kill_priest_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "npc:oathkeeper",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "知道盖斯特夫人胳膊里的守誓者，说一定会阻止它。",
+   "ev": [
+    "V:priest_kill_ghost_02_hero_3d",
+    "V:priest_enemy_ghost_ping_with_swap_02_hero_3d",
+    "C:priest|ghost|02#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "npc:lich",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "认定巫妖都一样，在利用格瑞墓，要把那只手收走。",
+   "ev": [
+    "C:necro|priest|03#01",
+    "C:necro|priest|03#03",
+    "C:necro|priest|01#03",
+    "V:priest_kill_necro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "org:fairfax",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "痛恨菲尔法克斯实业造武器的方式，说要连根拔掉。",
+   "ev": [
+    "C:priest|forge|01#01",
+    "C:priest|forge|01#03",
+    "V:priest_kill_synth_02_hero_3d",
+    "V:priest_kill_forge_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "npc:troubadour",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "让哈雷黛把游吟杀手交给他处理。",
+   "ev": [
+    "V:priest_kill_astro_01_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "priest",
+   "b": "org:baroness",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "巴隆妮斯酒店已经引起他的注意，打倒门侍后说要和同门谈谈这家店。",
+   "ev": [
+    "C:priest|doorman|02#02",
+    "V:priest_kill_doorman_02_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "priest",
+   "b": "npc:new_father_payne",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "有人冒充诛邪者在熊坑打拳，他要劳什仪式后带他去“温和地纠正”一下。",
+   "ev": [
+    "C:priest|lash|02#03",
+    "C:priest|lash|02#04",
+    "C:priest|lash|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "werewolf",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "脾气对路的酒友，约好没死就去喝一轮。",
+   "ev": [
+    "C:werewolf|priest|01#05",
+    "C:werewolf|priest|03#03",
+    "C:werewolf|priest|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "astro",
+   "type": "ally",
+   "dir": "both",
+   "weight": 3,
+   "zh": "开局前陪她祷告过，教她把愤怒管住，别让它烧死自己。",
+   "ev": [
+    "C:priest|astro|01#05",
+    "C:priest|astro|01#07",
+    "C:priest|astro|03#01",
+    "C:priest|astro|03#02",
+    "C:priest|astro|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "tengu",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "他听过青藤的忏悔，彼此敬重。",
+   "ev": [
+    "C:priest|tengu|02#01",
+    "C:priest|tengu|02#02",
+    "V:priest_ally_tengu_take_objective_with_teather_02_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "marlowe",
+   "en": "Agent Marlowe",
+   "zh": "马洛探员",
+   "who_zh": "OSIC 探员，岚梦的上线，诛邪者的老朋友，会跟岚梦讲他的旧事。",
+   "ev": [
+    "C:priest|haze|01#01",
+    "C:priest|haze|01#02",
+    "C:priest|haze|01#03",
+    "C:priest|haze|01#04",
+    "C:bookworm|haze|02#02"
+   ]
+  },
+  {
+   "id": "julian",
+   "en": "Father Julian",
+   "zh": "朱利安神父",
+   "who_zh": "他的同僚，几年前在黑堡和奇能聊过，现在被附身了。",
+   "ev": [
+    "C:priest|dynamo|01#01",
+    "C:priest|dynamo|01#02",
+    "C:priest|dynamo|01#04"
+   ]
+  },
+  {
+   "id": "oathkeeper",
+   "en": "Oathkeeper",
+   "zh": "守誓者",
+   "who_zh": "寄在盖斯特夫人胳膊里的东西，他要除掉的目标。",
+   "ev": [
+    "V:priest_kill_ghost_02_hero_3d",
+    "C:priest|ghost|02#01"
+   ]
+  },
+  {
+   "id": "lich",
+   "en": "The Lich",
+   "zh": "巫妖",
+   "who_zh": "格瑞墓背后的巫妖，他想拿走那只手。",
+   "ev": [
+    "C:necro|priest|01#03",
+    "C:necro|priest|03#01"
+   ]
+  },
+  {
+   "id": "shelly",
+   "en": "Miss Shelly",
+   "zh": "雪莉小姐",
+   "who_zh": "比波普求他为她祷告，他答应了。",
+   "ev": [
+    "C:priest|bebop|02#01",
+    "C:priest|bebop|02#02",
+    "V:priest_kill_bebop_02_hero_3d"
+   ]
+  },
+  {
+   "id": "troubadour",
+   "en": "The Troubadour",
+   "zh": "游吟杀手",
+   "who_zh": "哈雷黛的仇人，他说交给自己。",
+   "ev": [
+    "V:priest_kill_astro_01_hero_3d"
+   ]
+  },
+  {
+   "id": "bryce",
+   "en": "Bryce",
+   "zh": "布莱斯",
+   "who_zh": "佩吉想救的哥哥，他断言没救了。台词里没点名。",
+   "ev": [
+    "V:priest_kill_bookworm_03_hero_3d",
+    "V:priest_kill_bookworm_04_hero_3d"
+   ]
+  },
+  {
+   "id": "adversary",
+   "en": "The Adversary",
+   "zh": "恶魔",
+   "who_zh": "魔液说的深海威胁，他想知道更多。",
+   "ev": [
+    "C:priest|viscous|03#03",
+    "C:priest|viscous|03#04",
+    "C:priest|viscous|03#05"
+   ]
+  },
+  {
+   "id": "new_father_payne",
+   "en": "Father Payne",
+   "zh": "佩恩神父",
+   "who_zh": "在熊坑打拳、自称诛邪者的人。他从没听说过，断定是冒牌货。",
+   "ev": [
+    "C:priest|lash|02#01",
+    "C:priest|lash|02#02",
+    "C:priest|lash|02#03",
+    "C:priest|lash|02#04"
+   ]
+  },
+  {
+   "id": "new_venator_friend",
+   "en": "Venator's murdered friend",
+   "zh": "诛邪者被杀的朋友",
+   "who_zh": "被柒杀死的人，姓名和身份都没说。",
+   "ev": [
+    "C:priest|gigawatt|02#01",
+    "C:priest|gigawatt|02#02"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:priest_select_10_hero_3d",
+   "zh": "今天，守九条诫命就够了。"
+  },
+  {
+   "ev": "V:priest_select_02_hero_3d",
+   "zh": "正道轮不到我走。我负责开路，好让别人走得平安。"
+  },
+  {
+   "ev": "C:priest|atlas|03#06",
+   "zh": "不，那是冒更大的险，真要失败，只有上帝救得了我们。你狠不下这个心，我不怪你。安心睡吧，那栋老宅里的事是我一个人的担子，不是你的。"
+  },
+  {
+   "ev": "V:priest_revenge_kill_hero_3d",
+   "zh": "上帝会宽恕，我不会。"
+  },
+  {
+   "ev": "C:priest|hornet|01#06",
+   "zh": "因为我自己就一身毛病，还要去审判别人。"
+  },
+  {
+   "ev": "V:priest_upgrade_power2_09_hero_3d",
+   "zh": "你以为我带什么来？十字架和唱经？"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "十诫石板，第六条被划掉，悬停时那一条先亮起再裂开，剩下九条。原话只说“今天守九条”，划掉哪条是设计上的发挥。",
+   "ev": [
+    "V:priest_select_10_hero_3d"
+   ]
+  },
+  {
+   "zh": "13世纪的古董十字弩架在名牌顶上，悬停时上弦，沿着敌对关系线射出一支木桩。",
+   "ev": [
+    "C:priest|krill|02#01",
+    "C:priest|krill|02#03",
+    "C:priest|krill|02#04",
+    "V:priest_upgrade_power4_01_hero_3d",
+    "V:priest_upgrade_power4_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "香炉左右摆，飘出的烟一半是乳香一半是火药烟，雷姆说他就是这股味。",
+   "ev": [
+    "V:familiar_kill_priest_05_hero_3d"
+   ]
+  },
+  {
+   "zh": "名牌左侧边缘烧焦卷起，火星慢慢往里爬，对应他的烧伤和净化之火。",
+   "ev": [
+    "V:artist_portrait_priest_01_ability_3d",
+    "V:priest_upgrade_power1_02_hero_3d"
+   ]
+  },
+  {
+   "zh": "一本猎杀手册，悬停时翻页：孤猎画了红叉，盖斯特夫人写着“未获批准”，希弗写着“观察中”。批注文字是设计发挥。",
+   "ev": [
+    "C:drifter|priest|01#01",
+    "C:priest|ghost|01#03",
+    "C:priest|orion|03#05"
+   ]
+  },
+  {
+   "zh": "两把枪交叉摆在圣带上。炽焱说他是带枪的疯神父，他纠正：我有两把。",
+   "ev": [
+    "C:priest|inferno|02#02",
+    "C:priest|inferno|02#05"
+   ]
+  },
+  {
+   "zh": "撒在牌脚的捕兽夹，光标靠近时啪地合上。",
+   "ev": [
+    "V:priest_use_power3_07_ability_3d",
+    "V:priest_upgrade_power3_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "经文滚过名牌：Ego sum ira Domini（我是主的愤怒），金字一个个烧出来。",
+   "ev": [
+    "V:priest_use_power4_04_ult_3d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 写他全名是 Quinn Rourke。台词里“Father Quinn”和“Rourke”分开出现，没有哪句连着叫，合成全名是推断，中文名是暂译。",
+  "wiki 说旧名 Cain 已经全部改成 Rourke。解包数据里门侍的滑索台词仍是“Good luck out there Cain”。",
+  "wiki 说他的任务就是杀掉两位守护神。官方文本没有这么明说，只有使者的话能推出来。",
+  "wiki 说盖斯特夫人买通了他在梵蒂冈的上级。这是他单方面的指控，原话只说“你很会挑人行贿”，没说是谁，她也没承认。",
+  "wiki 说他多次在美国执行任务。官方只说他“再次”被派往纽约，再加上亚伯兰那桩旧案。",
+  "wiki 提到新闻里梵蒂冈否认派诛邪者刺杀圣诞老人，本地语音数据里找不到这句。"
+ ],
+ "open_questions": [
+  "褐石老宅里到底发生了什么、死了谁、在哪一年，都没有交代。",
+  "他来过纽约几次没有数字，只能确定这次至少是第二次。",
+  "他和口袋开局只有一句“我向你保证”，口袋求了什么，数据里没有。",
+  "开尔文问他为什么还要参加仪式，他的回答没有收录。",
+  "朱利安神父是不是诛邪者没说清，奇能只称是“你的一位同僚”。",
+  "被柒杀死的朋友是不是同门没有说。",
+  "薇妲、蝰邪等人被他打倒或打倒他时都说自己成了目标，多半是敌队套话，没算进猎杀名单。"
+ ]
+}

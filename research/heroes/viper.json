@@ -1,0 +1,1239 @@
+{
+  "code": "viper",
+  "real_name": null,
+  "identity_zh": "总在坐牢也总能越狱的蛇发女妖惯犯",
+  "life": [
+    {
+      "zh": "她是蛇发女妖，能把人变成石头。",
+      "ev": [
+        "V:viper_upgrade_power4_01_hero_3d",
+        "V:viper_upgrade_power4_07_hero_3d",
+        "V:unicorn_kill_viper_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "“蝰邪”是她自己选的外号，不是母亲起的名字。本名她没说，连自己有没有出生证明都不确定。",
+      "ev": [
+        "C:viper|viscous|02#02",
+        "C:viper|viscous|02#03",
+        "C:frank|viper|03#01",
+        "C:frank|viper|03#02",
+        "C:frank|viper|03#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "她拿自己下毒和母亲比：母亲发现那份人寿保险之后，也没少下毒。毒的是谁她没说。",
+      "ev": [
+        "V:viper_upgrade_power2_09_hero_3d"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "zh": "纽约三州地区每一所大监狱她都蹲过，抓得多，逃得也多。",
+      "ev": [
+        "L:viper::Having done time in every major prison in the tri-state area",
+        "L:viper::it's escaping out of jail"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "雷克斯岛监狱她是常客，西尔芙说她一次次越狱，自己一次次把她送回去。",
+      "ev": [
+        "C:yamato|viper|03#01",
+        "C:yamato|viper|03#02",
+        "V:werewolf_kill_viper_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "外州的牢也坐过，伊利诺伊的库克县是她亲口承认的。",
+      "ev": [
+        "C:viper|astro|02#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "俄克拉何马城的牢多半也待过，她在那儿听犯人把孤猎当鬼故事讲。",
+      "ev": [
+        "C:drifter|viper|01#03"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "zh": "监狱里攒下一大帮欠她人情的街头混混，也攒下一大帮想要她命的。她选择只看好的一面。",
+      "ev": [
+        "L:viper::an impressive network of street level lowlifes that owe her one",
+        "L:viper::street level lowlifes that want her dead"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "在大西洋城出事那阵子，比利一次都没去看她，她记到现在。",
+      "ev": [
+        "V:viper_kill_punkgoat_04_hero_3d",
+        "C:punkgoat|viper|01#01",
+        "C:punkgoat|viper|01#02"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "zh": "炽焱离开门多萨之后，她顶了他的位置。",
+      "ev": [
+        "V:inferno_kill_viper_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "她替门多萨杀人，后来被青藤拦下，以13项杀人罪名定罪。她说真实数字比这多得多。",
+      "ev": [
+        "C:viper|tengu|02#03",
+        "C:viper|tengu|02#04",
+        "C:viper|tengu|02#05",
+        "C:viper|tengu|02#06",
+        "C:viper|tengu|02#07",
+        "V:tengu_kill_viper_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "现在人在外面，自称是越狱出来的，还得躲放贷的、躲警察、应付假释官。",
+      "ev": [
+        "C:necro|viper|01#03",
+        "C:necro|viper|01#05",
+        "V:viper_unselect_02_hero_3d",
+        "C:bookworm|viper|03#01"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "deeds": [
+    {
+      "zh": "替门多萨杀过人，光定罪的就有13条人命。",
+      "ev": [
+        "C:viper|tengu|02#03",
+        "C:viper|tengu|02#05",
+        "C:viper|tengu|02#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "用牙刷和床垫弹簧拼的凶器捅了莫莉·莫伦佐。灵魅问起时她先抵赖，听说两人不是朋友才痛快承认。",
+      "ev": [
+        "V:viper_upgrade_power1_09_hero_3d",
+        "C:viper|wraith|01#01",
+        "C:viper|wraith|01#02",
+        "C:viper|wraith|01#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "想抢灵魅的一间扑克室，没抢成，这笔账还挂着。",
+      "ev": [
+        "C:viper|wraith|02#03",
+        "C:viper|wraith|02#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "和莫克双雄做买卖时因为贪心坑了他们，还捅过莫一刀。",
+      "ev": [
+        "C:viper|krill|03#02",
+        "C:viper|krill|03#03",
+        "C:viper|krill|01#02",
+        "C:viper|krill|01#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "说自己杀了假释官，马上改口是玩笑，又补一句“他大概活下来了”。",
+      "ev": [
+        "C:viper|bebop|03#04"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "zh": "蹲牢房时给劳什写信，内容具体到让他发毛。",
+      "ev": [
+        "C:viper|lash|03#01",
+        "C:viper|lash|03#02",
+        "C:viper|lash|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "偷过婆婆的钱包，也偷过鼠王一家的东西。",
+      "ev": [
+        "V:baba_kill_viper_02_hero_3d",
+        "V:ratking_kill_viper_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "被巴隆妮斯酒店和悖论组织的博物馆赶出来过，耶洗别台球厅也不许她进门。",
+      "ev": [
+        "V:viper_kill_doorman_02_hero_3d",
+        "V:viper_kill_chrono_05_hero_3d",
+        "V:inferno_kill_viper_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "闯过一次时装周，从此觉得米娜一直盘算着弄死她。",
+      "ev": [
+        "V:viper_kill_vampirebat_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "被西尔芙的流星锤捆了太多次，干脆自己也随身带着用。",
+      "ev": [
+        "V:werewolf_upgrade_power1_10_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "到处欠钱：灵魅的赌债、木头人莱尼的钱，还有两个放贷的在找她。",
+      "ev": [
+        "V:viper_ally_wraith_killed_in_lane_01_hero_3d",
+        "V:viper_unselect_02_hero_3d",
+        "C:unicorn|viper|02#01",
+        "C:unicorn|viper|02#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "抢过奇物商人，所以她正经付钱时对方吓了一跳。",
+      "ev": [
+        "V:shopkeeper_hotdog_t4_viper_01_shopkeeper"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "zh": "惦记的赃物排成长队：盖斯特夫人的耳环、格瑞墓的巫妖手、大和的刀、口袋的箱子、阿波罗的剑、卡厉可的猫。",
+      "ev": [
+        "V:viper_kill_ghost_02_hero_3d",
+        "C:necro|viper|02#05",
+        "V:viper_kill_yamato_03_hero_3d",
+        "V:viper_kill_synth_04_hero_3d",
+        "V:viper_kill_fencer_03_hero_3d",
+        "V:viper_ally_nano_pass_on_zipline_01_hero_3d"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "motive": {
+    "zh": "她没直说要许什么愿。使者说她一直想要的是安稳，能换一种活法。她自己承认现在没什么值得活的，以后会有。另外她有点想用愿望捅死青藤。",
+    "ev": [
+      "V:patron_female_ally_viper_start_01_announcer",
+      "V:patron_female_ally_viper_start_05_announcer",
+      "C:werewolf|viper|02#04",
+      "C:werewolf|viper|02#05",
+      "C:werewolf|viper|02#06",
+      "C:viper|inferno|03#06"
+    ],
+    "certainty": "implied"
+  },
+  "personality": {
+    "zh": "嘴贫、贪小便宜、管不住手，见谁都想借钱或者调情。知道自己烂，也不打算改。",
+    "ev": [
+      "C:viper|lash|02#04",
+      "C:viper|dynamo|02#01",
+      "C:viper|dynamo|02#02",
+      "V:viper_unselect_08_hero_3d"
+    ]
+  },
+  "affiliations": [
+    {
+      "org": "mendoza_syndicate",
+      "role_zh": "杀手，接炽焱的位置",
+      "status": "former",
+      "ev": [
+        "C:viper|tengu|02#02",
+        "C:viper|tengu|02#03",
+        "V:tengu_kill_viper_02_hero_3d",
+        "V:inferno_kill_viper_03_hero_3d"
+      ]
+    }
+  ],
+  "stances": [
+    {
+      "to": "lash",
+      "score": 3,
+      "weight": 4,
+      "zh": "痴迷的粉丝。在牢里给他写信，见了面说他醒着的时候更好闻，杀他时说“我爱你”。",
+      "ev": [
+        "C:viper|lash|01#01",
+        "C:viper|lash|01#03",
+        "C:viper|lash|03#01",
+        "C:viper|lash|03#03",
+        "V:viper_kill_lash_02_hero_3d",
+        "V:viper_select_07_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "punkgoat",
+      "score": 2,
+      "weight": 4,
+      "zh": "老相识，也是调情对象，约好仪式后去暗巷，还问能不能管他叫“劳什”。埋怨他从没来探过监。",
+      "ev": [
+        "C:punkgoat|viper|01#02",
+        "C:punkgoat|viper|01#06",
+        "C:punkgoat|viper|01#08",
+        "C:punkgoat|viper|03#02",
+        "V:viper_kill_punkgoat_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "tengu",
+      "score": -2,
+      "weight": 4,
+      "zh": "青藤搅黄了门多萨的生意，还把她送进去过。她想捅死青藤，又眼红“东哈勒姆救星”这个名号。",
+      "ev": [
+        "C:viper|inferno|03#02",
+        "C:viper|inferno|03#06",
+        "C:viper|tengu|03#01",
+        "V:viper_kill_tengu_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "wraith",
+      "score": 0,
+      "weight": 4,
+      "zh": "欠她钱又得罪过她，一心想把账抹平，还想给她当打手。灵魅死了，她第一反应是不用还钱了。",
+      "ev": [
+        "C:viper|wraith|02#01",
+        "C:viper|wraith|02#03",
+        "C:viper|wraith|02#05",
+        "V:viper_ally_wraith_killed_in_lane_01_hero_3d",
+        "V:viper_select_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "krill",
+      "score": 2,
+      "weight": 4,
+      "zh": "嘴上说爱这俩，想入伙凑成三人组。可她坑过他们，也捅过莫，只当是小事。",
+      "ev": [
+        "C:viper|krill|01#03",
+        "C:viper|krill|02#01",
+        "C:viper|krill|02#03",
+        "C:viper|krill|03#03",
+        "V:viper_kill_krill_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "werewolf",
+      "score": -2,
+      "weight": 4,
+      "zh": "老追着她不放的赏金猎人。她说坐牢时就怕西尔芙先喝死，轮不到自己动刀。",
+      "ev": [
+        "C:werewolf|viper|03#03",
+        "V:viper_kill_werewolf_03_hero_3d",
+        "V:viper_kill_werewolf_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "inferno",
+      "score": 0,
+      "weight": 4,
+      "zh": "喜欢当年放火杀人的炽焱，瞧不上现在调酒的他。背后骂得很难听，又怕他知道。",
+      "ev": [
+        "C:viper|inferno|01#01",
+        "C:viper|inferno|01#05",
+        "C:viper|inferno|03#10",
+        "V:viper_select_08_hero_3d",
+        "V:viper_kill_inferno_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "bebop",
+      "score": -2,
+      "weight": 3,
+      "zh": "劳什的对头就是她的对头，见面就骂“你逊毙了”。还打过雪莉小姐药品的主意，被他一口回绝。",
+      "ev": [
+        "V:viper_kill_bebop_02_hero_3d",
+        "V:viper_kill_bebop_05_hero_3d",
+        "C:viper|bebop|01#03",
+        "C:viper|bebop|01#04",
+        "C:viper|bebop|01#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "gigawatt",
+      "score": 1,
+      "weight": 3,
+      "zh": "怕他也佩服他，向他请教怎么让人害怕。听说联邦还想杀他，主动说可以帮他出城。",
+      "ev": [
+        "C:viper|gigawatt|02#01",
+        "C:viper|gigawatt|02#03",
+        "C:viper|gigawatt|03#03",
+        "C:viper|gigawatt|03#07",
+        "V:viper_ally_gigawatt_pass_on_zipline_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "shiv",
+      "score": 1,
+      "weight": 3,
+      "zh": "他早年那些事迹的粉丝，讨过他的刀，自称图斯科拉的“希弗夫人”。觉得他是被拜克斯特协会带坏了。",
+      "ev": [
+        "C:viper|shiv|01#01",
+        "C:viper|shiv|01#03",
+        "C:viper|shiv|02#01",
+        "V:viper_kill_shiv_04_hero_3d",
+        "V:viper_upgrade_power1_06_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "ghost",
+      "score": -1,
+      "weight": 3,
+      "zh": "看上了她的耳环，当面说仪式结束就去抢她。",
+      "ev": [
+        "C:viper|ghost|01#01",
+        "C:viper|ghost|01#05",
+        "V:viper_kill_ghost_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "yamato",
+      "score": 0,
+      "weight": 3,
+      "zh": "觉得她吓人，又想进第七月找出路。大和打听莫莉·莫伦佐，她赶紧岔开，没敢说自己捅过人家。",
+      "ev": [
+        "C:yamato|viper|02#01",
+        "C:yamato|viper|03#03",
+        "C:yamato|viper|03#04",
+        "V:viper_kill_yamato_04_hero_3d",
+        "V:viper_kill_yamato_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "bookworm",
+      "score": 1,
+      "weight": 3,
+      "zh": "叫她“小红”，把她错认成钢管宫的肉桂。觉得她太单纯，又有点喜欢；她哥哥比她好玩多了。",
+      "ev": [
+        "C:bookworm|viper|02#05",
+        "C:bookworm|viper|02#07",
+        "C:bookworm|viper|02#09",
+        "C:bookworm|viper|03#01",
+        "V:viper_kill_bookworm_02_hero_3d",
+        "V:viper_kill_bookworm_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "chrono",
+      "score": 0,
+      "weight": 3,
+      "zh": "也想要那件大衣和雪花球。被嘲笑常年蹲牢房后回嘴：躲警察谁都会，越狱才叫本事。",
+      "ev": [
+        "C:chrono|viper|01#01",
+        "C:chrono|viper|01#05",
+        "C:chrono|viper|03#01",
+        "C:chrono|viper|03#03",
+        "V:viper_kill_chrono_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "doorman",
+      "score": -1,
+      "weight": 3,
+      "zh": "记着被他赶出巴隆妮斯酒店的事，扬言仪式后把酒店搬空，不过可以放他一马。",
+      "ev": [
+        "C:doorman|viper|01#01",
+        "C:doorman|viper|03#03",
+        "V:viper_kill_doorman_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "necro",
+      "score": -1,
+      "weight": 3,
+      "zh": "盯上了那只巫妖手，明说用完队友就抢东西走人，留她等死。",
+      "ev": [
+        "C:necro|viper|02#01",
+        "C:necro|viper|02#05",
+        "C:necro|viper|02#07",
+        "V:viper_kill_necro_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "atlas",
+      "score": 1,
+      "weight": 3,
+      "zh": "管他叫“阿贝”，常想蹭他的钱，约好仪式后喝一杯，酒钱得他出。",
+      "ev": [
+        "C:viper|atlas|01#04",
+        "C:viper|atlas|02#01",
+        "C:viper|atlas|02#03",
+        "C:viper|atlas|03#01",
+        "C:viper|atlas|03#03",
+        "C:viper|atlas|03#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "nano",
+      "score": 0,
+      "weight": 3,
+      "zh": "一厢情愿觉得两人是同行，想花五块钱买她的猫，还说她活儿干得糙。受不了她总端着架子。",
+      "ev": [
+        "C:viper|nano|01#01",
+        "C:viper|nano|01#03",
+        "C:viper|nano|02#05",
+        "C:viper|nano|02#07",
+        "C:viper|nano|03#03",
+        "C:viper|nano|03#05",
+        "V:viper_kill_nano_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "vampirebat",
+      "score": -1,
+      "weight": 3,
+      "zh": "看上了她的包，开口就要抢，转头又说要当姐妹，开口讨20块。嫌她衣服难看、当吸血鬼也不够格。",
+      "ev": [
+        "C:vampirebat|viper|01#01",
+        "C:vampirebat|viper|01#05",
+        "C:vampirebat|viper|03#01",
+        "C:vampirebat|viper|03#03",
+        "V:viper_kill_vampirebat_03_hero_3d",
+        "V:viper_kill_vampirebat_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "drifter",
+      "score": 0,
+      "weight": 3,
+      "zh": "在俄克拉何马城听过他的传说，把他当大师。真站到一起又怕得想躲远点，除非他请喝酒。",
+      "ev": [
+        "C:drifter|viper|01#01",
+        "C:drifter|viper|01#03",
+        "C:drifter|viper|02#03",
+        "V:viper_kill_drifter_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "viscous",
+      "score": 2,
+      "weight": 2,
+      "zh": "难得有良心：说不占他便宜，算这个月的善事。杀他还真有点愧疚。",
+      "ev": [
+        "C:viper|viscous|01#03",
+        "V:viper_kill_viscous_01_hero_3d",
+        "V:viper_ally_viscous_pass_on_zipline_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "unicorn",
+      "score": 1,
+      "weight": 2,
+      "zh": "当她是抢劳什的情敌，又想拉她一起嫁。想去杂耍班躲风头，被拒了。嘴上承认有点喜欢她。",
+      "ev": [
+        "C:unicorn|viper|01#01",
+        "C:unicorn|viper|01#03",
+        "C:unicorn|viper|03#01",
+        "V:viper_kill_unicorn_02_hero_3d",
+        "V:viper_kill_unicorn_03_hero_3d",
+        "V:viper_kill_unicorn_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "familiar",
+      "score": 1,
+      "weight": 2,
+      "zh": "哄这孩子当从犯，拿两根烟换他的枕头，倒是老实告诉他罪犯确实不是好人。",
+      "ev": [
+        "C:familiar|viper|01#01",
+        "C:familiar|viper|02#02",
+        "C:familiar|viper|03#01"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "haze",
+      "score": -1,
+      "weight": 2,
+      "zh": "觉得是联邦终于来抓她了，被告知人家根本不知道有她这号人，还有点伤心。平时不敢和她对视。",
+      "ev": [
+        "C:viper|haze|01#01",
+        "C:viper|haze|01#02",
+        "C:viper|haze|01#03",
+        "V:viper_ally_haze_pass_on_zipline_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "astro",
+      "score": -1,
+      "weight": 2,
+      "zh": "讨厌警察，听她说维护法律就断了交朋友的念头。不过佩服她一眼看穿自己会背后捅刀。",
+      "ev": [
+        "C:viper|astro|01#03",
+        "C:viper|astro|01#07",
+        "C:viper|astro|03#05",
+        "C:viper|astro|03#06",
+        "V:viper_kill_astro_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "dynamo",
+      "score": 0,
+      "weight": 2,
+      "zh": "想去他课上给学生卖货，被拒也不恼。听说玛拉给没嘴的他烤派，觉得甜得不行。",
+      "ev": [
+        "C:viper|dynamo|01#03",
+        "C:viper|dynamo|01#05",
+        "C:viper|dynamo|03#03",
+        "V:viper_kill_dynamo_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "fencer",
+      "score": 0,
+      "weight": 2,
+      "zh": "盘算嫁给他，弄死他爹，等他继承家产再安排一场意外。看中的就是钱。",
+      "ev": [
+        "C:fencer|viper|02#03",
+        "C:fencer|viper|03#05"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "synth",
+      "score": -1,
+      "weight": 2,
+      "zh": "觉得富家子在阴沟里待了五年就装自己人，很可笑。一直惦记那个箱子。",
+      "ev": [
+        "V:viper_kill_synth_03_hero_3d",
+        "V:viper_kill_synth_04_hero_3d",
+        "C:viper|synth|01#01",
+        "C:viper|synth|01#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "mirage",
+      "score": 0,
+      "weight": 2,
+      "zh": "拿他调情，提议把瓶子里的大使扔进哈德逊河，两人私奔。嫌他老嚷嚷镇尼的事。",
+      "ev": [
+        "C:viper|mirage|01#02",
+        "C:viper|mirage|02#03",
+        "V:viper_kill_mirage_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "hornet",
+      "score": 1,
+      "weight": 2,
+      "zh": "嫌她名字拗口，管她叫“薇妮”。欣赏她的派头，觉得换个场合两人能当朋友。",
+      "ev": [
+        "C:viper|hornet|01#01",
+        "C:viper|hornet|01#03",
+        "V:viper_kill_hornet_02_hero_3d",
+        "V:viper_kill_hornet_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "priest",
+      "score": 1,
+      "weight": 2,
+      "zh": "被这位持枪的银发神父迷住了，说他念电话簿她都听得下去。想不通自己犯了什么事能招来诛邪者。",
+      "ev": [
+        "C:priest|viper|01#01",
+        "V:viper_kill_priest_04_hero_3d",
+        "V:viper_kill_priest_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "forge",
+      "score": 0,
+      "weight": 2,
+      "zh": "直接开口要她的枪，还想把她一身装备拆了卖废铁。以为菲尔法克斯实业有个杀人部门。",
+      "ev": [
+        "C:viper|forge|01#01",
+        "C:viper|forge|01#03",
+        "C:viper|forge|02#02",
+        "C:viper|forge|02#04",
+        "C:viper|forge|03#01",
+        "C:viper|forge|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "frank",
+      "score": 0,
+      "weight": 2,
+      "zh": "先是调情，又羡慕他能换手换指纹。受不了他整天苦着脸。",
+      "ev": [
+        "C:frank|viper|01#01",
+        "C:frank|viper|01#03",
+        "C:frank|viper|02#03",
+        "V:viper_kill_frank_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "kelvin",
+      "score": 0,
+      "weight": 1,
+      "zh": "借十块钱没借到，说他逊。私下承认他是个好人，只是好人混不出头。",
+      "ev": [
+        "C:viper|kelvin|03#01",
+        "C:viper|kelvin|03#05",
+        "V:viper_kill_kelvin_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "orion",
+      "score": -1,
+      "weight": 1,
+      "zh": "嫌他老，先声明他心脏病发作自己不会救。",
+      "ev": [
+        "C:viper|orion|01#03",
+        "C:viper|orion|02#02",
+        "V:viper_kill_orion_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "warden",
+      "score": -1,
+      "weight": 1,
+      "zh": "觉得他太紧绷，该睡一觉、多笑笑，不想和他喝酒。",
+      "ev": [
+        "V:viper_kill_warden_03_hero_3d",
+        "V:viper_kill_warden_05_hero_3d",
+        "V:viper_ally_warden_pass_on_zipline_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "to": "magician",
+      "score": 0,
+      "weight": 1,
+      "zh": "看不上他的戏法，说变兔子留着去小孩派对上演。",
+      "ev": [
+        "V:viper_kill_magician_02_hero_3d"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "ties": [
+    {
+      "a": "npc:mendoza",
+      "b": "viper",
+      "type": "work",
+      "dir": "a>b",
+      "weight": 5,
+      "zh": "门多萨的杀手，替他杀的人光定罪就有13个。她对青藤说自己不替他干了，可打倒灵魅时又喊“门多萨向你问好”。",
+      "ev": [
+        "C:viper|tengu|02#02",
+        "C:viper|tengu|02#03",
+        "C:viper|tengu|02#06",
+        "V:viper_kill_wraith_02_hero_3d",
+        "V:viper_kill_tengu_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "inferno",
+      "b": "viper",
+      "type": "mentor",
+      "dir": "a>b",
+      "weight": 4,
+      "zh": "炽焱离开后，门多萨找她顶了他的位置。炽焱对此很不服气，她则嫌他金盆洗手后没了锐气。",
+      "ev": [
+        "V:inferno_kill_viper_03_hero_3d",
+        "C:viper|inferno|03#01",
+        "C:viper|inferno|03#02",
+        "C:viper|inferno|03#10",
+        "V:viper_kill_inferno_02_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "tengu",
+      "b": "viper",
+      "type": "enemy",
+      "dir": "both",
+      "weight": 4,
+      "zh": "她给门多萨当杀手时被青藤拦下定了罪，现在青藤还想把她送回牢里，她想捅死青藤。",
+      "ev": [
+        "V:tengu_kill_viper_02_hero_3d",
+        "C:viper|tengu|02#03",
+        "C:viper|tengu|02#05",
+        "C:viper|tengu|02#07",
+        "C:viper|inferno|03#06"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "werewolf",
+      "b": "viper",
+      "type": "hunt",
+      "dir": "a>b",
+      "weight": 4,
+      "zh": "西尔芙是赏金猎人，一次次把越狱的她抓回去，打算仪式一完再交她换赏金。",
+      "ev": [
+        "V:werewolf_kill_viper_01_hero_3d",
+        "V:werewolf_kill_viper_02_hero_3d",
+        "C:werewolf|viper|02#03",
+        "C:werewolf|viper|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "wraith",
+      "b": "viper",
+      "type": "pact",
+      "dir": "both",
+      "weight": 4,
+      "zh": "蝰邪抢过灵魅的扑克室没成，还欠着钱。灵魅答应仪式完成就一笔勾销。",
+      "ev": [
+        "C:viper|wraith|02#03",
+        "C:viper|wraith|02#04",
+        "C:viper|wraith|02#05",
+        "V:viper_ally_wraith_killed_in_lane_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viper",
+      "b": "krill",
+      "type": "use",
+      "dir": "a>b",
+      "weight": 4,
+      "zh": "一起做过一笔买卖，她因为贪心把莫克双雄坑了，还捅过莫。对方不肯再和她合作。",
+      "ev": [
+        "C:viper|krill|01#02",
+        "C:viper|krill|01#03",
+        "C:viper|krill|03#02",
+        "C:viper|krill|03#03",
+        "C:viper|krill|03#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viper",
+      "b": "lash",
+      "type": "admire",
+      "dir": "a>b",
+      "weight": 4,
+      "zh": "她是劳什的狂热粉丝，坐牢时写信，见面又缠着他。劳什被吓得只想躲。",
+      "ev": [
+        "C:viper|lash|03#01",
+        "C:viper|lash|03#02",
+        "C:viper|lash|03#03",
+        "V:lash_kill_viper_02_hero_3d",
+        "V:lash_kill_viper_05_hero_3d",
+        "C:lash|viscous|03#02",
+        "C:lash|viscous|03#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viper",
+      "b": "punkgoat",
+      "type": "friend",
+      "dir": "both",
+      "weight": 4,
+      "zh": "道上的老熟人，见面就调情，约好仪式后见。比利没探过监，背地里说她是个蠢贼。",
+      "ev": [
+        "C:punkgoat|viper|01#01",
+        "C:punkgoat|viper|01#02",
+        "C:punkgoat|viper|01#07",
+        "C:punkgoat|viper|03#01",
+        "C:punkgoat|viper|03#02",
+        "V:punkgoat_select_07_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viper",
+      "b": "npc:molenzo",
+      "type": "kill",
+      "dir": "a>b",
+      "weight": 4,
+      "zh": "用牙刷柄和床垫弹簧做的凶器捅过莫莉·莫伦佐。人死没死没说。",
+      "ev": [
+        "V:viper_upgrade_power1_09_hero_3d",
+        "C:viper|wraith|01#01",
+        "C:viper|wraith|01#02",
+        "C:viper|wraith|01#04"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viper",
+      "b": "npc:bryce",
+      "type": "know",
+      "dir": "both",
+      "weight": 3,
+      "zh": "和佩吉的弟弟布莱斯一起混过，还听他抱怨过妹妹太紧绷。",
+      "ev": [
+        "V:viper_kill_bookworm_02_hero_3d",
+        "V:viper_kill_bookworm_03_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viper",
+      "b": "npc:lenny",
+      "type": "pact",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "她欠木头人莱尼钱，所以莱尼出事她觉得也不坏，少一个债主。",
+      "ev": [
+        "C:unicorn|viper|02#01",
+        "C:unicorn|viper|02#03"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viper",
+      "b": "npc:dealer",
+      "type": "know",
+      "dir": "both",
+      "weight": 3,
+      "zh": "以前抢过奇物商人的店。对方不记仇，说她是“我喜欢的那种下三滥”。",
+      "ev": [
+        "V:shopkeeper_hotdog_t4_viper_01_shopkeeper",
+        "V:shopkeeper_hotdog_t4_viper_05_shopkeeper"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viper",
+      "b": "npc:new_cinnamon",
+      "type": "know",
+      "dir": "both",
+      "weight": 3,
+      "zh": "她认识在钢管宫表演的肉桂，把佩吉当成了对方，一口一个“是我啊”。",
+      "ev": [
+        "C:bookworm|viper|02#01",
+        "C:bookworm|viper|02#05",
+        "C:bookworm|viper|02#07",
+        "C:viper|gigawatt|03#05"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "npc:new_vyper_mother",
+      "b": "viper",
+      "type": "family",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "她母亲。蝰邪说她发现人寿保险后没少下毒。",
+      "ev": [
+        "V:viper_upgrade_power2_09_hero_3d",
+        "C:viper|viscous|02#02"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "vampirebat",
+      "b": "viper",
+      "type": "enemy",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "蝰邪闯过一次时装周，说米娜从此盘算着弄死她。米娜对她确实厌恶到家。",
+      "ev": [
+        "V:viper_kill_vampirebat_04_hero_3d",
+        "V:vampirebat_kill_viper_04_hero_3d"
+      ],
+      "certainty": "implied"
+    },
+    {
+      "a": "ratking",
+      "b": "viper",
+      "type": "enemy",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "她偷过鼠王的东西，鼠王放话这只是她苦日子的开头。",
+      "ev": [
+        "V:ratking_kill_viper_01_hero_3d",
+        "V:ratking_kill_viper_05_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "baba",
+      "b": "viper",
+      "type": "enemy",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "她偷过婆婆的钱包，婆婆打倒她时特意提了这笔账，还劝她改过。",
+      "ev": [
+        "V:baba_kill_viper_02_hero_3d",
+        "V:baba_kill_viper_01_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viper",
+      "b": "doorman",
+      "type": "enemy",
+      "dir": "both",
+      "weight": 3,
+      "zh": "被门侍赶出过巴隆妮斯酒店，扬言仪式后要去洗劫。",
+      "ev": [
+        "V:viper_kill_doorman_02_hero_3d",
+        "C:doorman|viper|01#01"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viper",
+      "b": "shiv",
+      "type": "admire",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "没见过面时就是他的粉丝，只认他进拜克斯特协会之前的样子。",
+      "ev": [
+        "C:viper|shiv|01#03",
+        "V:viper_kill_shiv_04_hero_3d"
+      ],
+      "certainty": "stated"
+    },
+    {
+      "a": "viper",
+      "b": "ghost",
+      "type": "enemy",
+      "dir": "a>b",
+      "weight": 3,
+      "zh": "当面宣布仪式后要去抢她的耳环，盖斯特夫人说等着。",
+      "ev": [
+        "C:viper|ghost|01#05",
+        "C:viper|ghost|01#06"
+      ],
+      "certainty": "stated"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mendoza",
+      "en": "Mendoza",
+      "zh": "门多萨",
+      "who_zh": "黑帮头目，她以前的雇主。她说他的生意被青藤搅得快散了。",
+      "ev": [
+        "C:viper|inferno|03#01",
+        "C:viper|inferno|03#02",
+        "C:viper|tengu|02#03"
+      ]
+    },
+    {
+      "id": "molenzo",
+      "en": "Molly Molenzo",
+      "zh": "莫莉·莫伦佐",
+      "who_zh": "被她捅过的人。灵魅听说过这事，大和有要紧事想找莫莉谈。",
+      "ev": [
+        "C:viper|wraith|01#01",
+        "C:viper|wraith|01#04",
+        "C:yamato|viper|03#03"
+      ]
+    },
+    {
+      "id": "new_cinnamon",
+      "en": "Cinnamon",
+      "zh": "肉桂",
+      "who_zh": "在钢管宫（Pole Palace）表演的熟人，她称之为“另一种图书管理员”。她把佩吉认成肉桂，标点时也这么叫。",
+      "ev": [
+        "C:bookworm|viper|02#01",
+        "C:bookworm|viper|02#05",
+        "C:bookworm|viper|02#07",
+        "C:viper|gigawatt|03#05",
+        "V:viper_ping_check_on_bookworm_alt_ping_2d"
+      ]
+    },
+    {
+      "id": "bryce",
+      "en": "Bryce",
+      "zh": "布莱斯",
+      "who_zh": "佩吉的弟弟，和她一起玩过，她觉得比佩吉有意思。台词里只说“她哥哥”，没点名。",
+      "ev": [
+        "V:viper_kill_bookworm_02_hero_3d",
+        "V:viper_kill_bookworm_03_hero_3d"
+      ]
+    },
+    {
+      "id": "lenny",
+      "en": "Blockhead Lenny",
+      "zh": "木头人莱尼",
+      "who_zh": "赛凌的朋友，她的债主之一。",
+      "ev": [
+        "C:unicorn|viper|02#01",
+        "C:unicorn|viper|02#03"
+      ]
+    },
+    {
+      "id": "sophia",
+      "en": "Sophia Arroyo",
+      "zh": "索菲亚·阿若悠",
+      "who_zh": "青藤的姐妹，在灵魅手下干活。青藤不知情，是蝰邪说漏的。",
+      "ev": [
+        "C:viper|tengu|03#05",
+        "C:viper|tengu|03#06",
+        "C:viper|tengu|03#07"
+      ]
+    },
+    {
+      "id": "dealer",
+      "en": "Curiosity Dealer",
+      "zh": "奇物商人",
+      "who_zh": "被她抢过的店主，叫她“小V”，反倒挺喜欢她。",
+      "ev": [
+        "V:shopkeeper_hotdog_t4_viper_01_shopkeeper",
+        "V:shopkeeper_hotdog_t4_viper_05_shopkeeper"
+      ]
+    },
+    {
+      "id": "new_vyper_mother",
+      "en": "Vyper's mother",
+      "zh": "蝰邪的母亲",
+      "who_zh": "发现一份人寿保险后开始下毒，蝰邪拿这事打比方。",
+      "ev": [
+        "V:viper_upgrade_power2_09_hero_3d"
+      ]
+    },
+    {
+      "id": "new_parole_officer",
+      "en": "Vyper's parole officer",
+      "zh": "蝰邪的假释官",
+      "who_zh": "嫌她没有一技之长。她开玩笑说把人杀了，又说大概没死。",
+      "ev": [
+        "C:viper|bebop|03#04",
+        "V:viper_upgrade_power1_02_hero_3d",
+        "C:bookworm|viper|03#01"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "ev": "V:viper_select_06_hero_3d",
+      "zh": "你有没有过那种要出坏事的预感？反正我没有，所以我才老进局子。"
+    },
+    {
+      "ev": "V:viper_select_01_hero_3d",
+      "zh": "嗐，召唤个远古神能有多难？"
+    },
+    {
+      "ev": "C:viper|tengu|02#06",
+      "zh": "对，13项罪名。真实数字可比这风光多了。"
+    },
+    {
+      "ev": "C:chrono|viper|03#03",
+      "zh": "大姐，腿脚好点的谁都能甩掉警察。被看守围着从重监区里逃出来？那种本事，你们悖论那帮小丑可从来没露过。"
+    },
+    {
+      "ev": "V:viper_unselect_02_hero_3d",
+      "zh": "帮不了你。我得躲一个放贷的、几个警察，还有另一个放贷的。"
+    },
+    {
+      "ev": "V:viper_upgrade_power2_04_hero_3d",
+      "zh": "毒药太棒了，就像杀人用的慢炖锅。"
+    }
+  ],
+  "plate_ideas": [
+    {
+      "zh": "牙刷柄绑床垫弹簧的土制凶器，就是捅莫莉那把。悬停时弹簧抖一下，刀尖弹出来。",
+      "ev": [
+        "V:viper_upgrade_power1_09_hero_3d"
+      ]
+    },
+    {
+      "zh": "名牌做成入狱登记照：身高线、手举号码牌，牌上写“13”，悬停时数字被划掉往上跳，停在问号。",
+      "ev": [
+        "C:viper|tengu|02#05",
+        "C:viper|tengu|02#06"
+      ]
+    },
+    {
+      "zh": "名牌外罩一排铁栏杆，悬停时她侧身从栏杆间滑出去，留下空牢房。",
+      "ev": [
+        "L:viper::it's escaping out of jail"
+      ]
+    },
+    {
+      "zh": "一塑料袋监狱私酿酒，咕嘟冒泡，店主建议撒点肉豆蔻，喝起来像圣诞节。",
+      "ev": [
+        "V:viper_use_power2_06_ability_3d",
+        "V:viper_unselect_01_hero_3d",
+        "V:shopkeeper_hotdog_seasonal_t4_viper_03_shopkeeper"
+      ]
+    },
+    {
+      "zh": "一叠寄给劳什的信，信封盖着监狱邮戳，悬停时一封接一封飞向劳什的名牌。",
+      "ev": [
+        "C:viper|lash|03#01",
+        "C:viper|lash|03#03",
+        "V:lash_kill_viper_02_hero_3d"
+      ]
+    },
+    {
+      "zh": "一张皱巴巴的五美元，她想拿它买卡厉可的猫。鼠标经过卡厉可时伸出来晃一晃。",
+      "ev": [
+        "C:viper|nano|03#03"
+      ]
+    },
+    {
+      "zh": "两根香烟，她用来换雷姆的枕头；赛前也问队友讨烟。烟头亮一下。",
+      "ev": [
+        "C:familiar|viper|03#01",
+        "V:viper_ping_pre_game_03_ping_2d"
+      ]
+    },
+    {
+      "zh": "石化流星锤甩过名牌，边框从一角开始变成灰石头，几秒后碎掉复原。",
+      "ev": [
+        "V:viper_use_power4_01_ult_3d",
+        "V:viper_upgrade_power4_07_hero_3d"
+      ]
+    }
+  ],
+  "wiki_conflicts": [
+    "wiki 写她在雷克斯岛监狱捅了莫莉·莫伦佐。她自己的说法是在长岛（back on Long Island），雷克斯岛只出现在大和的提问里。",
+    "wiki 说她抢过灵魅的扑克室，台词是“试图抢”（tried to rob）。",
+    "wiki 说她杀过游客而且毫无愧疚。依据只有打倒魔液时那句“第一个让我真有点愧疚的游客”，属于推断。",
+    "wiki 说她觉得诛邪者的声音好笑。原句是能听他念电话簿、he's killing me，更像是迷他的嗓子。",
+    "wiki 说她偷看过劳什睡觉。台词只有“你醒着的时候更好闻”，是暗示。"
+  ],
+  "open_questions": [
+    "她现在还替不替门多萨做事：对青藤否认，对炽焱含糊带过，打倒灵魅时又说“门多萨向你问好”。这里记为前任。",
+    "她和麦金妮、希弗、米娜、口袋的开局对话，数据里只有她这一边的台词，对方说了什么不知道。",
+    "莫莉·莫伦佐是死是活，大和为什么找莫莉，都没有交代。",
+    "图斯科拉、费城、威斯康星她是坐牢还是路过，只能推测。哈雷黛那段里的“the BG”指哪里也不清楚。",
+    "肉桂的身份只有几句玩笑，钢管宫应该是脱衣舞场，原文没有明说。"
+  ]
+}

@@ -1,0 +1,1182 @@
+{
+ "code": "krill",
+ "real_name": {
+  "en": "Mo (Maurice) & Krill",
+  "zh": "莫（全名莫里斯，昵称莫莫）和克里尔",
+  "ev": [
+   "V:krill_select_03_hero_3d",
+   "V:krill_close_call_02_hero_3d",
+   "V:krill_ping_pre_game_03_ping_2d"
+  ]
+ },
+ "identity_zh": "地道暗鼠的走私搭档，鼹鼠人和他的代言人",
+ "life": [
+  {
+   "zh": "两人都是地道暗鼠的成员。这个组织靠一张地下隧道网，给纽约各区之间的非法买卖运货",
+   "ev": [
+    "L:krill::Mo and Krill are members of The Tunnel Rats",
+    "L:krill::help facilitate illicit trade and commerce between the boroughs"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "莫是大块头鼹鼠人，有爪子，负责挖洞和动手，不跟生人说话。克里尔拿枪，负责说话。反过来分工试过，不行",
+   "ev": [
+    "V:krill_select_02_hero_3d",
+    "V:krill_select_06_hero_3d",
+    "V:krill_select_07_hero_3d",
+    "V:krill_upgrade_power4_07_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "交情是在生死关头打出来的。克里尔说，互相敬重加上必死无疑的处境，最能把人绑在一起",
+   "ev": [
+    "C:kelvin|krill|02#01",
+    "C:kelvin|krill|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "一起住在下水道的窝里，自己给自己干活。克里尔承认，有得选的话没人愿意住下水道",
+   "ev": [
+    "C:doorman|krill|02#01",
+    "C:doorman|krill|02#02",
+    "C:krill|hornet|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "收留并保护躲在下水道里的口袋，三人处成了一家人",
+   "ev": [
+    "V:krill_kill_synth_06_hero_3d",
+    "C:gigawatt|synth|03#01",
+    "C:gigawatt|synth|03#02",
+    "C:krill|synth|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "最近的日子：克里尔的回忆录写到第31章，莫在学做陶器，两人是耶洗别台球厅的熟客，也打灵魅的牌局",
+   "ev": [
+    "C:inferno|krill|02#02",
+    "V:krill_ally_inferno_killed_in_lane_02_hero_3d",
+    "C:atlas|krill|02#01",
+    "C:atlas|krill|02#03"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "哪个帮派敢借隧道报私仇，就由他们两个出面教训",
+   "ev": [
+    "L:krill::every once in a while a gang tries to exploit the tunnel system for personal vendettas",
+    "L:krill::that's when Mo and Krill step in"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "替坏人做事，因为坏人往往最有钱。东哈勒姆区的门多萨曾是他们的好客户",
+   "ev": [
+    "C:tengu|krill|01#03",
+    "C:tengu|krill|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "倒卖过开尔文伊克斯亚探险带回来的文物，其中有被偷的。还在大都会博物馆里的那些，克里尔说“暂时”没动",
+   "ev": [
+    "C:kelvin|krill|03#01",
+    "C:kelvin|krill|03#02",
+    "C:kelvin|krill|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "给悖论提供图纸，让她偷到一颗伊克斯亚人木乃伊头骨",
+   "ev": [
+    "C:krill|chrono|02#01",
+    "C:krill|chrono|02#02",
+    "C:krill|chrono|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "被悖论当面质问是不是打算偷悖论组织的博物馆，克里尔没有否认",
+   "ev": [
+    "C:krill|chrono|01#01",
+    "C:krill|chrono|01#02",
+    "C:krill|chrono|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "据丹尼说，他们偷过麦金妮的原型机",
+   "ev": [
+    "V:deadpack_kill_krill_03_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "米娜怀疑卖她裙子仿冒品的就是这两位",
+   "ev": [
+    "V:vampirebat_kill_krill_01_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "想办法帮过雪莉小姐，没能帮成，为此向比波普道歉",
+   "ev": [
+    "C:bebop|krill|03#03",
+    "C:bebop|krill|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "去看比波普打擂台，还靠他下注赚钱",
+   "ev": [
+    "C:bebop|krill|02#01",
+    "C:bebop|krill|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "为了让莫旁听哥伦比亚学院的陶艺课，备用方案是去威胁招生办的人",
+   "ev": [
+    "C:dynamo|krill|01#03",
+    "C:dynamo|krill|01#05"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "愿望没有明说。和口袋同队时，他们说不会让TA独自面对；和灵魅同队时，克里尔自嘲是被她强行征召。使者许诺的是尊重，以及不必再躲在下水道。",
+  "ev": [
+   "C:krill|synth|01#02",
+   "C:krill|synth|01#04",
+   "C:krill|wraith|01#02",
+   "V:patron_male_ally_krill_start_05_announcer"
+  ],
+  "certainty": "implied"
+ },
+ "personality": {
+  "zh": "克里尔彬彬有礼、能说会道，打架爱使阴招；莫沉默能打，对熟人温和。两人极护着彼此。",
+  "ev": [
+   "V:krill_upgrade_power3_02_hero_3d",
+   "V:krill_select_06_hero_3d",
+   "V:krill_select_08_hero_3d",
+   "C:ghost|krill|01#04"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "tunnel_rats",
+   "role_zh": "成员，替组织收拾在隧道里撒野的帮派",
+   "status": "member",
+   "ev": [
+    "L:krill::Mo and Krill are members of The Tunnel Rats",
+    "L:krill::remind the city what happens to those who disrespect their hospitality"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "synth",
+   "score": 3,
+   "weight": 5,
+   "zh": "当成自己家的孩子，互相说过爱对方。站到对面时会很受伤，质问口袋为什么背叛保护过TA的人",
+   "ev": [
+    "C:krill|synth|01#04",
+    "C:krill|synth|02#04",
+    "V:krill_kill_synth_06_hero_3d",
+    "V:krill_kill_synth_08_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": 2,
+   "weight": 4,
+   "zh": "欠她的钱，被她拿欠条叫来参加仪式，但认真说过能当她的朋友是荣幸",
+   "ev": [
+    "C:krill|wraith|01#02",
+    "C:krill|wraith|03#03",
+    "C:atlas|krill|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 2,
+   "weight": 4,
+   "zh": "叫他“阿焱”，说他是两人最喜欢的酒保。惦记汉克和耶洗别的难处，主动提出帮忙",
+   "ev": [
+    "C:inferno|krill|03#01",
+    "C:inferno|krill|03#03",
+    "C:inferno|krill|03#05",
+    "V:krill_ally_inferno_killed_in_lane_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": 2,
+   "weight": 4,
+   "zh": "牌桌上的熟人，催他还上周欠下的50块。打架时配合得很痛快",
+   "ev": [
+    "C:atlas|krill|02#01",
+    "C:atlas|krill|02#03",
+    "C:atlas|krill|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": 2,
+   "weight": 4,
+   "zh": "关系不错的麻烦朋友，收留过喝醉的她，沙发和地毯遭了殃。和她为敌时，遗憾没早点帮她",
+   "ev": [
+    "C:werewolf|krill|03#02",
+    "C:werewolf|krill|03#06",
+    "C:doorman|krill|01#03",
+    "V:krill_kill_werewolf_04_hero_3d",
+    "V:krill_kill_werewolf_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 2,
+   "weight": 4,
+   "zh": "关心雪莉小姐的身体，为没能帮上忙道歉。也看重他的拳头，劝他别浪费这份能让他们下注的天赋",
+   "ev": [
+    "C:bebop|krill|03#01",
+    "C:bebop|krill|03#03",
+    "C:bebop|krill|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": 1,
+   "weight": 4,
+   "zh": "客客气气的老相识，都替某个人操过心，也真心夸她的猫。交手时说她自大",
+   "ev": [
+    "C:nano|krill|01#02",
+    "C:nano|krill|02#02",
+    "C:nano|krill|03#03",
+    "V:krill_kill_nano_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -3,
+   "weight": 4,
+   "zh": "和她做生意吃过大亏，莫还挨过她的刀。不想跟她说话，拒绝再合作，说她连社会渣滓都不如",
+   "ev": [
+    "C:viper|krill|01#02",
+    "C:viper|krill|01#04",
+    "C:viper|krill|03#02",
+    "C:viper|krill|03#04",
+    "V:krill_kill_viper_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": -2,
+   "weight": 4,
+   "zh": "听口袋说过她的事，认为自己只是罪犯，她才是怪物，连说教都嫌浪费口水",
+   "ev": [
+    "C:forge|krill|01#01",
+    "C:forge|krill|02#02",
+    "C:forge|krill|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 1,
+   "weight": 4,
+   "zh": "爱读他的探险故事，想请他看自己的书稿。同时坦白转手过他探险队被偷的文物",
+   "ev": [
+    "C:kelvin|krill|01#01",
+    "C:kelvin|krill|01#05",
+    "C:kelvin|krill|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": 1,
+   "weight": 4,
+   "zh": "合作过的同行，佩服她手脚快，也会打听下一票。但她警告别动悖论的博物馆，他们没松口",
+   "ev": [
+    "C:krill|chrono|02#04",
+    "C:krill|chrono|03#01",
+    "C:krill|chrono|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -1,
+   "weight": 4,
+   "zh": "没经允许就住进旧地铁隧道，让他们不爽。生意可以做，但要加价。背地里叫他疯子",
+   "ev": [
+    "C:gigawatt|krill|01#03",
+    "C:gigawatt|krill|02#06",
+    "V:krill_kill_gigawatt_01_hero_3d",
+    "V:krill_kill_gigawatt_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 1,
+   "weight": 3,
+   "zh": "感谢他让人类之友不得安宁，愿意破例帮他打听一个人。敌对时担心莫被当成猎物",
+   "ev": [
+    "C:krill|orion|01#01",
+    "C:krill|orion|01#03",
+    "C:krill|orion|02#02",
+    "V:krill_kill_orion_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 1,
+   "weight": 3,
+   "zh": "夸他胡子漂亮，对那沙拉的容器感兴趣但不敢偷。愿意仪式后听听他的委托",
+   "ev": [
+    "C:krill|mirage|03#01",
+    "C:krill|mirage|01#04",
+    "C:krill|mirage|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 3,
+   "zh": "请他给莫找陶艺课的门路，又答应替他给玛拉物色一本珍本书当纪念日礼物",
+   "ev": [
+    "C:dynamo|krill|01#07",
+    "C:dynamo|krill|03#06",
+    "C:dynamo|krill|03#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": 1,
+   "weight": 3,
+   "zh": "向她借陶轮给莫用，她答应了。克里尔的台词没有收录，只能从她的回答看出来",
+   "ev": [
+    "C:artist|krill|01#04",
+    "C:artist|krill|01#06"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "doorman",
+   "score": 1,
+   "weight": 3,
+   "zh": "感谢他禁止西尔芙来吃早午餐，还谈成了一份接客人特殊委托的差事。被他挑拨后很生气",
+   "ev": [
+    "C:doorman|krill|01#01",
+    "C:doorman|krill|03#06",
+    "V:krill_kill_doorman_03_hero_3d",
+    "V:krill_kill_doorman_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -2,
+   "weight": 3,
+   "zh": "她管莫叫大老鼠，克里尔警告她想留住那条胳膊就对莫里斯客气点。认为她是该除掉的怪物",
+   "ev": [
+    "C:ghost|krill|01#01",
+    "C:ghost|krill|01#04",
+    "V:krill_kill_ghost_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -2,
+   "weight": 3,
+   "zh": "佩服她的刀，不吃她的威胁。她要两人替自己卖命，克里尔说他们看重独立",
+   "ev": [
+    "C:yamato|krill|01#02",
+    "C:yamato|krill|02#01",
+    "V:krill_kill_yamato_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 1,
+   "weight": 3,
+   "zh": "她赶走了他们的好客户门多萨，克里尔不记仇，还挺喜欢她。对她质疑只认钱，用拼花地板打趣回去",
+   "ev": [
+    "C:tengu|krill|01#03",
+    "C:tengu|krill|02#06",
+    "V:krill_kill_tengu_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 1,
+   "weight": 2,
+   "zh": "支持她对人类之友的战争，说那是正义的，让她负责开枪",
+   "ev": [
+    "C:krill|hornet|02#01",
+    "C:krill|hornet|01#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -1,
+   "weight": 2,
+   "zh": "对擂台打架没兴趣，说仪式后莫里斯乐意教他谦虚。嫌他自大，也承认他确实有本事",
+   "ev": [
+    "C:lash|krill|01#02",
+    "C:lash|krill|02#02",
+    "V:krill_kill_lash_03_hero_3d",
+    "V:krill_ally_lash_see_massive_stomp_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 0,
+   "weight": 2,
+   "zh": "忌惮她的身份，问今天会不会被捕。说哪天发现她在追自己就立刻离开纽约",
+   "ev": [
+    "C:haze|krill|03#01",
+    "V:krill_ally_haze_big_ult_01_hero_3d",
+    "V:krill_kill_haze_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 1,
+   "weight": 2,
+   "zh": "看中她的左轮，问卖不卖。主动推销有偿情报，欢迎她来纽约后找他们打听消息",
+   "ev": [
+    "C:astro|krill|01#03",
+    "C:astro|krill|02#01",
+    "C:astro|krill|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 1,
+   "weight": 2,
+   "zh": "想买她那只巫妖的手，挺喜欢这姑娘。敌对时觉得她被那只手利用了还不知道",
+   "ev": [
+    "C:necro|krill|01#01",
+    "C:necro|krill|02#04",
+    "V:krill_kill_necro_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 1,
+   "weight": 2,
+   "zh": "关心他在拜克斯特协会过得怎么样，看他耍刀看得很过瘾",
+   "ev": [
+    "C:krill|shiv|01#01",
+    "C:krill|shiv|02#03",
+    "V:krill_ally_shiv_unkillable_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 2,
+   "zh": "他以为莫是仆人，克里尔说两人平等。嫌他像少年版劳什，傲气逼人",
+   "ev": [
+    "C:fencer|krill|01#02",
+    "C:fencer|krill|01#04",
+    "V:krill_kill_fencer_02_hero_3d",
+    "V:krill_kill_fencer_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -2,
+   "weight": 2,
+   "zh": "担心他会不会也吃鼹鼠。交手时说他是没有悔意的怪物，不许他猎杀纽约人",
+   "ev": [
+    "C:drifter|krill|03#05",
+    "V:krill_kill_drifter_01_hero_3d",
+    "V:krill_kill_drifter_02_hero_3d",
+    "V:krill_kill_drifter_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": 0,
+   "weight": 2,
+   "zh": "欣赏他的古董弩和梵蒂冈的收藏，又总觉得他一有机会就会把两人做成地毯",
+   "ev": [
+    "C:priest|krill|01#01",
+    "C:priest|krill|02#03",
+    "V:krill_kill_priest_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 0,
+   "weight": 2,
+   "zh": "觉得他想要鼹鼠人的胳膊很吓人，让他别再提。也欣赏他像个诗人，换个日子愿意帮他找答案",
+   "ev": [
+    "C:frank|krill|02#02",
+    "C:frank|krill|02#03",
+    "V:krill_kill_frank_02_hero_3d",
+    "V:krill_kill_frank_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 1,
+   "weight": 1,
+   "zh": "叫他黏糊糊的朋友，最操心的是黏液能不能从毛里洗掉",
+   "ev": [
+    "C:krill|viscous|01#01",
+    "V:krill_ally_viscous_pass_on_zipline_01_hero_3d",
+    "V:krill_kill_viscous_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 1,
+   "weight": 3,
+   "zh": "挺喜欢她，说换一种人生他们会是朋友，打倒她时安慰莫这是不得已",
+   "ev": [
+    "V:krill_kill_unicorn_02_hero_3d",
+    "V:krill_kill_unicorn_04_hero_3d",
+    "V:krill_kill_unicorn_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 1,
+   "weight": 3,
+   "zh": "喜欢她，可惜说好的读书会一直没办成，打算之后送本书赔罪",
+   "ev": [
+    "V:krill_kill_bookworm_02_hero_3d",
+    "V:krill_kill_bookworm_04_hero_3d",
+    "V:krill_kill_bookworm_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得他是可爱的小家伙，遗憾没早点遇到他帮他一把，希望他能找到回家的路",
+   "ev": [
+    "V:krill_kill_familiar_01_hero_3d",
+    "V:krill_kill_familiar_03_hero_3d",
+    "V:krill_kill_familiar_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -2,
+   "weight": 2,
+   "zh": "直说不喜欢她，说她是残忍的小姑娘，还嫌她的时装太花哨",
+   "ev": [
+    "V:krill_kill_vampirebat_02_hero_3d",
+    "V:krill_kill_vampirebat_04_hero_3d",
+    "V:krill_kill_vampirebat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌他拿着喇叭却没话可说，劝他别再恨全世界，找点活头",
+   "ev": [
+    "V:krill_kill_punkgoat_01_hero_3d",
+    "V:krill_kill_punkgoat_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": 0,
+   "weight": 2,
+   "zh": "看过两人的舞台表演，说确实精彩，可惜落到这步田地。莫被他们变过兔子",
+   "ev": [
+    "V:krill_kill_magician_03_hero_3d",
+    "V:krill_kill_magician_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": 0,
+   "weight": 2,
+   "zh": "觉得双方本来不是敌人，遗憾沃督没看明白。同队时很怕他",
+   "ev": [
+    "V:krill_kill_warden_03_hero_3d",
+    "V:krill_ally_warden_big_ult_01_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "krill",
+   "b": "npc:new_mo",
+   "type": "friend",
+   "dir": "both",
+   "weight": 5,
+   "zh": "克里尔和莫形影不离，自称打包出售的一对。门侍和柒都挑拨过他们分开，克里尔对莫说绝不会背叛他",
+   "ev": [
+    "V:krill_select_04_hero_3d",
+    "V:krill_kill_doorman_03_hero_3d",
+    "V:krill_kill_doorman_04_hero_3d",
+    "V:gigawatt_kill_krill_04_hero_3d",
+    "V:krill_ping_post_game_02_ping_2d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "synth",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "口袋躲藏期间受他们保护，和他们住在一起。双方互说爱对方，要以一家人的身份面对仪式",
+   "ev": [
+    "C:krill|synth|01#04",
+    "C:krill|synth|02#03",
+    "C:krill|synth|02#04",
+    "V:synth_kill_werewolf_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "wraith",
+   "b": "krill",
+   "type": "pact",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "莫克双雄欠灵魅的钱，灵魅拿欠条把他们叫来参加仪式",
+   "ev": [
+    "C:atlas|krill|02#03",
+    "C:krill|wraith|01#02",
+    "C:krill|wraith|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "wraith",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "嘴上算账，心里认朋友。克里尔说这行难得有朋友，能算她的朋友是荣幸，灵魅说彼此彼此",
+   "ev": [
+    "C:krill|wraith|03#03",
+    "C:krill|wraith|03#04",
+    "V:wraith_kill_krill_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "inferno",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "熟客和酒保，也是牌友。耶洗别经营困难，克里尔主动提出帮忙，炽焱说他们已经在帮了",
+   "ev": [
+    "C:inferno|krill|01#01",
+    "C:inferno|krill|03#05",
+    "C:inferno|krill|03#06",
+    "V:inferno_kill_krill_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "atlas",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "一起打牌，亚伯兰还欠他们50块，说好打完仪式就还",
+   "ev": [
+    "C:atlas|krill|02#01",
+    "C:atlas|krill|02#04",
+    "V:atlas_kill_krill_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "werewolf",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "西尔芙喝醉后在他们窝里过夜，吐了一地，说好以后赔。双方一直有往来",
+   "ev": [
+    "C:werewolf|krill|03#01",
+    "C:werewolf|krill|03#04",
+    "C:werewolf|krill|03#06",
+    "V:krill_kill_werewolf_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "bebop",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "他们想办法帮过雪莉小姐，没成功。比波普说肯试就够了",
+   "ev": [
+    "C:bebop|krill|03#03",
+    "C:bebop|krill|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "viper",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "蝰邪捅过莫，上次合作又因为贪心坑了他们。现在她想入伙、想求帮忙，都被拒绝",
+   "ev": [
+    "C:viper|krill|01#02",
+    "C:viper|krill|01#03",
+    "C:viper|krill|03#02",
+    "C:viper|krill|03#03",
+    "C:viper|krill|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ratking",
+   "b": "krill",
+   "type": "rival",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "都在地下讨生活。鼠王要他们认他做王、替他干活，他们没答应，鼠王说早知道会有这一天",
+   "ev": [
+    "V:ratking_kill_krill_02_hero_3d",
+    "V:ratking_kill_krill_04_hero_3d",
+    "V:ratking_kill_krill_01_hero_3d",
+    "V:ratking_kill_gigawatt_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "nano",
+   "b": "krill",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "卡厉可感谢他们照顾了某个人，话没说完就被打断。最可能是口袋，那正是她当年开枪打伤的人",
+   "ev": [
+    "C:nano|krill|02#01",
+    "C:nano|krill|02#02",
+    "C:nano|krill|01#02",
+    "C:nano|synth|02#02"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "krill",
+   "b": "chrono",
+   "type": "pact",
+   "dir": "both",
+   "weight": 4,
+   "zh": "他们给图纸，悖论去偷伊克斯亚人头骨。她又警告他们别打悖论博物馆的主意",
+   "ev": [
+    "C:krill|chrono|02#01",
+    "C:krill|chrono|02#02",
+    "C:krill|chrono|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "kelvin",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "他们转手过开尔文探险队被偷的文物，克里尔又是他的书迷，想请他看书稿",
+   "ev": [
+    "C:kelvin|krill|03#01",
+    "C:kelvin|krill|03#02",
+    "C:kelvin|krill|01#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "gigawatt",
+   "type": "pact",
+   "dir": "both",
+   "weight": 4,
+   "zh": "柒擅自住进他们的旧地铁隧道，又约好仪式后请他们挖新隧道躲OSIC，价钱要更高",
+   "ev": [
+    "C:gigawatt|krill|01#01",
+    "C:gigawatt|krill|01#03",
+    "C:gigawatt|krill|02#03",
+    "C:gigawatt|krill|02#05",
+    "C:gigawatt|krill|02#06",
+    "C:gigawatt|krill|02#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:mendoza",
+   "b": "krill",
+   "type": "work",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "门多萨曾是他们的客户。克里尔说他是好客户，也不否认他是坏人",
+   "ev": [
+    "C:tengu|krill|01#03",
+    "C:tengu|krill|01#04",
+    "C:tengu|krill|01#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "forge",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "克里尔因为口袋的事骂麦金妮是怪物。丹尼说他们偷过麦金妮的原型机",
+   "ev": [
+    "C:forge|krill|01#01",
+    "C:forge|krill|02#02",
+    "V:deadpack_kill_krill_03_hero_3d",
+    "V:forge_kill_krill_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "orion",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "灰爪请他们在仪式失败后帮忙找一个人，克里尔答应去打听",
+   "ev": [
+    "C:krill|orion|02#01",
+    "C:krill|orion|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "dynamo",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "奇能替莫打听陶艺课，克里尔替奇能找送给玛拉的珍本书",
+   "ev": [
+    "C:dynamo|krill|01#06",
+    "C:dynamo|krill|01#07",
+    "C:dynamo|krill|03#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "artist",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "阿紫有陶轮，听说莫是真心想学做陶器，当场道歉并答应帮忙",
+   "ev": [
+    "C:artist|krill|01#04",
+    "C:artist|krill|01#06",
+    "C:artist|krill|01#08"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "doorman",
+   "b": "krill",
+   "type": "work",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "门侍想长期雇他们应付客人的特殊要求。讨价还价后定下：帽子可以戴，马甲不穿",
+   "ev": [
+    "C:doorman|krill|03#01",
+    "C:doorman|krill|03#04",
+    "C:doorman|krill|03#06",
+    "C:doorman|krill|03#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "mirage",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "蜃景约他们仪式后谈一桩那沙拉的委托，和另一个对怀俄明意见不同的人有关",
+   "ev": [
+    "C:krill|mirage|02#01",
+    "C:krill|mirage|02#03",
+    "C:krill|mirage|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "unicorn",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "赛凌说还爱他们，还说像他们这样的人本该互相照应。她也知道口袋在他们那里过得不错",
+   "ev": [
+    "V:unicorn_kill_krill_02_hero_3d",
+    "V:unicorn_kill_krill_03_hero_3d",
+    "C:unicorn|synth|01#05",
+    "V:krill_kill_unicorn_04_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "chessmaster",
+   "b": "krill",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "所罗门喜欢和其中一位下棋，不愿被守护神逼成敌人",
+   "ev": [
+    "V:chessmaster_kill_krill_03_hero_3d",
+    "V:chessmaster_kill_krill_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "bookworm",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "和佩吉商量过办读书会，一直没办成",
+   "ev": [
+    "V:krill_kill_bookworm_04_hero_3d",
+    "V:bookworm_kill_krill_02_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "yamato",
+   "b": "krill",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "大和用威胁逼他们给自己干活，克里尔拒绝，放话说第七月别想强迫他们",
+   "ev": [
+    "C:yamato|krill|01#01",
+    "C:yamato|krill|01#02",
+    "C:yamato|krill|01#05",
+    "V:krill_kill_yamato_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "org:foh",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "克里尔感谢灰爪让人类之友不得安宁，也说薇妲对他们的战争是正义的",
+   "ev": [
+    "C:krill|orion|01#01",
+    "C:krill|orion|01#03",
+    "C:krill|hornet|02#01"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "new_mo",
+   "en": "Mo (Maurice)",
+   "zh": "莫（莫里斯）",
+   "who_zh": "搭档里的鼹鼠人，有爪子，负责挖洞和揍人，不跟生人说话，最近迷上陶艺。克里尔叫他莫莫",
+   "ev": [
+    "V:krill_select_02_hero_3d",
+    "V:krill_select_06_hero_3d",
+    "C:inferno|krill|02#02"
+   ]
+  },
+  {
+   "id": "mendoza",
+   "en": "Mendoza",
+   "zh": "门多萨",
+   "who_zh": "从前的客户，被青藤赶出东哈勒姆区",
+   "ev": [
+    "C:tengu|krill|01#01",
+    "C:tengu|krill|01#03"
+   ]
+  },
+  {
+   "id": "shelly",
+   "en": "Miss Shelly",
+   "zh": "雪莉小姐",
+   "who_zh": "比波普的雪莉小姐。莫克双雄想帮她，没能成功",
+   "ev": [
+    "C:bebop|krill|03#01",
+    "C:bebop|krill|03#03"
+   ]
+  },
+  {
+   "id": "hank",
+   "en": "Hank",
+   "zh": "汉克",
+   "who_zh": "耶洗别那边的人，酒吧经营困难让他很紧张，克里尔向炽焱问起他",
+   "ev": [
+    "C:inferno|krill|03#03",
+    "C:inferno|krill|03#04"
+   ]
+  },
+  {
+   "id": "dion",
+   "en": "Nashala Dion",
+   "zh": "那沙拉·迪昂",
+   "who_zh": "通过蜃景想委托他们办事的人。克里尔盯上过她的容器，但不敢下手",
+   "ev": [
+    "C:krill|mirage|01#01",
+    "C:krill|mirage|01#04",
+    "C:krill|mirage|02#03"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:krill_select_02_hero_3d",
+   "zh": "他管挖洞，我管说话。反过来也试过，行不通。"
+  },
+  {
+   "ev": "C:krill|synth|01#04",
+   "zh": "我知道。所以我们要一家人一起面对。"
+  },
+  {
+   "ev": "C:inferno|krill|02#04",
+   "zh": "老兄，要是我还没把我们的冒险讲给世人听就死了，那可比我们犯过的所有罪都严重。"
+  },
+  {
+   "ev": "C:tengu|krill|02#06",
+   "zh": "拼花地板可不会自己长到你窝里去，青藤。"
+  },
+  {
+   "ev": "V:krill_upgrade_power4_07_hero_3d",
+   "zh": "谁都有计划，直到被鼹鼠人一把抓住。"
+  },
+  {
+   "ev": "V:krill_kill_doorman_03_hero_3d",
+   "zh": "别听他的，莫莫……我永远不会背叛你。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "平时名牌是一块地砖，悬停时一道土垄从旁边钻过来，莫顶开地砖冒头，克里尔趴在他背上抓紧",
+   "ev": [
+    "V:krill_select_02_hero_3d",
+    "V:krill_upgrade_power2_06_hero_3d",
+    "V:krill_upgrade_power2_05_hero_3d"
+   ]
+  },
+  {
+   "zh": "两个对话气泡：克里尔的一直在冒字，莫的永远只有省略号",
+   "ev": [
+    "V:krill_select_06_hero_3d",
+    "C:fencer|krill|01#04"
+   ]
+  },
+  {
+   "zh": "莫坐在转动的陶轮前，陶罐越捏越歪，最后塌成一坨，再从头来",
+   "ev": [
+    "C:inferno|krill|02#02",
+    "V:familiar_sleepy_use_power_krill_ability_3d"
+   ]
+  },
+  {
+   "zh": "一叠打字机书稿，封面写“第31章”，悬停时翻页，点一次多一章",
+   "ev": [
+    "C:inferno|krill|02#02",
+    "C:kelvin|krill|01#05"
+   ]
+  },
+  {
+   "zh": "点名牌时，一只大爪子从土里伸出来按住光标片刻再松开，配字“谁都有计划，直到被鼹鼠人抓住”",
+   "ev": [
+    "V:krill_upgrade_power4_07_hero_3d"
+   ]
+  },
+  {
+   "zh": "下水道窝里铺着拼花地板，鼠标扫过时木块一片片翻出来",
+   "ev": [
+    "C:tengu|krill|02#06"
+   ]
+  },
+  {
+   "zh": "巴隆妮斯的制服：帽子自己落到莫头上，马甲递过来就被扔掉",
+   "ev": [
+    "C:doorman|krill|03#04",
+    "C:doorman|krill|03#06"
+   ]
+  },
+  {
+   "zh": "牌桌上压着两张欠条，一张是灵魅的，一张写着亚伯兰欠50块",
+   "ev": [
+    "C:atlas|krill|02#02",
+    "C:atlas|krill|02#03",
+    "C:krill|wraith|01#03"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 说他们的动机是得到应得的尊重和荣耀，依据只有两边使者的许诺，本人没有这样说过",
+  "wiki 说赛凌是他们的亲密好友，但克里尔的原话是“换一种人生她会是我们的朋友”，亲近程度说不准。赛凌那边则说“还爱你们”",
+  "wiki 收录了赛凌、雷姆各一段和哈雷黛聊墨菲警监的对话，本地官方文本数据里没有，没有采用",
+  "wiki 说他们盖着长黑霉的被子，出处只是门侍的一句挖苦，克里尔没承认也没否认",
+  "wiki 写仿冒米娜裙子时说得像事实，原文是米娜说“我很确定就是那两个人”，只能算她的指认"
+ ],
+ "open_questions": [
+  "克里尔是什么物种没有答案。蜃景说不知道他是什么，他回“这话公道”；雷姆说他“不是鼹鼠”，他自己提过有毛",
+  "两人怎么认识、莫为什么住地下，官方没有交代",
+  "卡厉可感谢他们照顾的人被打断没说完，指口袋是推断",
+  "灰爪要找谁、那沙拉要委托什么，对话里都没说明",
+  "口袋的站位会改变他们的台词：同队是一家人，敌对时则指责TA背叛。这是对局双向台词，不代表剧情里真的翻脸",
+  "他们说鼠王的台词只有一句阵亡播报，拒绝称臣的经过只有鼠王单方面说法。地道暗鼠和鼠王的鼠群也没有证据表明有从属关系",
+  "所罗门说和“他”下过棋，没说是莫还是克里尔"
+ ]
+}

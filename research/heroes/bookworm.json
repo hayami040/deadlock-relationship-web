@@ -1,0 +1,1006 @@
+{
+ "code": "bookworm",
+ "real_name": null,
+ "identity_zh": "走遍五个区讲故事的书卷术士，在找失踪的弟弟",
+ "life": [
+  {
+   "zh": "父亲是珍本书商，家里看重善良、魔法和讲故事，佩吉从小就吃这一套。",
+   "ev": [
+    "L:bookworm::The daughter of a rare book dealer, Paige grew up in a loving home that prioritized kindness, magic, and storytelling"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "弟弟布莱斯正好相反，嫌家里腻味，也恨父母不许他碰他们认为太危险的魔法。佩吉想尽办法管他，越管他越躲。",
+   "ev": [
+    "L:bookworm::refusal to let him dabble in magics that they deemed too dangerous",
+    "L:bookworm::the more he turned away"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "有一天她从图书馆回家，弟弟已经被赶出家门，父母在哭。他到底做了什么，父母一直不肯说。",
+   "ev": [
+    "L:bookworm::she came home from the library to find her brother gone and her parents crying",
+    "L:bookworm::her parents have remained silent about what happened with Bryce"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "高中写过日记，迷拜伦式的阴郁男主角。后来应该上过大学，这是劳什说的。",
+   "ev": [
+    "C:bookworm|frank|01#01",
+    "V:lash_kill_bookworm_01_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "过了好些年，她成了很有本事的书卷术士，在五个区的图书馆念故事为生，有空也去父母在苏荷开的书店小亚历山大帮忙。",
+   "ev": [
+    "L:bookworm::making a living as a storyteller reading at libraries across the five boroughs",
+    "C:bookworm|atlas|02#01",
+    "C:bookworm|atlas|02#02",
+    "C:necro|bookworm|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "找弟弟的执念越来越重，她来参加仪式，没有告诉父母。",
+   "ev": [
+    "L:bookworm::obsession with finding him has only grown",
+    "C:bookworm|orion|03#02"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "给幼儿园小朋友念故事，阿若悠家的曼尼也来听过。",
+   "ev": [
+    "V:bookworm_unselect_02_hero_3d",
+    "V:tengu_kill_bookworm_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "在图书馆念书时召出过书里的龙，把书架烧了，馆方很不高兴，之后只好少拿出来。",
+   "ev": [
+    "V:bookworm_upgrade_power1_01_hero_3d",
+    "V:bookworm_upgrade_power1_07_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "瞒着父母来参加仪式，因为知道他们会担心死。",
+   "ev": [
+    "C:bookworm|orion|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "在队里负责保护别人，给队友套护盾，说比起伤人她更喜欢帮人。",
+   "ev": [
+    "V:bookworm_upgrade_power2_08_hero_3d",
+    "V:bookworm_upgrade_power2_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "一上来就主动说要帮维克多弄清身世，哪怕两人根本不认识。",
+   "ev": [
+    "C:bookworm|frank|03#03",
+    "C:bookworm|frank|03#05"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "查清弟弟布莱斯出了什么事，把他救回来，让这个家重新好起来。她只怕自己来晚了。",
+  "ev": [
+   "L:bookworm::She will discover what happened to her brother",
+   "V:bookworm_select_03_hero_3d",
+   "V:bookworm_select_08_hero_3d",
+   "V:patron_female_ally_bookworm_start_02_announcer",
+   "V:patron_female_ally_bookworm_start_05_announcer"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "热心、话多、容易紧张，什么事都拿小说打比方，心软但认准了就不回头。",
+  "ev": [
+   "V:bookworm_select_01_hero_3d",
+   "V:bookworm_concerned_05_hero_3d",
+   "C:bookworm|orion|03#04"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "new_little_alexandria",
+   "role_zh": "父母开的珍本书店（小亚历山大），她有时去帮忙",
+   "status": "member",
+   "ev": [
+    "C:necro|bookworm|03#01",
+    "C:necro|bookworm|03#02",
+    "V:bookworm_unselect_10_hero_3d"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "gigawatt",
+   "score": -2,
+   "weight": 4,
+   "zh": "她觉得柒是怪物，怕他怕得要命。可她刚提到有个弟弟，柒就直接说出了布莱斯的名字，还让她仪式之后来找他。她最怕的是弟弟变成柒这样的人。",
+   "ev": [
+    "C:bookworm|gigawatt|02#06",
+    "C:bookworm|gigawatt|02#08",
+    "V:bookworm_kill_gigawatt_01_hero_3d",
+    "V:bookworm_kill_gigawatt_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 1,
+   "weight": 3,
+   "zh": "格瑞墓顶嘴的样子让她想起布莱斯。她劝格瑞墓别碰那只巫妖的手，被怼回来也不记恨，觉得这姑娘只是缺个拥抱。",
+   "ev": [
+    "C:necro|bookworm|01#01",
+    "C:necro|bookworm|01#05",
+    "V:bookworm_kill_necro_01_hero_3d",
+    "V:bookworm_kill_necro_04_hero_3d",
+    "V:bookworm_kill_necro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": 1,
+   "weight": 3,
+   "zh": "对亚伯兰和那本宝书都很好奇，想借来看看被一口回绝。发现他懂奥斯汀以后兴奋得不行。",
+   "ev": [
+    "C:bookworm|atlas|01#01",
+    "C:bookworm|atlas|01#02",
+    "C:bookworm|atlas|03#06",
+    "V:bookworm_kill_atlas_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 2,
+   "weight": 3,
+   "zh": "读过讲拜克斯特协会的书，很佩服灰爪，觉得他像自己爷爷，就是特别爱拿箭射人。灰爪说会尽力护着她，她说该由她来保护他。",
+   "ev": [
+    "C:bookworm|orion|02#03",
+    "C:bookworm|orion|03#06",
+    "V:bookworm_kill_orion_03_hero_3d",
+    "V:bookworm_kill_orion_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 2,
+   "weight": 3,
+   "zh": "嘴上说他像从自己高中日记里走出来的，还求他永远别穿上衣。心里是真的同情他，主动问要不要帮忙，说自己知道难过是什么滋味。",
+   "ev": [
+    "C:bookworm|frank|01#01",
+    "C:bookworm|frank|01#03",
+    "C:bookworm|frank|03#03",
+    "C:bookworm|frank|03#05",
+    "V:bookworm_kill_frank_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 2,
+   "weight": 3,
+   "zh": "她是开尔文探险故事的忠实读者，被他打了也照样喜欢，还惦记着下次签售会见面会尴尬。",
+   "ev": [
+    "V:bookworm_kill_kelvin_01_hero_3d",
+    "V:bookworm_kill_kelvin_04_hero_3d",
+    "V:bookworm_kill_kelvin_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 2,
+   "weight": 3,
+   "zh": "一见就犯花痴，当面脱口说他完美，说他像从言情小说里走出来的，还拐弯打听他和那沙拉是不是一对。",
+   "ev": [
+    "C:bookworm|mirage|01#04",
+    "C:bookworm|mirage|02#01",
+    "V:bookworm_ally_mirage_pass_on_zipline_01_hero_3d",
+    "V:bookworm_kill_mirage_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 2,
+   "weight": 3,
+   "zh": "把青藤当偶像，叫她东哈勒姆的救星。青藤跟她打起来时，她第一反应是自己是不是成了坏人。",
+   "ev": [
+    "V:bookworm_kill_tengu_02_hero_3d",
+    "V:bookworm_kill_tengu_03_hero_3d",
+    "V:bookworm_kill_tengu_04_hero_3d",
+    "V:bookworm_ally_tengu_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": -1,
+   "weight": 3,
+   "zh": "岚梦说她家是 OSIC 关注的对象，她很慌，怕 OSIC 派典藏师去父亲店里，也怕对方在梦里来杀她。",
+   "ev": [
+    "C:bookworm|haze|01#03",
+    "V:bookworm_kill_haze_01_hero_3d",
+    "V:bookworm_kill_haze_02_hero_3d",
+    "V:bookworm_kill_haze_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -2,
+   "weight": 3,
+   "zh": "觉得诛邪者疯了，不是该去打怪物吗，怎么追着她跑。她不知道的是，对方认定布莱斯已经没救了。",
+   "ev": [
+    "V:bookworm_kill_priest_01_hero_3d",
+    "V:bookworm_kill_priest_02_hero_3d",
+    "V:bookworm_kill_priest_05_hero_3d",
+    "V:priest_kill_bookworm_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -2,
+   "weight": 3,
+   "zh": "很讨厌她，希望再也别见到。蝰邪把她认成一个叫 Cinnamon 的人，又叫她替自己对假释官撒谎，她不肯。",
+   "ev": [
+    "V:bookworm_kill_viper_02_hero_3d",
+    "V:bookworm_kill_viper_05_hero_3d",
+    "C:bookworm|viper|02#05",
+    "C:bookworm|viper|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -1,
+   "weight": 3,
+   "zh": "怕她怕得要命，又忍不住想交个朋友，打听她家里的事。大和骂她像只在地毯上撒尿的小狗，然后答应一起喝咖啡。",
+   "ev": [
+    "C:yamato|bookworm|03#01",
+    "C:yamato|bookworm|03#03",
+    "C:yamato|bookworm|03#06",
+    "V:bookworm_kill_yamato_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 1,
+   "weight": 3,
+   "zh": "不太想和他打，打倒了会道歉。比波普请她有空去给雪莉小姐念书，听他的反应她是答应了。",
+   "ev": [
+    "C:bookworm|bebop|01#03",
+    "C:bookworm|bebop|01#05",
+    "V:bookworm_kill_bebop_03_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 2,
+   "zh": "她在图书馆见过这位教授，印象里他一直很有礼貌，打倒他以后觉得他会原谅自己。",
+   "ev": [
+    "V:bookworm_kill_dynamo_03_hero_3d",
+    "V:bookworm_kill_dynamo_02_hero_3d",
+    "V:bookworm_kill_dynamo_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 1,
+   "weight": 2,
+   "zh": "很想跟他们做朋友，说这一对就像带枪的《柳林风声》，输了至少还有彼此。",
+   "ev": [
+    "V:bookworm_kill_krill_02_hero_3d",
+    "V:bookworm_kill_krill_03_hero_3d",
+    "V:bookworm_ally_krill_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": -1,
+   "weight": 2,
+   "zh": "最担心他烧了自己的书，也真心不懂他为什么要这么干。",
+   "ev": [
+    "V:bookworm_kill_inferno_01_hero_3d",
+    "V:bookworm_kill_inferno_04_hero_3d",
+    "V:bookworm_kill_inferno_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": 1,
+   "weight": 2,
+   "zh": "认定比利生气是装的，心里其实是个诗人。比利说恨她，她说第一幕都这样，第三幕就成好朋友了。还喊他去看莎士比亚戏剧节。",
+   "ev": [
+    "C:punkgoat|bookworm|02#03",
+    "C:punkgoat|bookworm|02#09",
+    "C:punkgoat|bookworm|03#03",
+    "V:bookworm_kill_punkgoat_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -2,
+   "weight": 2,
+   "zh": "怕他拿杀人当消遣，嘴上却敢讲个少女用木桩钉死吸血鬼的故事呛他。同队时说你是怪物但我会保护你。",
+   "ev": [
+    "C:drifter|bookworm|01#05",
+    "C:drifter|bookworm|02#03",
+    "C:drifter|bookworm|03#01",
+    "V:bookworm_kill_drifter_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 0,
+   "weight": 2,
+   "zh": "觉得哈雷黛是绷到极限的警察，这种状态不该拿枪，出发时还是会祝她好运。",
+   "ev": [
+    "V:bookworm_kill_astro_02_hero_3d",
+    "V:bookworm_kill_astro_03_hero_3d",
+    "V:bookworm_ally_astro_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得他很有礼貌。门侍夸她的天赋难得，邀她去酒店办故事会。她不信门侍没有真名，问能不能叫他布莱恩。",
+   "ev": [
+    "C:bookworm|doorman|01#04",
+    "C:bookworm|doorman|03#07",
+    "V:bookworm_kill_doorman_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -1,
+   "weight": 2,
+   "zh": "背后叫她女版道林格雷，说她不太友善，路过时拼命提醒自己别对上眼神。",
+   "ev": [
+    "V:bookworm_kill_ghost_02_hero_3d",
+    "V:bookworm_kill_ghost_04_hero_3d",
+    "V:bookworm_ally_ghost_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": -1,
+   "weight": 2,
+   "zh": "把麦金妮看成玄学军工的代表，说她脾气比自己弟弟还臭，又担心菲尔法克斯以后不给图书馆捐钱了。",
+   "ev": [
+    "V:bookworm_kill_forge_02_hero_3d",
+    "V:bookworm_kill_forge_03_hero_3d",
+    "V:bookworm_kill_forge_04_hero_3d",
+    "V:bookworm_ally_forge_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 2,
+   "zh": "对王子的幻想破灭了，嫌他不讨人喜欢，又猜他骨子里大概是个好人。",
+   "ev": [
+    "V:bookworm_kill_fencer_01_hero_3d",
+    "V:bookworm_kill_fencer_03_hero_3d",
+    "V:bookworm_kill_fencer_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 1,
+   "weight": 2,
+   "zh": "理解薇妲为什么报仇，只是觉得不能放任她。说她的故事该有个更好的结局。",
+   "ev": [
+    "V:bookworm_kill_hornet_01_hero_3d",
+    "V:bookworm_kill_hornet_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 2,
+   "weight": 2,
+   "zh": "觉得赛凌酷毙了，打倒她以后懊恼自己放倒了一只独角兽，很想跟她做朋友。",
+   "ev": [
+    "V:bookworm_kill_unicorn_02_hero_3d",
+    "V:bookworm_kill_unicorn_04_hero_3d",
+    "V:bookworm_kill_unicorn_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 2,
+   "weight": 2,
+   "zh": "觉得这团黏液被身边的人利用了，劝他交点好朋友，想把他抱回家。",
+   "ev": [
+    "V:bookworm_kill_viscous_02_hero_3d",
+    "V:bookworm_kill_viscous_03_hero_3d",
+    "V:bookworm_ally_viscous_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌他自以为是，说他想当希斯克利夫，其实顶多是个地摊版柯林斯先生。",
+   "ev": [
+    "V:bookworm_kill_lash_02_hero_3d",
+    "V:bookworm_kill_lash_04_hero_3d",
+    "V:bookworm_kill_lash_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 1,
+   "weight": 2,
+   "zh": "说自己就吃这种有悲惨过去的男人，觉得劳什该跟他学学怎么当坏小子，不过还是蜃景更好。",
+   "ev": [
+    "V:bookworm_kill_shiv_01_hero_3d",
+    "V:bookworm_kill_shiv_02_hero_3d",
+    "V:bookworm_ally_shiv_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得口袋人不错，甚至比她更不想来，就是情绪太多，该学大家写写日记。",
+   "ev": [
+    "V:bookworm_kill_synth_01_hero_3d",
+    "V:bookworm_kill_synth_03_hero_3d",
+    "V:bookworm_kill_synth_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": 0,
+   "weight": 2,
+   "zh": "因为养猫就认定她坏不到哪去，交过手又说这女人是场噩梦。对猫的评价始终很高。",
+   "ev": [
+    "V:bookworm_ally_nano_pass_on_zipline_01_hero_3d",
+    "V:bookworm_kill_nano_01_hero_3d",
+    "V:bookworm_kill_nano_02_hero_3d",
+    "V:bookworm_kill_nano_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得悖论很酷，顺便猜她肯定偷过好书。",
+   "ev": [
+    "V:bookworm_ally_chrono_pass_on_zipline_01_hero_3d",
+    "V:bookworm_kill_chrono_01_hero_3d",
+    "V:bookworm_kill_chrono_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 2,
+   "weight": 2,
+   "zh": "嫌他可爱得下不去手，打倒以后安慰自己只是给他念了个睡前故事。",
+   "ev": [
+    "V:bookworm_kill_familiar_01_hero_3d",
+    "V:bookworm_kill_familiar_03_hero_3d",
+    "V:bookworm_kill_familiar_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 2,
+   "zh": "觉得米娜刻薄是因为自卑，说她父母没教好，庆幸自己没长成那样。",
+   "ev": [
+    "V:bookworm_kill_vampirebat_03_hero_3d",
+    "V:bookworm_kill_vampirebat_04_hero_3d",
+    "V:bookworm_kill_vampirebat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": -1,
+   "weight": 2,
+   "zh": "怕他回来算账，说这人小时候一定没怎么听过睡前故事。",
+   "ev": [
+    "V:bookworm_kill_warden_04_hero_3d",
+    "V:bookworm_ally_warden_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -1,
+   "weight": 2,
+   "zh": "知道自己惹了黑帮老大，心里发虚，也说人总要为做过的事付账。不过她喜欢灵魅的帽子。",
+   "ev": [
+    "V:bookworm_kill_wraith_04_hero_3d",
+    "V:bookworm_kill_wraith_05_hero_3d",
+    "V:bookworm_ally_wraith_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": -1,
+   "weight": 1,
+   "zh": "劝她对人好一点，也不盼着再见到她。",
+   "ev": [
+    "V:bookworm_kill_werewolf_01_hero_3d",
+    "V:bookworm_kill_werewolf_04_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "bookworm",
+   "b": "npc:bryce",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "布莱斯是佩吉的弟弟，多年前被赶出家门后没了音讯。她参加仪式就是为了救他。",
+   "ev": [
+    "L:bookworm::Paige's obsession with finding him has only grown",
+    "V:bookworm_select_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "bookworm",
+   "b": "npc:new_paige_parents",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "父母开着苏荷的珍本书店，很疼她，却一直不肯说布莱斯做了什么。她来参加仪式也瞒着他们。",
+   "ev": [
+    "L:bookworm::her parents have remained silent about what happened with Bryce",
+    "C:bookworm|atlas|02#01",
+    "C:bookworm|orion|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:new_paige_parents",
+   "b": "npc:bryce",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "布莱斯恨父母不许他碰危险魔法，后来被赶出家门，父母当天在哭。原因没人肯说。",
+   "ev": [
+    "L:bookworm::refusal to let him dabble in magics that they deemed too dangerous",
+    "L:bookworm::what Bryce did to get kicked out of the house"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "gigawatt",
+   "b": "npc:bryce",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "佩吉只说有个弟弟，柒就报出了布莱斯的名字。他从哪里认识布莱斯，没有说。",
+   "ev": [
+    "C:bookworm|gigawatt|02#05",
+    "C:bookworm|gigawatt|02#06",
+    "C:bookworm|gigawatt|02#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "gigawatt",
+   "b": "bookworm",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "柒知道布莱斯的事，让佩吉仪式结束后去找他谈。",
+   "ev": [
+    "C:bookworm|gigawatt|02#08",
+    "V:bookworm_kill_gigawatt_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "viper",
+   "b": "npc:bryce",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "蝰邪跟布莱斯一起混过，说他比姐姐好玩多了。布莱斯还跟她抱怨过姐姐绷得太紧。",
+   "ev": [
+    "V:viper_kill_bookworm_02_hero_3d",
+    "V:viper_kill_bookworm_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "npc:bryce",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "诛邪者说布莱斯已经没救了，也不配让佩吉搭上性命。他显然知道布莱斯变成了什么样，但没有细说。",
+   "ev": [
+    "V:priest_kill_bookworm_03_hero_3d",
+    "V:priest_kill_bookworm_04_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "org:osic",
+   "b": "npc:bryce",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "岚梦说佩吉一家是关注对象，但 OSIC 担心的不是佩吉。结合她劝佩吉放下弟弟，指的多半是布莱斯。",
+   "ev": [
+    "C:bookworm|haze|01#03",
+    "C:bookworm|haze|01#05",
+    "V:haze_kill_bookworm_04_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "haze",
+   "b": "bookworm",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "岚梦知道佩吉一家在 OSIC 的关注名单上，劝她放下弟弟会更快乐，还觉得她本来能当个不错的典藏师。",
+   "ev": [
+    "C:bookworm|haze|01#03",
+    "V:haze_kill_bookworm_04_hero_3d",
+    "V:haze_kill_bookworm_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "atlas",
+   "b": "npc:new_paige_parents",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "亚伯兰为了宝书最早找的几个地方里就有小亚历山大。他还说佩吉的父亲本该警告她离宝书远点。",
+   "ev": [
+    "C:bookworm|atlas|02#02",
+    "C:bookworm|atlas|02#04",
+    "V:atlas_kill_bookworm_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "npc:new_paige_parents",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "炽焱认识佩吉的父母，让她代为问好。",
+   "ev": [
+    "V:inferno_kill_bookworm_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "npc:bryce",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "炽焱知道布莱斯出了事，对佩吉说过很遗憾。",
+   "ev": [
+    "V:inferno_kill_bookworm_02_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "npc:dealer",
+   "b": "npc:new_paige_parents",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "奇物商人和佩吉的父亲是熟人，卖她东西时叫她别告诉她爸。他也知道布莱斯一直没回家。",
+   "ev": [
+    "V:shopkeeper_hotdog_t4_bookworm_04_shopkeeper",
+    "V:shopkeeper_hotdog_t4_bookworm_05_shopkeeper",
+    "V:shopkeeper_hotdog_seasonal_t4_bookworm_02_shopkeeper"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "kelvin",
+   "b": "npc:new_paige_parents",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "开尔文向佩吉问候她父母，应该早就认识这家书店的人。",
+   "ev": [
+    "C:bookworm|kelvin|03#01"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "bookworm",
+   "b": "necro",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "佩吉劝格瑞墓别碰巫妖的手，格瑞墓嫌她多管闲事。佩吉在她身上看到了弟弟的影子。",
+   "ev": [
+    "C:necro|bookworm|01#01",
+    "C:necro|bookworm|01#05",
+    "V:bookworm_kill_necro_01_hero_3d",
+    "V:necro_kill_bookworm_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "bookworm",
+   "b": "kelvin",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "佩吉是开尔文的书迷，把他当偶像，惦记着下次签售会见面，被他打了还是喜欢。",
+   "ev": [
+    "V:bookworm_kill_kelvin_01_hero_3d",
+    "V:bookworm_kill_kelvin_04_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "bookworm",
+   "b": "mirage",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "佩吉对蜃景一见倾心，当面说漏嘴夸他完美。蜃景只当她心地善良，没往那方面想。",
+   "ev": [
+    "C:bookworm|mirage|01#04",
+    "C:bookworm|mirage|02#03",
+    "V:mirage_kill_bookworm_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "bookworm",
+   "b": "tengu",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "青藤带曼尼去听过佩吉念故事，想和她一起办读书会。佩吉也很崇拜青藤。",
+   "ev": [
+    "V:tengu_kill_bookworm_01_hero_3d",
+    "V:tengu_kill_bookworm_03_hero_3d",
+    "V:bookworm_kill_tengu_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "bookworm",
+   "b": "krill",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "两边说过要一起办读书会，一直没办成。",
+   "ev": [
+    "V:krill_kill_bookworm_04_hero_3d",
+    "V:bookworm_kill_krill_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "bookworm",
+   "b": "orion",
+   "type": "ally",
+   "dir": "both",
+   "weight": 3,
+   "zh": "灰爪觉得她像自己去世的儿媳，说会护着她。佩吉回他，该由她来保护他。",
+   "ev": [
+    "C:bookworm|orion|01#01",
+    "C:bookworm|orion|03#05",
+    "C:bookworm|orion|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "bebop",
+   "b": "bookworm",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "比波普请佩吉有空去给雪莉小姐念书，听他道谢，佩吉应该是答应了。",
+   "ev": [
+    "C:bookworm|bebop|01#03",
+    "C:bookworm|bebop|01#05"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "bookworm",
+   "b": "frank",
+   "type": "ally",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "佩吉主动提出帮维克多弄清身世，维克多谢了她的好意。",
+   "ev": [
+    "C:bookworm|frank|03#03",
+    "C:bookworm|frank|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "bookworm",
+   "b": "yamato",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "佩吉想交个朋友，大和说她又蠢又讨喜，答应一起喝咖啡。",
+   "ev": [
+    "C:yamato|bookworm|03#03",
+    "C:yamato|bookworm|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "dynamo",
+   "b": "bookworm",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "佩吉在图书馆见过奇能，两人都觉得对方不错。",
+   "ev": [
+    "V:bookworm_kill_dynamo_03_hero_3d",
+    "C:bookworm|dynamo|01#01",
+    "C:bookworm|dynamo|03#01"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "bryce",
+   "en": "Bryce",
+   "zh": "布莱斯",
+   "who_zh": "佩吉的弟弟，叛逆，想碰父母禁止的魔法，被赶出家门后失踪。她参加仪式就是为了他。",
+   "ev": [
+    "L:bookworm::her little brother Bryce did not"
+   ]
+  },
+  {
+   "id": "new_paige_parents",
+   "en": "Paige's parents (Little Alexandria)",
+   "zh": "佩吉的父母",
+   "who_zh": "苏荷珍本书店小亚历山大的主人，父亲是珍本书商。对布莱斯的事闭口不谈。",
+   "ev": [
+    "L:bookworm::The daughter of a rare book dealer",
+    "C:bookworm|atlas|02#01",
+    "C:bookworm|atlas|02#02"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:bookworm_select_03_hero_3d",
+   "zh": "只希望我还来得及救他。"
+  },
+  {
+   "ev": "V:bookworm_select_01_hero_3d",
+   "zh": "我好激动！好吧，算撒了个小谎，其实我超紧张。"
+  },
+  {
+   "ev": "V:bookworm_kill_gigawatt_01_hero_3d",
+   "zh": "柒，我不会让我弟弟变成你这样。"
+  },
+  {
+   "ev": "V:bookworm_killstreak_high_01_hero_announcer",
+   "zh": "各位，你们杀不了我的，我有剧情护甲。"
+  },
+  {
+   "ev": "V:bookworm_unselect_06_hero_3d",
+   "zh": "我不是什么英雄，对不起。"
+  },
+  {
+   "ev": "C:bookworm|orion|03#06",
+   "zh": "不，灰爪，是我来保护你。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "名牌做成一摞歪歪斜斜的大书，悬停时最上面的亚瑟王故事自己翻开，几个绿色发光的圆桌骑士骑马从书页里冲过名牌。",
+   "ev": [
+    "V:bookworm_use_power4_03_ult_3d",
+    "V:bookworm_upgrade_power4_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "书页里探出一条小龙喷火，喷完书架边角冒烟，旁边弹出图书馆的“禁止召唤”小告示。来自她烧了图书馆书架的事。",
+   "ev": [
+    "V:bookworm_upgrade_power1_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "一张旧寻人启事夹在书里当书签，上面是弟弟布莱斯，脸是空白剪影。连到布莱斯的线亮起时书签抽出来。",
+   "ev": [
+    "L:bookworm::find her brother gone"
+   ]
+  },
+  {
+   "zh": "她急了不骂脏话，喊的是 Butterscotch（奶油硬糖）。连点名牌会蹦出一颗奶油糖。",
+   "ev": [
+    "V:bookworm_angry_04_hero_3d",
+    "V:bookworm_hunt_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "四枚书签按时段换着露出来：早餐书、咖啡书、正在读的主书、心情不好时看的安慰书。",
+   "ev": [
+    "C:punkgoat|bookworm|01#04"
+   ]
+  },
+  {
+   "zh": "湖中仙女的手举着剑从名牌底边的水面升起，把靠近的线条钉住一下。",
+   "ev": [
+    "V:bookworm_upgrade_power3_01_hero_3d",
+    "V:bookworm_upgrade_power3_10_hero_3d"
+   ]
+  },
+  {
+   "zh": "“剧情护甲”小盾牌：悬停时名牌外圈亮起一层由文字排成的护盾。",
+   "ev": [
+    "V:bookworm_killstreak_high_01_hero_announcer"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 的次要人物页说布莱斯想用家传的书卷术为自己谋利。官方背景只说他想碰父母认为太危险的魔法，没说是书卷术。",
+  "wiki 说布莱斯被赶走和死灵术有关。官方只有侧面暗示：佩吉说格瑞墓像他，又说书店死灵术分区少是因为“一段复杂的往事”。没有明说。",
+  "wiki 说 OSIC 在盯布莱斯。岚梦的原话只说佩吉一家是关注对象、担心的不是佩吉，没有点名布莱斯。",
+  "wiki 把蜃景、维克多、希弗都列为她的暗恋对象。台词里最明确的是蜃景，对维克多和希弗更像看帅哥。"
+ ],
+ "open_questions": [
+  "布莱斯做了什么被赶出家门、现在是死是活、在哪里，官方没有答案。隐约知道内情的有柒、诛邪者、岚梦、炽焱、蝰邪和奇物商人。",
+  "柒怎么认识布莱斯没有交代。佩吉那句“不会让弟弟变成你这样”只说明她害怕这种结果，不能当成布莱斯投靠了柒。",
+  "她和比波普、奇能、岚梦、哈雷黛、开尔文的对话在游戏文件里缺少佩吉那一半，她当时怎么回答不知道。",
+  "亚伯兰说“你父亲本该叫你离宝书远点”，说明她父亲知道宝书危险，但知道多少没讲。"
+ ]
+}

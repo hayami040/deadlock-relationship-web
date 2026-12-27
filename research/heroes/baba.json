@@ -1,0 +1,1237 @@
+{
+ "code": "baba",
+ "real_name": {
+  "en": "Yaga",
+  "zh": "雅嘎",
+  "ev": [
+   "V:nurse_kill_baba_04_hero_3d",
+   "V:chessmaster_kill_baba_01_hero_3d",
+   "V:atlas_ping_careful_baba_01_ping_2d"
+  ]
+ },
+ "identity_zh": "中央公园的鸽子夫人，苏荷女巫团的老女巫",
+ "life": [
+  {
+   "zh": "亲历过上一次异度涡旋。",
+   "ev": [
+    "C:artist|baba|02#01",
+    "C:artist|baba|02#02",
+    "V:baba_select_10_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "知道莱昂内尔·麦克拉斯基当年试过召唤守护神，至今觉得那是蠢事。",
+   "ev": [
+    "V:baba_unselect_10_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "传说她五十年来风雨无阻坐在同一张长椅上，官方只写“也许吧”。",
+   "ev": [
+    "L:baba::she's sat at the same bench every day for the past 50 years"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "在公园里喂灵异鸽子，成了纽约的一景。挨她一顿骂，和看百老汇一样是许多纽约人一辈子想体验的事。",
+   "ev": [
+    "L:baba::Get yelled at by the Central Park Pigeon Lady.",
+    "C:baba|punkgoat|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "有孩子，也有孙辈，但除了阿奇，别的孙辈她叫不全名字。",
+   "ev": [
+    "C:baba|familiar|02#02",
+    "C:baba|familiar|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "住在租金管制的公寓里，说要抢得等她死了从她冰凉的手里掰。",
+   "ev": [
+    "V:baba_select_04_hero_3d",
+    "V:baba_ping_pre_game_03_ping_2d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "据说朝正在中央公园慢跑的市长扔过一块砖。她只肯说“据称”，律师让她别谈。",
+   "ev": [
+    "C:baba|punkgoat|03#01",
+    "C:baba|punkgoat|03#02",
+    "C:baba|unicorn|03#02"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "用魔法让公园长椅长出鸡脚跑起来，还抱怨地铁不让带。",
+   "ev": [
+    "V:baba_select_07_hero_3d",
+    "C:baba|deadpack|02#02",
+    "V:baba_upgrade_power2_08_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "把人变成鸽子，也说自己能变成鸟。",
+   "ev": [
+    "V:baba_hunt_01_hero_3d",
+    "V:baba_ally_astro_bounce_pad_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "替苏荷女巫团办事，还负责管住团里的人。",
+   "ev": [
+    "V:baba_unselect_02_hero_3d",
+    "V:baba_upgrade_power1_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "答应介绍苏荷一位以前给女巫团干活的纹身师，帮维克多认身上的记号。",
+   "ev": [
+    "C:baba|frank|02#03",
+    "C:baba|frank|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "有固定的邦科之夜（一种骰子局），还参加缝被子小组和茶会。",
+   "ev": [
+    "V:baba_unselect_01_hero_3d",
+    "V:baba_use_power3_07_ability_3d",
+    "V:baba_upgrade_power6_08_hero_3d"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "motive": {
+  "zh": "护住纽约，不让一群游客和骗子为了力量拆掉曼哈顿，顺便保住自己的公寓。没说过要许什么愿。源祖使者点出她怕有一天忘了自己，她也说过不想像开尔文那样丢了自己。",
+  "ev": [
+   "L:baba::she's not going to sit back and watch a bunch of tourists tear apart Manhattan in pursuit of power",
+   "V:baba_select_09_hero_3d",
+   "V:baba_select_04_hero_3d",
+   "V:patron_female_ally_baba_start_01_announcer",
+   "V:baba_kill_kelvin_05_hero_3d"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "嘴毒护短的老纽约，爱念叨晚辈，恨游客和米尔德丽德，装弱小，其实很能打。",
+  "ev": [
+   "V:baba_killstreak_start_05_hero_announcer",
+   "V:baba_upgrade_power1_03_hero_3d",
+   "V:baba_kill_anyhero_06_hero_3d",
+   "V:baba_use_power3_09_ability_3d"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "soho_coven",
+   "role_zh": "女巫，传闻是首领",
+   "status": "member",
+   "ev": [
+    "V:baba_unselect_02_hero_3d",
+    "V:baba_upgrade_power1_05_hero_3d",
+    "L:baba::Is she REALLY the leader of The Soho Coven? Who's to say."
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "chessmaster",
+   "score": 2,
+   "weight": 4,
+   "zh": "公园里爱下棋的老朋友，来仪式也是不想让他一个人玩得开心。催他放开手脚，打倒他是不许他白白送命。",
+   "ev": [
+    "V:baba_select_03_hero_3d",
+    "C:baba|chessmaster|02#03",
+    "C:baba|chessmaster|02#05",
+    "V:baba_kill_chessmaster_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": 2,
+   "weight": 3,
+   "zh": "喜欢这个死忠粉，说不愿跟另一个纽约人动手。不过也嘀咕这只羊很适合献祭。",
+   "ev": [
+    "C:baba|punkgoat|01#02",
+    "C:baba|punkgoat|03#04",
+    "V:baba_kill_punkgoat_01_hero_3d",
+    "V:baba_kill_punkgoat_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 2,
+   "weight": 4,
+   "zh": "当他是熟人雪莉的得意之作，叫他Bubbe（宝贝），打坏了心疼，说会换个办法帮雪莉。",
+   "ev": [
+    "V:baba_ally_bebop_uppercut_towards_boss_01_hero_3d",
+    "V:baba_enemy_bebop_kill_mid_laser_01_hero_3d",
+    "V:baba_kill_bebop_01_hero_3d",
+    "V:baba_kill_bebop_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 1,
+   "weight": 4,
+   "zh": "直呼他卫斯理，知道他正在哀悼家人，说悼念有更好的办法，别毁了自己一手建起的东西。",
+   "ev": [
+    "V:baba_ally_orion_far_shot_01_hero_3d",
+    "V:baba_kill_orion_02_hero_3d",
+    "V:baba_kill_orion_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 2,
+   "weight": 4,
+   "zh": "叫他阿焱，知道他以前放火的底细，一起烧东西像回到十五岁，又劝他别走回老路。",
+   "ev": [
+    "V:baba_ally_inferno_burns_down_objective_01_hero_3d",
+    "V:baba_ally_inferno_burns_down_objective_02_hero_3d",
+    "V:baba_kill_inferno_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": -1,
+   "weight": 3,
+   "zh": "怀疑他根本不是开尔文，说他音符都对就是没有音乐，还追问他写过的埃特里克去哪了。",
+   "ev": [
+    "C:baba|kelvin|02#01",
+    "C:baba|kelvin|03#03",
+    "C:baba|kelvin|03#05",
+    "V:baba_kill_kelvin_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 2,
+   "weight": 3,
+   "zh": "心疼他没过上好日子，告诉他他就是他自己，逼他保证：别的灵魂来抢身体就拼命抵抗。",
+   "ev": [
+    "C:baba|frank|03#01",
+    "C:baba|frank|03#07",
+    "C:baba|frank|03#09",
+    "V:baba_kill_frank_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 0,
+   "weight": 3,
+   "zh": "嫌联邦政府白花她的税，追问要退税。认识她上司马洛，还说见过她带孩子逛公园，岚梦不承认。",
+   "ev": [
+    "C:baba|haze|01#03",
+    "C:baba|haze|02#01",
+    "C:baba|haze|03#03",
+    "V:baba_ally_haze_big_ult_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -2,
+   "weight": 3,
+   "zh": "说他对那些人做的事不可饶恕，非拦下他不可，叫他滚出自己的城市。",
+   "ev": [
+    "C:baba|gigawatt|01#01",
+    "V:baba_kill_gigawatt_02_hero_3d",
+    "V:baba_kill_gigawatt_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -3,
+   "weight": 3,
+   "zh": "骂他坏透了，说他伤这座城市还不够吗。帕多纳不杀他，她来杀。",
+   "ev": [
+    "V:baba_kill_drifter_01_hero_3d",
+    "V:baba_kill_drifter_02_hero_3d",
+    "V:baba_kill_drifter_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -1,
+   "weight": 3,
+   "zh": "直呼其名吉安娜，说她装年轻骗不了人，约翰会对她很失望。",
+   "ev": [
+    "V:baba_kill_ghost_01_hero_3d",
+    "V:baba_kill_ghost_02_hero_3d",
+    "V:baba_kill_ghost_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nurse",
+   "score": -1,
+   "weight": 3,
+   "zh": "受不了她拿哄小孩的口气说话，说她像米尔德丽德，叫她和那只包离远点。",
+   "ev": [
+    "C:baba|nurse|01#04",
+    "C:baba|nurse|02#01",
+    "V:baba_kill_nurse_01_hero_3d",
+    "V:baba_kill_nurse_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 1,
+   "weight": 3,
+   "zh": "知道她要守的林地，也知道莱尼又闯了祸。觉得她有意思，更爱看她在台上。",
+   "ev": [
+    "C:baba|unicorn|01#01",
+    "C:baba|unicorn|01#03",
+    "V:baba_kill_unicorn_01_hero_3d",
+    "V:baba_kill_unicorn_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": 1,
+   "weight": 3,
+   "zh": "看出她吓得够呛，像奶奶一样问她爸妈知不知道她在这。回嘴就罚她禁足。",
+   "ev": [
+    "C:artist|baba|01#03",
+    "C:artist|baba|03#01",
+    "C:artist|baba|03#03",
+    "V:baba_kill_artist_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": 1,
+   "weight": 3,
+   "zh": "喜欢悖论组织，说世界需要点捣蛋，但敢偷到她头上就要她的命。",
+   "ev": [
+    "C:baba|chrono|01#01",
+    "C:baba|chrono|01#03",
+    "C:baba|chrono|01#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -1,
+   "weight": 3,
+   "zh": "被她偷过钱包。催她改过自新，找个好男人安定下来。",
+   "ev": [
+    "V:baba_kill_viper_01_hero_3d",
+    "V:baba_kill_viper_02_hero_3d",
+    "V:baba_kill_viper_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": -1,
+   "weight": 3,
+   "zh": "记恨她醉倒在自己最爱的长椅上，说她心里有魔，守护神也治不好。",
+   "ev": [
+    "V:baba_kill_werewolf_01_hero_3d",
+    "V:baba_kill_werewolf_02_hero_3d",
+    "V:baba_kill_werewolf_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": 0,
+   "weight": 3,
+   "zh": "惊讶他居然能离开酒店，提醒他本该中立。被他提到米尔德丽德，说回头再算账。舍不得酒店的含羞草鸡尾酒。",
+   "ev": [
+    "C:baba|doorman|01#01",
+    "C:baba|doorman|03#06",
+    "C:baba|doorman|03#08",
+    "V:baba_kill_doorman_01_hero_3d",
+    "V:baba_kill_doorman_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": 1,
+   "weight": 3,
+   "zh": "叫他帅哥，邀他参加女巫团的丰育仪式。但觉得让他保管宝书是蠢主意，他该来找苏荷女巫团帮忙。",
+   "ev": [
+    "C:baba|atlas|01#01",
+    "C:baba|atlas|01#03",
+    "V:baba_kill_atlas_01_hero_3d",
+    "V:baba_kill_atlas_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ratking",
+   "score": 1,
+   "weight": 3,
+   "zh": "谢他看上的是长岛而不是曼哈顿，约他一起收拾游客。对上了又说长岛永远不会归他。",
+   "ev": [
+    "C:baba|ratking|02#02",
+    "C:baba|ratking|03#03",
+    "V:baba_kill_ratking_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -1,
+   "weight": 3,
+   "zh": "说她变得让人失望，还拿她当反面例子教训希弗。",
+   "ev": [
+    "V:baba_kill_nano_02_hero_3d",
+    "V:baba_kill_shiv_03_hero_3d",
+    "V:baba_kill_nano_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 0,
+   "weight": 3,
+   "zh": "认得TA是谁，说TA在浪费难得的第二次机会，也不该带着那只箱子。",
+   "ev": [
+    "V:baba_kill_synth_01_hero_3d",
+    "V:baba_kill_synth_03_hero_3d",
+    "V:baba_kill_synth_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 0,
+   "weight": 3,
+   "zh": "懂灰爪为什么选中他，但说这不是赎罪的办法，问米拉知不知道他在干这个。",
+   "ev": [
+    "V:baba_ally_shiv_unkillable_01_hero_3d",
+    "V:baba_kill_shiv_01_hero_3d",
+    "V:baba_kill_shiv_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 1,
+   "weight": 3,
+   "zh": "夸她名不虚传，打起来就念叨：索菲亚需要的是你，不是守护神。",
+   "ev": [
+    "V:baba_ally_tengu_take_objective_with_teather_02_hero_3d",
+    "V:baba_kill_tengu_02_hero_3d",
+    "V:baba_kill_tengu_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "deadpack",
+   "score": -2,
+   "weight": 3,
+   "zh": "叫他骨头袋子，说他那台喷气背包是邪物，骂他老板是混账。",
+   "ev": [
+    "C:baba|deadpack|01#02",
+    "C:baba|deadpack|02#01",
+    "C:baba|deadpack|03#01",
+    "V:baba_kill_deadpack_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": -1,
+   "weight": 3,
+   "zh": "说她被怒火蒙了眼，打不过游吟杀手，还嫌她是外地人，叫她别管纽约的事。",
+   "ev": [
+    "V:baba_enemy_astro_lassoed_01_hero_3d",
+    "V:baba_kill_astro_02_hero_3d",
+    "V:baba_kill_astro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 1,
+   "weight": 2,
+   "zh": "被方块治得舒服透了，非拉它去邦科之夜，但不许它坐自己的长椅。",
+   "ev": [
+    "C:baba|viscous|02#04",
+    "V:baba_ally_viscous_clutch_cube_01_hero_3d",
+    "V:baba_ally_viscous_clutch_cube_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 1,
+   "weight": 3,
+   "zh": "心疼他一个孩子在外面跑没人管，答应尽量不让他死，嘴上又嫌他烦。",
+   "ev": [
+    "C:baba|familiar|03#03",
+    "C:baba|familiar|03#05",
+    "V:baba_kill_familiar_01_hero_3d",
+    "V:baba_kill_familiar_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -2,
+   "weight": 3,
+   "zh": "不怕第七月，叫她把第七月的人带出苏荷，滚出纽约。",
+   "ev": [
+    "V:baba_kill_yamato_01_hero_3d",
+    "V:baba_kill_yamato_02_hero_3d",
+    "V:baba_kill_yamato_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 1,
+   "weight": 3,
+   "zh": "同情她的遭遇，承认她恨得有理，希望她生在今天，但不能让她赢。",
+   "ev": [
+    "V:baba_enemy_hornet_killed_mid_air_02_hero_3d",
+    "V:baba_kill_hornet_01_hero_3d",
+    "V:baba_kill_hornet_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": 0,
+   "weight": 2,
+   "zh": "爱看他的脸和身手，受不了他支持凯尔特人队。",
+   "ev": [
+    "V:baba_ally_lash_see_massive_stomp_01_hero_3d",
+    "V:baba_kill_lash_02_hero_3d",
+    "V:baba_kill_lash_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 0,
+   "weight": 2,
+   "zh": "知道他护送的是那沙拉，说他死了就帮不上她了。",
+   "ev": [
+    "V:baba_kill_mirage_01_hero_3d",
+    "V:baba_kill_mirage_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得他心是好的，只是这样并不能给父母争光。",
+   "ev": [
+    "V:baba_kill_warden_01_hero_3d",
+    "V:baba_kill_warden_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -1,
+   "weight": 2,
+   "zh": "认得他是罗克，说梵蒂冈该找个更吓人的，叫他少管闲事。",
+   "ev": [
+    "V:baba_kill_priest_02_hero_3d",
+    "V:baba_kill_priest_03_hero_3d",
+    "V:baba_kill_priest_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 2,
+   "zh": "说她爹妈没把她教好，敢耍小姐脾气就照小姐脾气治，长生也没那么了不起。",
+   "ev": [
+    "V:baba_kill_vampirebat_01_hero_3d",
+    "V:baba_kill_vampirebat_02_hero_3d",
+    "V:baba_kill_vampirebat_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": -1,
+   "weight": 2,
+   "zh": "说她做的东西是对神秘学的侮辱，被她救了才收回骂菲尔法克斯的话。",
+   "ev": [
+    "V:baba_ally_forge_clutch_heal_02_hero_3d",
+    "V:baba_kill_forge_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 0,
+   "weight": 2,
+   "zh": "劝她别急着跟死人混在一起，别老想走捷径。",
+   "ev": [
+    "V:baba_kill_necro_01_hero_3d",
+    "V:baba_kill_necro_03_hero_3d",
+    "V:baba_kill_necro_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 2,
+   "zh": "被他救时夸他是大好人，对上时说书本敌不过街头经验。",
+   "ev": [
+    "V:baba_ally_dynamo_clutch_heal_02_hero_3d",
+    "V:baba_kill_dynamo_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 0,
+   "weight": 2,
+   "zh": "问她爸妈知不知道她在这，还说她家问题不小。",
+   "ev": [
+    "V:baba_kill_bookworm_01_hero_3d",
+    "V:baba_kill_bookworm_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 2,
+   "zh": "说他和他爹一个样，没教他尊重老人。",
+   "ev": [
+    "V:baba_kill_fencer_01_hero_3d",
+    "V:baba_kill_fencer_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -1,
+   "weight": 2,
+   "zh": "常玩她家老虎机的口气，却笑她是三流黑帮头子。",
+   "ev": [
+    "V:baba_kill_wraith_01_hero_3d",
+    "V:baba_kill_wraith_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 1,
+   "weight": 1,
+   "zh": "喜欢他们有礼貌，想亲那只鼹鼠一口。",
+   "ev": [
+    "V:baba_ally_krill_grab_mid_enemy_ult_03_hero_3d",
+    "V:baba_kill_krill_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": 0,
+   "weight": 1,
+   "zh": "笑话这对夫妻，忠告是永远别结婚，还说自己的鸟比他们的兔子强。",
+   "ev": [
+    "V:baba_kill_magician_01_hero_3d",
+    "V:baba_kill_magician_03_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "baba",
+   "b": "npc:mildred",
+   "type": "rival",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "婆婆的死对头，张口闭口都要骂她：茶难喝、不会打邦科、只会待在家里。",
+   "ev": [
+    "V:baba_select_06_hero_3d",
+    "V:baba_upgrade_power3_10_hero_3d",
+    "V:baba_upgrade_power6_06_hero_3d",
+    "V:baba_use_power3_09_ability_3d",
+    "V:baba_killstreak_high_01_hero_announcer"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "chessmaster",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "公园里的老朋友。所罗门叫她雅嘎，跟她动手时说我们不该打。",
+   "ev": [
+    "V:baba_select_03_hero_3d",
+    "C:baba|chessmaster|01#01",
+    "V:baba_kill_chessmaster_03_hero_3d",
+    "V:chessmaster_kill_baba_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "npc:new_preston",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "陪她坐长椅的鸽子，长椅只有两个座，她一个它一个。赛凌问它是不是她侄子变的，她不肯说。",
+   "ev": [
+    "C:baba|unicorn|02#02",
+    "C:baba|unicorn|02#03",
+    "C:baba|unicorn|02#04",
+    "C:baba|viscous|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "npc:marlowe",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "老相识。听说马洛没提过自己还装伤心，岚梦追问也不肯讲来历。",
+   "ev": [
+    "C:baba|haze|03#01",
+    "C:baba|haze|03#03",
+    "C:baba|haze|03#05",
+    "V:baba_ally_haze_big_ult_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "npc:shelly",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "和比波普的制造者雪莉很熟，知道她需要帮助，说会另找办法。",
+   "ev": [
+    "V:baba_kill_bebop_01_hero_3d",
+    "V:baba_kill_bebop_03_hero_3d",
+    "V:baba_ally_bebop_uppercut_towards_boss_01_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "baba",
+   "b": "orion",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "她直呼灰爪的名字卫斯理，清楚他建起过什么、又为谁在哀悼，像是老相识。",
+   "ev": [
+    "V:baba_ally_orion_far_shot_01_hero_3d",
+    "V:baba_kill_orion_02_hero_3d",
+    "V:baba_kill_orion_03_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "baba",
+   "b": "inferno",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "她知道炽焱过去放火的事，也认识他老板汉克，说打完要去跟汉克道歉。",
+   "ev": [
+    "V:baba_ally_inferno_burns_down_objective_01_hero_3d",
+    "V:baba_kill_inferno_02_hero_3d",
+    "V:baba_kill_inferno_03_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "baba",
+   "b": "npc:hank",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她打倒炽焱后说要去跟汉克道歉，相信他总能站稳脚。",
+   "ev": [
+    "V:baba_kill_inferno_02_hero_3d",
+    "V:baba_kill_inferno_04_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "baba",
+   "b": "ghost",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她叫盖斯特夫人的名字吉安娜，还替约翰感到失望，看得出早知道她的底细。",
+   "ev": [
+    "V:baba_kill_ghost_02_hero_3d",
+    "V:baba_kill_ghost_03_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "viper",
+   "b": "baba",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "蝰邪偷过婆婆的钱包。",
+   "ev": [
+    "V:baba_kill_viper_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "werewolf",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "西尔芙醉倒在婆婆最喜欢的长椅上，婆婆一直记着。",
+   "ev": [
+    "V:baba_kill_werewolf_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "unicorn",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她知道赛凌守着一片隐藏的林地，也清楚莱尼爱闯祸，还说更爱看赛凌在台上。",
+   "ev": [
+    "C:baba|unicorn|01#01",
+    "C:baba|unicorn|01#02",
+    "C:baba|unicorn|01#03",
+    "V:baba_kill_unicorn_02_hero_3d",
+    "V:baba_kill_unicorn_03_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "baba",
+   "b": "frank",
+   "type": "ally",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "她让维克多去找苏荷的纹身师，报她的名字，查清身上的记号。",
+   "ev": [
+    "C:baba|frank|02#03",
+    "C:baba|frank|02#05",
+    "C:baba|frank|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "punkgoat",
+   "b": "baba",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "比利是她的死忠粉，说谁敢动她就砸烂谁的脑袋。",
+   "ev": [
+    "C:baba|punkgoat|01#01",
+    "C:baba|punkgoat|02#02",
+    "C:baba|punkgoat|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "chrono",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "她说自己是悖论组织的忠实粉丝，前提是别来偷她。",
+   "ev": [
+    "C:baba|chrono|01#01",
+    "C:baba|chrono|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "gigawatt",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "她当面说柒对那些人做的事不可饶恕，认定自己必须拦住他。",
+   "ev": [
+    "C:baba|gigawatt|01#01",
+    "V:baba_kill_gigawatt_02_hero_3d",
+    "V:baba_kill_gigawatt_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "drifter",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "她恨孤猎祸害纽约，说帕多纳不动手她就动手。",
+   "ev": [
+    "V:baba_kill_drifter_02_hero_3d",
+    "V:baba_kill_drifter_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "nurse",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "亥芮叹她变成了这副样子，像是知道她从前什么样；她叫亥芮待在病房里，替苏荷女巫团“问好”。",
+   "ev": [
+    "V:nurse_kill_baba_02_hero_3d",
+    "V:baba_kill_nurse_02_hero_3d",
+    "V:baba_kill_nurse_05_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "baba",
+   "b": "artist",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "两人都常在公园，阿紫觉得以前画过她。",
+   "ev": [
+    "V:artist_portrait_baba_01_ability_3d",
+    "V:artist_kill_baba_02_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "baba",
+   "b": "npc:new_archie",
+   "type": "family",
+   "dir": "both",
+   "weight": 4,
+   "zh": "她的孙辈之一，也是她唯一叫得出名字的。",
+   "ev": [
+    "C:baba|familiar|02#02",
+    "C:baba|familiar|02#04",
+    "C:baba|familiar|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "npc:mcklusky",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "她记得麦克拉斯基试过召唤守护神，当时就觉得蠢。",
+   "ev": [
+    "V:baba_unselect_10_hero_3d",
+    "C:baba|nurse|03#01",
+    "V:spirit_jar_holder_stalls_baba_04_idol"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "npc:new_walter_fairfax",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "她以为菲尔法克斯的老板还是沃尔特，张口就骂，才知道他早死了，公司归了儿子马克西米利安。",
+   "ev": [
+    "C:baba|deadpack|03#01",
+    "C:baba|deadpack|03#03",
+    "C:baba|deadpack|03#04",
+    "C:baba|deadpack|03#06"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "baba",
+   "b": "npc:new_nyc_mayor",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "据说她拿砖头扔过慢跑的市长，她只在称呼上纠正：是砖，不是石头。",
+   "ev": [
+    "C:baba|punkgoat|03#01",
+    "C:baba|punkgoat|03#02",
+    "C:baba|unicorn|03#01",
+    "C:baba|unicorn|03#02"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "baba",
+   "b": "npc:new_jerry",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "公园大道上喊末日的杰瑞，她认识，还放话他最好别来。",
+   "ev": [
+    "C:baba|punkgoat|02#04",
+    "C:baba|punkgoat|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "npc:new_wizards_sleeve_tattooist",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "以前给女巫团干活的纹身师，如今在苏荷自己开店，她夸是好孩子。",
+   "ev": [
+    "C:baba|frank|02#03",
+    "C:baba|frank|02#05"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "mildred",
+   "en": "Mildred",
+   "zh": "米尔德丽德",
+   "who_zh": "婆婆最讨厌的人，泡茶和打邦科都要拿来比。所罗门、灵瓮知道她，门侍好像也提过。",
+   "ev": [
+    "C:baba|chessmaster|03#01",
+    "C:baba|doorman|03#06",
+    "V:baba_upgrade_power3_10_hero_3d",
+    "V:spirit_jar_holder_stalls_baba_03_idol"
+   ]
+  },
+  {
+   "id": "new_preston",
+   "en": "Preston",
+   "zh": "普雷斯顿",
+   "who_zh": "长椅上那只鸽子的名字，来历她不肯透露。",
+   "ev": [
+    "C:baba|unicorn|02#02",
+    "C:baba|unicorn|02#06"
+   ]
+  },
+  {
+   "id": "new_archie",
+   "en": "Archie",
+   "zh": "阿奇",
+   "who_zh": "婆婆的孙辈，另外还有一个怀孕的、一个高个子的，没有名字。",
+   "ev": [
+    "C:baba|familiar|02#06"
+   ]
+  },
+  {
+   "id": "marlowe",
+   "en": "Agent Marlowe",
+   "zh": "马洛探员",
+   "who_zh": "岚梦的上司，婆婆叫他老妖怪。",
+   "ev": [
+    "C:baba|haze|03#01",
+    "C:baba|haze|03#03"
+   ]
+  },
+  {
+   "id": "shelly",
+   "en": "Miss Shelly",
+   "zh": "雪莉小姐",
+   "who_zh": "比波普的制造者，婆婆的熟人。",
+   "ev": [
+    "V:baba_kill_bebop_01_hero_3d",
+    "V:baba_kill_bebop_05_hero_3d"
+   ]
+  },
+  {
+   "id": "hank",
+   "en": "Hank",
+   "zh": "汉克",
+   "who_zh": "耶洗别台球厅的老板，婆婆说要向他道歉。",
+   "ev": [
+    "V:baba_kill_inferno_02_hero_3d",
+    "V:baba_kill_inferno_04_hero_3d"
+   ]
+  },
+  {
+   "id": "mcklusky",
+   "en": "Lionel McKlusky",
+   "zh": "莱昂内尔·麦克拉斯基",
+   "who_zh": "以前试图召唤守护神的人。",
+   "ev": [
+    "V:baba_unselect_10_hero_3d",
+    "V:spirit_jar_holder_stalls_baba_04_idol"
+   ]
+  },
+  {
+   "id": "new_walter_fairfax",
+   "en": "Walter Fairfax",
+   "zh": "沃尔特·菲尔法克斯",
+   "who_zh": "马克西米利安的父亲，菲尔法克斯实业上一任掌门，已去世。",
+   "ev": [
+    "C:baba|deadpack|03#03",
+    "C:baba|deadpack|03#04",
+    "C:baba|deadpack|03#06"
+   ]
+  },
+  {
+   "id": "new_nyc_mayor",
+   "en": "The Mayor of New York",
+   "zh": "纽约市长",
+   "who_zh": "据说挨过她一砖头，没有名字。",
+   "ev": [
+    "C:baba|punkgoat|03#01",
+    "C:baba|unicorn|03#02"
+   ]
+  },
+  {
+   "id": "new_jerry",
+   "en": "Jerry, the Doomsayer on Park",
+   "zh": "杰瑞",
+   "who_zh": "公园大道上的末日预言家，和婆婆一样是纽约一景。",
+   "ev": [
+    "C:baba|punkgoat|02#04",
+    "C:baba|punkgoat|02#05"
+   ]
+  },
+  {
+   "id": "new_wizards_sleeve_tattooist",
+   "en": "The tattooist at The Wizard's Sleeve",
+   "zh": "“巫师之袖”的纹身师",
+   "who_zh": "婆婆介绍给维克多的人，店名她自己也记不太准。",
+   "ev": [
+    "C:baba|frank|02#03"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:baba_select_10_hero_3d",
+   "zh": "纽约是全世界最棒的城市……上一回异度涡旋它挺过来了，这回也一样。"
+  },
+  {
+   "ev": "C:baba|frank|03#07",
+   "zh": "你就是你。要是哪天觉得有别的魂来敲你这身子的门，答应我，拼了命也要跟它干。"
+  },
+  {
+   "ev": "V:baba_unselect_10_hero_3d",
+   "zh": "守护神这个，守护神那个。听着，莱昂内尔·麦克拉斯基早就召唤过一回。那时候蠢，现在也蠢，大家都消停点，吃个贝果吧。"
+  },
+  {
+   "ev": "V:baba_upgrade_power6_10_hero_3d",
+   "zh": "秘方是茉莉、伯爵茶、一点薰衣草，再来一小撮坏心眼。"
+  },
+  {
+   "ev": "C:baba|unicorn|03#02",
+   "zh": "是砖头。据称。"
+  },
+  {
+   "ev": "V:baba_use_power3_09_ability_3d",
+   "zh": "来亲我屁股啊，米尔德丽德！！！"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "名牌就是一张生锈的绿色公园长椅，悬停时底下弹出两只鸡脚，站起来跺两下再坐回去。",
+   "ev": [
+    "C:baba|deadpack|02#02",
+    "V:baba_select_07_hero_3d",
+    "V:baba_use_power2_05_ability_3d"
+   ]
+  },
+  {
+   "zh": "长椅右边的位子永远蹲着鸽子普雷斯顿，点它会弹出一句“你能保密吗？我也能。”",
+   "ev": [
+    "C:baba|viscous|02#04",
+    "C:baba|unicorn|02#02",
+    "C:baba|unicorn|02#06"
+   ]
+  },
+  {
+   "zh": "撒一把面包屑，一群鸽子从屏幕边飞进来落在名牌上，过几秒散掉。",
+   "ev": [
+    "V:baba_upgrade_power4_09_hero_3d",
+    "V:baba_use_power4_05_ult_3d"
+   ]
+  },
+  {
+   "zh": "茶杯冒热气，蒸汽拼出MILDRED，随即被一只鸽子扑散。",
+   "ev": [
+    "V:baba_upgrade_power6_06_hero_3d",
+    "V:baba_use_power3_09_ability_3d"
+   ]
+  },
+  {
+   "zh": "砖头彩蛋：名牌角落放一块带证物标签的砖，标签写“据称”。",
+   "ev": [
+    "C:baba|punkgoat|03#02",
+    "C:baba|unicorn|03#02"
+   ]
+  },
+  {
+   "zh": "毛线团滚出来沿关系线缠一圈，扯紧时线变亮。",
+   "ev": [
+    "V:baba_use_power1_07_ability_3d",
+    "V:baba_upgrade_power1_04_hero_3d"
+   ]
+  },
+  {
+   "zh": "小票据一叠：退税申请、租金管制合同、Knickerbockers球票。",
+   "ev": [
+    "C:baba|haze|01#05",
+    "V:baba_select_04_hero_3d",
+    "V:shopkeeper_hotdog_t4_baba_05_shopkeeper"
+   ]
+  },
+  {
+   "zh": "三颗邦科骰子，点一下就掷，落定全是六点。",
+   "ev": [
+    "V:baba_unselect_01_hero_3d",
+    "V:newscaster_headline_19_newscaster"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki写她在公园坐了五十年是传闻，官方背景的原话也只是“也许吧”，不能当事实。",
+  "wiki说她可能领导苏荷女巫团。官方背景写“谁知道呢”，台词只证明她是团员、要管住同伴。",
+  "wiki把上次异度涡旋称为“第一次”，台词只说“上一次”。",
+  "wiki说她在公园见过岚梦和雷姆。台词只说“你带着孩子”，没点名，岚梦当场否认有孩子。",
+  "wiki有几句出场动画台词（例如说雪莉肯定想听她讲这件事），解包文本里没有，没引用。"
+ ],
+ "open_questions": [
+  "苏荷女巫团（Soho Coven）和市政女巫团（Municipal Coven）是两回事：前者是婆婆所在的女巫团，后者是市政机构，管灵瓮和街道清洁，官方简中在陷阱师背景里译作“纽约巫政厅”。没有台词说两者有关。",
+  "米尔德丽德是谁、住哪、和女巫团什么关系都没说。连杀台词说她在地狱里看着，所罗门却问她近况，生死不明。鼠王也有一只老鼠叫米尔德丽德，多半只是重名。",
+  "雅嘎（Yaga）是姓、本名还是绰号没说。亥芮叫她Ms. Yaga，所罗门、柒、维克多叫她Yaga，亚伯兰叫过Baba Yaga。",
+  "普雷斯顿到底是鸽子还是被变成鸽子的人，她故意不说。",
+  "她和马洛怎么认识的，没有交代。她认识灰爪、炽焱、盖斯特夫人也是从口气推断。",
+  "隐王使者说苏荷女巫团正在凋零，鼠王也说它不如从前，原因不明。",
+  "岚梦和比利都说她退休过，没说从什么职位上退下来。",
+  "和亚伯兰、门侍、雷姆的对话只收录了她单方的台词。"
+ ]
+}

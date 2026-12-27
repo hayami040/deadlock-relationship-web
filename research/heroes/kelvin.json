@@ -1,0 +1,1175 @@
+{
+ "code": "kelvin",
+ "real_name": null,
+ "identity_zh": "死在北极又醒过来的探险科学家",
+ "life": [
+  {
+   "zh": "出名的探险科学家，一辈子都在找常人弄不懂的东西，还把经历写成书，读者很多。",
+   "ev": [
+    "L:kelvin::A famed adventuring scientist",
+    "L:kelvin::life's mission to explore and understand the unknowable",
+    "C:nano|kelvin|03#05",
+    "C:bebop|kelvin|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "和埃特里克是朋友，文字里常写到他。后来因为埃特里克的野心，把他推开了。",
+   "ev": [
+    "C:ghost|kelvin|03#01",
+    "C:baba|kelvin|02#01",
+    "V:doorman_power4_on_kelvin_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "办过一场募款会，埃特里克在会上闹了一场。",
+   "ev": [
+    "C:ghost|kelvin|03#01",
+    "C:ghost|kelvin|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "听说北极藏着第八座星际大门，立刻召集同代最聪明的一批人，风风光光出发。盖斯特夫人出了钱，马克西米利安·菲尔法克斯也投了资。",
+   "ev": [
+    "L:kelvin::8th astral gate hidden in the arctic",
+    "L:kelvin::Assembling the brightest minds of his generation",
+    "C:ghost|kelvin|01#03",
+    "C:deadpack|kelvin|02#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "整支队伍没有回来。一年半后，一艘拖网渔船捞到他冻僵的尸体，手里死死攥着一块刻着发光符文的石头。",
+   "ev": [
+    "L:kelvin::They never returned",
+    "L:kelvin::A year and a half later the frozen body of Kelvin was found by a fishing trawler, his corpse clutching a rock etched with glowing runes"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "船员凿冰时他睁开了眼。没有脉搏，伤口没有血，人却“活着”。远征途中发生了什么，他一点都不记得。",
+   "ev": [
+    "L:kelvin::were shocked when Kelvin opened his eyes",
+    "L:kelvin::there was no blood",
+    "L:kelvin::Having no memory of what happened on the expedition"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "回到纽约后找过埃特里克，这人像凭空消失了一样。",
+   "ev": [
+    "C:ghost|kelvin|03#04"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "带出去的远征队全员遇难，只有他回来。比利、亥芮护士和所罗门都把这笔账算在他头上，他说愿意付出一切改变这件事。",
+   "ev": [
+    "C:punkgoat|kelvin|01#01",
+    "C:punkgoat|kelvin|01#02",
+    "C:nurse|kelvin|03#02",
+    "V:chessmaster_kill_kelvin_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "去过伊克斯亚远征，带回来的文物有些还在大都会博物馆，有些被偷了，赃物是莫克双雄帮着运的。",
+   "ev": [
+    "C:kelvin|krill|03#01",
+    "C:kelvin|krill|03#02",
+    "C:kelvin|krill|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "写过一本《In Search of the Tyrant Skull》，据说已经是他最谦虚的样子了。",
+   "ev": [
+    "C:nano|kelvin|03#05",
+    "C:nano|kelvin|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "拜托希弗：万一自己哪天失控，就让拜克斯特协会了结他。",
+   "ev": [
+    "C:kelvin|shiv|01#01",
+    "C:kelvin|shiv|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "惦记着遇难队友的家属，说要去看他们。格瑞墓似乎提出可以帮忙，他怕家属再受一次罪，谢绝了。",
+   "ev": [
+    "V:kelvin_unselect_05_hero_3d",
+    "C:necro|kelvin|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "已经在盘算下一次远征，不是阿巴拉契亚就是深海。",
+   "ev": [
+    "C:chessmaster|kelvin|02#02",
+    "C:werewolf|kelvin|03#03"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "想弄清北极远征到底出了什么事，自己又为什么死了还能动。他指望仪式能给出答案，等真相清楚了，再去面对自己该赎的罪。",
+  "ev": [
+   "L:kelvin::Kelvin is looking for answers",
+   "C:kelvin|wraith|02#02",
+   "C:kelvin|wraith|02#04",
+   "V:kelvin_ping_post_game_03_ping_2d",
+   "C:kelvin|synth|02#02",
+   "C:kelvin|synth|02#04"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "开朗热心，见谁都叫朋友。自信到自恋，爱说教。笑容底下压着愧疚，也怕自己已经不是自己。",
+  "ev": [
+   "C:atlas|kelvin|01#03",
+   "V:kelvin_kill_anyhero_03_hero_3d",
+   "C:viper|kelvin|01#06",
+   "V:doorman_power4_on_kelvin_ability_3d",
+   "C:kelvin|viscous|03#04"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "osic",
+   "role_zh": "被盯上的“死人”，OSIC 想查他的状况",
+   "status": "target",
+   "ev": [
+    "C:haze|kelvin|02#01",
+    "C:haze|kelvin|02#03"
+   ]
+  },
+  {
+   "org": "new_geist_foundation",
+   "role_zh": "受资助的探险家",
+   "status": "client",
+   "ev": [
+    "C:werewolf|kelvin|03#06",
+    "C:ghost|kelvin|01#03"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "gigawatt",
+   "score": -2,
+   "weight": 5,
+   "zh": "认为他是杀人如麻的怪物，却不明白他为什么恨自己。杀掉他之后又觉得这人眼熟，久久忘不掉。",
+   "ev": [
+    "C:gigawatt|kelvin|01#01",
+    "C:punkgoat|kelvin|03#03",
+    "V:kelvin_kill_gigawatt_01_hero_3d",
+    "V:kelvin_kill_gigawatt_02_hero_3d",
+    "V:kelvin_kill_gigawatt_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 2,
+   "weight": 4,
+   "zh": "老朋友，上次见面还在 Black Chateau。惦记他和玛拉的结婚纪念日，相信他今天能赢回身体，也后悔当初没带他去北极。",
+   "ev": [
+    "C:dynamo|kelvin|01#01",
+    "C:dynamo|kelvin|03#01",
+    "C:dynamo|kelvin|03#07",
+    "V:kelvin_ally_dynamo_clutch_heal_02_hero_3d",
+    "V:kelvin_ally_dynamo_clutch_heal_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": 0,
+   "weight": 4,
+   "zh": "真心谢她资助远征，也提醒她光靠钱会孤独终老。站到对面时，他说她比守誓者更像怪物。",
+   "ev": [
+    "C:ghost|kelvin|01#01",
+    "C:ghost|kelvin|01#03",
+    "C:ghost|kelvin|02#03",
+    "V:kelvin_kill_ghost_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 1,
+   "weight": 4,
+   "zh": "知道 OSIC 想查自己。她暗示可以趁她写报告时躲起来，他道了谢。对她入梦的本事很好奇，也清楚她有多危险。",
+   "ev": [
+    "C:haze|kelvin|02#04",
+    "C:haze|kelvin|02#06",
+    "C:haze|kelvin|01#01",
+    "V:kelvin_kill_haze_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 0,
+   "weight": 4,
+   "zh": "嫌他爱欺负人，给拜克斯特协会丢脸，却把最要紧的事托付给他：哪天自己失控了，请协会动手。",
+   "ev": [
+    "C:kelvin|shiv|01#01",
+    "C:kelvin|shiv|01#03",
+    "C:kelvin|shiv|01#05",
+    "V:kelvin_kill_shiv_01_hero_3d",
+    "V:kelvin_kill_shiv_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 1,
+   "weight": 4,
+   "zh": "羡慕莫和克里尔的交情。克里尔想请他看自己的书稿，他推到仪式之后。得知自己被偷的文物是他们运的，也没翻脸。",
+   "ev": [
+    "C:kelvin|krill|02#01",
+    "C:kelvin|krill|01#06",
+    "C:kelvin|krill|03#02",
+    "V:kelvin_kill_krill_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -1,
+   "weight": 4,
+   "zh": "怀疑家里已经被她们偷了。说她一身本事全浪费在小偷小摸和幼稚把戏上，也不接受“探险家就是偷死人的贼”。",
+   "ev": [
+    "C:kelvin|chrono|01#02",
+    "C:kelvin|chrono|02#01",
+    "C:kelvin|chrono|03#02",
+    "C:kelvin|chrono|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "baba",
+   "score": -1,
+   "weight": 3,
+   "zh": "一开始当她是需要照顾的老太太，被训到道歉。她说他根本不是开尔文，他回她疯了，话里有点慌。",
+   "ev": [
+    "C:baba|kelvin|01#05",
+    "C:baba|kelvin|02#02",
+    "C:baba|kelvin|03#06",
+    "V:kelvin_kill_baba_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 2,
+   "weight": 3,
+   "zh": "答应尽全力帮他和雪莉小姐，听说雪莉爱看自己的书，说以后还会写更多。",
+   "ev": [
+    "C:bebop|kelvin|01#03",
+    "C:bebop|kelvin|03#03",
+    "C:bebop|kelvin|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 2,
+   "weight": 3,
+   "zh": "以前就去过耶洗别台球厅，约好打完去庆祝。知道他以前放火的事。有次把伊克斯亚当成他的老家，自己也觉得失言。",
+   "ev": [
+    "C:kelvin|inferno|01#01",
+    "C:kelvin|inferno|02#02",
+    "C:kelvin|inferno|03#05",
+    "V:kelvin_kill_inferno_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 2,
+   "weight": 3,
+   "zh": "想拉她加入远征队，也答应仪式后去见她的小弟弟。哪怕对上她，也说宁愿和她并肩。",
+   "ev": [
+    "C:tengu|kelvin|01#01",
+    "C:tengu|kelvin|02#04",
+    "V:kelvin_kill_tengu_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 2,
+   "weight": 3,
+   "zh": "说好去深海时请他当向导，认下了这个朋友。在他面前坦白过：不知道自己还算不算自己。",
+   "ev": [
+    "C:kelvin|viscous|01#04",
+    "C:kelvin|viscous|01#06",
+    "C:kelvin|viscous|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": 1,
+   "weight": 3,
+   "zh": "请她给自己的下一本书画封面。先前劝她别跟世界赌气，她不领情，他立刻收回。",
+   "ev": [
+    "C:artist|kelvin|03#03",
+    "C:artist|kelvin|03#05",
+    "C:artist|kelvin|02#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": 1,
+   "weight": 3,
+   "zh": "相信她还来得及当个英雄，想雇她做阿巴拉契亚之行的向导，工钱回头再谈。",
+   "ev": [
+    "C:werewolf|kelvin|01#01",
+    "C:werewolf|kelvin|03#03",
+    "C:werewolf|kelvin|03#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 2,
+   "weight": 3,
+   "zh": "当她是自己人，认识她父母。遇上书迷格外起劲，还问她带没带自己写的书。",
+   "ev": [
+    "C:bookworm|kelvin|02#01",
+    "C:bookworm|kelvin|02#03",
+    "C:bookworm|kelvin|03#01",
+    "V:kelvin_kill_bookworm_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 1,
+   "weight": 3,
+   "zh": "担心 TA 接父亲的班会比想象中难，也劝 TA 别太依赖那只箱子。提到埃特里克，说自己没他那么不计后果。",
+   "ev": [
+    "C:kelvin|synth|01#01",
+    "C:kelvin|synth|03#01",
+    "C:kelvin|synth|03#07",
+    "V:kelvin_kill_synth_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 0,
+   "weight": 3,
+   "zh": "同情他失去家人，但劝他愤怒换不回人，被顶了回来。还要他别败坏拜克斯特协会的名声。",
+   "ev": [
+    "C:kelvin|orion|01#01",
+    "C:kelvin|orion|03#03",
+    "V:kelvin_kill_orion_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 0,
+   "weight": 3,
+   "zh": "同样死而复生，问过她怎么适应现代世界。承认她的理由正当，但受不了她的杀心，说那算不上人生目标。",
+   "ev": [
+    "C:kelvin|hornet|02#02",
+    "C:kelvin|hornet|03#06",
+    "V:kelvin_kill_hornet_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 3,
+   "zh": "被他当面骂害死了信任自己的人，很委屈。觉得他小小个子装了太多怒气。",
+   "ev": [
+    "C:punkgoat|kelvin|01#02",
+    "C:punkgoat|kelvin|03#03",
+    "V:kelvin_kill_punkgoat_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nurse",
+   "score": -1,
+   "weight": 3,
+   "zh": "想和她配合救人，她却拿远征队的事戳他。他回一句你当时不在场，被她堵得没话说。",
+   "ev": [
+    "C:nurse|kelvin|02#01",
+    "C:nurse|kelvin|03#03",
+    "V:kelvin_kill_nurse_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": 0,
+   "weight": 3,
+   "zh": "希望信仰和科学能并肩作战。对方嫌他不自然、信不过他，他回答自己不是坏人。",
+   "ev": [
+    "C:priest|kelvin|01#04",
+    "C:priest|kelvin|02#01",
+    "C:priest|kelvin|03#01",
+    "V:kelvin_kill_priest_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 0,
+   "weight": 3,
+   "zh": "对她和死者说话的本事很感兴趣，她几次想帮忙，他都客气地谢绝了。担心那个巫妖会把她带上绝路。",
+   "ev": [
+    "C:necro|kelvin|01#04",
+    "C:necro|kelvin|02#01",
+    "C:necro|kelvin|03#04",
+    "V:kelvin_kill_necro_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -2,
+   "weight": 3,
+   "zh": "打心底厌恶。甚至怀疑为了自己要的答案去帮这种人值不值得。",
+   "ev": [
+    "C:drifter|kelvin|01#02",
+    "C:drifter|kelvin|02#02",
+    "V:kelvin_kill_drifter_02_hero_3d",
+    "V:kelvin_kill_drifter_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": 0,
+   "weight": 3,
+   "zh": "对巴隆妮斯酒店的谜团很好奇，想去住一阵。可他弄不清门侍是什么东西，心里发毛。",
+   "ev": [
+    "C:doorman|kelvin|01#01",
+    "C:doorman|kelvin|01#03",
+    "C:doorman|kelvin|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chessmaster",
+   "score": 1,
+   "weight": 2,
+   "zh": "在他面前承认自己失败了，已经谈不上伟大。愿意跟他聊下一次远征。",
+   "ev": [
+    "C:chessmaster|kelvin|01#02",
+    "C:chessmaster|kelvin|01#04",
+    "C:chessmaster|kelvin|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得两个会走路的死人应该互相照应，劝他别浪费这条命，去旅行、写书、谈恋爱。",
+   "ev": [
+    "C:frank|kelvin|01#05",
+    "C:frank|kelvin|03#01",
+    "V:kelvin_kill_frank_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": 1,
+   "weight": 2,
+   "zh": "劝他别老往坏处想，说有时候让人活下来的就只剩希望。",
+   "ev": [
+    "C:atlas|kelvin|01#03",
+    "C:atlas|kelvin|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 1,
+   "weight": 2,
+   "zh": "关心镇尼的谈判，尊重他替那沙拉保守秘密，只是遗憾读不到那些见闻。",
+   "ev": [
+    "C:kelvin|mirage|01#03",
+    "C:kelvin|mirage|02#05",
+    "V:kelvin_kill_mirage_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 1,
+   "weight": 2,
+   "zh": "让小家伙躲进自己的冰罩里。打倒他之后心里很不好受，相信他总会找到回家的路。",
+   "ev": [
+    "C:familiar|kelvin|01#01",
+    "V:kelvin_kill_familiar_03_hero_3d",
+    "V:kelvin_kill_familiar_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 1,
+   "weight": 2,
+   "zh": "对独角兽非常好奇，追问她还有没有同类。想和她配合，把敌人关进冰罩里收拾。",
+   "ev": [
+    "C:unicorn|kelvin|01#03",
+    "C:unicorn|kelvin|03#01",
+    "V:kelvin_kill_unicorn_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 1,
+   "weight": 2,
+   "zh": "关心她的案子，觉得两个人都是来找答案的，认为她的用心是正当的。",
+   "ev": [
+    "C:astro|kelvin|02#02",
+    "C:astro|kelvin|03#01",
+    "V:kelvin_kill_astro_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": 0,
+   "weight": 2,
+   "zh": "知道他的身份，不懂有钱有势的人为什么来拼命。他的傲气让开尔文想起一位老朋友。",
+   "ev": [
+    "C:fencer|kelvin|02#03",
+    "C:fencer|kelvin|03#05",
+    "V:kelvin_kill_fencer_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": -1,
+   "weight": 2,
+   "zh": "欣赏她的才华，替她给菲尔法克斯打工不值。她老把他的名字叫成 Kevin。",
+   "ev": [
+    "C:kelvin|forge|01#01",
+    "C:kelvin|forge|02#04",
+    "V:kelvin_kill_forge_01_hero_3d",
+    "V:kelvin_kill_forge_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "deadpack",
+   "score": -1,
+   "weight": 2,
+   "zh": "托他向菲尔法克斯道谢，被他一通推销烦到直接叫他闭嘴。拒绝去给麦金妮当研究对象。",
+   "ev": [
+    "C:deadpack|kelvin|01#08",
+    "C:deadpack|kelvin|02#01",
+    "C:deadpack|kelvin|03#04",
+    "V:kelvin_kill_deadpack_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -1,
+   "weight": 2,
+   "zh": "被她说书里那副嘴脸太假正经，听得一头雾水。觉得那只猫该跟个更好的主人。",
+   "ev": [
+    "C:nano|kelvin|03#03",
+    "C:nano|kelvin|03#08",
+    "V:kelvin_kill_nano_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -1,
+   "weight": 2,
+   "zh": "劝他对人好一点，没用。嫌他话太多，说没人喜欢他。",
+   "ev": [
+    "C:lash|kelvin|03#01",
+    "V:kelvin_kill_lash_01_hero_3d",
+    "V:kelvin_kill_lash_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 2,
+   "zh": "被她嫌弃打扮，回她又没人让你穿。觉得她随口就能伤人，还嫩得很。",
+   "ev": [
+    "C:vampirebat|kelvin|02#02",
+    "C:vampirebat|kelvin|02#04",
+    "V:kelvin_kill_vampirebat_01_hero_3d",
+    "V:kelvin_kill_vampirebat_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ratking",
+   "score": -1,
+   "weight": 2,
+   "zh": "想了解老鼠的文化，被当成别有用心赶走。打倒他后说他算不上什么王。",
+   "ev": [
+    "C:ratking|kelvin|02#03",
+    "V:kelvin_kill_ratking_01_hero_3d",
+    "V:kelvin_kill_ratking_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -1,
+   "weight": 2,
+   "zh": "看不惯她瞧不起别人，也看不惯她的赌场营生。",
+   "ev": [
+    "C:kelvin|wraith|01#03",
+    "V:kelvin_kill_wraith_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -2,
+   "weight": 2,
+   "zh": "当面说她残忍恶毒，但打仗时愿意和她配合。",
+   "ev": [
+    "C:yamato|kelvin|02#01",
+    "C:yamato|kelvin|02#03",
+    "C:yamato|kelvin|03#03",
+    "V:kelvin_kill_yamato_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": -1,
+   "weight": 2,
+   "zh": "没有对话。认为他出发点高尚，手段不行，说他不代表法律，只是个体面点的赏金猎人。",
+   "ev": [
+    "V:kelvin_kill_warden_01_hero_3d",
+    "V:kelvin_kill_warden_02_hero_3d",
+    "V:kelvin_ally_warden_big_ult_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -1,
+   "weight": 1,
+   "zh": "说她坐牢的时间比在外面还长，不是犯罪的料。欣赏不来她的魅力，也不肯借她十块钱。",
+   "ev": [
+    "C:viper|kelvin|01#04",
+    "C:viper|kelvin|03#04",
+    "V:kelvin_kill_viper_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": 0,
+   "weight": 1,
+   "zh": "没有对话，只当这对魔术师是对手，说他们的戏法对自己没用。",
+   "ev": [
+    "V:kelvin_kill_magician_01_hero_3d",
+    "V:kelvin_kill_magician_04_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "kelvin",
+   "b": "npc:ettrick",
+   "type": "friend",
+   "dir": "both",
+   "weight": 5,
+   "zh": "老朋友。开尔文因为他的野心推开了他，回来后怎么也找不到人，心里一直放不下，还认定将来要杀自己的只会是他。",
+   "ev": [
+    "C:ghost|kelvin|03#01",
+    "C:ghost|kelvin|03#04",
+    "C:ghost|kelvin|03#06",
+    "V:doorman_power4_on_kelvin_short_ability_3d",
+    "V:kelvin_revenge_kill_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "kelvin",
+   "b": "npc:new_kelvin_expedition_team",
+   "type": "work",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "北极远征队，由他召集带队，除他之外没有人回来。他对这件事既愧疚又毫无记忆。",
+   "ev": [
+    "L:kelvin::Assembling the brightest minds of his generation",
+    "L:kelvin::They never returned",
+    "C:punkgoat|kelvin|01#01",
+    "V:doorman_power4_on_kelvin_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "gigawatt",
+   "b": "kelvin",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "柒恨开尔文，说好仪式之后再来杀他。开尔文完全不知道为什么，只觉得这人有点眼熟。",
+   "ev": [
+    "C:gigawatt|kelvin|01#01",
+    "C:gigawatt|kelvin|01#04",
+    "C:gigawatt|kelvin|02#03",
+    "V:kelvin_kill_gigawatt_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "kelvin",
+   "type": "pact",
+   "dir": "both",
+   "weight": 4,
+   "zh": "盖斯特夫人出钱资助了北极远征。开尔文道谢，她却记着这笔打了水漂的投资，警告他别再让自己失望。",
+   "ev": [
+    "C:ghost|kelvin|01#03",
+    "V:ghost_kill_kelvin_01_hero_3d",
+    "V:ghost_ally_kelvin_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:maximilian",
+   "b": "kelvin",
+   "type": "pact",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "马克西米利安·菲尔法克斯也投资了上次远征。丹尼劝开尔文别去提醒老板这桩失败。",
+   "ev": [
+    "C:deadpack|kelvin|02#01",
+    "C:deadpack|kelvin|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "kelvin",
+   "b": "dynamo",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "老交情，远征前最后一次见面在 Black Chateau。两个丢了身体的科学家想一起赢回自己的人生。",
+   "ev": [
+    "C:dynamo|kelvin|01#01",
+    "C:dynamo|kelvin|01#04",
+    "C:dynamo|kelvin|02#01",
+    "V:kelvin_ally_dynamo_clutch_heal_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:osic",
+   "b": "kelvin",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "OSIC 想查清他为什么死了还能动。话说得像请人聊天，也像威胁。",
+   "ev": [
+    "C:haze|kelvin|02#01",
+    "C:haze|kelvin|02#02",
+    "C:haze|kelvin|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "haze",
+   "b": "kelvin",
+   "type": "ally",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "岚梦替 OSIC 传话，却暗示她写报告那段时间他爱去哪去哪，等于放他一马。",
+   "ev": [
+    "C:haze|kelvin|02#04",
+    "C:haze|kelvin|02#05",
+    "C:haze|kelvin|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "kelvin",
+   "b": "shiv",
+   "type": "pact",
+   "dir": "both",
+   "weight": 4,
+   "zh": "开尔文请希弗转托拜克斯特协会：如果自己失去自我，就由他们了结。希弗的回答字幕缺失，开尔文最后道了谢。",
+   "ev": [
+    "C:kelvin|shiv|01#01",
+    "C:kelvin|shiv|01#03",
+    "C:kelvin|shiv|01#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chrono",
+   "b": "kelvin",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "悖论组织计划趁仪式偷他家，可能已经有人进去过了。她说能被她们偷是种荣幸。",
+   "ev": [
+    "C:kelvin|chrono|01#02",
+    "C:kelvin|chrono|01#03",
+    "C:kelvin|chrono|01#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "kelvin",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "莫克双雄倒运过他在伊克斯亚被偷的文物。克里尔又是他的读者，想请他看自己的书稿。",
+   "ev": [
+    "C:kelvin|krill|01#01",
+    "C:kelvin|krill|01#05",
+    "C:kelvin|krill|03#01",
+    "C:kelvin|krill|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "kelvin",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "婆婆读过他写埃特里克的文字，说他从前是好人，如今怀疑站在面前的根本不是开尔文。",
+   "ev": [
+    "C:baba|kelvin|02#01",
+    "C:baba|kelvin|03#03",
+    "C:baba|kelvin|03#05",
+    "V:baba_kill_kelvin_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "kelvin",
+   "b": "inferno",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "北极之行以前就去过耶洗别台球厅，约好赢了去炽焱店里庆祝。",
+   "ev": [
+    "C:kelvin|inferno|01#01",
+    "C:kelvin|inferno|02#02",
+    "V:kelvin_kill_inferno_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "kelvin",
+   "b": "tengu",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "青藤的小弟弟是他的书迷，他答应仪式结束后去见见孩子。他也想请青藤加入远征，她舍不得离家太久。",
+   "ev": [
+    "C:tengu|kelvin|02#03",
+    "C:tengu|kelvin|02#04",
+    "C:tengu|kelvin|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "kelvin",
+   "b": "viscous",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "说好开尔文去深海探险时由魔液当向导，魔液高兴得宣布交到朋友了。",
+   "ev": [
+    "C:kelvin|viscous|01#03",
+    "C:kelvin|viscous|01#04",
+    "C:kelvin|viscous|01#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "kelvin",
+   "b": "artist",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "开尔文请阿紫给下一本书画封面，她答应了。",
+   "ev": [
+    "C:artist|kelvin|03#04",
+    "C:artist|kelvin|03#05",
+    "C:artist|kelvin|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "kelvin",
+   "b": "werewolf",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "开尔文想雇西尔芙当阿巴拉契亚的向导，她嫌他有盖斯特基金会的钱还压价，工钱待谈。",
+   "ev": [
+    "C:werewolf|kelvin|03#03",
+    "C:werewolf|kelvin|03#06",
+    "C:werewolf|kelvin|03#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "bookworm",
+   "b": "kelvin",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "佩吉是他的忠实读者，哪怕他刚刚想杀她，她也说开尔文太棒了。开尔文认识她父母。",
+   "ev": [
+    "V:bookworm_kill_kelvin_01_hero_3d",
+    "V:bookworm_kill_kelvin_04_hero_3d",
+    "C:bookworm|kelvin|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "synth",
+   "b": "kelvin",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "口袋小时候把他当偶像。",
+   "ev": [
+    "V:synth_kill_kelvin_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:shelly",
+   "b": "kelvin",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "雪莉小姐爱看他的探险故事，他失踪时比波普怕她等不到下一本。",
+   "ev": [
+    "C:bebop|kelvin|03#03",
+    "C:bebop|kelvin|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "kelvin",
+   "b": "npc:marla",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "认识奇能教授的太太，见面就问她近况和结婚纪念日。",
+   "ev": [
+    "C:dynamo|kelvin|03#01",
+    "C:dynamo|kelvin|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "kelvin",
+   "b": "drifter",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "开尔文把孤猎当成残害无辜的怪物，勉强和他同队。孤猎乐得拿这事逗他。",
+   "ev": [
+    "C:drifter|kelvin|01#02",
+    "C:drifter|kelvin|02#02",
+    "C:drifter|kelvin|02#03",
+    "V:kelvin_kill_drifter_03_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "ettrick",
+   "en": "Ettrick",
+   "zh": "埃特里克",
+   "who_zh": "开尔文的老朋友，有野心、不计后果，在募款会上闹过场，如今下落不明。台词多处暗示他可能就是柒，没有定论。",
+   "ev": [
+    "C:ghost|kelvin|03#01",
+    "C:ghost|kelvin|03#04",
+    "C:kelvin|synth|03#07",
+    "V:doorman_power4_on_kelvin_short_ability_3d"
+   ]
+  },
+  {
+   "id": "new_kelvin_expedition_team",
+   "en": "Kelvin's expedition team",
+   "zh": "北极远征队",
+   "who_zh": "他召集的同代顶尖科学家，一去不回。",
+   "ev": [
+    "L:kelvin::Kelvin and his team set forth with much fanfare",
+    "L:kelvin::They never returned"
+   ]
+  },
+  {
+   "id": "maximilian",
+   "en": "Maximilian Fairfax",
+   "zh": "马克西米利安·菲尔法克斯",
+   "who_zh": "投资过他的上一次远征。",
+   "ev": [
+    "C:deadpack|kelvin|02#01"
+   ]
+  },
+  {
+   "id": "marla",
+   "en": "Marla",
+   "zh": "玛拉",
+   "who_zh": "奇能教授的太太，开尔文见到教授就问起她。",
+   "ev": [
+    "C:dynamo|kelvin|03#01"
+   ]
+  },
+  {
+   "id": "shelly",
+   "en": "Miss Shelly",
+   "zh": "雪莉小姐",
+   "who_zh": "比波普的制造者，爱看他的探险故事。",
+   "ev": [
+    "C:bebop|kelvin|03#03"
+   ]
+  },
+  {
+   "id": "lich",
+   "en": "The Lich",
+   "zh": "巫妖",
+   "who_zh": "格瑞墓的导师。格瑞墓说她一定很想要开尔文那块石头，开尔文则认为她会害了格瑞墓。",
+   "ev": [
+    "V:necro_kill_kelvin_03_hero_3d",
+    "V:kelvin_kill_necro_04_hero_3d"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:kelvin_select_07_hero_3d",
+   "zh": "人这一辈子啊，保持乐观，再带把冷冻枪，日子就大不一样。"
+  },
+  {
+   "ev": "C:atlas|kelvin|01#03",
+   "zh": "我的朋友，进了坟墓的人可没空悲观。"
+  },
+  {
+   "ev": "V:kelvin_desperation_power1_01_alt_ability_3d",
+   "zh": "我还没死呢！呃，严格来说我算个尸妖，不过咱们别抠字眼。"
+  },
+  {
+   "ev": "C:kelvin|viscous|03#04",
+   "zh": "这是另一种糊涂。我不知道自己今天为什么还站在这儿，不知道怎么变成这样，能撑多久，甚至不知道我还是不是我。"
+  },
+  {
+   "ev": "V:kelvin_revenge_kill_hero_3d",
+   "zh": "要是有人来杀我，那也该是埃特里克，轮不到你……"
+  },
+  {
+   "ev": "V:kelvin_ping_pre_game_03_ping_2d",
+   "zh": "老天给了我第二次活命的机会，我不会浪费它。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "整块名牌封在冰里，头像闭眼。悬停时冰面裂开、碎冰掉落，头像睁眼，还原渔船船员凿冰那一幕。",
+   "ev": [
+    "L:kelvin::The crew chipped away at the ice"
+   ]
+  },
+  {
+   "zh": "名牌一角嵌着那块发光符文石，像心跳一样一明一暗，旁边的心电图却始终是一条直线。",
+   "ev": [
+    "L:kelvin::etched with glowing runes",
+    "L:kelvin::there was no pulse",
+    "C:lash|kelvin|02#04"
+   ]
+  },
+  {
+   "zh": "名字彩蛋：悬停第一下显示 KEVIN，马上被划掉改成 KELVIN。麦金妮、奇能、青藤都叫错过。",
+   "ev": [
+    "C:kelvin|forge|02#01",
+    "V:dynamo_ally_kelvin_clutch_heal_01_hero_3d",
+    "V:tengu_ally_kelvin_pass_on_zipline_02_hero_3d"
+   ]
+  },
+  {
+   "zh": "光标划过名牌会留下一道冰径，几个小人在上面滑冰。他说自己走到哪就把洛克菲勒广场带到哪，好几位英雄也拿那个溜冰场笑他。",
+   "ev": [
+    "V:kelvin_upgrade_power3_07_hero_3d",
+    "V:wraith_enemy_kelvin_kill_on_ice_path_01_hero_3d",
+    "V:doorman_enemy_kelvin_kill_on_ice_path_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "名牌背后是一本旧探险小说的封面，书名用《In Search of the Tyrant Skull》。翻到封底是作者像，署名 picture by Violet。",
+   "ev": [
+    "C:nano|kelvin|03#05",
+    "V:artist_portrait_kelvin_03_ability_3d"
+   ]
+  },
+  {
+   "zh": "和埃特里克的连线做成被冰冻住的旧合影，一半结霜看不清脸。",
+   "ev": [
+    "C:ghost|kelvin|03#04"
+   ]
+  },
+  {
+   "zh": "派克大衣毛领当边框。西尔芙问是不是水獭人的毛，他答是“水獭水獭”。悬停毛领时弹出这句。",
+   "ev": [
+    "C:werewolf|kelvin|02#01",
+    "C:werewolf|kelvin|02#02"
+   ]
+  },
+  {
+   "zh": "小物件：一杯单一麦芽威士忌加冰，和一幅永远缺一块的拼图，他说那幅拼图困扰了他好几个月。",
+   "ev": [
+    "V:kelvin_select_06_hero_3d",
+    "V:kelvin_unselect_09_hero_3d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 写埃特里克是在北极远征的募款会上闹场。盖斯特夫人的原话只是 your fundraiser，没说是哪一场。",
+  "wiki 写开尔文一直在和遇难队员的家属见面。台词只说我需要去见他们（I need to see the families of my crew mates），没有说已经见了。",
+  "wiki 说他在书里写到埃特里克。婆婆的原话是 that Ettrick fellow you wrote so much about，没有提是哪本书，也没说是书。",
+  "wiki 说石头绑在背上。官方背景写的是尸体手里攥着石头，台词只说不敢把它取下来，没有说背在哪。",
+  "wiki 收录过一句已删除的语音：那人恨我，可他几乎不认识我（杀柒时）。现版字幕同一位置改成了“He seemed familiar”，旧句不能再用。"
+ ],
+ "open_questions": [
+  "埃特里克是不是柒：没有证实。最强的几条是：开尔文说要杀我的只会是埃特里克（V:kelvin_revenge_kill_hero_3d），柒说要杀你只能由我来（C:gigawatt|kelvin|02#03）；柒说“像从前一样，是吧”（V:gigawatt_ally_kelvin_clutch_heal_02_hero_3d）；开尔文觉得柒眼熟（V:kelvin_kill_gigawatt_02_hero_3d）；柒说他是当年那个人的拙劣仿品（C:gigawatt|kelvin|03#02）。中等的是：埃特里克失踪（C:ghost|kelvin|03#04）、因野心被推开（V:doorman_power4_on_kelvin_short_ability_3d）、不计后果（C:kelvin|synth|03#07）。其他线索和反面证据列在柒的档案里。",
+  "开尔文说阿波罗的傲气让他想起一位老朋友（V:kelvin_kill_fencer_03_hero_3d），像是在说埃特里克，但没点名。",
+  "婆婆问他是不知道埃特里克的下落，还是不想知道，他用仪式要开始了岔开话题（C:baba|kelvin|02#03、#04）。他可能猜到了什么，没有明说。",
+  "他还是不是原来的开尔文：婆婆说他不是（C:baba|kelvin|03#05），柒说他是仿品，他自己也不确定（C:kelvin|viscous|03#04）。没有答案。",
+  "让他活动的是不是那块石头：他只说可能是（C:lash|kelvin|02#04）。石头从哪来、符文是什么、他有没有找到第八座星际大门，都没有说明。",
+  "离开的时间说法不一：背景写一年半后被发现，台词里他说离开了一年（C:kelvin|hornet|03#02、V:kelvin_unselect_06_hero_3d）。",
+  "和口袋、希弗、格瑞墓、佩吉、米娜的对话，以及和诛邪者的第二、第三段，字幕里都缺对方的台词，只写了开尔文这一边能确定的内容。",
+  "北极远征有两个出资人：盖斯特夫人明说是那次远征，菲尔法克斯那句是“上一次远征”，按上下文是同一次。"
+ ]
+}

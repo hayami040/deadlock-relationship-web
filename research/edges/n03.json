@@ -1,0 +1,1538 @@
+[
+ {
+  "id": "npc:dealer|npc:shelly",
+  "a": "npc:dealer",
+  "b": "npc:shelly",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "送饼干的交情",
+  "tag_ab": "送饼干的好人",
+  "tag_ba": "吃饼干的店主",
+  "story_zh": "比波普替雪莉小姐给奇物商人捎过一回饼干，他吃完赞不绝口。他说雪莉是个好人，也感激比波普这么照顾她。",
+  "view_ab": {
+   "score": 2,
+   "zh": "说她是个好人，饼干也好吃"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_bebop_02_shopkeeper",
+    "zh": "谢谢你上礼拜把雪莉小姐的饼干送过来，好吃极了。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_bebop_02_shopkeeper",
+    "zh": "雪莉小姐是个好人，你这么照顾她，我很领情。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "npc:dealer|nurse",
+  "a": "npc:dealer",
+  "b": "nurse",
+  "tier": 1,
+  "type": "pact",
+  "dir": "b>a",
+  "implied": true,
+  "also": "know",
+  "branch": null,
+  "title_zh": "治病的人情",
+  "tag_ab": "孩子的恩人",
+  "tag_ba": "病人的家长",
+  "story_zh": "奇物商人的孩子以前被附过身，经亥芮治疗后，三年没再犯。他感激不尽，可她那只装着病人痛苦的包还是把他吓得够呛，求她下回放门外。",
+  "view_ab": {
+   "score": 2,
+   "zh": "怎么谢都不够，就是怕她那只包"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_nurse_02_shopkeeper",
+    "zh": "三年了，孩子一直没再被附身，真不知道怎么谢你才好。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_nurse_05_shopkeeper",
+    "zh": "下回能不能把包放外头？它看得我心里发毛。"
+   }
+  ],
+  "note": "档案写 know，改成 pact（人情，亥芮>商人）。台词只说 the kiddo，“他自己的孩子”和“亥芮治好的”都是顺着道谢推的，所以 implied。"
+ },
+ {
+  "id": "npc:dealer|viper",
+  "a": "npc:dealer",
+  "b": "viper",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "抢匪成了熟客",
+  "tag_ab": "抢过店的熟客",
+  "tag_ba": "被抢过的店主",
+  "story_zh": "蝰邪以前抢过他的店，如今居然肯掏钱买东西，他又惊又喜。他不记仇，管她叫 Vee，还教她往牢里私酿的酒里加肉豆蔻过节。",
+  "view_ab": {
+   "score": 1,
+   "zh": "嘴上叫她下三滥，其实挺喜欢她"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_viper_01_shopkeeper",
+    "zh": "我的天，你居然是来花钱的，不是来抢我的。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_viper_05_shopkeeper",
+    "zh": "你这种下三滥，我就喜欢，Vee。"
+   }
+  ],
+  "note": "有抢店的过去，但全是玩笑口气，也没有后续，放 2。"
+ },
+ {
+  "id": "npc:dealer|wraith",
+  "a": "npc:dealer",
+  "b": "wraith",
+  "tier": 1,
+  "type": "pact",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "赌客和庄家",
+  "tag_ab": "放账的庄家",
+  "tag_ba": "打欠条的牌友",
+  "story_zh": "奇物商人自认是个烂赌鬼，跟灵魅有牌局，还向她打听盘口。眼下他有欠条在她手里，趁过节求她免一张，又惦记着新年那场牌，说老婆已经批准了。",
+  "view_ab": {
+   "score": 1,
+   "zh": "佩服她的买卖，见面就想套盘口"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_wraith_01_shopkeeper",
+    "zh": "过节了，免我一张欠条怎么样？"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_seasonal_t4_wraith_03_shopkeeper",
+    "zh": "新年那场牌局还开吧？我老婆准假了。"
+   }
+  ],
+  "note": "“那张欠条是他自己的”是按语气理解的，把握很大。"
+ },
+ {
+  "id": "npc:dion|npc:mikhail",
+  "a": "npc:dion",
+  "b": "npc:mikhail",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "两国的礼数",
+  "tag_ab": "阿波罗的父亲",
+  "tag_ba": "该问候的大使",
+  "story_zh": "一边是镇尼驻外的大使，一边是执掌北伊克斯亚的军阀。米哈伊尔托儿子阿波罗向那沙拉问好，蜃景打倒阿波罗后，也打算请那沙拉给他写封信。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 1,
+   "zh": "特意让儿子带话向她问好"
+  },
+  "quotes": [
+   {
+    "ev": "C:fencer|mirage|01#04",
+    "zh": "请代我父亲向那沙拉问好。"
+   },
+   {
+    "ev": "V:mirage_kill_fencer_03_hero_3d",
+    "zh": "回头我让那沙拉给他父亲写封信。"
+   }
+  ],
+  "note": "两人是否见过面没有明说，只能确定有外交往来。阿波罗自己没见过那沙拉（V:fencer_kill_mirage_02_hero_3d）。"
+ },
+ {
+  "id": "npc:dion|yamato",
+  "a": "npc:dion",
+  "b": "yamato",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "危险的来往",
+  "tag_ab": "危险的朋友",
+  "tag_ba": "攀得上的大使",
+  "story_zh": "蜃景不愿看到那沙拉跟第七月扯上关系。大和说交她这个朋友没坏处，蜃景回她一句：欠你的人可就惨了。两边到底有什么来往，没人说破。",
+  "view_ab": null,
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:yamato|mirage|02#02",
+    "zh": "我不喜欢那沙拉跟第七月扯上关系。"
+   },
+   {
+    "ev": "C:yamato|mirage|02#03",
+    "zh": "有我这个朋友是好事，蜃景。"
+   },
+   {
+    "ev": "C:yamato|mirage|02#04",
+    "zh": "可欠了你的人，下场很惨。"
+   }
+  ],
+  "note": "只有蜃景的担心，那沙拉本人的态度没人转述，两边看法都写 null。标签“危险的朋友”取自蜃景的话。大和有一句关于那沙拉的日语击杀台词，官方字幕只写 Speaks Japanese，没采用。"
+ },
+ {
+  "id": "npc:hathorne|orion",
+  "a": "npc:hathorne",
+  "b": "orion",
+  "tier": 1,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "老猎人的血债",
+  "tag_ab": "来索命的猎人",
+  "tag_ba": "要算账的仇人",
+  "story_zh": "灰爪的儿子一家死在一场可疑的大火里，儿媳是伊克斯亚人。他重新拿起弓，搅得人类之友不得安宁，点名要找头面人物霍桑算账。官方没说凶手就是霍桑。",
+  "view_ab": null,
+  "view_ba": {
+   "score": -3,
+   "zh": "今天死的人，跟他要受的比都不算什么"
+  },
+  "quotes": [
+   {
+    "ev": "V:orion_select_02_hero_3d",
+    "zh": "我来找你了，霍桑。"
+   },
+   {
+    "ev": "V:orion_killstreak_high_02_hero_announcer",
+    "zh": "我今天带来的死亡，跟霍桑将要面对的相比，不值一提。"
+   }
+  ],
+  "note": "追杀霍桑是明说的。霍桑主使纵火只是灰爪认定，背景故事只写“找出凶手”，他还问过孤猎是不是他干的（C:drifter|orion|01#01）。“搅得人类之友不得安宁”出自 C:krill|orion|01#01。"
+ },
+ {
+  "id": "npc:hidden_king|priest",
+  "a": "npc:hidden_king",
+  "b": "priest",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "暂时不算敌人",
+  "tag_ab": "今天的盟友",
+  "tag_ba": "信不过的神",
+  "story_zh": "诛邪者一辈子猎杀怪物，隐王的使者也清楚他对隐王没有好感，只谢他肯承认“今天”不是敌人。源祖那边则拿终结隐王的统治来劝他。",
+  "view_ab": {
+   "score": 1,
+   "zh": "知道他不待见自己，照样谢他来帮忙"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "没有好感，今天只是暂时不动手"
+  },
+  "quotes": [
+   {
+    "ev": "V:patron_male_ally_priest_start_01_announcer",
+    "zh": "奎因神父，我知道你对隐王没有好感。"
+   },
+   {
+    "ev": "V:patron_male_ally_priest_start_03_announcer",
+    "zh": "感谢你明白，隐王今天不是你的敌人。"
+   }
+  ],
+  "note": "档案写 hunt、权重 4，降为 enemy、tier 2：两位守护神的使者对他说的是镜像台词（源祖版也谢他“今天不是敌人”），诛邪者自己没有一句点名隐王。他的看法出自使者转述。"
+ },
+ {
+  "id": "npc:hidden_king|warden",
+  "a": "npc:hidden_king",
+  "b": "warden",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "生来要拦的神",
+  "tag_ab": "看不透的帮手",
+  "tag_ba": "必须拦下的神",
+  "story_zh": "沃督从出生起受训，只为一件事：不让守护神踏进人间。他认定祂们会带来人类的末日。隐王的使者看不透他图什么，还想拉他入伙，源祖那边则许他亲手除掉隐王。",
+  "view_ab": {
+   "score": 0,
+   "zh": "看不透他图什么，只知道他怕失败"
+  },
+  "view_ba": {
+   "score": -3,
+   "zh": "守护神会终结人类，代价再大也要拦"
+  },
+  "quotes": [
+   {
+    "ev": "V:warden_select_06_hero_3d",
+    "zh": "放任不管，守护神就会带来人类的末日。"
+   },
+   {
+    "ev": "V:warden_select_01_hero_3d",
+    "zh": "必须阻止守护神……不惜一切代价。"
+   },
+   {
+    "ev": "V:patron_male_ally_warden_start_05_announcer",
+    "zh": "我看不出你想要什么，沃督……但我知道你害怕失败。"
+   }
+  ],
+  "note": "沃督恨的是两位守护神，对源祖同样成立（V:patron_female_ally_warden_start_05_announcer 明说他恨源祖）。画线时源祖那边应该也有一根。"
+ },
+ {
+  "id": "npc:johann_jr|npc:oathkeeper",
+  "a": "npc:johann_jr",
+  "b": "npc:oathkeeper",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "医生和毒瘤",
+  "tag_ab": "手臂里的癌症",
+  "tag_ba": "看守封印的人",
+  "story_zh": "约翰接了父亲的班，替奶奶查看手臂上的封印。五十年下来封印越来越弱，他也造不出更好的。他管守誓者叫癌症，只想把它赶出去，奶奶却舍不得年轻。",
+  "view_ab": {
+   "score": -3,
+   "zh": "它是长在奶奶手臂里的癌症，早该赶走"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "N:oath::That thing in your arm is a cancer.",
+    "zh": "你手臂里那东西就是个癌症。"
+   },
+   {
+    "ev": "N:oath::Why not just ask them to banish Oathkeeper?",
+    "zh": "干嘛不直接求祂们把守誓者赶走？"
+   }
+  ],
+  "note": "全部出自视觉小说《守誓者之缚》。看守封印在第一章主干，骂它癌症在 4c、4d 两条分支；没有正式语音支持，所以放 2。"
+ },
+ {
+  "id": "npc:johann_jr|npc:shelly",
+  "a": "npc:johann_jr",
+  "b": "npc:shelly",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": "视觉小说《守誓者之缚》“找雪莉”线（4c、5d）",
+  "title_zh": "医生护病人",
+  "tag_ab": "要护住的病人",
+  "tag_ba": "报信的医生",
+  "story_zh": "雪莉小姐病重，约翰是她的医生。奶奶偷翻病历，想把守誓者塞给雪莉，约翰当场翻脸，打电话把底细全告诉了雪莉。盖斯特上门时，雪莉早有准备。",
+  "view_ab": {
+   "score": 2,
+   "zh": "她病得很重，谁也别想打她的主意"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "信他的话，听完就看穿了盖斯特"
+  },
+  "quotes": [
+   {
+    "ev": "N:oath::Leave her alone.",
+    "zh": "你别去招惹她。"
+   },
+   {
+    "ev": "N:oath::Johann called and told me all about you, Lady Geist.",
+    "zh": "约翰打过电话，你的事他全告诉我了，盖斯特夫人。"
+   },
+   {
+    "ev": "C:bebop|ghost|02#01",
+    "zh": "盖斯特……你是约翰医生的姐妹吗？"
+   }
+  ],
+  "note": "医患关系是底子，正式语音里比波普认得约翰医生；护着雪莉、打电话报信的情节只在视觉小说“找雪莉”这条线（4c、5d），没上线，所以按规则从权重 4 压到 tier 2。"
+ },
+ {
+  "id": "npc:julian|priest",
+  "a": "npc:julian",
+  "b": "priest",
+  "tier": 1,
+  "type": "work",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "被附身的同僚",
+  "tag_ab": "教会里的同僚",
+  "tag_ba": "被附身的同僚",
+  "story_zh": "朱利安神父是诛邪者的同僚，几年前在黑堡跟奇能聊过。奇能问他近况，诛邪者说他眼下正被附身，口气像在说老毛病又犯了。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 0,
+   "zh": "又被附身了，老样子，见怪不怪"
+  },
+  "quotes": [
+   {
+    "ev": "C:priest|dynamo|01#02",
+    "zh": "啊，朱利安神父。"
+   },
+   {
+    "ev": "C:priest|dynamo|01#04",
+    "zh": "眼下正被附身呢，不过朱利安嘛，你也知道。"
+   }
+  ],
+  "note": "朱利安是不是诛邪者一员没说，奇能只说 one of your colleagues。"
+ },
+ {
+  "id": "npc:lenny|unicorn",
+  "a": "npc:lenny",
+  "b": "unicorn",
+  "tier": 1,
+  "type": "family",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "赎回家人的魂",
+  "tag_ab": "来赎魂的家人",
+  "tag_ba": "卖了魂的家人",
+  "story_zh": "赛凌把康尼岛杂耍班的伙伴当家人。木头人莱尼为还赌债卖了一部分灵魂，她不惜暴露自己的力量来参加仪式，就为把它赎回来。门侍笑她：救得了这回，下回他还会卖。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 3,
+   "zh": "劝不住他，可家里人有难，拼命也要帮"
+  },
+  "quotes": [
+   {
+    "ev": "V:unicorn_use_power4_22_ult_3d",
+    "zh": "我不会让你失望的，莱尼……"
+   },
+   {
+    "ev": "C:unicorn|drifter|03#02",
+    "zh": "我只知道朋友需要我，只要能帮他，我什么都肯做。"
+   },
+   {
+    "ev": "V:doorman_power4_on_unicorn_ability_3d",
+    "zh": "就算你这回救下莱尼的灵魂，你真觉得他下次不会图方便再卖一遍？"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "npc:lenny|viper",
+  "a": "npc:lenny",
+  "b": "viper",
+  "tier": 1,
+  "type": "pact",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "欠钱不急还",
+  "tag_ab": "欠他钱的贼",
+  "tag_ba": "倒了霉的债主",
+  "story_zh": "蝰邪欠着莱尼的钱。听说莱尼出了大事，她跟赛凌算账：你救得了他最好，救不了我就少一个债主，怎么都是双赢。赛凌说只有一种结果她能接受。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 0,
+   "zh": "他活着算好事，死了就少还一笔钱"
+  },
+  "quotes": [
+   {
+    "ev": "C:unicorn|viper|02#03",
+    "zh": "要么你帮了朋友，要么我少一个债主，反正咱俩双赢。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "npc:lenny|wraith",
+  "a": "npc:lenny",
+  "b": "wraith",
+  "tier": 1,
+  "type": "pact",
+  "dir": "b>a",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "还不起的赌债",
+  "tag_ab": "收了账的庄家",
+  "tag_ba": "没救的好人",
+  "story_zh": "莱尼打欠条赌钱，还不上，卖掉一部分灵魂才把账填平，灵魅拿到了钱。她说自己事先劝过，也说他是个好人，只是没救。如今她乐意跟赛凌一队，好歹能帮上他。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 1,
+   "zh": "是个好人，可谁也救不了他"
+  },
+  "quotes": [
+   {
+    "ev": "C:unicorn|wraith|01#01",
+    "zh": "我想让你知道，我劝过你朋友。"
+   },
+   {
+    "ev": "C:unicorn|wraith|02#02",
+    "zh": "你操什么心，你钱都拿到了。"
+   },
+   {
+    "ev": "C:unicorn|wraith|02#03",
+    "zh": "他是个好人，帮你就是帮他。"
+   }
+  ],
+  "note": "欠条开在灵魅这里，是把 C:unicorn|atlas|01#03 和“你钱都拿到了”连起来得出的，把握大。灵魂卖给了谁没有交代，别写成灵魅收走灵魂。"
+ },
+ {
+  "id": "npc:lich|npc:tome",
+  "a": "npc:lich",
+  "b": "npc:tome",
+  "tier": 1,
+  "type": "hunt",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "巫妖要的书",
+  "tag_ab": "志在必得的书",
+  "tag_ba": "想要它的巫妖",
+  "story_zh": "巫妖说自己需要亚伯兰带着的宝书，格瑞墓就替她去抢。她拿书做什么没有说。亚伯兰则认定不能让格瑞墓拿到它。",
+  "view_ab": {
+   "score": 0,
+   "zh": "说自己需要它，让格瑞墓去拿"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:necro_kill_atlas_03_hero_3d",
+    "zh": "我导师说她需要那本书。"
+   },
+   {
+    "ev": "V:necro_kill_atlas_02_hero_3d",
+    "zh": "把宝书交出来，亚伯兰。"
+   }
+  ],
+  "note": "巫妖的态度只有格瑞墓转述这一句。"
+ },
+ {
+  "id": "npc:lich|orion",
+  "a": "npc:lich",
+  "b": "orion",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "both",
+  "implied": true,
+  "also": "know",
+  "branch": null,
+  "title_zh": "猎人和老妖怪",
+  "tag_ab": "要提防的猎人",
+  "tag_ba": "没朋友的巫妖",
+  "story_zh": "巫妖认得灰爪，提醒格瑞墓小心这个人，还让她带一句“你好”。灰爪劝格瑞墓，巫妖没有朋友，等她知道他是谁就明白了。两边以前有什么过节，谁也没说。",
+  "view_ab": {
+   "score": -1,
+   "zh": "提醒徒弟小心他，又托她带声好"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "那东西不是朋友，巫妖没有朋友"
+  },
+  "quotes": [
+   {
+    "ev": "V:necro_kill_orion_03_hero_3d",
+    "zh": "我导师提醒过我要小心你，灰爪。"
+   },
+   {
+    "ev": "V:necro_kill_orion_05_hero_3d",
+    "zh": "我导师让我说声“你好”。"
+   },
+   {
+    "ev": "C:necro|orion|03#03",
+    "zh": "巫妖没有朋友。"
+   }
+  ],
+  "note": "两边档案一个写 know、一个写 enemy，取 enemy 并标 implied。旧识是推断，没有具体事件，所以放 2。"
+ },
+ {
+  "id": "npc:lich|priest",
+  "a": "npc:lich",
+  "b": "priest",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": "hunt",
+  "branch": null,
+  "title_zh": "要收走那只手",
+  "tag_ab": "来夺手的神父",
+  "tag_ba": "骗孩子的巫妖",
+  "story_zh": "诛邪者认定巫妖都一个样，正在利用格瑞墓。他要格瑞墓交出那只巫妖的断手，说是在救她的命，格瑞墓不肯给。",
+  "view_ab": null,
+  "view_ba": {
+   "score": -3,
+   "zh": "巫妖都一样，专把无辜的人往死路上带"
+  },
+  "quotes": [
+   {
+    "ev": "C:necro|priest|03#01",
+    "zh": "巫妖在利用你。"
+   },
+   {
+    "ev": "C:necro|priest|01#03",
+    "zh": "把巫妖的手给我。"
+   },
+   {
+    "ev": "V:priest_kill_necro_03_hero_3d",
+    "zh": "巫妖就是这样把无辜的人引上绝路的。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "npc:marlowe|npc:murphy",
+  "a": "npc:marlowe",
+  "b": "npc:murphy",
+  "tier": 2,
+  "type": "rival",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": "哈雷黛视觉小说第 2a 章，第一章选“联系警察朋友”",
+  "title_zh": "抢案子",
+  "tag_ab": "该让路的警监",
+  "tag_ba": "抢案子的特工",
+  "story_zh": "墨菲正和哈雷黛谈游吟杀手的案子，马洛推门进来，说案子归 OSIC 了，警方不是这块料。他去倒杯咖啡，回来就要答复：帮忙，还是让路。",
+  "view_ab": {
+   "score": -1,
+   "zh": "活干得不错，但这案子超出他的本事"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "N:holliday::You've done fine work, Captain, but I'd think your friend from Macomb would agree that you're out of your element.",
+    "zh": "你干得不错，警监，可你那位马库姆来的朋友想必也同意，这事你应付不来。"
+   }
+  ],
+  "note": "档案写 scorn，按“抢地盘”归 rival。墨菲的台词没录，他的态度写 null；哈雷黛问他认不认识马洛、信不信得过，回答都是空的。"
+ },
+ {
+  "id": "npc:marlowe|npc:troubadour",
+  "a": "npc:marlowe",
+  "b": "npc:troubadour",
+  "tier": 2,
+  "type": "hunt",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "OSIC 要的凶手",
+  "tag_ab": "要抓的杀手",
+  "tag_ba": "接手案子的人",
+  "story_zh": "马洛是 OSIC 的探员，岚梦的上线。游吟杀手一到纽约，他就去警局宣布案子由 OSIC 接管。正式语音里，岚梦也叫哈雷黛把游吟杀手留给 OSIC。",
+  "view_ab": null,
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "N:holliday::Indeed it is, sheriff. That's why we're here.",
+    "zh": "的确是他，警长，所以我们才来。"
+   },
+   {
+    "ev": "V:haze_kill_astro_04_hero_3d",
+    "zh": "游吟杀手交给 OSIC 处理。"
+   }
+  ],
+  "note": "OSIC 在追游吟杀手有正式语音支持；马洛亲自接手只在哈雷黛视觉小说的警局线（2a）出现，所以放 2。"
+ },
+ {
+  "id": "npc:marlowe|priest",
+  "a": "npc:marlowe",
+  "b": "priest",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "那混蛋老朋友",
+  "tag_ab": "神父老朋友",
+  "tag_ba": "那混蛋老朋友",
+  "story_zh": "马洛跟岚梦讲过一两段诛邪者的旧事。岚梦一提是朋友的同事，诛邪者就猜到是马洛又在编故事，托她给“那混蛋”带声好。",
+  "view_ab": {
+   "score": 1,
+   "zh": "拿他的旧事讲给岚梦听"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "笑骂他混蛋，不忘托人带好"
+  },
+  "quotes": [
+   {
+    "ev": "C:priest|haze|01#02",
+    "zh": "马洛又在编故事了？"
+   },
+   {
+    "ev": "C:priest|haze|01#04",
+    "zh": "替我向那混蛋问声好。"
+   }
+  ],
+  "note": "老交情是明说的，但没有具体往事，放 2。"
+ },
+ {
+  "id": "npc:maximilian|npc:oathkeeper",
+  "a": "npc:maximilian",
+  "b": "npc:oathkeeper",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": "视觉小说《守誓者之缚》结局 C",
+  "title_zh": "换了个野心家",
+  "tag_ab": "新到手的恶灵",
+  "tag_ba": "有野心的宿主",
+  "story_zh": "盖斯特不想再背着守誓者，上门把它让给马克西米利安，换自己和基金会平安。三天后血契签好。他问守誓者准备好改变世界没有，它说就等你开口了。",
+  "view_ab": {
+   "score": 1,
+   "zh": "到手就问它，要不要一起改变世界"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "一口答应，说就等他开口"
+  },
+  "quotes": [
+   {
+    "ev": "N:oath::Are you ready to change the world?",
+    "zh": "准备好改变世界了吗？"
+   },
+   {
+    "ev": "N:oath::Mr. Fairfax, I thought you'd never ask.",
+    "zh": "菲尔法克斯先生，我还以为你不打算问了。"
+   }
+  ],
+  "note": "只在结局 C 发生，不能当正史。"
+ },
+ {
+  "id": "npc:maximilian|synth",
+  "a": "npc:maximilian",
+  "b": "synth",
+  "tier": 1,
+  "type": "family",
+  "dir": "both",
+  "implied": false,
+  "also": "kill",
+  "branch": null,
+  "title_zh": "生日的子弹",
+  "tag_ab": "没死的继承人",
+  "tag_ba": "送子弹的父亲",
+  "story_zh": "口袋十八岁生日中枪，被丢下等死，此后躲了五年。TA一口咬定是父亲干的，如今要来拦住这个“怪物”。可背景故事说TA并不知道主使是谁，视觉小说里父亲也说自己以为孩子早死了。",
+  "view_ab": {
+   "score": 0,
+   "zh": "以为孩子早死了，得知还活着，正在打听下落"
+  },
+  "view_ba": {
+   "score": -3,
+   "zh": "他是个怪物，生日礼物是一颗子弹"
+  },
+  "quotes": [
+   {
+    "ev": "V:synth_select_04_hero_3d",
+    "zh": "我十八岁生日，父亲送的礼物是胸口一颗子弹。今天轮到我说声“谢谢”了。"
+   },
+   {
+    "ev": "V:synth_select_11_hero_3d",
+    "zh": "最糟的是，我要是想杀他，他反而会比我想拦他更骄傲。"
+   },
+   {
+    "ev": "N:oath::I don't suppose you know where my son is?",
+    "zh": "你大概不知道我儿子在哪儿吧？"
+   }
+  ],
+  "note": "父子关系是明说的；父亲买凶只是口袋的指控，also 写 kill 但不当定论：背景说TA不知道是谁，卡厉可不肯说雇主。父亲找孩子那句出自视觉小说结局 C 的分支（5c）。英文 son 是父亲原话，叙述里仍用TA。"
+ },
+ {
+  "id": "npc:mendoza|tengu",
+  "a": "npc:mendoza",
+  "b": "tengu",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "赶出东哈勒姆",
+  "tag_ab": "最恨的石像鬼",
+  "tag_ba": "赶跑的黑帮头",
+  "story_zh": "门多萨的人欺负阿若悠一家，被青藤撞见。她花了十八年拆掉他的集团，把他赶出东哈勒姆，但没杀他。他又恨又怕，鼠王提醒她，这人还在暗处等机会。",
+  "view_ab": {
+   "score": -3,
+   "zh": "全纽约最恨的就是她，也最怕她"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "他是个坏人，欺负的都是需要帮忙的人"
+  },
+  "quotes": [
+   {
+    "ev": "C:tengu|lash|01#03",
+    "zh": "全纽约只有你比我更招门多萨恨，了不起。"
+   },
+   {
+    "ev": "C:tengu|krill|01#04",
+    "zh": "他是个坏人。"
+   },
+   {
+    "ev": "C:ratking|tengu|03#03",
+    "zh": "可你没斩草除根、杀了门多萨……他还在外头等机会，你当心背后。"
+   }
+  ],
+  "note": "他没真正离开纽约、青藤要亲自去找他，只在青藤视觉小说劳什线（4e），没写进故事。"
+ },
+ {
+  "id": "npc:mendoza|viper",
+  "a": "npc:mendoza",
+  "b": "viper",
+  "tier": 1,
+  "type": "work",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "十三条人命",
+  "tag_ab": "炽焱的接班人",
+  "tag_ba": "买凶的老板",
+  "story_zh": "炽焱不干之后，蝰邪顶上来替门多萨杀人，光定罪的就有十三起，她还嫌少报了。她跟青藤说自己不替他干了，可打倒灵魅时又冒出一句“门多萨向你问好”。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 0,
+   "zh": "说早不替他干了，又嫌他生意大不如前"
+  },
+  "quotes": [
+   {
+    "ev": "C:viper|tengu|02#03",
+    "zh": "你替他杀了十三个人！"
+   },
+   {
+    "ev": "C:viper|tengu|02#06",
+    "zh": "对，十三起。真实数字可比这厉害多了。"
+   },
+   {
+    "ev": "V:inferno_kill_viper_03_hero_3d",
+    "zh": "真不敢相信，门多萨找这么个人来顶替我。"
+   }
+  ],
+  "note": "现在还替不替他做事，台词互相打架：她对青藤否认（C:viper|tengu|02#02），炽焱问起时又绕开不答（C:viper|inferno|03#02）。“接班人”出自炽焱的击杀台词，档案漏了。"
+ },
+ {
+  "id": "npc:mendoza|wraith",
+  "a": "npc:mendoza",
+  "b": "wraith",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "both",
+  "implied": true,
+  "also": "rival",
+  "branch": null,
+  "title_zh": "一条假料",
+  "tag_ab": "想除掉的庄家",
+  "tag_ba": "害她赔钱的人",
+  "story_zh": "灵魅听信门多萨，以为劳什那场会放水，下注赔了一大笔。从此谁让门多萨不好过，她就捧谁的场。蝰邪打倒她时，替门多萨捎了句“问好”。",
+  "view_ab": {
+   "score": -2,
+   "zh": "借蝰邪的枪向她“问好”"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "谁让他日子难过，她就喜欢谁"
+  },
+  "quotes": [
+   {
+    "ev": "C:lash|wraith|01#01",
+    "zh": "门多萨说那场你会放水。"
+   },
+   {
+    "ev": "C:lash|wraith|01#03",
+    "zh": "我赔了一大笔钱。"
+   },
+   {
+    "ev": "C:tengu|wraith|01#03",
+    "zh": "谁能让门多萨活受罪，我就是谁的铁粉。"
+   }
+  ],
+  "note": "灵魅讨厌门多萨是明说的，但“因为那次赔钱”是把两段对话连起来的理解。门多萨恨她只有蝰邪的击杀台词。"
+ },
+ {
+  "id": "npc:mira|shiv",
+  "a": "npc:mira",
+  "b": "shiv",
+  "tier": 1,
+  "type": "work",
+  "dir": "both",
+  "implied": true,
+  "also": "know",
+  "branch": null,
+  "title_zh": "讨厌也得护着",
+  "tag_ab": "付过代价的人",
+  "tag_ba": "动不得的女人",
+  "story_zh": "希弗当初是在米拉手上付了“代价”。卡厉可说这女人早晚出意外，希弗也承认她不讨喜，可撂下话：她要是出半点事，我就来找你。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 1,
+   "zh": "人是不讨喜，但谁敢动她，他就杀谁"
+  },
+  "quotes": [
+   {
+    "ev": "C:nano|shiv|02#04",
+    "zh": "她要是出了什么事，我找你算账。"
+   },
+   {
+    "ev": "C:nano|shiv|02#06",
+    "zh": "对，她是不怎么讨喜，可她要是出了什么怪事，你就死定了。"
+   }
+  ],
+  "note": "档案写 know，改 work。两人同属拜克斯特协会是推断：台词只有“代价”和卡厉可一句“忠诚嘛”，没点明米拉的身份。“代价”是什么也没说。"
+ },
+ {
+  "id": "npc:molenzo|viper",
+  "a": "npc:molenzo",
+  "b": "viper",
+  "tier": 1,
+  "type": "kill",
+  "dir": "b>a",
+  "implied": true,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "牙刷捅人案",
+  "tag_ab": "拿牙刷的凶手",
+  "tag_ba": "捅过的女人",
+  "story_zh": "蝰邪在长岛那会儿，拿牙刷柄和床垫弹簧做了把凶器，捅了莫莉·莫伦佐。灵魅问起，她先装傻，听说两人不是朋友，立刻承认捅得够狠。莫莉死没死，没人说。",
+  "view_ab": null,
+  "view_ba": {
+   "score": -2,
+   "zh": "看她不顺眼，捅得一点不后悔"
+  },
+  "quotes": [
+   {
+    "ev": "C:viper|wraith|01#04",
+    "zh": "那就好。对，我把她捅成了筛子，看她不顺眼。"
+   },
+   {
+    "ev": "V:viper_upgrade_power1_09_hero_3d",
+    "zh": "这可比我在长岛捅莫莉·莫伦佐用的牙刷加床垫弹簧高级多了。"
+   }
+  ],
+  "note": "捅人是她亲口承认的；归到 kill 是取“谋杀未遂”的意思，生死不明，所以 implied。大和还在找莫莉，像是以为她活着。"
+ },
+ {
+  "id": "npc:molenzo|yamato",
+  "a": "npc:molenzo",
+  "b": "yamato",
+  "tier": 2,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "急着要找的人",
+  "tag_ab": "要找她的老大",
+  "tag_ba": "急着找的人",
+  "story_zh": "大和有要紧事找莫莉·莫伦佐，听说蝰邪蹲过瑞克斯岛，就向她打听。她不知道莫莉正是被蝰邪捅的，蝰邪赶紧拿仪式要开始了搪塞过去。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 0,
+   "zh": "有非常要紧的事，必须跟她谈"
+  },
+  "quotes": [
+   {
+    "ev": "C:yamato|viper|03#03",
+    "zh": "那你一定认识莫莉·莫伦佐。我有很要紧的事要跟她谈。"
+   },
+   {
+    "ev": "C:yamato|viper|03#04",
+    "zh": "哎，仪式马上开始了，这事回头再说。"
+   }
+  ],
+  "note": "找她做什么没交代，是敌是友不明，hunt 只取“在找人”的意思。大和不知情是从蝰邪躲闪的反应推的。"
+ },
+ {
+  "id": "npc:murphy|punkgoat",
+  "a": "npc:murphy",
+  "b": "punkgoat",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "老被警监念叨",
+  "tag_ab": "常提的羊小子",
+  "tag_ba": "针对他的条子",
+  "story_zh": "墨菲警监老跟哈雷黛提起一个羊头小子，就是比利。比利一听就认定警察在针对他，哈雷黛说真没有，他不信，说条子总是护着条子。",
+  "view_ab": {
+   "score": 0,
+   "zh": "老把他挂在嘴边，哈雷黛说并不是找茬"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "就知道这条子盯上我了"
+  },
+  "quotes": [
+   {
+    "ev": "C:punkgoat|astro|02#01",
+    "zh": "你就是墨菲老念叨的那个羊人吧？"
+   },
+   {
+    "ev": "C:punkgoat|astro|02#02",
+    "zh": "我就知道那家伙盯上我了。"
+   }
+  ],
+  "note": "墨菲为什么老提他，没说。"
+ },
+ {
+  "id": "npc:murphy|yamato",
+  "a": "npc:murphy",
+  "b": "yamato",
+  "tier": 2,
+  "type": "use",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "拿命当筹码",
+  "tag_ab": "要他命的黑帮",
+  "tag_ba": "拿捏用的筹码",
+  "story_zh": "仪式前大和用日语提到墨菲，哈雷黛立刻警觉。大和说别担心，警长，你把自己的事做好，他就能活命。墨菲成了她拿捏哈雷黛的筹码。",
+  "view_ab": null,
+  "view_ba": {
+   "score": -1,
+   "zh": "活不活得成，看哈雷黛听不听话"
+  },
+  "quotes": [
+   {
+    "ev": "C:yamato|astro|02#02",
+    "zh": "你说墨菲怎么了？"
+   },
+   {
+    "ev": "C:yamato|astro|02#03",
+    "zh": "放心，警长。做好你的事，他就能活。"
+   }
+  ],
+  "note": "档案写 enemy，改 use：两人没有直接过节，她是拿他要挟哈雷黛。第一句日语官方字幕没给原文，没采用听写内容。"
+ },
+ {
+  "id": "npc:nick_tsai|nurse",
+  "a": "npc:nick_tsai",
+  "b": "nurse",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "附身科旧病人",
+  "tag_ab": "附身科的护士",
+  "tag_ba": "养仓鼠的病人",
+  "story_zh": "尼克小时候被送进马布尔山附身科，归亥芮管。多年后他的朋友阿紫提起他，亥芮张口就报出他驼背、指甲脏、养了只叫 Jellybean 的仓鼠，说他挺烦人，但很高兴他活了下来。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 0,
+   "zh": "当年挺烦人，不过很高兴他活下来了"
+  },
+  "quotes": [
+   {
+    "ev": "C:artist|nurse|01#03",
+    "zh": "没见过，不过我朋友小时候是你的病人。"
+   },
+   {
+    "ev": "C:artist|nurse|01#08",
+    "zh": "啊，尼古拉斯。驼背，指甲脏，养了只叫 Jellybean 的仓鼠。那孩子相当烦人，不过很高兴听到他熬过了治疗。"
+   }
+  ],
+  "note": "有过去，但只是旧病人，对两人的故事影响不大，放 2。"
+ },
+ {
+  "id": "npc:oathkeeper|npc:tome",
+  "a": "npc:oathkeeper",
+  "b": "npc:tome",
+  "tier": 2,
+  "type": "creator",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": "视觉小说《守誓者之缚》亚伯兰线（结局 B）里揭晓",
+  "title_zh": "书里召来的灵",
+  "tag_ab": "召来它的书",
+  "tag_ba": "召出来的恶灵",
+  "story_zh": "盖斯特把手按上宝书撕破的那页，书上的符号和手上的印记对得上，守誓者当场咆哮。两人召来守护神一问，才知道很久以前有人用这本书召出了守誓者。",
+  "view_ab": null,
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "N:oath::Long ago, the Tome was used to conjure Oathkeeper.",
+    "zh": "很久以前，有人用宝书召来了守誓者。"
+   }
+  ],
+  "note": "“创造”在这里指召唤，动手的人是谁没说。守护神亲口说的，但只在《守誓者之缚》亚伯兰线（4b、5b，结局 B）里揭晓，正式语音没提过，按规则放 2。这是身世不是分支事件，想当主线画可以升 1。"
+ },
+ {
+  "id": "npc:oathkeeper|orion",
+  "a": "npc:oathkeeper",
+  "b": "orion",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "老猎人要灭的灵",
+  "tag_ab": "要灭它的猎人",
+  "tag_ba": "该除掉的恶灵",
+  "story_zh": "灰爪认得盖斯特手臂里的守誓者，说跟那东西做交易太蠢，它必须被消灭。不过他也当面告诉盖斯特，真正到处害人的怪物不是守誓者，是她。",
+  "view_ab": null,
+  "view_ba": {
+   "score": -2,
+   "zh": "必须除掉，但害人的怪物是盖斯特"
+  },
+  "quotes": [
+   {
+    "ev": "V:orion_kill_ghost_04_hero_3d",
+    "zh": "守誓者必须被消灭。"
+   },
+   {
+    "ev": "C:ghost|orion|03#03",
+    "zh": "到处害人的怪物可不是守誓者。"
+   }
+  ],
+  "note": "档案漏了 C:ghost|orion|03#03，它说明灰爪更怪盖斯特，已补进故事。"
+ },
+ {
+  "id": "npc:oathkeeper|priest",
+  "a": "npc:oathkeeper",
+  "b": "priest",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": "hunt",
+  "branch": null,
+  "title_zh": "连手臂一起砍",
+  "tag_ab": "要砍手的神父",
+  "tag_ba": "要拦住的恶灵",
+  "story_zh": "诛邪者知道守誓者藏在盖斯特手臂里，说一定会拦住它，还放话仪式一结束就把她那条手臂砍下来。盖斯特说，到那时这条手臂就不成问题了。",
+  "view_ab": null,
+  "view_ba": {
+   "score": -3,
+   "zh": "邪物一个，仪式完了连手臂一起砍"
+  },
+  "quotes": [
+   {
+    "ev": "V:priest_kill_ghost_02_hero_3d",
+    "zh": "守誓者会被拦下的。"
+   },
+   {
+    "ev": "C:priest|ghost|02#01",
+    "zh": "这事一完，我就砍了你的手臂。"
+   }
+  ],
+  "note": "档案写 hunt，改 enemy：他是撞上了放话要除掉它，不是专程来追它的（C:priest|ghost|01#03 盖斯特说他不是为她来的）。"
+ },
+ {
+  "id": "npc:pardoner|vampirebat",
+  "a": "npc:pardoner",
+  "b": "vampirebat",
+  "tier": 1,
+  "type": "rival",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "盯上子爵的位子",
+  "tag_ab": "想夺位的新血",
+  "tag_ba": "要取代的子爵",
+  "story_zh": "西蒙·帕多纳是纽约血族的子爵。刚变成吸血鬼的米娜说他马上就过时，仪式完了位子归她，平时又照样去讨好他。灰爪劝她别动他，希弗说她疯了。",
+  "view_ab": null,
+  "view_ba": {
+   "score": -1,
+   "zh": "马上过时的老家伙，眼下还得哄着"
+  },
+  "quotes": [
+   {
+    "ev": "C:fencer|vampirebat|03#02",
+    "zh": "反正他马上就过时了。"
+   },
+   {
+    "ev": "V:vampirebat_unselect_07_hero_3d",
+    "zh": "不行，今天忙着拍子爵的马屁。"
+   },
+   {
+    "ev": "V:shiv_kill_vampirebat_02_hero_3d",
+    "zh": "米娜，你要是觉得能取代西蒙·帕多纳当子爵，那你是疯了。"
+   }
+  ],
+  "note": "只有米娜单方面盯着他的位子，帕多纳怎么看她没有台词。"
+ },
+ {
+  "id": "npc:shelly|viscous",
+  "a": "npc:shelly",
+  "b": "viscous",
+  "tier": 3,
+  "type": "know",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "还没见面的客人",
+  "tag_ab": "没见过的客人",
+  "tag_ba": "生病的好人",
+  "story_zh": "魔液没见过雪莉小姐，只听比波普说起，觉得她人好，又难过她生病，还问她会不会喜欢待在立方里。比波普请他仪式后来做客。这份交情在他和比波普之间，不单独画线。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 1,
+   "zh": "听着是个好人，可惜病了"
+  },
+  "quotes": [
+   {
+    "ev": "C:bebop|viscous|01#01",
+    "zh": "雪莉小姐听起来是个好人。"
+   },
+   {
+    "ev": "C:bebop|viscous|01#05",
+    "zh": "你觉得她会喜欢待在立方里吗？"
+   }
+  ],
+  "note": "档案给权重 3，降为 3 档：两人没见过面，约定是和比波普定的。同样被比波普邀去见雪莉的还有孤猎、佩吉等人。"
+ },
+ {
+  "id": "npc:sophia|tengu",
+  "a": "npc:sophia",
+  "b": "tengu",
+  "tier": 1,
+  "type": "family",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "起名的妹妹",
+  "tag_ab": "救命的姐姐",
+  "tag_ba": "起名的妹妹",
+  "story_zh": "小索菲亚和大人被门多萨的人打，石像鬼跳出来救了他们。她见它没有名字，身上又爬满青藤，就叫它青藤，一家人把它领回家。十八年后，青藤从教授嘴里才知道妹妹偷偷打工，累得上课睡着。",
+  "view_ab": {
+   "score": 2,
+   "zh": "给她起名、带她回家，打工的事却没敢说"
+  },
+  "view_ba": {
+   "score": 3,
+   "zh": "当亲妹妹疼，老惦记她过得好不好"
+  },
+  "quotes": [
+   {
+    "ev": "L:tengu::I'm going to call you Ivy.",
+    "zh": "那我就叫你青藤吧。"
+   },
+   {
+    "ev": "V:tengu_unselect_05_hero_3d",
+    "zh": "我该去看看索菲亚，看她过得怎么样……"
+   },
+   {
+    "ev": "C:dynamo|tengu|02#04",
+    "zh": "我都不知道索菲亚在打工。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "npc:sophia|wraith",
+  "a": "npc:sophia",
+  "b": "wraith",
+  "tier": 1,
+  "type": "work",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "瞒着姐姐打工",
+  "tag_ab": "付学费的老板",
+  "tag_ba": "管账的女学生",
+  "story_zh": "索菲亚瞒着姐姐青藤在灵魅手下打工。视觉小说里说她是帮忙管账，灵魅出钱供她上大学，还保证不让她出事。蝰邪把这事捅给青藤，青藤当场愣住。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 2,
+   "zh": "聪明姑娘，出钱供她读书，也护着她"
+  },
+  "quotes": [
+   {
+    "ev": "C:viper|tengu|03#05",
+    "zh": "我就想问问，你妹妹给灵魅干活，你什么感想。"
+   },
+   {
+    "ev": "N:ivy::financing a smart girl's dreams of higher education",
+    "zh": "资助一个聪明姑娘上大学的梦想"
+   },
+   {
+    "ev": "V:wraith_kill_necro_02_hero_3d",
+    "zh": "幸好索菲亚没跟她搅到一块儿……"
+   }
+  ],
+  "note": "替灵魅工作有正式语音；管账、出学费只出自没上线的青藤视觉小说（3c）。"
+ },
+ {
+  "id": "npc:talon_family|orion",
+  "a": "npc:talon_family",
+  "b": "orion",
+  "tier": 1,
+  "type": "family",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "一场假火灾",
+  "tag_ab": "做晚饭的爷爷",
+  "tag_ba": "被害死的家人",
+  "story_zh": "灰爪退休后每周三给全家做晚饭，宠着孙辈。后来儿子一家死于“意外”火灾，可儿媳是能灭火的伊克斯亚人，他断定人先死、火后起，于是重新拿起了弓。妻子应该还在世。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 3,
+   "zh": "放不下儿子一家，豁出命也要替他们报仇"
+  },
+  "quotes": [
+   {
+    "ev": "C:astro|orion|03#02",
+    "zh": "我儿子，我儿媳，还有我的……我的孙儿们。"
+   },
+   {
+    "ev": "L:orion::He cooked dinner for the whole family every Wednesday",
+    "zh": "他每周三都给全家做晚饭。"
+   }
+  ],
+  "note": "妻子在世是从 C:doorman|orion|01#03 和 C:dynamo|orion|03#04 推的，其余都是明说。"
+ },
+ {
+  "id": "npc:tome|warden",
+  "a": "npc:tome",
+  "b": "warden",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "这书必须毁掉",
+  "tag_ab": "想毁掉它的人",
+  "tag_ba": "必须毁掉的书",
+  "story_zh": "沃督认定亚伯兰带着的宝书必须毁掉。亚伯兰说这话用不着他来讲，自己也正想摆脱它，只是不能随手一丢。",
+  "view_ab": null,
+  "view_ba": {
+   "score": -3,
+   "zh": "留不得，必须毁掉"
+  },
+  "quotes": [
+   {
+    "ev": "V:warden_kill_atlas_03_hero_3d",
+    "zh": "那本书必须毁掉。"
+   },
+   {
+    "ev": "C:atlas|warden|01#06",
+    "zh": "你以为我在忙什么？"
+   }
+  ],
+  "note": "沃督在 C:atlas|warden|01 里的台词没有收录，只能从亚伯兰的回话看出在说宝书。"
+ },
+ {
+  "id": "npc:troubadour|priest",
+  "a": "npc:troubadour",
+  "b": "priest",
+  "tier": 2,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "神父也要插手",
+  "tag_ab": "盯上他的神父",
+  "tag_ba": "要收拾的凶手",
+  "story_zh": "诛邪者知道马库姆的惨案，劝哈雷黛别把错揽在自己身上。打倒她时，他又说游吟杀手交给他来处理。",
+  "view_ab": null,
+  "view_ba": {
+   "score": -2,
+   "zh": "这种凶手该由他来收拾"
+  },
+  "quotes": [
+   {
+    "ev": "V:priest_kill_astro_01_hero_3d",
+    "zh": "游吟杀手交给我吧，警长。"
+   },
+   {
+    "ev": "C:priest|astro|01#01",
+    "zh": "马库姆的事不是你的错，孩子。"
+   }
+  ],
+  "note": "只有一句击杀台词，西尔芙有一模一样的一句。没有别的材料说他真在追，所以 implied。"
+ },
+ {
+  "id": "npc:troubadour|werewolf",
+  "a": "npc:troubadour",
+  "b": "werewolf",
+  "tier": 1,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "抢手的悬赏",
+  "tag_ab": "要赏金的狼人",
+  "tag_ba": "值钱的悬赏犯",
+  "story_zh": "游吟杀手身上有悬赏，西尔芙要拿这笔钱。她先敲打哈雷黛别改行抢生意，哈雷黛说自己不碰她的赏金，解决完游吟杀手就回家。可两人要的偏偏是同一个人。",
+  "view_ab": null,
+  "view_ba": {
+   "score": -1,
+   "zh": "一笔赏金，谁也别想跟她抢"
+  },
+  "quotes": [
+   {
+    "ev": "V:werewolf_kill_astro_02_hero_3d",
+    "zh": "游吟杀手那笔赏金，你拦不住我。"
+   },
+   {
+    "ev": "C:werewolf|astro|02#03",
+    "zh": "我就是想确认一下，你不是打算改行吧。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "npc:urn|punkgoat",
+  "a": "npc:urn",
+  "b": "punkgoat",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "总撂挑子的威廉",
+  "tag_ab": "老撂挑子的人",
+  "tag_ba": "揭他老底的瓮",
+  "story_zh": "灵瓮早就认识比利，一口一个威廉。它挖苦他从上次聊过以后可真出息了，问他这回是干到底，还是又像从前那样撂挑子，最后只求他赶紧送到，好装作没见过他。",
+  "view_ab": {
+   "score": -1,
+   "zh": "干什么都半途而废，只想装作没见过他"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:spirit_jar_holder_stalls_punkgoat_02_idol",
+    "zh": "威廉啊，上次聊完以后，你可真是混出息了。"
+   },
+   {
+    "ev": "V:spirit_jar_holder_stalls_punkgoat_05_idol",
+    "zh": "这回你是打算干到底，还是又像往常一样撂挑子？"
+   }
+  ],
+  "note": "两边怎么认识的没说，比利也没有回应过它的台词。“出息了”是反话。"
+ },
+ {
+  "id": "npc:volker|nurse",
+  "a": "npc:volker",
+  "b": "nurse",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": true,
+  "also": "know",
+  "branch": null,
+  "title_zh": "死去的同门",
+  "tag_ab": "同门的护士",
+  "tag_ba": "死去的同门",
+  "story_zh": "沃尔克和亥芮师从同一位导师，在关押柒的永寂黑渊任职。柒认出她的力量，想起“那个比利时人”，说自己就不假惺惺地致哀了。柒屠过黑渊的看守，沃尔克多半死在他手里。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 1,
+   "zh": "不许人只叫他“比利时人”，报出了全名"
+  },
+  "quotes": [
+   {
+    "ev": "C:nurse|gigawatt|01#04",
+    "zh": "他叫埃德蒙·沃尔克，我们是同一位导师教出来的。"
+   },
+   {
+    "ev": "C:nurse|gigawatt|01#05",
+    "zh": "我就不拿节哀的话来侮辱你了。"
+   },
+   {
+    "ev": "V:gigawatt_kill_nurse_05_hero_3d",
+    "zh": "下地狱陪你朋友去吧，亥芮。"
+   }
+  ],
+  "note": "档案漏了沃尔克已死这层：柒说不致哀、又叫她去地狱陪朋友。死在柒手里是推断（柒自称屠了黑渊的看守，C:punkgoat|gigawatt|02#04），可考虑另画一条 gigawatt>volker 的 kill。“朋友”是柒的说法，亥芮只认同门。"
+ },
+ {
+  "id": "npc:warden_parents|warden",
+  "a": "npc:warden_parents",
+  "b": "warden",
+  "tier": 1,
+  "type": "family",
+  "dir": "both",
+  "implied": false,
+  "also": "mentor",
+  "branch": null,
+  "title_zh": "没守住的上一代",
+  "tag_ab": "养出来的兵器",
+  "tag_ba": "没守住城的人",
+  "story_zh": "沃督家祖上是好战的炼金术士，世代防着神秘灾祸，传到父母这辈已当笑话听。中央公园的传送门一开，他们毫无准备。他们不许下一代再打瞌睡，把沃督从小练成对付守护神的武器。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 0,
+   "zh": "他们失败过，我得补上，绝不能重蹈覆辙"
+  },
+  "quotes": [
+   {
+    "ev": "V:warden_select_03_hero_3d",
+    "zh": "我会弥补父母的失败。"
+   },
+   {
+    "ev": "V:warden_sad_03_hero_3d",
+    "zh": "我不能像父母那样失败……"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "npc:yamato_bro|yamato",
+  "a": "npc:yamato_bro",
+  "b": "yamato",
+  "tier": 1,
+  "type": "family",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "借来的名字",
+  "tag_ab": "拿命护的妹妹",
+  "tag_ba": "替她死的哥哥",
+  "story_zh": "兄妹俩一起执掌第七月。手下不服香织留在日本掌权，发动叛变，哥哥大和为护她而死，她逃到美国。接头人错把她叫成大和，她就顶下这个名字，替他把梦做完。",
+  "view_ab": {
+   "score": 3,
+   "zh": "叛变里拿命护住了她"
+  },
+  "view_ba": {
+   "score": 3,
+   "zh": "用他的名字活着，危急时喊的也是哥哥"
+  },
+  "quotes": [
+   {
+    "ev": "V:yamato_ping_use_ability4_08_ping_2d",
+    "zh": "哥哥，保佑我。"
+   },
+   {
+    "ev": "C:yamato|fencer|03#02",
+    "zh": "这是家人。"
+   },
+   {
+    "ev": "V:doorman_power4_on_yamato_short_ability_3d",
+    "zh": "你想告慰你哥哥，只有一条路：死在他的刀下。"
+   }
+  ],
+  "note": "档案里混进一条“兄长追杀大和”的 hunt，挂错了人：发动叛变、追杀她的是第七月的叛徒，不是哥哥，已剔除。那把刀是哥哥的，出自门侍的 his sword。"
+ }
+]

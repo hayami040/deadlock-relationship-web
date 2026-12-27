@@ -1,0 +1,878 @@
+{
+ "code": "nurse",
+ "real_name": null,
+ "identity_zh": "马布尔山附身科病房的护士，专治附身",
+ "life": [
+  {
+   "zh": "和比利时人埃德蒙·沃尔克师从同一位导师，沃尔克曾在永寂黑渊任职。",
+   "ev": [
+    "C:nurse|gigawatt|01#02",
+    "C:nurse|gigawatt|01#03",
+    "C:nurse|gigawatt|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "在马布尔山附身科病房工作，是那里的顶梁柱，一辈子都在对付超自然附身。",
+   "ev": [
+    "L:nurse::A respected pillar at the Marble Hill Possession Ward"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "病人对她评价两极，有人叫她圣人，有人叫她残酷的女管家。",
+   "ev": [
+    "L:nurse::called a saint by some of her patients, and a cruel governess by others"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "把病人的痛苦抽出来，存进自己的医疗包，再放到“伤害最小的地方”。具体放哪，她不肯说。",
+   "ev": [
+    "L:nurse::keeps the pain of her patients stored in her medical bag",
+    "C:chessmaster|nurse|02#02",
+    "C:chessmaster|nurse|02#04",
+    "C:chessmaster|nurse|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "需要时把包里存着的恐惧和痛苦放出来吓退敌人，也拿它赶走病房里烦人的家属。",
+   "ev": [
+    "V:nurse_upgrade_power5_01_hero_3d",
+    "V:nurse_upgrade_power5_04_hero_3d",
+    "V:nurse_upgrade_power5_09_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "治好过小时候的尼克·蔡，多年后还记得他驼背、指甲脏、仓鼠叫Jellybean。",
+   "ev": [
+    "C:artist|nurse|01#03",
+    "C:artist|nurse|01#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "治好了奇物商人的孩子，三年没再被附身。",
+   "ev": [
+    "V:shopkeeper_hotdog_t4_nurse_02_shopkeeper"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "用水蛭放血，家长一见她拿出来就抱怨，她照用不误。",
+   "ev": [
+    "V:nurse_upgrade_power1_01_hero_3d",
+    "V:nurse_upgrade_power1_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "说自己从没处死过病人。救不回来的，她把结论交给病房、家属和当局去定。",
+   "ev": [
+    "C:nurse|gigawatt|02#02"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "没亲口说过许什么愿，只催着快点打完好回病房。两边使者都拿“治好这座城市”来劝她，源祖使者还说可以替她卸下病人的痛苦。",
+  "ev": [
+   "V:nurse_ping_pre_game_05_ping_2d",
+   "V:patron_female_ally_nurse_start_02_announcer",
+   "V:patron_female_ally_nurse_start_04_announcer",
+   "V:patron_male_ally_nurse_start_03_announcer"
+  ],
+  "certainty": "implied"
+ },
+ "personality": {
+  "zh": "严厉、冷静、毒舌，不容违抗也不要人喜欢，但对归她管的人一定负责到底。",
+  "ev": [
+   "V:nurse_select_02_hero_3d",
+   "V:nurse_select_04_hero_3d",
+   "V:nurse_select_09_hero_3d",
+   "V:nurse_upgrade_power4_01_hero_3d"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "marblehill",
+   "role_zh": "附身科护士",
+   "status": "employee",
+   "ev": [
+    "L:nurse::A respected pillar at the Marble Hill Possession Ward",
+    "V:nurse_unselect_02_hero_3d"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "gigawatt",
+   "score": -2,
+   "weight": 4,
+   "zh": "他点破自己同门沃尔克的事，还嘲笑她假装手上干净，她回敬说这叫职业道德。既忌惮他的力量，又觉得他活该，杀他时也叹过一声可怜。",
+   "ev": [
+    "C:nurse|gigawatt|01#04",
+    "C:nurse|gigawatt|02#04",
+    "V:nurse_kill_gigawatt_02_hero_3d",
+    "V:nurse_kill_gigawatt_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 2,
+   "weight": 3,
+   "zh": "敬她是难得的专业人士，愿意尽力保她。做对手时也放话：OSIC尽管来查，病房一切合规。",
+   "ev": [
+    "C:nurse|haze|01#01",
+    "C:nurse|haze|03#02",
+    "C:nurse|haze|03#04",
+    "V:nurse_kill_haze_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": -1,
+   "weight": 3,
+   "zh": "不信任他：整支探险队在他带队时死光了，他还不记得经过。劝他扔掉那块石头，按自然的方式去死。",
+   "ev": [
+    "C:nurse|kelvin|01#02",
+    "C:nurse|kelvin|03#02",
+    "C:nurse|kelvin|03#04",
+    "V:nurse_kill_kelvin_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -1,
+   "weight": 3,
+   "zh": "嫌她是个小偷，觉得拿稀世药材锁玻璃柜是孩子气，要她交出拉撒路蘑菇来救人。还警告她偷包会疯。",
+   "ev": [
+    "C:nurse|chrono|01#06",
+    "C:nurse|chrono|03#03",
+    "C:nurse|chrono|03#05",
+    "V:nurse_kill_chrono_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 2,
+   "weight": 3,
+   "zh": "对它的方块疗效着了迷，想收它当实习生，叫它完事后来找自己。",
+   "ev": [
+    "V:nurse_ally_viscous_clutch_cube_01_hero_3d",
+    "V:nurse_kill_viscous_01_hero_3d",
+    "V:nurse_kill_viscous_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": 0,
+   "weight": 3,
+   "zh": "明说不关心他，也不会装。但认他有用，谈妥一起活过仪式。训他的时候爱叫他威廉。",
+   "ev": [
+    "C:nurse|punkgoat|03#05",
+    "V:nurse_kill_punkgoat_01_hero_3d",
+    "V:nurse_kill_punkgoat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 1,
+   "weight": 3,
+   "zh": "喜欢他听话有礼貌。他怕被关进软垫病房，她说自己绝不会弄丢病人的钥匙，也想帮他止痛。",
+   "ev": [
+    "C:nurse|frank|01#06",
+    "C:nurse|frank|02#05",
+    "V:nurse_kill_frank_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chessmaster",
+   "score": 0,
+   "weight": 3,
+   "zh": "看出他和长椅上那位老太婆一样在藏真本事。对他追问痛苦去了哪，一句“不关你事”挡回去。",
+   "ev": [
+    "C:chessmaster|nurse|03#01",
+    "C:chessmaster|nurse|02#06",
+    "V:nurse_kill_chessmaster_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "baba",
+   "score": -1,
+   "weight": 3,
+   "zh": "叫她老巫婆、雅嘎女士，拿哄老人的口气逗她要不要棒棒糖，又叹她如今成了这副样子。",
+   "ev": [
+    "C:baba|nurse|01#01",
+    "C:baba|nurse|01#05",
+    "V:nurse_kill_baba_02_hero_3d",
+    "V:nurse_kill_baba_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "deadpack",
+   "score": -1,
+   "weight": 3,
+   "zh": "威胁能把他从那副骨架里驱走，嫌他话多。",
+   "ev": [
+    "C:deadpack|nurse|01#04",
+    "C:deadpack|nurse|03#01",
+    "V:nurse_kill_deadpack_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": 0,
+   "weight": 3,
+   "zh": "记得她朋友尼克的每个毛病。觉得她有才华但欠管教，是个没跟专业人士打过交道的孩子。",
+   "ev": [
+    "C:artist|nurse|01#08",
+    "C:artist|nurse|03#06",
+    "V:nurse_kill_artist_02_hero_3d",
+    "V:nurse_kill_artist_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": -1,
+   "weight": 2,
+   "zh": "看不上她的马戏打扮，叫她别把亮片蹭到自己东西上，也别来套近乎。",
+   "ev": [
+    "C:nurse|unicorn|01#01",
+    "C:nurse|unicorn|02#03",
+    "C:nurse|unicorn|03#04",
+    "V:nurse_kill_unicorn_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ratking",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌他和老鼠脏，说他们一根铁丝加块奶酪就能打发，但仍会尽职保他活着。",
+   "ev": [
+    "C:nurse|ratking|01#06",
+    "C:nurse|ratking|02#02",
+    "V:nurse_kill_ratking_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": 2,
+   "weight": 3,
+   "zh": "欣赏他的信念和自律，可惜不能并肩，觉得两人会很合得来。",
+   "ev": [
+    "V:nurse_kill_warden_04_hero_3d",
+    "V:nurse_kill_warden_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": -1,
+   "weight": 3,
+   "zh": "把TA当成没人管的流浪少年，一眼看出那只手提箱是邪物，说带着它的人不会干好事。",
+   "ev": [
+    "V:nurse_kill_synth_02_hero_3d",
+    "V:nurse_kill_synth_03_hero_3d",
+    "V:nurse_kill_synth_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": 0,
+   "weight": 3,
+   "zh": "佩服他扛打，但认为宝书必须销毁，说他插手了不该管的事。",
+   "ev": [
+    "V:nurse_ally_atlas_big_stun_03_hero_3d",
+    "V:nurse_kill_atlas_04_hero_3d",
+    "V:nurse_kill_atlas_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -1,
+   "weight": 2,
+   "zh": "认得守誓者，知道她在靠它续命，说她不过是拖延时间。",
+   "ev": [
+    "V:nurse_ally_ghost_see_big_swap_02_hero_3d",
+    "V:nurse_kill_ghost_03_hero_3d",
+    "V:nurse_kill_ghost_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": 0,
+   "weight": 2,
+   "zh": "知道他力量惊人，得罪了他会后悔。还舍不得巴隆妮斯酒店的下午茶。",
+   "ev": [
+    "V:nurse_kill_doorman_01_hero_3d",
+    "V:nurse_kill_doorman_02_hero_3d",
+    "V:nurse_kill_doorman_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 2,
+   "zh": "原本盼着和他交朋友，只嫌他太惯学生。",
+   "ev": [
+    "V:nurse_kill_dynamo_03_hero_3d",
+    "V:nurse_kill_dynamo_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": -1,
+   "weight": 2,
+   "zh": "拿马库姆的惨案戳她，说她又一次没护住该护的人。",
+   "ev": [
+    "V:nurse_enemy_astro_bounce_escape_03_hero_3d",
+    "V:nurse_kill_astro_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 1,
+   "weight": 2,
+   "zh": "认可她的本事，说每次见面都很愉快，动手不是私怨。",
+   "ev": [
+    "V:nurse_kill_bookworm_01_hero_3d",
+    "V:nurse_kill_bookworm_03_hero_3d",
+    "V:nurse_kill_bookworm_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": -1,
+   "weight": 2,
+   "zh": "当她是求父母关注的普通青少年，还伸手要她那只断手。",
+   "ev": [
+    "V:nurse_kill_necro_01_hero_3d",
+    "V:nurse_kill_necro_02_hero_3d",
+    "V:nurse_kill_necro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 2,
+   "zh": "不吃他家世那一套，叫他被惯坏的小鬼。",
+   "ev": [
+    "V:nurse_kill_fencer_01_hero_3d",
+    "V:nurse_kill_fencer_04_hero_3d",
+    "V:nurse_kill_fencer_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 2,
+   "zh": "不听她和子爵的使唤，说她小时候屁股挨打太少。",
+   "ev": [
+    "V:nurse_kill_vampirebat_02_hero_3d",
+    "V:nurse_kill_vampirebat_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -2,
+   "weight": 2,
+   "zh": "不怕他，说自己每天都在面对恐惧，他挑错了猎物。",
+   "ev": [
+    "V:nurse_kill_drifter_03_hero_3d",
+    "V:nurse_kill_drifter_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": -1,
+   "weight": 2,
+   "zh": "做队友时欣赏他利落，做对手时说恶人活该受罪，死对他是便宜了。",
+   "ev": [
+    "V:nurse_ally_shiv_multikill_01_hero_3d",
+    "V:nurse_kill_shiv_04_hero_3d",
+    "V:nurse_kill_shiv_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -1,
+   "weight": 2,
+   "zh": "不许他过问自己的疗法，说信念代替不了常识。",
+   "ev": [
+    "V:nurse_kill_priest_02_hero_3d",
+    "V:nurse_kill_priest_04_hero_3d",
+    "V:nurse_kill_priest_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": 0,
+   "weight": 2,
+   "zh": "见过不少狼人，说给她三个月就能把西尔芙治明白。",
+   "ev": [
+    "V:nurse_kill_werewolf_03_hero_3d",
+    "V:nurse_kill_werewolf_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -2,
+   "weight": 2,
+   "zh": "厌恶她，说她是社会的累赘，早该进监狱。",
+   "ev": [
+    "V:nurse_kill_viper_01_hero_3d",
+    "V:nurse_kill_viper_03_hero_3d",
+    "V:nurse_kill_viper_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -2,
+   "weight": 2,
+   "zh": "说赌博是堕落的人才干的，嫌她专欺负弱者。",
+   "ev": [
+    "V:nurse_kill_wraith_01_hero_3d",
+    "V:nurse_kill_wraith_04_hero_3d",
+    "V:nurse_kill_wraith_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -2,
+   "weight": 2,
+   "zh": "骂她是罪犯、没教养。",
+   "ev": [
+    "V:nurse_kill_yamato_01_hero_3d",
+    "V:nurse_kill_yamato_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": -1,
+   "weight": 2,
+   "zh": "说这个世界属于活人，她这个怨灵早该走了。",
+   "ev": [
+    "V:nurse_kill_hornet_01_hero_3d",
+    "V:nurse_kill_hornet_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 1,
+   "weight": 2,
+   "zh": "敬他当过拜克斯特协会的头，杀他时说抱歉没能给他无痛的死法。",
+   "ev": [
+    "V:nurse_ally_orion_far_shot_03_hero_3d",
+    "V:nurse_kill_orion_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -1,
+   "weight": 2,
+   "zh": "承认他确实厉害，但等着看他这种吹牛的人垮掉。",
+   "ev": [
+    "V:nurse_ally_lash_see_massive_stomp_01_hero_3d",
+    "V:nurse_kill_lash_03_hero_3d",
+    "V:nurse_kill_lash_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -1,
+   "weight": 2,
+   "zh": "说她自作自受，逃不过报应。",
+   "ev": [
+    "V:nurse_kill_nano_01_hero_3d",
+    "V:nurse_kill_nano_02_hero_3d",
+    "V:nurse_kill_nano_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 1,
+   "weight": 2,
+   "zh": "尊重他认真对待工作，但不管镇尼的事。",
+   "ev": [
+    "V:nurse_kill_mirage_01_hero_3d",
+    "V:nurse_kill_mirage_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 0,
+   "weight": 2,
+   "zh": "被她救治时说就知道靠得住，对上时叫菲尔法克斯实业少管自己的事。",
+   "ev": [
+    "V:nurse_ally_forge_clutch_heal_02_hero_3d",
+    "V:nurse_kill_forge_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 0,
+   "weight": 2,
+   "zh": "共事时说懂她为什么受爱戴，对上了就嘲讽打护士对卡洛斯竞选有什么好处。",
+   "ev": [
+    "V:nurse_ally_tengu_take_objective_with_teather_03_hero_3d",
+    "V:nurse_kill_tengu_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 1,
+   "weight": 2,
+   "zh": "夸小个子有礼貌，还想找个鼹鼠人当护工。",
+   "ev": [
+    "V:nurse_kill_krill_02_hero_3d",
+    "V:nurse_kill_krill_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 0,
+   "weight": 1,
+   "zh": "说他不是自己收拾过的第一个纵火犯。",
+   "ev": [
+    "V:nurse_kill_inferno_02_hero_3d",
+    "V:nurse_kill_inferno_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 0,
+   "weight": 1,
+   "zh": "夸他是聪明的小魔像，但对手时不吃他那套苦衷。",
+   "ev": [
+    "V:nurse_ally_bebop_uppercut_towards_boss_01_hero_3d",
+    "V:nurse_kill_bebop_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 0,
+   "weight": 1,
+   "zh": "像哄孩子上床一样打发他，嫌他没规矩。",
+   "ev": [
+    "V:nurse_kill_familiar_01_hero_3d",
+    "V:nurse_kill_familiar_04_hero_3d",
+    "V:nurse_kill_familiar_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": -1,
+   "weight": 1,
+   "zh": "说自己是护士，不是婚姻咨询师。",
+   "ev": [
+    "V:nurse_kill_magician_01_hero_3d",
+    "V:nurse_kill_magician_05_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "nurse",
+   "b": "npc:new_edmund_volker",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "两人师从同一位导师，沃尔克在永寂黑渊任职。柒称他是亥芮的朋友。",
+   "ev": [
+    "C:nurse|gigawatt|01#02",
+    "C:nurse|gigawatt|01#04",
+    "V:gigawatt_kill_nurse_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "gigawatt",
+   "b": "npc:new_edmund_volker",
+   "type": "kill",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "柒在永寂黑渊见过沃尔克，说不会虚伪地向亥芮道节哀，杀她时又说“去地狱陪你朋友”。多半是柒越狱时杀的。",
+   "ev": [
+    "C:nurse|gigawatt|01#01",
+    "C:nurse|gigawatt|01#03",
+    "C:nurse|gigawatt|01#05",
+    "V:gigawatt_kill_nurse_05_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "npc:new_harrow_mentor",
+   "b": "nurse",
+   "type": "mentor",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "教过她和沃尔克的导师，没有留下名字。",
+   "ev": [
+    "C:nurse|gigawatt|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "nurse",
+   "b": "npc:new_nick_tsai",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "尼克小时候是她附身科的病人，活着出院了。",
+   "ev": [
+    "C:artist|nurse|01#03",
+    "C:artist|nurse|01#07",
+    "C:artist|nurse|01#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "nurse",
+   "b": "npc:dealer",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "她治好了奇物商人的孩子，三年没再被附身，商人感激不尽，但求她下次把包留在门外。",
+   "ev": [
+    "V:shopkeeper_hotdog_t4_nurse_02_shopkeeper",
+    "V:shopkeeper_hotdog_t4_nurse_05_shopkeeper"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "nurse",
+   "b": "chrono",
+   "type": "rival",
+   "dir": "both",
+   "weight": 3,
+   "zh": "一个惦记对方手里的拉撒路蘑菇，要拿去救人；一个放话迟早偷走她的包。",
+   "ev": [
+    "C:nurse|chrono|01#05",
+    "C:nurse|chrono|01#06",
+    "C:nurse|chrono|03#03",
+    "C:nurse|chrono|03#05",
+    "V:chrono_kill_nurse_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "nurse",
+   "b": "haze",
+   "type": "admire",
+   "dir": "both",
+   "weight": 3,
+   "zh": "互相敬重的专业人士，都为了救人用别人看不惯的手段。",
+   "ev": [
+    "C:nurse|haze|01#01",
+    "C:nurse|haze|01#02",
+    "C:nurse|haze|03#02",
+    "C:nurse|haze|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "nurse",
+   "b": "punkgoat",
+   "type": "ally",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她直说不在乎他，只谈互相利用着活下来，比利答应了。",
+   "ev": [
+    "C:nurse|punkgoat|03#05",
+    "C:nurse|punkgoat|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "nurse",
+   "b": "baba",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她叹婆婆“成了这副样子”，像是知道婆婆从前什么样；婆婆防着她那只包，叫她离远点。",
+   "ev": [
+    "V:nurse_kill_baba_02_hero_3d",
+    "V:baba_kill_nurse_03_hero_3d"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "new_edmund_volker",
+   "en": "Edmund Volker",
+   "zh": "埃德蒙·沃尔克",
+   "who_zh": "比利时人，亥芮的同门，在永寂黑渊任职，能力和她同源。柒认得他。",
+   "ev": [
+    "C:nurse|gigawatt|01#01",
+    "C:nurse|gigawatt|01#03",
+    "C:nurse|gigawatt|01#04"
+   ]
+  },
+  {
+   "id": "new_harrow_mentor",
+   "en": "Harrow's mentor",
+   "zh": "亥芮的导师",
+   "who_zh": "亥芮和沃尔克共同的老师，官方没给名字。",
+   "ev": [
+    "C:nurse|gigawatt|01#04"
+   ]
+  },
+  {
+   "id": "new_nick_tsai",
+   "en": "Nick (Nicholas) Tsai",
+   "zh": "尼克·蔡",
+   "who_zh": "她治过的附身儿童，阿紫的朋友，仓鼠叫Jellybean。",
+   "ev": [
+    "C:artist|nurse|01#07",
+    "C:artist|nurse|01#08"
+   ]
+  },
+  {
+   "id": "dealer",
+   "en": "Curiosity Dealer",
+   "zh": "奇物商人",
+   "who_zh": "孩子由她治好，三年没再被附身。",
+   "ev": [
+    "V:shopkeeper_hotdog_t4_nurse_02_shopkeeper"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:nurse_select_02_hero_3d",
+   "zh": "我严厉，甚至苛刻。但你今天恨我，明天就会庆幸这辈子遇见过我。"
+  },
+  {
+   "ev": "V:nurse_kill_gigawatt_03_hero_3d",
+   "zh": "扮演上帝轮不到你，柒……那是我的活。"
+  },
+  {
+   "ev": "V:nurse_upgrade_power5_10_hero_3d",
+   "zh": "我把痛苦拿走，总得有个地方放。"
+  },
+  {
+   "ev": "C:nurse|gigawatt|02#04",
+   "zh": "我们管这叫职业道德，柒。你要是早点学会，这辈子能少吃不少苦头。"
+  },
+  {
+   "ev": "V:nurse_killstreak_high_01_hero_announcer",
+   "zh": "可能有人还没看出来：护士是不用念希波克拉底誓言的。"
+  },
+  {
+   "ev": "V:nurse_upgrade_power4_08_hero_3d",
+   "zh": "不是每个人都配被救，但誓言就是誓言……"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "名牌挂着她的医疗包，平时扣紧，悬停时搭扣弹开一条缝，漏出黑影和哭声般的波纹，再啪地合上。",
+   "ev": [
+    "V:nurse_upgrade_power5_02_hero_3d",
+    "V:spirit_jar_holder_stalls_nurse_05_idol",
+    "V:artist_kill_nurse_05_hero_3d"
+   ]
+  },
+  {
+   "zh": "一罐水蛭，悬停时几条沿名牌边缘爬出去又爬回来，她轻声说喝吧亲爱的。",
+   "ev": [
+    "V:nurse_use_power1_05_ability_3d",
+    "V:nurse_upgrade_power1_06_hero_3d"
+   ]
+  },
+  {
+   "zh": "床尾病历卡，写着Nicholas Tsai：驼背，指甲脏，仓鼠Jellybean，已出院。",
+   "ev": [
+    "C:artist|nurse|01#08"
+   ]
+  },
+  {
+   "zh": "一根陈了的棒棒糖，哄婆婆用的，雷姆也说她闻起来像放久的棒棒糖。",
+   "ev": [
+    "C:baba|nurse|01#05",
+    "V:familiar_kill_nurse_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "探视时间牌，点一下翻到“探视结束”，周围的名牌往外退一步。",
+   "ev": [
+    "V:nurse_upgrade_power5_03_hero_3d",
+    "V:nurse_use_power5_08_ult_3d"
+   ]
+  },
+  {
+   "zh": "点比利的关系线时，标签上的Billy被她划掉改成William。",
+   "ev": [
+    "V:nurse_kill_punkgoat_01_hero_3d",
+    "V:nurse_ping_ignore_punkgoat_ping_2d"
+   ]
+  },
+  {
+   "zh": "连到悖论的线上放一只玻璃罩着的蘑菇。",
+   "ev": [
+    "C:nurse|chrono|03#01",
+    "C:nurse|chrono|03#05"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki说她想减轻背负病人痛苦的负担，依据只有使者的台词，她自己从没说过。",
+  "wiki说她的导师教给她这些本事。原文只说她和沃尔克有同一位导师。",
+  "wiki有出场动画台词，例如自称是解药、敌人的邪恶只是另一种症状，解包文本里没有，本档案没有引用。"
+ ],
+ "open_questions": [
+  "她包里的痛苦来自病人，最后放到哪去了，她拒绝回答。",
+  "鼠王说她一身幽影味，灵瓮说幽影几乎从她身上往外冒。是包的缘故还是她本人被沾染，没有定论。",
+  "沃尔克确切是怎么死的没有明说，只能从柒的话推断。",
+  "她对盖斯特夫人说“I'd get that ward checked out”，ward可能指结界，也可能是wart（疣）的笔误，没采用。",
+  "婆婆问她是不是第一次召唤守护神，她答从来没人试过。但婆婆和灵瓮都说麦克拉斯基试过，她不知情。",
+  "和魔液的三段对话只有魔液的台词，她说了什么不清楚。"
+ ]
+}

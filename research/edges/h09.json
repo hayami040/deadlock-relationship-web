@@ -1,0 +1,1164 @@
+[
+ {
+  "id": "chessmaster|doorman",
+  "a": "chessmaster",
+  "b": "doorman",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "识破不说破",
+  "tag_ab": "藏起本性的人",
+  "tag_ba": "常夸他的棋王",
+  "story_zh": "所罗门背后常夸门侍，婆婆猜两人处得不错。他也早看出这个门童藏着另一副本性，见他离开酒店下场参战，质问他说好的不偏不倚去哪了。",
+  "view_ab": {
+   "score": 1,
+   "zh": "人前夸他，心里清楚他装不了一辈子，怪他丢了中立"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:baba|doorman|02#01",
+    "zh": "所罗门对你评价很高啊。"
+   },
+   {
+    "ev": "V:chessmaster_kill_doorman_03_hero_3d",
+    "zh": "门侍，我就知道你的本性藏不了多久。"
+   },
+   {
+    "ev": "V:chessmaster_kill_doorman_02_hero_3d",
+    "zh": "说好的不偏不倚呢，门侍？"
+   }
+  ],
+  "note": "两人没有直接对话。门侍档案给权重4、所罗门档案给3，定为 tier 2：夸奖是婆婆转述，交情是婆婆猜的（must have bonded）。门侍说到所罗门只有一句播报“Chess Guy”，view_ba 写 null，删掉档案里推断的 +1。"
+ },
+ {
+  "id": "baba|doorman",
+  "a": "baba",
+  "b": "doorman",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "回头再算账",
+  "tag_ab": "出了门的门童",
+  "tag_ba": "不好惹的婆婆",
+  "story_zh": "婆婆爱喝巴隆妮斯的含羞草鸡尾酒，以为门侍离不开酒店，见他下场便警告他小心点。听见他嘴里冒出死对头米尔德丽德的名字，她撂话说回头再聊。",
+  "view_ab": {
+   "score": 0,
+   "zh": "本该两不相帮的人，嘴还欠。但真怕被酒店拉黑"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:baba|doorman|01#01",
+    "zh": "没想到你还能离开巴隆妮斯。"
+   },
+   {
+    "ev": "C:baba|doorman|03#06",
+    "zh": "我听见你说米尔德丽德了。"
+   },
+   {
+    "ev": "C:baba|doorman|03#08",
+    "zh": "咱们回头再聊，伙计。"
+   }
+  ],
+  "note": "三段对话里门侍的台词全部缺失，他怎么看婆婆没有依据，view_ba 写 null。tag_ba 取自婆婆的回嘴，属于从半边对话推出来的。米尔德丽德是死对头，出处是婆婆别处的台词。"
+ },
+ {
+  "id": "doorman|priest",
+  "a": "doorman",
+  "b": "priest",
+  "tier": 2,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "盯上巴隆妮斯",
+  "tag_ab": "盯上酒店的人",
+  "tag_ba": "古老的怪物",
+  "story_zh": "两人初次见面，却都听过对方干的事。门侍自称不过是个仆人，诛邪者不信，话里话外盯上了巴隆妮斯，交手后更要把酒店的事告诉同门。门侍请他来住，说会亲自招待。",
+  "view_ab": {
+   "score": -1,
+   "zh": "客气话里带刺，笑他迟早会信了自己编的传奇"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "不信他只是门童，认定是古老强大的东西，要通知同门"
+  },
+  "quotes": [
+   {
+    "ev": "C:priest|doorman|02#02",
+    "zh": "哦，巴隆妮斯确实引起了我的注意。"
+   },
+   {
+    "ev": "C:priest|doorman|02#03",
+    "zh": "太好了。您什么时候想来体验，请告诉我一声，我一定亲自接待。"
+   },
+   {
+    "ev": "V:priest_kill_doorman_02_hero_3d",
+    "zh": "我得跟其他人谈谈巴隆妮斯的事。"
+   }
+  ],
+  "note": "门侍档案写互为敌人，改成诛邪者单向盯上酒店，敌意放第二层。门侍的长台词是终极技能里的评语，不当过去。另有一句门侍对队友喊 Cain，疑似旧名，未采用。"
+ },
+ {
+  "id": "chessmaster|viscous",
+  "a": "chessmaster",
+  "b": "viscous",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "合力对付恶魔",
+  "tag_ab": "勇敢的小家伙",
+  "tag_ba": "懂恶魔的老人",
+  "story_zh": "魔液为了除掉深海的恶魔上岸求援，意外发现所罗门早就知道这东西。所罗门说恶魔威胁到所有人，今天正是为此跟他站在一起，还教他什么才叫勇敢。",
+  "view_ab": {
+   "score": 2,
+   "zh": "心地善良，也够勇敢；真打倒他时会说抱歉"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "人好，说话实在，还知道恶魔；就是下棋太难"
+  },
+  "quotes": [
+   {
+    "ev": "C:chessmaster|viscous|02#01",
+    "zh": "恶魔对我们所有人都是威胁。"
+   },
+   {
+    "ev": "C:chessmaster|viscous|02#03",
+    "zh": "我知道，魔液……所以我今天才站在你这边。"
+   },
+   {
+    "ev": "C:chessmaster|viscous|01#04",
+    "zh": "我很勇敢！"
+   }
+  ],
+  "note": "魔液档案给权重4，降为 tier 2：是当场表态，以前没有来往。所罗门怎么知道恶魔的，没有交代。"
+ },
+ {
+  "id": "baba|chessmaster",
+  "a": "baba",
+  "b": "chessmaster",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "中央公园老友",
+  "tag_ab": "公园下棋老友",
+  "tag_ba": "公园里的雅嘎",
+  "story_zh": "两人都常年泡在中央公园。婆婆说不能让下棋的老友独自玩得开心，也来了仪式，还催他放开手脚。所罗门知道米尔德丽德是她的死穴，专拿来逗她。真成了对手，他说咱俩不该打。",
+  "view_ab": {
+   "score": 2,
+   "zh": "催他活得痛快点；动手拦他，是不许他白白送命"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "敢拿米尔德丽德逗她；打起来又盼两人是一边的"
+  },
+  "quotes": [
+   {
+    "ev": "V:baba_select_03_hero_3d",
+    "zh": "总不能让我那个下棋的朋友独享乐子。"
+   },
+   {
+    "ev": "V:chessmaster_kill_baba_01_hero_3d",
+    "zh": "唉，雅嘎，我们不该打起来的。"
+   },
+   {
+    "ev": "C:baba|chessmaster|03#03",
+    "zh": "我觉得来点火气也不坏。"
+   }
+  ],
+  "note": "两边档案一致。“下棋的朋友”没有点名，按上下文就是所罗门。"
+ },
+ {
+  "id": "chessmaster|unicorn",
+  "a": "chessmaster",
+  "b": "unicorn",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "说好一起吃披萨",
+  "tag_ab": "老朋友赛凌",
+  "tag_ba": "老朋友Sol",
+  "story_zh": "赛凌管他叫 Sol。铁德把莱尼惹祸的事告诉了所罗门，他一点也不意外，赛凌见他在场就安心。她约他仪式后一起吃披萨，他答应了。真打起来，他劝她别替别人扛麻烦。",
+  "view_ab": {
+   "score": 2,
+   "zh": "疼她，也劝她：别人的麻烦你替不了，莱尼永远是莱尼"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "有他在就安心；但不爱听老头子教她怎么过日子"
+  },
+  "quotes": [
+   {
+    "ev": "C:chessmaster|unicorn|01#04",
+    "zh": "真希望我能觉得意外。莱尼嘛，永远是莱尼。"
+   },
+   {
+    "ev": "C:chessmaster|unicorn|01#05",
+    "zh": "反正你在这儿，我很高兴。"
+   },
+   {
+    "ev": "C:chessmaster|unicorn|03#04",
+    "zh": "行，我跟你去吃披萨。"
+   }
+  ],
+  "note": "赛凌档案说所罗门“听了莱尼的事就来帮忙”，原文只说他知道这事、人在场，没说他为此而来，已去掉。"
+ },
+ {
+  "id": "chessmaster|familiar",
+  "a": "chessmaster",
+  "b": "familiar",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "答应帮他想办法",
+  "tag_ab": "难过的小家伙",
+  "tag_ba": "爱讲故事的人",
+  "story_zh": "所罗门想教雷姆下棋，雷姆很抱歉地告诉他：没人觉得国际象棋好玩。后来所罗门看出他难过，答应帮他找到解决的办法。",
+  "view_ab": {
+   "score": 2,
+   "zh": "当孩子哄，被嫌下棋无聊也不恼，劝他趁早回家"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "下棋很蠢，但想听他讲故事"
+  },
+  "quotes": [
+   {
+    "ev": "C:chessmaster|familiar|03#07",
+    "zh": "先别这样，马上要有人朝我们开枪了。不过我保证，会帮你找到办法。"
+   },
+   {
+    "ev": "C:chessmaster|familiar|01#04",
+    "zh": "所罗门。很抱歉告诉你这个。没有人觉得国际象棋好玩。"
+   },
+   {
+    "ev": "V:familiar_kill_chessmaster_04_hero_3d",
+    "zh": "我想听他讲故事。"
+   }
+  ],
+  "note": "第三段对话雷姆的台词缺失，他在难过什么、要解决什么都不知道，没有写成“帮他回家”。"
+ },
+ {
+  "id": "chessmaster|ratking",
+  "a": "chessmaster",
+  "b": "ratking",
+  "tier": 2,
+  "type": "mentor",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "教国王下棋",
+  "tag_ab": "想称王的学生",
+  "tag_ba": "教棋的老头",
+  "story_zh": "鼠王本来不在乎下棋，所罗门说这是国王的游戏，当了长岛的王总得陪贵宾来一盘，他立刻要学。鼠王疑心这份客气另有打算，所罗门说人人都有打算，自己的无害。",
+  "view_ab": {
+   "score": 0,
+   "zh": "客气叫他“我的国王”，心里当他是又一个想当暴君的"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "肯拜他学棋，又疑心他太客气；打赢了照样骂他混球"
+  },
+  "quotes": [
+   {
+    "ev": "C:chessmaster|ratking|01#03",
+    "zh": "你该在乎。这是国王的游戏。等你统治了长岛，哪位贵宾想下一盘，你得接得住。"
+   },
+   {
+    "ev": "C:chessmaster|ratking|01#04",
+    "zh": "你能教我吗？"
+   },
+   {
+    "ev": "V:chessmaster_kill_ratking_05_hero_3d",
+    "zh": "你不过是又一个想当暴君的。"
+   }
+  ],
+  "note": "两边档案都给 +1，改成 0：所罗门当面礼貌，敌对时说他是暴君料子；鼠王敌对时说他“一直就是个混球”。只是答应教，还没开始教。"
+ },
+ {
+  "id": "baba|unicorn",
+  "a": "baba",
+  "b": "unicorn",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "知根知底",
+  "tag_ab": "藏着林地的她",
+  "tag_ba": "知底细的婆婆",
+  "story_zh": "婆婆知道赛凌有一片藏起来的林地，开口就问她是不是为保护它才来。赛凌说林地还藏得好好的，这回是为了莱尼。婆婆只问了一句：他又犯莱尼病了？",
+  "view_ab": {
+   "score": 1,
+   "zh": "觉得她有意思，更爱看她在台上，也清楚莱尼的德性"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "愿意跟她说实话；真打起来怕女巫团找上门"
+  },
+  "quotes": [
+   {
+    "ev": "C:baba|unicorn|01#01",
+    "zh": "你来是为了保护林地？"
+   },
+   {
+    "ev": "C:baba|unicorn|01#02",
+    "zh": "不是，那地方还藏着呢。这次是为了莱尼。"
+   },
+   {
+    "ev": "C:baba|unicorn|01#03",
+    "zh": "他又“莱尼”了？"
+   }
+  ],
+  "note": "林地和莱尼的事都是明说，两人早就认识是推断，标 implied。赛凌档案给权重4，没有共同经历，定 tier 2。"
+ },
+ {
+  "id": "baba|frank",
+  "a": "baba",
+  "b": "frank",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "逼他许下的保证",
+  "tag_ab": "命苦的好孩子",
+  "tag_ba": "指路的老太太",
+  "story_zh": "维克多不知道身上的记号是什么，婆婆让他去苏荷找一个给女巫团干过活的纹身师，报她的名字。她又逼维克多保证：要是有别的灵魂来抢这具身体，就拼命抵抗。他答应了。",
+  "view_ab": {
+   "score": 2,
+   "zh": "心疼他没过上好日子，告诉他：你就是你自己"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "先误会她得了绝症，后来听了劝，也答应了她"
+  },
+  "quotes": [
+   {
+    "ev": "C:baba|frank|03#07",
+    "zh": "你就是你。要是哪天觉得有别的灵魂来敲你这身体的门，答应我，拼了命也要挡住。"
+   },
+   {
+    "ev": "C:baba|frank|03#10",
+    "zh": "好，好，我答应你。"
+   },
+   {
+    "ev": "C:baba|frank|02#03",
+    "zh": "我在那儿认识一个纹身师，说不定能帮你。好孩子，以前给女巫团干活，现在自己开店，叫“巫师的袖子”还是什么的。总之，那些记号要是真有含义，他准知道。"
+   }
+  ],
+  "note": "她是单纯担心附身，还是知道些什么，没有说明。"
+ },
+ {
+  "id": "baba|viscous",
+  "a": "baba",
+  "b": "viscous",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "长椅不给坐",
+  "tag_ab": "黏糊糊的小子",
+  "tag_ba": "很凶的老太太",
+  "story_zh": "婆婆知道魔液大老远从深海来，也知道他要对付恶魔，提议今天一起往前推一把，他听成了要当球滚。他想坐她的长椅，婆婆不让：那是她和鸽子的位子。",
+  "view_ab": {
+   "score": 1,
+   "zh": "嘴上嫌他，被立方治舒服了，非拉他去邦科之夜不可"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "愿意让她推着走，又觉得老人家真凶"
+  },
+  "quotes": [
+   {
+    "ev": "C:baba|viscous|01#03",
+    "zh": "那咱们今天就一起把这球往前推推？"
+   },
+   {
+    "ev": "C:baba|viscous|01#04",
+    "zh": "我可以当球！你可以推我！"
+   },
+   {
+    "ev": "C:baba|viscous|02#04",
+    "zh": "这长椅坐两个，我和鸽子。"
+   }
+  ],
+  "note": "两边权重 2 和 3，定 tier 2：婆婆知道他为恶魔而来，主动提议一起使劲，敌对时也提醒他这样拦不住恶魔，不是单纯闲聊。"
+ },
+ {
+  "id": "ratking|viscous",
+  "a": "ratking",
+  "b": "viscous",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "罩着这团黏液",
+  "tag_ab": "像臣民的黏液",
+  "tag_ba": "好抱的大老鼠",
+  "story_zh": "鼠王先威胁魔液别把黏液蹭到毛上，听说能疗伤又非要他抹满全身。他觉得魔液很像自己的子民，让他跟紧点，说会尽量护着他，还教他人类没一个好东西。",
+  "view_ab": {
+   "score": 2,
+   "zh": "像自己的子民，愿意罩着；嫌他老念叨立方"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "没想到老鼠这么好抱，但不确定喜不喜欢拉塔尼亚"
+  },
+  "quotes": [
+   {
+    "ev": "C:ratking|viscous|03#05",
+    "zh": "魔液，你很像我的那些子民。"
+   },
+   {
+    "ev": "C:ratking|viscous|03#07",
+    "zh": "是好事，黏液小子。跟紧我，我尽量护着你。"
+   },
+   {
+    "ev": "C:ratking|viscous|02#01",
+    "zh": "我都不知道老鼠这么好抱。"
+   }
+  ],
+  "note": "魔液看鼠王从 +2 调成 +1：他只说过好抱，敌对时还说不确定喜不喜欢拉塔尼亚。"
+ },
+ {
+  "id": "frank|ratking",
+  "a": "frank",
+  "b": "ratking",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "体面拒绝瓦莱丽",
+  "tag_ab": "护短的老鼠王",
+  "tag_ba": "母鼠的心上人",
+  "story_zh": "鼠王初见就骂维克多是尸块大杂烩。后来他又来找维克多：手下的瓦莱丽心思活络，仪式后会介绍他们认识，到时要像个绅士，温柔地回绝她。维克多答应了。",
+  "view_ab": {
+   "score": 0,
+   "zh": "嫌他说话混蛋，不吃他当王那一套，但答应了他的托付"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "起先当他是尸块大杂烩，答应拒婚后夸他够意思"
+  },
+  "quotes": [
+   {
+    "ev": "C:ratking|frank|03#05",
+    "zh": "瓦莱丽。她是个好姑娘，就是心太野，随她妈。"
+   },
+   {
+    "ev": "C:ratking|frank|03#07",
+    "zh": "没错。所以你得像个绅士，温柔点回绝她，懂吗？"
+   },
+   {
+    "ev": "C:ratking|frank|03#08",
+    "zh": "你说了算。"
+   }
+  ],
+  "note": "鼠王档案写他“当媒人牵线”，意思反了：他是要维克多到时候婉拒。瓦莱丽看上维克多是从“let her down easy”推出来的，标 implied。她是老鼠也是按“my people”推的。"
+ },
+ {
+  "id": "ratking|unicorn",
+  "a": "ratking",
+  "b": "unicorn",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "谁才算怪胎",
+  "tag_ab": "装成人的叛徒",
+  "tag_ba": "走过头的同类",
+  "story_zh": "赛凌觉得都是被排挤的，本该站在一起，也明白鼠王的火气从哪来，但不能接受他要杀那么多人，还怕他回头对康尼岛下手。鼠王骂她是叛徒：她能混在人堆里，没资格谈当怪胎。",
+  "view_ab": {
+   "score": -2,
+   "zh": "看她就恶心：能装成人类，还来跟他谈当怪胎"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "懂他的苦，但认定他做得太过火"
+  },
+  "quotes": [
+   {
+    "ev": "V:unicorn_kill_ratking_01_hero_3d",
+    "zh": "喂，我们这些被排挤的该抱团才对。"
+   },
+   {
+    "ev": "V:ratking_kill_unicorn_01_hero_3d",
+    "zh": "别跟我谈当怪胎，赛凌，你混在他们里头都看不出来。"
+   },
+   {
+    "ev": "V:unicorn_kill_ratking_04_hero_3d",
+    "zh": "我懂你为什么这样，但你做得太过了。"
+   }
+  ],
+  "note": "只有击杀台词，没有开局对话。赛凌档案写 know，改成鼠王单方面敌视。"
+ },
+ {
+  "id": "forge|mirage",
+  "a": "forge",
+  "b": "mirage",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "镇尼的委托",
+  "tag_ab": "能约酒的同行",
+  "tag_ba": "想请的工程师",
+  "story_zh": "蜃景替镇尼来问，菲尔法克斯研发部肯不肯做一件不是武器的东西，麦金妮说乐意往上报。她难得碰上同样给大人物打工的人，约他有空喝酒聊工作，他谢过，没说去不去。",
+  "view_ab": {
+   "score": 2,
+   "zh": "难得的好脸色：懂给大人物干活是什么滋味的人不多"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "客气，想借她的手艺，也认同替大人物做事的圈子很小"
+  },
+  "quotes": [
+   {
+    "ev": "C:forge|mirage|01#03",
+    "zh": "镇尼有意委托贵公司，你们愿意开发一件不是武器的东西吗？"
+   },
+   {
+    "ev": "C:forge|mirage|01#04",
+    "zh": "有意思的难题我们来者不拒。镇尼要是有，我很乐意往上报。"
+   },
+   {
+    "ev": "C:forge|mirage|02#05",
+    "zh": "哪天有空想喝杯啤酒、聊聊工作，跟我说一声。"
+   }
+  ],
+  "note": "要做的东西是什么没说，只算探口风，还没有成交。"
+ },
+ {
+  "id": "chessmaster|forge",
+  "a": "chessmaster",
+  "b": "forge",
+  "tier": 1,
+  "type": "mentor",
+  "dir": "a>b",
+  "implied": false,
+  "also": "friend",
+  "branch": null,
+  "title_zh": "常来讨主意",
+  "tag_ab": "爱来聊的麦吉",
+  "tag_ba": "帮拿主意的人",
+  "story_zh": "麦金妮喜欢找所罗门聊天，会去讨他的主意，丹尼为此很不服气。所罗门叫她麦吉，说她总有一天能赢自己，劝她多为自己打算，也提醒她：做得到的事，不等于就该做。",
+  "view_ab": {
+   "score": 2,
+   "zh": "看好她的脑子，盼她多为自己活，也怕她只管能不能做"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "据丹尼说，她爱跟他聊天，还专门去讨主意"
+  },
+  "quotes": [
+   {
+    "ev": "V:deadpack_kill_chessmaster_03_hero_3d",
+    "zh": "真搞不懂麦吉干嘛老找那家伙讨主意。"
+   },
+   {
+    "ev": "V:chessmaster_kill_forge_05_hero_3d",
+    "zh": "麦吉，做得到，不代表就该去做。"
+   },
+   {
+    "ev": "V:chessmaster_kill_forge_02_hero_3d",
+    "zh": "你得多为自己想想，麦吉。"
+   }
+  ],
+  "note": "麦金妮本人没有台词谈到他，她的态度全靠丹尼两次转述。两人下棋只由“总有一天能赢我”推出，正文没有写死。麦金妮档案标 implied，讨主意是丹尼明说的，改为 false。"
+ },
+ {
+  "id": "forge|ghost",
+  "a": "forge",
+  "b": "ghost",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "派对上的老相识",
+  "tag_ab": "瘆人的贵妇",
+  "tag_ba": "机油味的天才",
+  "story_zh": "盖斯特夫人说两人以前打交道还算和气，麦金妮也见过她在菲尔法克斯派对上应酬。如今一个嫌对方满身机油味，一个劝对方学着做人。视觉小说有条分支里，麦金妮给她造了喂养守誓者的新结界。",
+  "view_ab": {
+   "score": -1,
+   "zh": "佩服她应酬的本事，但觉得她瘆人，是条吸血虫"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "承认她脑子好用，就是嫌她烦，一身劳碌味"
+  },
+  "quotes": [
+   {
+    "ev": "V:ghost_kill_forge_02_hero_3d",
+    "zh": "麦金妮，我们以前打交道还算和气……何必现在来送命？"
+   },
+   {
+    "ev": "C:ghost|forge|01#03",
+    "zh": "哦，我说的不是杀人，是在募捐会上装作对人感兴趣。我见过你在菲尔法克斯的派对上应酬全场，真有一套。"
+   },
+   {
+    "ev": "C:ghost|forge|02#01",
+    "zh": "呃，你身上一股机油味，还有劳碌味。"
+   }
+  ],
+  "note": "主关系按正式语音定，所以 branch 为 null。新结界只在视觉小说 A 线（3a 晚宴→4a→5a），“15 岁时见过”也在 3a 分支，正文只提了结界并注明分支。结界不是“封印守誓者”，是慢慢喂饱它。wiki 的语音页有一段解锁后的守誓者对话，官方文本数据里没有，未采用。盖斯特看麦金妮由 0 调成 -1。"
+ },
+ {
+  "id": "forge|krill",
+  "a": "forge",
+  "b": "krill",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "到底谁是怪物",
+  "tag_ab": "偷原型机的贼",
+  "tag_ba": "真正的怪物",
+  "story_zh": "据丹尼说，莫克双雄偷过麦金妮的原型机。他们从口袋那里听过她的事，当面说自己只是罪犯，她才是怪物。麦金妮不服两个罪犯跟她讲道德，也想不通口袋为什么肯跟他们混。",
+  "view_ab": {
+   "score": -1,
+   "zh": "不服被罪犯教训，说自己讲过理，是他们不听"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "听口袋说过她的事，当她是怪物，说教都嫌费口水"
+  },
+  "quotes": [
+   {
+    "ev": "C:forge|krill|02#02",
+    "zh": "我们只是罪犯。而你，是个怪物。"
+   },
+   {
+    "ev": "C:forge|krill|02#05",
+    "zh": "你真要给我上道德课？"
+   },
+   {
+    "ev": "V:deadpack_kill_krill_03_hero_3d",
+    "zh": "这一下，是替麦吉讨原型机的账。"
+   }
+  ],
+  "note": "偷原型机只有丹尼一句话，两边当事人都没提过，正文写了“据丹尼说”。麦金妮说的“嫉妒”是指口袋。麦金妮档案写成单向，改为双向。"
+ },
+ {
+  "id": "chrono|forge",
+  "a": "chrono",
+  "b": "forge",
+  "tier": 1,
+  "type": "hunt",
+  "dir": "a>b",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "实验室又遭贼",
+  "tag_ab": "要偷光的目标",
+  "tag_ba": "甩不掉的贼",
+  "story_zh": "悖论一直偷麦金妮的东西，还打她实验室的主意。麦金妮叫她住手，她只回了一个“不”。她想要研究成果，也想挖出麦金妮替菲尔法克斯守着的秘密，扬言要把她偷个精光。",
+  "view_ab": {
+   "score": -1,
+   "zh": "没什么私仇，就是盯上了她的研究和菲尔法克斯的秘密"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "烦透了：只会偷别人的成果来显得自己重要"
+  },
+  "quotes": [
+   {
+    "ev": "C:forge|chrono|01#01",
+    "zh": "喂，悖论。别再偷我的东西了。"
+   },
+   {
+    "ev": "C:forge|chrono|01#02",
+    "zh": "不。"
+   },
+   {
+    "ev": "V:chrono_kill_forge_03_hero_3d",
+    "zh": "我要把那女人偷个精光。"
+   }
+  ],
+  "note": "两边档案都写互为敌人，改成 hunt 单向：是悖论盯着她偷，麦金妮只想让人滚远点。悖论是全组织共用的名字，哪几次是她本人下手分不清。"
+ },
+ {
+  "id": "deadpack|forge",
+  "a": "deadpack",
+  "b": "forge",
+  "tier": 1,
+  "type": "work",
+  "dir": "both",
+  "implied": false,
+  "also": "admire",
+  "branch": null,
+  "title_zh": "她造他炸",
+  "tag_ab": "天才搭档麦吉",
+  "tag_ba": "她的试飞员",
+  "story_zh": "两人都在菲尔法克斯。麦金妮造出奇美拉1型喷气背包，丹尼背着它上天，早期还没离地就炸。她试个新点子，他能少一根股骨和半截脊椎。他照样叫她麦吉，谁偷她东西他就记谁的仇。",
+  "view_ab": {
+   "score": 3,
+   "zh": "一代人里最聪明的，完美；背包出毛病会骂一句，下回照背"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:deadpack_select_09_hero_3d",
+    "zh": "这不是我头一回背奇美拉1型上天，但要是麦吉没掉链子，这会是头一回没把我炸了。"
+   },
+   {
+    "ev": "V:deadpack_unselect_02_hero_3d",
+    "zh": "我很想帮忙，可麦金妮想试个好点子，害我少了一根股骨、两根桡骨和一大截脊椎。"
+   },
+   {
+    "ev": "V:deadpack_kill_forge_03_hero_3d",
+    "zh": "麦吉，这事咱们可以回办公室再谈。"
+   }
+  ],
+  "note": "麦金妮没有一句台词谈丹尼。档案拿“Test Pilot”当她的称呼，其实哈雷黛、亚伯兰等人的播报也这么叫，属于通用台词，所以删掉 +1，view_ba 写 null。"
+ },
+ {
+  "id": "frank|inferno",
+  "a": "frank",
+  "b": "inferno",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "别老盯着过去",
+  "tag_ab": "劝他的酒保",
+  "tag_ba": "愁眉苦脸的他",
+  "story_zh": "炽焱惦记着维克多查身世的进展，劝他别老苦着脸，盯着过去过不好以后。维克多管他叫“阿焱”，讲起为一只左脚坐四小时灰狗去密尔沃基白跑一趟，炽焱听到第二段就赶紧岔开。",
+  "view_ab": {
+   "score": 2,
+   "zh": "叫他阿焱，肯听他劝；打倒他会道歉，让他回酒吧去"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "同情他，嫌他太丧，查身世的细节实在听不下去"
+  },
+  "quotes": [
+   {
+    "ev": "C:frank|inferno|01#01",
+    "zh": "你知道你不用成天这么丧吧？"
+   },
+   {
+    "ev": "C:frank|inferno|01#02",
+    "zh": "我在努力了，阿焱。"
+   },
+   {
+    "ev": "C:frank|inferno|03#07",
+    "zh": "嘿，那个，呃，仪式要开始了……"
+   }
+  ],
+  "note": "从外号和“查出来没有”看，仪式前就认识，但没有明说的共同经历，定 tier 2。"
+ },
+ {
+  "id": "bebop|tengu",
+  "a": "bebop",
+  "b": "tengu",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "阿若悠家的晚饭",
+  "tag_ab": "请吃饭的姑娘",
+  "tag_ba": "魔像先生",
+  "story_zh": "青藤问比波普为什么收钱打架，他反问她为什么白打，她说不打就会有人死，他说那你就明白了。她请他带雪莉小姐去阿若悠家吃晚饭，说两家准合得来，他很乐意。",
+  "view_ab": {
+   "score": 1,
+   "zh": "客气地叫她小姐，乐意带雪莉小姐去她家吃饭"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "喜欢他，想带他飞一圈，打倒他会连声道歉"
+  },
+  "quotes": [
+   {
+    "ev": "C:bebop|tengu|03#01",
+    "zh": "你和雪莉小姐哪天来阿若悠家吃晚饭吧，我敢说他们会很合得来。"
+   },
+   {
+    "ev": "C:bebop|tengu|03#02",
+    "zh": "听着真不错，青藤，谢谢你。"
+   },
+   {
+    "ev": "C:bebop|tengu|02#02",
+    "zh": "那你为什么白替人打架？"
+   }
+  ],
+  "note": "Bebop 说“There’s your answer”，意思是他收钱打架也是为了救人（雪莉小姐），正文按原话写，没有替他点破。"
+ },
+ {
+  "id": "drifter|dynamo",
+  "a": "drifter",
+  "b": "dynamo",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "玛拉的名字",
+  "tag_ab": "有太太的教授",
+  "tag_ba": "盯上玛拉的人",
+  "story_zh": "孤猎看见奇能的婚戒，套出他太太叫玛拉。奇能说愿意为她去死，孤猎告诉他：你今天要是失败，死的就是她。奇能打倒他时说，那东西是邪恶的。",
+  "view_ab": {
+   "score": -1,
+   "zh": "拿他太太和学生取乐，喜欢看他着急"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "邪恶的怪物，要他离自己的朋友远点"
+  },
+  "quotes": [
+   {
+    "ev": "C:drifter|dynamo|01#06",
+    "zh": "我愿意为她去死。"
+   },
+   {
+    "ev": "C:drifter|dynamo|01#07",
+    "zh": "不，教授，你今天要是失败，死的会是她。"
+   },
+   {
+    "ev": "V:dynamo_kill_drifter_05_hero_3d",
+    "zh": "你是个怪物，孤猎。"
+   }
+  ],
+  "note": "奇能档案写孤猎单方面为敌，奇能也明确敌视他，改成双向。这是当场威胁，两人以前没有来往。"
+ },
+ {
+  "id": "inferno|mirage",
+  "a": "inferno",
+  "b": "mirage",
+  "tier": 3,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "带她去耶洗别",
+  "tag_ab": "带瓶子的保镖",
+  "tag_ba": "带路的老江湖",
+  "story_zh": "蜃景替想见识纽约夜生活的那沙拉打听去处，炽焱说不带她去耶洗别就是侮辱他，蜃景只好答应。除此以外就是问问当没当过兵、瓶子是不是走哪带哪，属于推荐去处加闲聊，不单独画线。",
+  "view_ab": {
+   "score": 1,
+   "zh": "当兄弟待，好奇他怎么走哪都带着那只瓶子"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "敬他有阅历，向他讨建议，可惜他选了跟自己打"
+  },
+  "quotes": [
+   {
+    "ev": "C:inferno|mirage|01#02",
+    "zh": "兄弟，你要是不带她去耶洗别，我就当你是在侮辱我。"
+   },
+   {
+    "ev": "C:inferno|mirage|01#03",
+    "zh": "看来我没得选了。"
+   },
+   {
+    "ev": "C:inferno|mirage|02#04",
+    "zh": "差不多吧。"
+   }
+  ],
+  "note": "蜃景档案写成 pact 权重3，降为 tier 3：只是推荐了一个玩的地方，两人之间没有真正的约定或立场。"
+ },
+ {
+  "id": "familiar|nano",
+  "a": "familiar",
+  "b": "nano",
+  "tier": 2,
+  "type": "pact",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "艾娃梦见什么",
+  "tag_ab": "养凶猫的杀手",
+  "tag_ba": "看得见猫梦的",
+  "story_zh": "雷姆想吃卡厉可的猫，卡厉可说敢碰就让猫吃了他。可雷姆说艾娃的梦很好笑，她才发现他看得见猫的梦，立刻要他仪式后全讲给自己听。听说她收钱杀人，雷姆觉得不该跟她说话。",
+  "view_ab": {
+   "score": -1,
+   "zh": "猫很吓人，收钱杀人很坏，但还在想能不能吃那只猫"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "嘴馋的小鸟崽，长得可爱也不无辜；可他知道艾娃的梦"
+  },
+  "quotes": [
+   {
+    "ev": "C:familiar|nano|02#03",
+    "zh": "艾娃的梦好傻。"
+   },
+   {
+    "ev": "C:familiar|nano|02#06",
+    "zh": "仪式之后，你要一五一十全告诉我。"
+   },
+   {
+    "ev": "C:familiar|nano|01#04",
+    "zh": "我不管。敢碰我的猫，就让她吃了你。"
+   }
+  ],
+  "note": "卡厉可看雷姆由 +1 调成 0：她击杀时叫他坏心眼的小鸟崽。雷姆没有当场答应讲梦，是她单方面要求。"
+ },
+ {
+  "id": "bebop|frank",
+  "a": "bebop",
+  "b": "frank",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "被造的人要抱团",
+  "tag_ab": "没人认的同类",
+  "tag_ba": "有人疼的同类",
+  "story_zh": "两人都是被造出来的。维克多不知道谁造了自己，羡慕比波普有雪莉小姐。比波普说咱们这样的人得抱团，执意仪式后带他去见雪莉小姐。维克多先推辞，后来道了谢。",
+  "view_ab": {
+   "score": 2,
+   "zh": "替他难过，非要介绍雪莉小姐给他，盼他找到答案"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "羡慕他有个值得骄傲的创造者，领他的情"
+  },
+  "quotes": [
+   {
+    "ev": "C:frank|bebop|01#06",
+    "zh": "不麻烦，我坚持。咱们这样的人得抱团。"
+   },
+   {
+    "ev": "C:frank|bebop|01#03",
+    "zh": "生命里有这样一个人，一定很好吧。"
+   },
+   {
+    "ev": "V:frank_kill_bebop_04_hero_3d",
+    "zh": "至少你有个让你骄傲的创造者，比波普……"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "doorman|drifter",
+  "a": "doorman",
+  "b": "drifter",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "别想踏进酒店",
+  "tag_ab": "走廊里的害虫",
+  "tag_ba": "不怕他的门童",
+  "story_zh": "孤猎威胁门侍，不好好干活就掀了他的小酒店。门侍说不行：仪式要是失败，你敢踏进巴隆妮斯一步、碰客人一下，这条不死的命就到头了。孤猎愣了，问你到底是谁，他说只是个门童。",
+  "view_ab": {
+   "score": -2,
+   "zh": "彬彬有礼地威胁：到了他的地盘，你不是猎手，是害虫"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "头一回碰上不怕自己的，要他别管闲事，街上归自己"
+  },
+  "quotes": [
+   {
+    "ev": "C:drifter|doorman|02#01",
+    "zh": "好好干你的活，不然我把你那小酒店掀了。"
+   },
+   {
+    "ev": "C:drifter|doorman|02#05",
+    "zh": "你到底是什么人？"
+   },
+   {
+    "ev": "C:drifter|doorman|02#06",
+    "zh": "我只是个门童。"
+   }
+  ],
+  "note": "门侍击杀时说“很高兴又见到你”，档案据此说他早认得孤猎；孤猎却问他是谁，单凭一句客套不能定，正文没写。害虫取自终极技能台词，是评语。"
+ },
+ {
+  "id": "drifter|tengu",
+  "a": "drifter",
+  "b": "tengu",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "救人的和杀人的",
+  "tag_ab": "东哈勒姆传奇",
+  "tag_ba": "来狩猎的祸害",
+  "story_zh": "孤猎一见面就喊青藤“东哈勒姆的救星”，又说她在自己眼里活不了多久。他说她救命、自己收命，她没听懂。她躲起来时，他拿阿若悠一家逼她现身。青藤要他趁早离开纽约。",
+  "view_ab": {
+   "score": -1,
+   "zh": "嘴上捧她是传奇，转头就嫌她命短、天真"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "来纽约猎人的，不许他再伤害任何人"
+  },
+  "quotes": [
+   {
+    "ev": "V:drifter_bespoke_ability_line_13_hero_3d",
+    "zh": "出来见我，青藤，不然我就去阿若悠家串个门……"
+   },
+   {
+    "ev": "C:drifter|tengu|02#02",
+    "zh": "我不在乎你叫什么，等你在我的世界里算得上号，你早死了。"
+   },
+   {
+    "ev": "V:tengu_kill_drifter_01_hero_3d",
+    "zh": "我不会让你猎杀我们！"
+   }
+  ],
+  "note": "青藤档案写成单向，她的敌意同样明确，改成双向。拿阿若悠家要挟是对敌时的台词。"
+ },
+ {
+  "id": "drifter|kelvin",
+  "a": "drifter",
+  "b": "kelvin",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "跟怪物同队",
+  "tag_ab": "闹情绪的冰尸",
+  "tag_ba": "折磨人的怪物",
+  "story_zh": "开尔文不愿和孤猎这种人共事，甚至怀疑，为了自己要的答案去帮他值不值得。他说没必要让人受苦，孤猎答：我知道没必要，我就喜欢超额完成。",
+  "view_ab": {
+   "score": 0,
+   "zh": "不当回事，拿他的良心不安取乐"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "残害无辜的怪物，只恨没能早点拦住他"
+  },
+  "quotes": [
+   {
+    "ev": "C:drifter|kelvin|01#02",
+    "zh": "我在想，为了我要的答案，顺带帮了你，到底值不值得。"
+   },
+   {
+    "ev": "C:drifter|kelvin|03#02",
+    "zh": "我知道没必要，我就喜欢超额完成。"
+   },
+   {
+    "ev": "V:kelvin_kill_drifter_03_hero_3d",
+    "zh": "不会再有无辜的人在你手里受苦了。"
+   }
+  ],
+  "note": "开尔文档案写互为敌人，改成开尔文单方面厌恶；孤猎只是拿他逗乐，态度从 -1 调成 0。"
+ },
+ {
+  "id": "astro|drifter",
+  "a": "astro",
+  "b": "drifter",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "a>b",
+  "implied": false,
+  "also": "know",
+  "branch": null,
+  "title_zh": "别去找游吟杀手",
+  "tag_ab": "又一个杀人魔",
+  "tag_ba": "该收手的警长",
+  "story_zh": "孤猎知道哈雷黛在追游吟杀手，劝她收手：马库姆对那人只是一场消遣，真被盯上，她就会成为他的爱好。他还认得她那把枪原来是谁的。哈雷黛不领情，在她眼里他也是连环杀手。",
+  "view_ab": {
+   "score": -2,
+   "zh": "冲别的杀手来的，顺手除掉他也不亏"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "好心劝过她，也有点喜欢她；杀了她又想去马库姆逛逛"
+  },
+  "quotes": [
+   {
+    "ev": "C:drifter|astro|01#07",
+    "zh": "哦，我可不想剧透。但信我一句，警长……为你自己好，算了吧。"
+   },
+   {
+    "ev": "V:astro_kill_drifter_01_hero_3d",
+    "zh": "我不会再放跑一个连环杀手。"
+   },
+   {
+    "ev": "C:drifter|astro|03#05",
+    "zh": "我知道那是谁的枪。你能让他骄傲吗？"
+   }
+  ],
+  "note": "枪原属她祖父，出自她对莫克双雄的台词，孤猎没有点名，正文只写“是谁的”。孤猎像是很了解游吟杀手，但没说两人认识，建议看孤猎和游吟杀手那一对时留意。档案写互为敌人，改成哈雷黛单方面。"
+ },
+ {
+  "id": "baba|viper",
+  "a": "baba",
+  "b": "viper",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "钱包这笔账",
+  "tag_ab": "偷钱包的丫头",
+  "tag_ba": "被偷的老太太",
+  "story_zh": "蝰邪偷过婆婆的钱包。婆婆打倒她时点明，这一下就是还那笔账。骂归骂，她还是劝蝰邪改过自新，找个好男人安定下来，又纳闷她是怎么弄到假释的。",
+  "view_ab": {
+   "score": -1,
+   "zh": "记着钱包的仇，又像数落自家晚辈，催她走正道"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:baba_kill_viper_02_hero_3d",
+    "zh": "这一下是还你偷我钱包的。"
+   },
+   {
+    "ev": "V:baba_kill_viper_01_hero_3d",
+    "zh": "改过自新吧，蝰邪。"
+   }
+  ],
+  "note": "蝰邪档案写仇敌，太重：婆婆记仇归记仇，还劝她走正道，改为 know。偷钱包是明说的旧事，按定义算 tier 1，全靠一句击杀台词。蝰邪没有台词谈她，view_ba 为 null。"
+ }
+]

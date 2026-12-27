@@ -1,0 +1,1233 @@
+{
+ "code": "doorman",
+ "real_name": null,
+ "identity_zh": "巴隆妮斯酒店的门童，来自异位面的神",
+ "life": [
+  {
+   "zh": "在来这个位面之前，他长期以折磨人类为乐。他对佩吉顺口说漏过：折磨了人类那么久，换成伺候他们反倒新鲜。",
+   "ev": [
+    "C:bookworm|doorman|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他自称“羽翼未丰的神”，连杀时让对手搞清楚，他才是最不该惹怒的那位守护神。诛邪者交手后说他古老而强大，米娜直接叫他宇宙级的存在。",
+   "ev": [
+    "V:doorman_power4_on_doorman_ability_3d",
+    "V:doorman_killstreak_high_03_hero_announcer",
+    "V:priest_kill_doorman_01_hero_3d",
+    "V:vampirebat_kill_doorman_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "柒把他称作脱了缰的自然之力，还说有些文明会不同意他的说法，意思是有文明毁在他手里。",
+   "ev": [
+    "C:doorman|gigawatt|01#04",
+    "C:doorman|gigawatt|01#06"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "他和隐王、源祖是旧相识。他管守护神叫老朋友，两边的使者也都说主人盼着和他重逢。",
+   "ev": [
+    "V:doorman_happy_08_hero_3d",
+    "V:patron_male_ally_doorman_start_01_announcer",
+    "V:patron_female_ally_doorman_start_01_announcer"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他收起神的派头来到人间，原本只打算待几个星期，结果发现纽约服务业是观察人类怪癖的好地方，就留了下来。",
+   "ev": [
+    "L:doorman::only planned to experience life on this plane for a few weeks",
+    "L:doorman::great way to see the strange demands that please humans",
+    "V:patron_female_ally_doorman_start_05_announcer"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "巴隆妮斯酒店开业那天起他就在这里上班。他只让人叫他“门侍”，说这个称呼能提醒自己是来服务的，不是来统治的。",
+   "ev": [
+    "C:bookworm|doorman|02#02",
+    "C:bookworm|doorman|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他不会变老。卡厉可再见到他时说他一点没变，他回答确实没变。口袋小时候常来酒店，那时他就在了。",
+   "ev": [
+    "C:doorman|nano|01#02",
+    "C:doorman|nano|01#03",
+    "V:synth_kill_doorman_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "一只被附身的温迪戈曾困在巴隆妮斯，婆婆说有拜克斯特协会和他在，用不着自己出手。他对灰爪说，协会介入之后酒店一直很太平。",
+   "ev": [
+    "C:baba|chessmaster|01#03",
+    "C:baba|chessmaster|01#04",
+    "C:doorman|orion|02#02"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "仪式当天他向酒店请了假，制服照穿，只是换了一套刚熨好的。",
+   "ev": [
+    "C:doorman|forge|03#02",
+    "C:vampirebat|doorman|03#04"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "把对手关进巴隆妮斯的走廊，逐个念出他们最不想听的事，劝他们别管仪式、留下来住。他知道灰爪家人的死、大和的本名香织、口袋的本名艾伦、开尔文和埃特里克的过节。",
+   "ev": [
+    "V:doorman_power4_on_orion_ability_3d",
+    "V:doorman_power4_on_yamato_ability_3d",
+    "V:doorman_power4_on_synth_ability_3d",
+    "V:doorman_power4_on_kelvin_ability_3d",
+    "V:doorman_upgrade_power2_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "对青藤预言：五年之内阿若悠家会死一个人，她拦不住。是真话还是吓唬她，没有下文。",
+   "ev": [
+    "V:doorman_power4_on_tengu_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "把莫克双雄关进去时挑拨离间，对莫说克里尔是累赘、该杀掉，对克里尔说莫没遇见他会过得更好。克里尔没上当。",
+   "ev": [
+    "V:doorman_power4_on_krill_01_short_ability_3d",
+    "V:doorman_power4_on_krill_02_short_ability_3d",
+    "V:krill_kill_doorman_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "因为西尔芙把不限量含羞草鸡尾酒喝得太狠，禁止她再来吃早午餐。蝰邪也被赶出过酒店。",
+   "ev": [
+    "C:doorman|krill|01#02",
+    "V:viper_kill_doorman_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "到处给酒店拉生意：请哈雷黛免费入住，请雪莉小姐做水疗，请佩吉来办故事会，想挖炽焱去酒廊上班，还谈成了莫克双雄的长期外包。",
+   "ev": [
+    "C:doorman|astro|01#05",
+    "C:doorman|bebop|01#01",
+    "C:bookworm|doorman|01#01",
+    "C:doorman|inferno|01#01",
+    "C:doorman|krill|03#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "和 OSIC 的典藏师、灵媒共过事，和睡魔还是头一回。",
+   "ev": [
+    "C:doorman|haze|02#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "硬着头皮求劳什帮忙，要一张 8x10 的照片，落款写给那沙拉大使。",
+   "ev": [
+    "C:doorman|lash|03#01",
+    "C:doorman|lash|03#03",
+    "C:doorman|lash|03#05"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "一杀开就露出本性，说好多年没这样屠杀人类了，真是享受，又说老毛病难改。",
+   "ev": [
+    "V:doorman_killstreak_high_01_hero_announcer",
+    "V:doorman_killstreak_start_01_hero_announcer"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "想再见见守护神这两位老朋友，顺便插手他们的事找点乐子。他从没说过要许什么愿，只说早点办完就回酒店上班。",
+  "ev": [
+   "V:doorman_ping_pre_game_03_ping_2d",
+   "V:doorman_tower_got_denied_05_hero_3d",
+   "V:doorman_ping_post_game_06_ping_2d",
+   "V:doorman_ping_pre_game_02_ping_2d",
+   "V:patron_male_ally_doorman_start_02_announcer"
+  ],
+  "certainty": "implied"
+ },
+ "personality": {
+  "zh": "礼数周全，冷幽默，敬业到偏执。把人类当成有趣的小虫子观察，动手时残忍又愉快。",
+  "ev": [
+   "V:doorman_power4_generic_07_ability_3d",
+   "C:frank|doorman|03#06",
+   "V:doorman_killstreak_mid_01_hero_announcer",
+   "V:doorman_melee_kill_05_hero_3d"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "baroness",
+   "role_zh": "门童，开业至今",
+   "status": "employee",
+   "ev": [
+    "L:doorman::humble Doorman of The Baroness Hotel",
+    "C:bookworm|doorman|02#02"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "nano",
+   "score": 2,
+   "weight": 4,
+   "zh": "老熟人，他一直喜欢她。答应她万一出事，会把猫艾娃接到酒店当女王伺候。真成了对手，也照样拿“你烂掉以后猫归我”来气她。",
+   "ev": [
+    "C:doorman|nano|01#01",
+    "C:doorman|nano|03#02",
+    "V:doorman_ally_nano_pass_on_zipline_01_hero_3d",
+    "V:doorman_power4_on_nano_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 1,
+   "weight": 4,
+   "zh": "蜃景和那沙拉是酒店的住客，他欣赏蜃景的忠心，承诺蜃景若战死，由他照看那沙拉并送她去要去的地方。",
+   "ev": [
+    "C:doorman|mirage|03#01",
+    "C:doorman|mirage|03#03",
+    "V:doorman_kill_mirage_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": 2,
+   "weight": 3,
+   "zh": "出手大方的客人，他说杀了她也还是觉得她讨人喜欢，还感叹今天友情要受考验。困住她时干脆陪她闲扯，说“你真好玩”。",
+   "ev": [
+    "V:doorman_kill_wraith_01_hero_3d",
+    "V:doorman_kill_wraith_02_hero_3d",
+    "V:doorman_kill_wraith_05_hero_3d",
+    "V:doorman_power4_on_wraith_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 1,
+   "weight": 3,
+   "zh": "服务业同行，说两人是一类人，想请他来酒廊调酒，被婉拒后说敬重他的忠诚。杀他会道歉，关他时却问：保住汉克的酒吧就能抵掉你害过的人吗？",
+   "ev": [
+    "C:doorman|inferno|01#01",
+    "C:doorman|inferno|01#03",
+    "C:doorman|inferno|02#03",
+    "V:doorman_kill_inferno_05_hero_3d",
+    "V:doorman_power4_on_inferno_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 1,
+   "weight": 3,
+   "zh": "他破例关心起这个学生，说她很有潜力，想聊随时可以来。困住她时提出让自己当她的老师，因为他看得出她控制不住巫妖。",
+   "ev": [
+    "C:necro|doorman|03#01",
+    "C:necro|doorman|03#03",
+    "V:doorman_power4_on_necro_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": -1,
+   "weight": 3,
+   "zh": "平时能客客气气聊酒店闹鬼的事，可他也当面说等着坐前排看灰爪为复仇送命，被骂了才道歉。关住灰爪时指责他亏欠家人。",
+   "ev": [
+    "C:doorman|orion|01#01",
+    "C:doorman|orion|01#05",
+    "C:doorman|orion|03#02",
+    "V:doorman_power4_on_orion_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -1,
+   "weight": 3,
+   "zh": "孤猎扬言砸了他的酒店，他当场警告：敢碰酒店和客人一下，你的不死之身就到头了。他认得孤猎，孤猎不认得他。",
+   "ev": [
+    "C:drifter|doorman|02#04",
+    "V:doorman_kill_drifter_01_hero_3d",
+    "V:doorman_power4_on_drifter_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -1,
+   "weight": 3,
+   "zh": "柒知道他的底细，他也看得透柒：离你想当的神还差得远，野心已经让你死过一次，怎么还不长记性。",
+   "ev": [
+    "C:doorman|gigawatt|01#04",
+    "V:doorman_kill_gigawatt_02_hero_3d",
+    "V:doorman_kill_gigawatt_04_hero_3d",
+    "V:doorman_power4_on_gigawatt_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -1,
+   "weight": 3,
+   "zh": "第一次见面就说久仰，两人都听过对方干的事。他请诛邪者来住酒店，说会亲自招待，客气话里全是火药味。",
+   "ev": [
+    "C:priest|doorman|01#03",
+    "C:priest|doorman|02#03",
+    "V:doorman_kill_priest_04_hero_3d",
+    "V:doorman_power4_on_priest_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": 1,
+   "weight": 3,
+   "zh": "阿波罗一家是酒店的老客人，他夸他们礼数一流，也不忘补一句小费给得太抠。会问候阿波罗的父亲。",
+   "ev": [
+    "C:fencer|doorman|01#01",
+    "C:fencer|doorman|02#01",
+    "C:fencer|doorman|02#03",
+    "V:doorman_power4_on_fencer_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": -1,
+   "weight": 4,
+   "zh": "把她赶出过早午餐，见面先夸她难得清醒。她要套房，他说看今天表现。关她的时候嘴最毒，说她可怜，心魔迟早赢。",
+   "ev": [
+    "C:werewolf|doorman|01#01",
+    "C:werewolf|doorman|02#06",
+    "C:doorman|krill|01#02",
+    "V:doorman_power4_on_werewolf_ability_3d",
+    "V:doorman_power4_on_werewolf_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -2,
+   "weight": 4,
+   "zh": "听她说要洗劫酒店，笑得停不下来。他把她赶出去过，背后叫她人渣，也拒绝拿客人名单跟她合伙。",
+   "ev": [
+    "C:doorman|viper|01#02",
+    "C:doorman|viper|03#04",
+    "V:doorman_kill_viper_01_hero_3d",
+    "V:doorman_kill_viper_02_hero_3d",
+    "V:viper_kill_doorman_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -1,
+   "weight": 4,
+   "zh": "把她当贼防着，说在酒店酒廊连个杯垫都不会让她顺走，更别说让她完成仪式。",
+   "ev": [
+    "V:doorman_kill_chrono_04_hero_3d",
+    "V:doorman_power4_on_chrono_ability_3d",
+    "V:chrono_kill_doorman_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -1,
+   "weight": 3,
+   "zh": "盖斯特夫人拿他当下人，他用客气话回敬。他清楚守誓者的事，提醒她手臂上的封印撑不了多久，还说守誓者的力量跟自己没法比。",
+   "ev": [
+    "C:doorman|ghost|03#01",
+    "C:doorman|ghost|03#05",
+    "V:doorman_kill_ghost_02_hero_3d",
+    "V:doorman_kill_ghost_05_hero_3d",
+    "V:doorman_power4_on_ghost_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "baba",
+   "score": 0,
+   "weight": 3,
+   "zh": "婆婆当面叫他小心点，又听见他嘴里提到她的死对头米尔德丽德，撂话说回头再算。他自己的台词没有收录全。",
+   "ev": [
+    "C:baba|doorman|01#03",
+    "C:baba|doorman|03#06",
+    "C:baba|doorman|03#08"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "chessmaster",
+   "score": 1,
+   "weight": 3,
+   "zh": "据婆婆说，所罗门对他评价很高，两人应该处得不错。门侍自己怎么看所罗门，现有台词里听不到。",
+   "ev": [
+    "C:baba|doorman|02#01",
+    "C:baba|doorman|02#03"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "haze",
+   "score": 1,
+   "weight": 3,
+   "zh": "和 OSIC 合作过，头一回见到睡魔，很想坐前排看她干活，夸她的枪舞看几个小时都不腻。话锋一转也会说：别自称睡魔了，你就是个刽子手。",
+   "ev": [
+    "C:doorman|haze|02#01",
+    "C:doorman|haze|02#03",
+    "V:doorman_ally_haze_big_ult_01_hero_3d",
+    "V:doorman_power4_on_haze_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 1,
+   "weight": 3,
+   "zh": "敬佩她在马库姆挺了过来，坚持请她免费住酒店，她答应了。成了对手就往伤口上撒盐，说她拦不住游吟杀手。",
+   "ev": [
+    "C:doorman|astro|01#05",
+    "C:doorman|astro|01#06",
+    "C:doorman|astro|03#03",
+    "V:doorman_power4_on_astro_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 1,
+   "weight": 3,
+   "zh": "约好仪式之后请雪莉小姐来做水疗，说真希望能为她做得更多。困住比波普时却说，雪莉小姐死的那天，错在你。",
+   "ev": [
+    "C:doorman|bebop|01#01",
+    "C:doorman|bebop|01#03",
+    "V:doorman_power4_on_bebop_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 1,
+   "weight": 3,
+   "zh": "想雇他们专门应付客人的特殊要求，讨价还价后成交：戴帽子，不穿马甲。觉得克里尔这样的头脑窝在下水道太可惜。",
+   "ev": [
+    "C:doorman|krill|03#01",
+    "C:doorman|krill|03#07",
+    "C:doorman|krill|02#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -1,
+   "weight": 3,
+   "zh": "瞧不上他耍弄别人、自我膨胀，但为了那沙拉还是放下身段求他帮忙。",
+   "ev": [
+    "C:doorman|lash|02#01",
+    "C:doorman|lash|03#01",
+    "V:doorman_kill_lash_05_hero_3d",
+    "V:doorman_power4_on_lash_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 1,
+   "weight": 3,
+   "zh": "尊称她“东哈勒姆救星”，觉得她是好人，说自己无意折磨她，却还是告诉她阿若悠家五年内会死人。",
+   "ev": [
+    "C:doorman|tengu|01#03",
+    "V:doorman_power4_on_tengu_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 2,
+   "weight": 3,
+   "zh": "真心喜欢她讲故事的本事，邀她来酒店办故事会。她想叫他布莱恩，他一口回绝。",
+   "ev": [
+    "C:bookworm|doorman|01#01",
+    "C:bookworm|doorman|01#05",
+    "C:bookworm|doorman|03#08",
+    "V:doorman_kill_bookworm_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": 0,
+   "weight": 3,
+   "zh": "祝亚伯兰早日卸下宝书，显然知道内情，被追问又说回头再聊。他认定那本书迟早拖垮亚伯兰。",
+   "ev": [
+    "C:doorman|atlas|01#01",
+    "C:doorman|atlas|01#03",
+    "V:doorman_power4_on_atlas_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 2,
+   "zh": "听说奇能的结婚纪念日快到了，想请夫妻俩来酒店，也会把他夸早午餐的话带给雅克。但他认为奇能找不回身体。",
+   "ev": [
+    "C:doorman|dynamo|01#01",
+    "C:doorman|dynamo|02#02",
+    "V:doorman_power4_on_dynamo_ability_3d",
+    "V:doorman_power4_on_dynamo_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 0,
+   "weight": 2,
+   "zh": "把开尔文看成人类的标本：骄傲、强大，最后栽在自己的狂妄上。开尔文说看不透他是什么，他就拿探险队全灭的事刺回去。",
+   "ev": [
+    "C:doorman|kelvin|02#03",
+    "C:doorman|kelvin|03#05",
+    "V:doorman_power4_on_kelvin_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 0,
+   "weight": 2,
+   "zh": "承认她是人类最聪明的头脑，对杀人机器的巧思也感兴趣，又说她造的东西害死几百万人。还纳闷她为什么从不带团队来酒店聚会。",
+   "ev": [
+    "C:doorman|forge|01#01",
+    "C:doorman|forge|02#01",
+    "V:doorman_ally_forge_pass_on_zipline_01_hero_3d",
+    "V:doorman_power4_on_forge_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 2,
+   "zh": "被她当下人也不恼，私下说真不敢相信她觉得自己能当子爵。在他眼里，她是个刚学规则就想赢老手的小孩。",
+   "ev": [
+    "C:vampirebat|doorman|01#02",
+    "V:doorman_kill_vampirebat_03_hero_3d",
+    "V:doorman_power4_on_vampirebat_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 1,
+   "weight": 2,
+   "zh": "请他来酒店，说裁缝手艺好，身上哪块松了都能缝。也同情他活得痛苦，但会告诉他，他只是某个科学家一时兴起的产物。",
+   "ev": [
+    "C:frank|doorman|01#01",
+    "V:doorman_kill_frank_05_hero_3d",
+    "V:doorman_power4_on_frank_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -2,
+   "weight": 2,
+   "zh": "连揭伤疤都懒得揭，说比利没有真正的热情，只是愤怒的漫画像，无聊透顶，请他赶紧走。",
+   "ev": [
+    "V:doorman_power4_on_punkgoat_ability_3d",
+    "V:doorman_power4_on_punkgoat_short_ability_3d",
+    "V:doorman_kill_punkgoat_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 0,
+   "weight": 3,
+   "zh": "口袋小时候常来酒店。他劝口袋回家，说到一半自己笑场，因为口袋根本没有家。平时会让口袋注意安全。",
+   "ev": [
+    "V:doorman_power4_on_synth_ability_3d",
+    "V:synth_kill_doorman_01_hero_3d",
+    "V:doorman_ally_synth_pass_on_zipline_01_hero_3d",
+    "V:doorman_kill_synth_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得雷姆不该来这种地方，在街上迟早被政府抓去解剖，不如住进酒店，床都备好了。",
+   "ev": [
+    "V:doorman_power4_on_familiar_ability_3d",
+    "V:doorman_power4_on_familiar_short_ability_3d",
+    "V:doorman_kill_familiar_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 1,
+   "weight": 2,
+   "zh": "惊叹纽约居然有独角兽，毁掉这么美的生灵他觉得可惜。但他认定莱尼会再次出卖灵魂，劝她别陪着受罪。",
+   "ev": [
+    "V:doorman_kill_unicorn_01_hero_3d",
+    "V:doorman_kill_unicorn_02_hero_3d",
+    "V:doorman_power4_on_unicorn_ability_3d",
+    "V:doorman_power4_on_unicorn_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": 0,
+   "weight": 2,
+   "zh": "看这对吵架夫妻觉得好笑，说他们不用离婚，该来住蜜月套房，反正要绑在一起一辈子。",
+   "ev": [
+    "V:doorman_ally_magician_pass_on_zipline_01_hero_3d",
+    "V:doorman_power4_on_magician_ability_3d",
+    "V:doorman_power4_on_magician_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 0,
+   "weight": 2,
+   "zh": "说希弗不属于拜克斯特协会，协会早晚会翻脸，倒是巴隆妮斯永远有他的位置。",
+   "ev": [
+    "V:doorman_power4_on_shiv_ability_3d",
+    "V:doorman_power4_on_shiv_short_ability_3d",
+    "V:doorman_kill_shiv_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得他是天底下最快乐的一团黏液，说魔方暖和得像酒店水疗，酒店也该装一个。还提醒他，人类不懂深海的麻烦是因为不在乎。",
+   "ev": [
+    "V:doorman_ally_viscous_pass_on_zipline_01_hero_3d",
+    "V:doorman_ally_viscous_clutch_cube_03_hero_3d",
+    "V:doorman_power4_on_viscous_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": -1,
+   "weight": 2,
+   "zh": "佩服他的决心，又说他不是人，是替父母收拾烂摊子的战争玩偶，跟他父亲一样失败。",
+   "ev": [
+    "V:doorman_ally_warden_big_ult_02_hero_3d",
+    "V:doorman_power4_on_warden_short_ability_3d",
+    "V:doorman_kill_warden_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -1,
+   "weight": 2,
+   "zh": "欣赏她出手狠，但知道她的本名和兄长替死的事，专挑这个说，劝她死在兄长的剑下才算对得起他。",
+   "ev": [
+    "V:doorman_ally_yamato_kills_with_hook_02_hero_3d",
+    "V:doorman_power4_on_yamato_ability_3d",
+    "V:doorman_power4_on_yamato_short_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 0,
+   "weight": 2,
+   "zh": "喜欢看她狙击，祝她猎杀顺利。成了对手就告诉她，子弹打不穿仇恨，赢的会是霍桑。",
+   "ev": [
+    "V:doorman_ally_hornet_far_snipe_03_hero_3d",
+    "V:doorman_ally_hornet_pass_on_zipline_01_hero_3d",
+    "V:doorman_power4_on_hornet_short_ability_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "npc:hidden_king",
+   "b": "doorman",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "旧相识。门侍叫他“琥珀王”，隐王的使者说王很高兴再见到他。",
+   "ev": [
+    "V:doorman_ping_pre_game_03_ping_2d",
+    "V:patron_male_ally_doorman_start_01_announcer",
+    "V:doorman_happy_08_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:archmother",
+   "b": "doorman",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "旧相识。门侍叫她“城市之母”，源祖的使者说她期待这场重逢。",
+   "ev": [
+    "V:doorman_ping_pre_game_03_ping_2d",
+    "V:patron_female_ally_doorman_start_01_announcer",
+    "V:patron_female_ally_doorman_start_02_announcer"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:baroness",
+   "b": "doorman",
+   "type": "work",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "从开业起就在这里当门童，把酒店和客人看得比什么都重。他的终极技能就是把人关进这家酒店。",
+   "ev": [
+    "C:bookworm|doorman|02#02",
+    "C:drifter|doorman|02#04",
+    "V:doorman_upgrade_power4_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "nano",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "老交情，互相打趣。卡厉可把爱猫艾娃托付给他，他一口答应。",
+   "ev": [
+    "C:doorman|nano|01#01",
+    "C:doorman|nano|01#07",
+    "C:doorman|nano|03#01",
+    "C:doorman|nano|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "mirage",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "酒店门童和住客。门侍承诺，蜃景若战死，由他照顾那沙拉。",
+   "ev": [
+    "C:doorman|mirage|01#01",
+    "C:doorman|mirage|03#03",
+    "V:mirage_kill_doorman_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "npc:dion",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "那沙拉是酒店贵客，他替她搬过行李，愿意接手她的安全，还替她去找劳什要照片。",
+   "ev": [
+    "V:mirage_kill_doorman_02_hero_3d",
+    "C:doorman|mirage|03#03",
+    "C:doorman|lash|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "werewolf",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "西尔芙喝不限量含羞草鸡尾酒喝得太凶，被他禁止再来吃早午餐。她一直记着，杀他时说这是为了那顿早午餐。",
+   "ev": [
+    "C:doorman|krill|01#01",
+    "C:doorman|krill|01#02",
+    "C:werewolf|doorman|01#02",
+    "V:werewolf_kill_doorman_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "viper",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "蝰邪被赶出过巴隆妮斯，扬言仪式结束就去洗劫酒店。门侍听了只是大笑。",
+   "ev": [
+    "V:viper_kill_doorman_02_hero_3d",
+    "C:doorman|viper|01#01",
+    "C:doorman|viper|01#02",
+    "V:doorman_kill_viper_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "chrono",
+   "type": "rival",
+   "dir": "both",
+   "weight": 4,
+   "zh": "悖论想查出酒店的秘密，一直被他挡在门外。",
+   "ev": [
+    "V:chrono_kill_doorman_02_hero_3d",
+    "V:chrono_kill_doorman_03_hero_3d",
+    "V:doorman_kill_chrono_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "chessmaster",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "所罗门常夸他，也早知道他不是凡人，不满他放弃中立下场参战。",
+   "ev": [
+    "C:baba|doorman|02#01",
+    "V:chessmaster_kill_doorman_02_hero_3d",
+    "V:chessmaster_kill_doorman_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "baba",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "婆婆原以为他离不开酒店，也说他本该两不相帮。开战前她警告他小心点，又因为他提到米尔德丽德，说回头再找他算账。",
+   "ev": [
+    "C:baba|doorman|01#01",
+    "C:baba|doorman|01#05",
+    "C:baba|doorman|03#08",
+    "V:baba_kill_doorman_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "org:baxter",
+   "type": "ally",
+   "dir": "both",
+   "weight": 4,
+   "zh": "酒店困住一只被附身的温迪戈，拜克斯特协会出手，和他一起了结了这事。",
+   "ev": [
+    "C:doorman|orion|02#02",
+    "C:baba|chessmaster|01#03",
+    "C:baba|chessmaster|01#04"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "doorman",
+   "b": "orion",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "灰爪记挂酒店那次事件的后续，也知道那里闹鬼。门侍对他的家事了如指掌，还拿来当面讽刺。",
+   "ev": [
+    "C:doorman|orion|02#01",
+    "C:doorman|orion|03#01",
+    "C:doorman|orion|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "org:osic",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "和 OSIC 的典藏师、灵媒合作过。岚梦认为他参加仪式已经越界，要上报马洛，说 OSIC 得出面管管酒店了。",
+   "ev": [
+    "C:doorman|haze|02#01",
+    "V:haze_kill_doorman_01_hero_3d",
+    "V:haze_kill_doorman_02_hero_3d",
+    "V:haze_kill_doorman_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "gigawatt",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "柒清楚门侍的来历，说他在人间度假关自己什么事，不怕他，只是懒得惹。柒想挖出他的秘密。",
+   "ev": [
+    "C:doorman|gigawatt|01#02",
+    "C:doorman|gigawatt|01#04",
+    "V:gigawatt_kill_doorman_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "priest",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "互相听过名号。诛邪者盯上了巴隆妮斯，打算告诉同伴。门侍放话会亲自招待他。",
+   "ev": [
+    "C:priest|doorman|01#03",
+    "C:priest|doorman|02#02",
+    "C:priest|doorman|02#03",
+    "V:priest_kill_doorman_02_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "doorman",
+   "b": "drifter",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "孤猎威胁要拆酒店，门侍当场警告会要他的命，孤猎这才问你到底是谁。",
+   "ev": [
+    "C:drifter|doorman|02#01",
+    "C:drifter|doorman|02#04",
+    "C:drifter|doorman|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "inferno",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "服务业同行，彼此有好感。门侍想挖他去酒廊，炽焱说过“我还以为咱俩关系不错”。",
+   "ev": [
+    "C:doorman|inferno|01#01",
+    "C:doorman|inferno|02#03",
+    "V:inferno_kill_doorman_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "necro",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "门侍替一个叫保罗的人给她带过话，看好她的天赋，主动提出当她的老师。没有台词说明她答应了。",
+   "ev": [
+    "C:necro|doorman|02#01",
+    "C:necro|doorman|03#01",
+    "V:doorman_power4_on_necro_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "krill",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "谈成长期外包：莫克双雄替酒店应付特殊客人，帽子要戴，马甲免了。",
+   "ev": [
+    "C:doorman|krill|03#01",
+    "C:doorman|krill|03#06",
+    "C:doorman|krill|03#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "lash",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "门侍求劳什帮个忙，要一张 8x10 照片给那沙拉大使。劳什的回答没有收录。",
+   "ev": [
+    "C:doorman|lash|03#01",
+    "C:doorman|lash|03#03",
+    "C:doorman|lash|03#05"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "doorman",
+   "b": "wraith",
+   "type": "friend",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "灵魅给小费很大方，门侍把她算作朋友。灵魅这边没有台词回应。",
+   "ev": [
+    "V:doorman_kill_wraith_01_hero_3d",
+    "V:doorman_kill_wraith_02_hero_3d",
+    "V:doorman_kill_wraith_05_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "doorman",
+   "b": "fencer",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "阿波罗一家住过巴隆妮斯，礼貌但小费少。阿波罗上周末还给过他小费。",
+   "ev": [
+    "C:fencer|doorman|02#01",
+    "C:fencer|doorman|02#03",
+    "V:fencer_kill_doorman_06_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "npc:mikhail",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "认识阿波罗的父亲，托阿波罗带去问候。",
+   "ev": [
+    "C:fencer|doorman|01#01",
+    "C:fencer|doorman|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "synth",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "口袋小时候爱去巴隆妮斯，说那时候的门侍没这么瘆人。",
+   "ev": [
+    "V:synth_kill_doorman_01_hero_3d",
+    "V:synth_kill_doorman_05_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "hidden_king",
+   "en": "The Hidden King",
+   "zh": "隐王",
+   "who_zh": "两位守护神之一，门侍口中的“琥珀王”，他的老朋友。",
+   "ev": [
+    "V:doorman_ping_pre_game_03_ping_2d",
+    "V:patron_male_ally_doorman_start_01_announcer"
+   ]
+  },
+  {
+   "id": "archmother",
+   "en": "The Archmother",
+   "zh": "源祖",
+   "who_zh": "两位守护神之一，门侍口中的“城市之母”，他的老朋友。",
+   "ev": [
+    "V:doorman_ping_pre_game_03_ping_2d",
+    "V:patron_female_ally_doorman_start_01_announcer"
+   ]
+  },
+  {
+   "id": "dion",
+   "en": "Nashala Dion",
+   "zh": "那沙拉·迪昂",
+   "who_zh": "镇尼大使，酒店住客。门侍愿意在蜃景死后照顾她，还替她向劳什要照片。",
+   "ev": [
+    "C:doorman|mirage|03#03",
+    "C:doorman|lash|03#05"
+   ]
+  },
+  {
+   "id": "shelly",
+   "en": "Miss Shelly",
+   "zh": "雪莉小姐",
+   "who_zh": "比波普的制造者。她在酒店订了早午餐，门侍还想请她做水疗。",
+   "ev": [
+    "C:doorman|bebop|01#01",
+    "V:bebop_kill_doorman_02_hero_3d"
+   ]
+  },
+  {
+   "id": "new_ava",
+   "en": "Ava",
+   "zh": "艾娃",
+   "who_zh": "卡厉可的猫。门侍答应在卡厉可出事后把她接到酒店，嘴上还说她很快就归酒店了。",
+   "ev": [
+    "C:doorman|nano|03#01",
+    "C:doorman|nano|03#02",
+    "V:doorman_kill_nano_03_hero_3d"
+   ]
+  },
+  {
+   "id": "new_paul",
+   "en": "Paul",
+   "zh": "保罗",
+   "who_zh": "托门侍向格瑞墓问好的人。门侍可能是在称赞他是人类里最好的那一类，身份没有交代。",
+   "ev": [
+    "C:necro|doorman|02#01",
+    "C:necro|doorman|02#05"
+   ]
+  },
+  {
+   "id": "new_jacques",
+   "en": "Jacques",
+   "zh": "雅克",
+   "who_zh": "酒店同事，和周日早午餐有关。奇能夸早午餐，门侍说要转告他。",
+   "ev": [
+    "C:doorman|dynamo|02#02"
+   ]
+  },
+  {
+   "id": "new_francis",
+   "en": "Francis",
+   "zh": "弗朗西斯",
+   "who_zh": "酒店酒廊的调酒师，马天尼做得好。",
+   "ev": [
+    "V:doorman_unselect_10_hero_3d"
+   ]
+  },
+  {
+   "id": "new_carla",
+   "en": "Carla",
+   "zh": "卡拉",
+   "who_zh": "门侍对麦金妮提到的人，多半也是酒店员工，麦金妮的台词缺失，无法确认。",
+   "ev": [
+    "C:doorman|forge|03#04"
+   ]
+  },
+  {
+   "id": "mildred",
+   "en": "Mildred",
+   "zh": "米尔德丽德",
+   "who_zh": "婆婆的死对头。门侍提了她的名字，惹得婆婆要找他算账。",
+   "ev": [
+    "C:baba|doorman|03#06"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "C:drifter|doorman|02#06",
+   "zh": "我只是个门童。"
+  },
+  {
+   "ev": "C:bookworm|doorman|02#04",
+   "zh": "这么说吧，我折磨了人类太久，伺候他们到现在都还觉得新鲜。"
+  },
+  {
+   "ev": "V:doorman_killstreak_high_03_hero_announcer",
+   "zh": "你们这些蠢货还不明白？最不该惹怒的守护神，是我。"
+  },
+  {
+   "ev": "V:doorman_ping_pre_game_06_ping_2d",
+   "zh": "能为诸位凡人毫无意义的人生添些光彩，我深感兴奋。"
+  },
+  {
+   "ev": "V:doorman_power4_generic_08_ability_3d",
+   "zh": "感谢您在巴隆妮斯酒店献出生命。小费从不强求，但我们始终心存感激。"
+  },
+  {
+   "ev": "V:doorman_ping_pre_game_03_ping_2d",
+   "zh": "又能见到城市之母和琥珀王了，真叫人激动。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "铜质前台按铃挂在名牌下沿。点一下“叮”，名牌微微一震，弹出一句“您按铃了？”，周围名牌的字短暂模糊，对应铃声扰乱准星。",
+   "ev": [
+    "V:doorman_use_power2_01_ability_3d",
+    "V:doorman_upgrade_power1_06_hero_3d"
+   ]
+  },
+  {
+   "zh": "名牌本身是两扇带门环和铜把手的酒店大门。光标移上去门缝透光打开，里面是一条拉长的酒店走廊，尽头是电梯。",
+   "ev": [
+    "V:doorman_use_power4_05_ult_3d",
+    "V:doorman_use_power3_02_ability_3d"
+   ]
+  },
+  {
+   "zh": "任意门彩蛋：点门把，关系网另一头某个名牌旁边会同时开一扇小门，视角从那里走出来，再点一次回来。",
+   "ev": [
+    "V:doorman_upgrade_power2_09_hero_3d",
+    "V:doorman_use_power3_06_ability_3d"
+   ]
+  },
+  {
+   "zh": "头像半张脸裂开，露出蓝色火焰一样的真身，停留一会儿又合上，恢复职业微笑。官方受击头像就是这个画面。",
+   "ev": [
+    "V:doorman_power4_on_doorman_ability_3d",
+    "V:doorman_select_04_hero_3d"
+   ]
+  },
+  {
+   "zh": "意见卡：光标离开时飞出一张小卡片，写着“请填写意见卡，我要知道一切”，每次评分栏已经替你打满五星。",
+   "ev": [
+    "C:doorman|mirage|01#05",
+    "V:doorman_upgrade_power4_05_hero_3d"
+   ]
+  },
+  {
+   "zh": "行李车从名牌一侧冲到另一侧，把挡路的小装饰撞飞。车上堆着写有各位住客名字的行李牌：蜃景、卡厉可、阿波罗。",
+   "ev": [
+    "V:doorman_upgrade_power3_05_hero_3d",
+    "V:mirage_kill_doorman_02_hero_3d"
+   ]
+  },
+  {
+   "zh": "门厅告示牌列着“禁止入内”：西尔芙（仅限早午餐）、蝰邪、悖论。这三个人的关系线高亮时，对应那行字盖上红章。",
+   "ev": [
+    "C:doorman|krill|01#01",
+    "V:viper_kill_doorman_02_hero_3d",
+    "V:chrono_kill_doorman_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "姓名栏不写本名，只写“门侍”。想改名的彩蛋：输入或点出“布莱恩”，立刻被划掉，旁边写“不行”。",
+   "ev": [
+    "C:bookworm|doorman|03#07",
+    "C:bookworm|doorman|03#08"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "官方简中背景写“一两个月”，英文原文是 a few weeks，几个星期。",
+  "wiki 根据奇能吃过早午餐，推算门侍在酒店干了至少 50 年。官方文本只说他从酒店开业就在，没说酒店哪年开业。",
+  "wiki 说他“可能就是一位守护神”。台词里他确实自称 patron，但那是连杀时的狠话，不能当成身份定论。",
+  "wiki 写他和拜克斯特协会的事“似乎”因温迪戈而起。两段对话分别提到协会介入和温迪戈，没有一句把两件事直接连起来，所以档案里标为推断。",
+  "wiki 说他现在称诛邪者为 Rourke，旧称 Cain 已在 2026 年 9 月更新里删掉，但语音文字里还留着一句滑索台词叫他 Cain。"
+ ],
+ "open_questions": [
+  "他和格瑞墓、炽焱、劳什、麦金妮、蜃景、柒、婆婆的对话里，都有一方的台词没有收录，相关内容只能按现存的一半理解。",
+  "保罗是谁，为什么托他问候格瑞墓。",
+  "他对柒说了什么，让柒回答“那种事不会再发生”，缺前半句。",
+  "他和孤猎以前在哪见过。他说很高兴又见面，孤猎却问他是谁。",
+  "对青藤说的五年内死人，是预知还是恐吓。",
+  "城市之母对应源祖、琥珀王对应隐王，是按两位守护神的性别和配色推断的，台词没有逐一点名。",
+  "所罗门和婆婆都说他应该保持中立，这条规矩是谁定的，没有说明。"
+ ]
+}

@@ -1,0 +1,952 @@
+{
+ "code": "forge",
+ "real_name": {
+  "en": "Margaret \"Maggie\" McGinnis",
+  "zh": "玛格丽特·麦金妮，昵称麦吉",
+  "ev": [
+   "L:forge::Maggie McGinnis always had a knack for building things",
+   "V:deadpack_select_07_hero_3d"
+  ]
+ },
+ "identity_zh": "菲尔法克斯军事研发部总监，造武器的天才",
+ "life": [
+  {
+   "zh": "从小手巧。4岁用林肯积木搭出著名建筑的模样，10岁给父母的结婚纪念日做了一盏灯，连电路都自己改。",
+   "ev": [
+    "L:forge::At 4 she was using Lincoln Logs to recreate architectural marvels",
+    "L:forge::At 10 she built and rewired a custom light fixture for her parents' anniversary"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "15岁设计出一台能精炼死者灵魂的机器，一下子出了名。",
+   "ev": [
+    "L:forge::At 15 she designed a machine that refined the souls of the dead"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "被马克西米利安·菲尔法克斯亲自挑中，成了他到处带出去炫耀的神童。盖斯特夫人那时就见过她，嫌她是个烦人的小鬼。麦金妮自己说，那年她15岁。",
+   "ev": [
+    "V:punkgoat_kill_forge_05_hero_3d",
+    "N:oath::you were the brat that Maximilian paraded around incessantly",
+    "N:oath::I was also 15"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "公司控制的卡登扎岛（Cadenza）出事时，她还是个孩子，吓得以为要丢工作，倒是老板菲尔法克斯出奇地镇定。",
+   "ev": [
+    "C:haze|forge|02#02",
+    "C:haze|forge|02#04",
+    "V:newscaster_headline_78_newscaster"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "现在是菲尔法克斯实业军事研发部总监，自称“玄秘工业综合体的首席工程师”。她泡在机器车间里，不进实验室，对理论没兴趣。",
+   "ev": [
+    "L:forge::Now the head of Fairfax Industries Military R&D department",
+    "L:forge::to her science is magic you can touch",
+    "C:astro|forge|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "这次来参加仪式，是马克西米利安派来的。口袋追问原因，她只说这得去问你爸。",
+   "ev": [
+    "C:forge|synth|02#06",
+    "C:forge|synth|02#08"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "造出奇美拉1型，一台烧灵魂的喷气背包，交给空骨丹尼试飞。早期测试时它还没离地就炸，后来她才加装了泄压阀，而且一直在改功能。",
+   "ev": [
+    "V:deadpack_select_07_hero_3d",
+    "V:deadpack_select_09_hero_3d",
+    "V:deadpack_upgrade_power4_02_hero_3d",
+    "V:deadpack_upgrade_power3_05_hero_3d",
+    "V:deadpack_upgrade_power6_06_hero_3d",
+    "V:deadpack_select_10_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "拿丹尼当试验对象。她“想到个好点子要试试”，丹尼就少了一根股骨、两根桡骨和一大截脊椎。",
+   "ev": [
+    "V:deadpack_unselect_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "背着一身靠灵魂驱动的装备上阵，有迷你炮塔、幻影屏障、疗伤幽灵和重炮轰击。她说灵魂没什么分量，洗澡时还能想出把灵魂做成武器的新办法。",
+   "ev": [
+    "C:atlas|forge|02#02",
+    "V:forge_unselect_04_hero_3d",
+    "V:forge_upgrade_power4_09_hero_3d",
+    "V:forge_use_power4_01_ult_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "她设计的武器已经害死很多人。门侍说死在她造物手里的有几百万，盖斯特夫人说的是十年之内会有几百万。她自己承认，这让她算得上“理论意义上的怪物”。",
+   "ev": [
+    "V:doorman_power4_on_forge_short_ability_3d",
+    "N:oath::Within a decade your inventions will claim millions of lives",
+    "N:oath::That makes me a monster in the theoretical sense"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "视觉小说的一条分支里，她给盖斯特夫人造了一道新结界。它不去硬锁守誓者，只一点点喂饱它，把多余的能量存起来。她答应帮忙，是因为想试试驾驭神的力量。",
+   "ev": [
+    "N:oath::I didn't build it to block Oathkeeper, I built it to drip feed it",
+    "N:oath::Do you really want to wait that long before you try to harness the power of a god?",
+    "N:oath::now we're talking"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "实验室老被悖论盯上，东西被偷过；莫克双雄也偷过她的原型机。",
+   "ev": [
+    "C:forge|chrono|01#01",
+    "V:forge_kill_chrono_02_hero_3d",
+    "V:deadpack_kill_krill_03_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "马克西米利安派她来的，原因她不肯说。她自己当成一次实战测试，顺便指望涨工资。想许什么愿没有明说，隐王使者劝她这回为自己做点事。",
+  "ev": [
+   "C:forge|synth|02#06",
+   "V:forge_select_06_hero_3d",
+   "V:forge_upgrade_power4_05_hero_3d",
+   "V:forge_killstreak_high_02_hero_announcer",
+   "V:patron_male_ally_forge_start_02_announcer"
+  ],
+  "certainty": "implied"
+ },
+ "personality": {
+  "zh": "嘴毒、自信、讨厌人和应酬。爱喝啤酒，爱看东西爆炸，不为造武器内疚。",
+  "ev": [
+   "C:atlas|forge|03#02",
+   "C:bebop|forge|02#02",
+   "V:forge_select_04_hero_3d",
+   "V:forge_select_09_hero_3d",
+   "V:forge_sad_09_hero_3d"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "fairfax",
+   "role_zh": "军事研发部总监、首席工程师",
+   "status": "employee",
+   "ev": [
+    "L:forge::Now the head of Fairfax Industries Military R&D department"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "deadpack",
+   "score": 1,
+   "weight": 4,
+   "zh": "同事兼试飞员。丹尼说是她让自己把奇美拉推到极限。她本人只在台词里叫他“试飞员”，没有直接评价过他。",
+   "ev": [
+    "V:forge_ally_deadpack_killed_in_lane_01_hero_3d",
+    "V:deadpack_upgrade_power5_02_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "synth",
+   "score": 0,
+   "weight": 4,
+   "zh": "叫TA小鬼，嫌TA把家里的矛盾往自己身上推，也不服TA的道德审判。帮TA一是老板派来的，二是口袋将来会接手公司，她想保住饭碗。",
+   "ev": [
+    "C:forge|synth|02#02",
+    "C:forge|synth|02#06",
+    "C:forge|synth|03#06",
+    "C:forge|krill|02#01",
+    "V:forge_kill_synth_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -2,
+   "weight": 4,
+   "zh": "烦透了这个偷她东西的贼，说对方只会偷别人的成果来显得自己重要，还警告对方离她远点。",
+   "ev": [
+    "C:forge|chrono|01#01",
+    "C:forge|chrono|03#01",
+    "V:forge_kill_chrono_02_hero_3d",
+    "V:forge_kill_chrono_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": -1,
+   "weight": 4,
+   "zh": "被他们骂作怪物，她不服：两个罪犯有什么资格跟她讲道德。她觉得口袋说她坏话是出于嫉妒。",
+   "ev": [
+    "C:forge|krill|01#04",
+    "C:forge|krill|02#01",
+    "C:forge|krill|02#05",
+    "V:forge_kill_krill_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -1,
+   "weight": 4,
+   "zh": "佩服她在菲尔法克斯派对上应酬的本事，但当面损她不干活、不像个人。视觉小说里直说她是坏人，基本就是连环杀手，最后还是帮了忙。",
+   "ev": [
+    "C:ghost|forge|01#03",
+    "C:ghost|forge|02#04",
+    "N:oath::You're basically a serial killer",
+    "V:forge_kill_ghost_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chessmaster",
+   "score": 2,
+   "weight": 3,
+   "zh": "据丹尼说，她很喜欢找所罗门聊天，还会去向他讨主意。她自己没有直接谈到所罗门的台词。",
+   "ev": [
+    "C:chessmaster|deadpack|02#03",
+    "V:deadpack_kill_chessmaster_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -1,
+   "weight": 3,
+   "zh": "觉得在哪儿见过她，猜她是马克西米利安的朋友。听她说“今天你不用担心”，心里发毛。",
+   "ev": [
+    "C:nano|forge|01#01",
+    "C:nano|forge|01#03",
+    "C:nano|forge|03#04",
+    "V:forge_nano_kills_turrets_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": 0,
+   "weight": 3,
+   "zh": "对他那副摘不下来的装置很有兴趣，让他事后来找自己。被他说江郎才尽时当场火大。也承认他和传闻里一样吓人。",
+   "ev": [
+    "C:gigawatt|forge|02#05",
+    "C:gigawatt|forge|03#04",
+    "V:forge_kill_gigawatt_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 2,
+   "weight": 3,
+   "zh": "难得的好脸色。觉得只有他懂给大人物打工是什么滋味，约他喝酒聊工作，也愿意把镇尼的委托报给公司。",
+   "ev": [
+    "C:forge|mirage|01#04",
+    "C:forge|mirage|02#03",
+    "C:forge|mirage|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": 2,
+   "weight": 3,
+   "zh": "投缘。答应仪式结束后一起喝啤酒、说别人坏话，还把她当成同样讨厌人类的同道。",
+   "ev": [
+    "C:werewolf|forge|03#01",
+    "C:werewolf|forge|03#02",
+    "V:forge_kill_werewolf_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -1,
+   "weight": 3,
+   "zh": "灵魅叫她“菲尔法克斯的宠物天才”，她很不爽，也不肯帮忙引见老板。她说灵魅收买不了自己，她也不会听灵魅摆布。",
+   "ev": [
+    "C:forge|wraith|01#02",
+    "C:forge|wraith|01#06",
+    "V:forge_kill_wraith_02_hero_3d",
+    "V:forge_kill_wraith_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -1,
+   "weight": 3,
+   "zh": "把他当成又一个想拦住进步的人，不听梵蒂冈的，叫他去猎真怪物，别盯着理论上的怪物。",
+   "ev": [
+    "V:forge_kill_priest_02_hero_3d",
+    "V:forge_kill_priest_04_hero_3d",
+    "V:forge_kill_priest_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 1,
+   "weight": 2,
+   "zh": "看上的是手艺。问是谁造的他，想挖雪莉小姐来上班，又好奇他为什么没有强制约束。",
+   "ev": [
+    "C:bebop|forge|01#03",
+    "C:bebop|forge|01#05",
+    "C:bebop|forge|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 2,
+   "zh": "主动提出帮他升级身体，看中他自己设计的枪，听说没申请专利就不往下说了。",
+   "ev": [
+    "C:dynamo|forge|01#03",
+    "C:dynamo|forge|03#01",
+    "C:dynamo|forge|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 1,
+   "weight": 2,
+   "zh": "乐意和他搭档撑住全队，就是老把名字叫成“凯文”，还死不承认。",
+   "ev": [
+    "C:kelvin|forge|02#01",
+    "C:kelvin|forge|02#05",
+    "C:kelvin|forge|03#03",
+    "V:forge_kill_kelvin_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 1,
+   "weight": 2,
+   "zh": "聊得来，跟她讲过卡登扎岛的内情。打起来时觉得这女人挺可怕。",
+   "ev": [
+    "C:haze|forge|02#04",
+    "V:forge_kill_haze_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 1,
+   "weight": 2,
+   "zh": "当面谢她让纽约变好了一点，也感激她为东哈勒姆做的事。但受不了她一上来就占道德高地。",
+   "ev": [
+    "C:tengu|forge|02#04",
+    "C:tengu|forge|03#01",
+    "V:forge_kill_tengu_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": 0,
+   "weight": 2,
+   "zh": "嘴上互损，叫他“劳什混球”，承认他的自大快赶上自己了。",
+   "ev": [
+    "C:lash|forge|01#04",
+    "C:lash|forge|03#03",
+    "V:forge_kill_lash_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 2,
+   "zh": "先怀疑他是又一个跟爹闹别扭的富家子，听说不是还松了口气。打赢了照样拿他的出身开涮。",
+   "ev": [
+    "C:fencer|forge|01#01",
+    "C:fencer|forge|01#03",
+    "V:forge_kill_fencer_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": -1,
+   "weight": 2,
+   "zh": "一心想看那只巫妖手，最好能拿来做实验。觉得她这人问题不小，布莱克莫的学生都一个样。",
+   "ev": [
+    "C:necro|forge|01#01",
+    "V:forge_kill_necro_01_hero_3d",
+    "V:forge_kill_necro_03_hero_3d",
+    "V:forge_kill_necro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": -1,
+   "weight": 2,
+   "zh": "拿年纪和弓箭取笑他，担心他打到一半中风。觉得拜克斯特协会的时代已经过去了。",
+   "ev": [
+    "C:forge|orion|01#01",
+    "C:forge|orion|02#03",
+    "V:forge_kill_orion_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 0,
+   "weight": 2,
+   "zh": "嫌耶洗别太高档，还说他的酒吧很烂。听说汉克买单，立刻答应去。",
+   "ev": [
+    "C:inferno|forge|01#02",
+    "C:inferno|forge|01#04",
+    "V:forge_kill_inferno_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -1,
+   "weight": 2,
+   "zh": "嘲笑现代社会还有人用刀，说对方不过是管街头帮派的。真动了手又心虚自己得罪了第七月。",
+   "ev": [
+    "C:yamato|forge|01#01",
+    "V:forge_kill_yamato_02_hero_3d",
+    "V:forge_kill_yamato_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -2,
+   "weight": 2,
+   "zh": "谁说菲尔法克斯邪恶，她就建议谁去见见孤猎。能全身而退就很庆幸了。",
+   "ev": [
+    "V:forge_kill_drifter_02_hero_3d",
+    "V:forge_kill_drifter_03_hero_3d",
+    "V:forge_kill_drifter_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": -1,
+   "weight": 2,
+   "zh": "觉得他装得彬彬有礼，转头就要杀人。他想拿捏她的不安，她说自己有上帝情结，不吃这套。",
+   "ev": [
+    "V:forge_kill_doorman_03_hero_3d",
+    "V:forge_kill_doorman_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -1,
+   "weight": 2,
+   "zh": "防着她抢东西、割腰子，说自己不是随便让人打劫的冤大头。",
+   "ev": [
+    "V:forge_kill_viper_03_hero_3d",
+    "V:forge_kill_viper_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 2,
+   "zh": "随他怎么骂公司，反正公司哪儿也不会去，也没人在乎他说什么。",
+   "ev": [
+    "V:forge_kill_punkgoat_02_hero_3d",
+    "V:forge_kill_punkgoat_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 1,
+   "weight": 2,
+   "zh": "对他有点意思，说“我能改造好他”，想事后聊聊，还劝他别装硬汉，去开个理发店。",
+   "ev": [
+    "V:forge_kill_shiv_02_hero_3d",
+    "V:forge_kill_shiv_03_hero_3d",
+    "V:forge_kill_shiv_05_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 2,
+   "zh": "看不上这种爸妈花钱养出来的任性大小姐，觉得吸血鬼都很烦人。",
+   "ev": [
+    "V:forge_kill_vampirebat_02_hero_3d",
+    "V:forge_kill_vampirebat_03_hero_3d",
+    "V:forge_kill_vampirebat_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 0,
+   "weight": 2,
+   "zh": "对深海秘境没意见，觉得他天真得可怜，同时抢先预定了他的黏液。",
+   "ev": [
+    "V:forge_kill_viscous_02_hero_3d",
+    "V:forge_kill_viscous_04_hero_3d",
+    "V:forge_kill_viscous_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 1,
+   "weight": 2,
+   "zh": "夸造他的人有本事。",
+   "ev": [
+    "V:forge_kill_frank_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": -1,
+   "weight": 2,
+   "zh": "叫他少管自己的闲事。",
+   "ev": [
+    "V:forge_kill_warden_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 0,
+   "weight": 1,
+   "zh": "不爱看书，只看专利。觉得没人能乐观成这样，除非是个变态。",
+   "ev": [
+    "C:bookworm|forge|03#02",
+    "V:forge_kill_bookworm_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": 1,
+   "weight": 1,
+   "zh": "先为自己的墙可能坑到他道歉，听他说今天要大打几架，很高兴。",
+   "ev": [
+    "C:atlas|forge|01#01",
+    "C:atlas|forge|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 1,
+   "weight": 1,
+   "zh": "聊得来，都觉得有钱人是有上帝情结的混蛋。打完还说她人挺好。",
+   "ev": [
+    "C:astro|forge|01#04",
+    "V:forge_kill_astro_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": -1,
+   "weight": 1,
+   "zh": "嫌他们表演烂，还记着被变兔子和技术被偷的仇。",
+   "ev": [
+    "V:forge_kill_magician_03_hero_3d",
+    "V:forge_kill_magician_04_hero_3d",
+    "V:forge_kill_magician_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": -1,
+   "weight": 1,
+   "zh": "跟爱马的姑娘合不来，叫她回康尼岛去。",
+   "ev": [
+    "V:forge_kill_unicorn_02_hero_3d",
+    "V:forge_kill_unicorn_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 0,
+   "weight": 1,
+   "zh": "承认他可爱，但该打还是打，纳闷自己明明很招小孩喜欢。",
+   "ev": [
+    "V:forge_kill_familiar_03_hero_3d",
+    "V:forge_kill_familiar_05_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "npc:maximilian",
+   "b": "forge",
+   "type": "work",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "马克西米利安亲手挑中少年麦金妮，如今她管着公司的军事研发部，这次仪式也是他派来的。口袋说老爸巴不得麦金妮才是自己女儿。麦金妮喜欢这个老板，觉得他自大到敢扮演上帝，又没自大到真以为自己是上帝。",
+   "ev": [
+    "V:punkgoat_kill_forge_05_hero_3d",
+    "C:forge|synth|02#06",
+    "C:forge|synth|01#01",
+    "C:forge|mirage|03#02",
+    "C:forge|synth|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "forge",
+   "b": "deadpack",
+   "type": "work",
+   "dir": "both",
+   "weight": 4,
+   "zh": "菲尔法克斯的同事。她造，他试飞：奇美拉1型出自麦金妮之手，丹尼背着它上天、过热、爆炸，再回来提意见。",
+   "ev": [
+    "V:deadpack_select_07_hero_3d",
+    "V:deadpack_select_09_hero_3d",
+    "V:deadpack_kill_forge_03_hero_3d",
+    "V:deadpack_bespoke_ability_line_07_hero_3d",
+    "V:deadpack_unselect_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "synth",
+   "b": "forge",
+   "type": "scorn",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "口袋说麦金妮没有良心可言，是父亲的帮凶，本来能让世界变好却选了这条路，打赢了还喊“你被开除了”。",
+   "ev": [
+    "C:forge|synth|02#05",
+    "V:synth_kill_forge_02_hero_3d",
+    "V:synth_kill_forge_03_hero_3d",
+    "V:synth_kill_forge_04_hero_3d",
+    "V:synth_ally_forge_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "forge",
+   "b": "synth",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "老相识，口袋叫她麦吉，她背后管口袋叫艾伦。口袋躲在外面，还是会向麦金妮打听家里人怎么样。麦金妮承认是老板派她来的，也盘算着口袋接班后保住工作。",
+   "ev": [
+    "C:forge|synth|03#01",
+    "C:forge|synth|03#04",
+    "C:forge|synth|02#02",
+    "C:forge|synth|02#06",
+    "C:forge|krill|02#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "chrono",
+   "b": "forge",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "悖论偷过麦金妮的东西，还打算把她的研究和替菲尔法克斯保守的秘密一起搬空。麦金妮让对方住手，得到的回答是“不”。",
+   "ev": [
+    "C:forge|chrono|01#01",
+    "C:forge|chrono|01#02",
+    "C:forge|chrono|02#03",
+    "V:chrono_kill_forge_01_hero_3d",
+    "V:chrono_kill_forge_02_hero_3d",
+    "V:chrono_kill_forge_03_hero_3d",
+    "V:forge_kill_chrono_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "krill",
+   "b": "forge",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "丹尼说莫克双雄偷过麦金妮的原型机。两人从口袋那里听过她的事，当面叫她怪物，懒得跟她讲道德。",
+   "ev": [
+    "V:deadpack_kill_krill_03_hero_3d",
+    "C:forge|krill|01#01",
+    "C:forge|krill|02#02",
+    "C:forge|krill|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "forge",
+   "b": "ghost",
+   "type": "pact",
+   "dir": "both",
+   "weight": 4,
+   "zh": "麦金妮见过她在菲尔法克斯的派对上应酬，夫人也说两人以前打过交道，相处还算和气。视觉小说的一条分支里，夫人提着六瓶装的啤酒上门道歉，麦金妮给她造了能喂养守誓者的新结界。",
+   "ev": [
+    "C:ghost|forge|01#03",
+    "V:ghost_kill_forge_02_hero_3d",
+    "N:oath::It's not quite a vase, but I'm told the proletariat love it",
+    "N:oath::McGinnis presents a ward she built to Lady Geist"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "chessmaster",
+   "b": "forge",
+   "type": "mentor",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "麦金妮常找所罗门聊天、讨主意。所罗门叫她麦吉，劝她为自己多想想，也提醒她：能做到不等于该去做。",
+   "ev": [
+    "C:chessmaster|deadpack|02#03",
+    "V:deadpack_kill_chessmaster_03_hero_3d",
+    "V:chessmaster_kill_forge_02_hero_3d",
+    "V:chessmaster_kill_forge_05_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "nano",
+   "b": "forge",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "卡厉可对麦金妮“非常了解”，麦金妮却想不起在哪见过她。卡厉可说她“今天”不用担心，听着像以后就不一定了。",
+   "ev": [
+    "C:nano|forge|01#01",
+    "C:nano|forge|03#03",
+    "C:nano|forge|03#05",
+    "C:nano|forge|03#06"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "ratking",
+   "b": "forge",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "鼠王恨透菲尔法克斯，连带咒麦金妮下地狱。起因是公司的杀鼠剂害死过他的子民，但没有台词说药是麦金妮做的。",
+   "ev": [
+    "V:ratking_kill_forge_01_hero_3d",
+    "V:ratking_kill_forge_05_hero_3d",
+    "C:deadpack|ratking|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "forge",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "诛邪者当面说菲尔法克斯做的事是错的。问题不在造武器，在于他们造武器的方式。",
+   "ev": [
+    "C:priest|forge|01#01",
+    "C:priest|forge|01#03",
+    "V:priest_kill_forge_02_hero_3d",
+    "V:priest_kill_forge_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "forge",
+   "b": "werewolf",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "约好仪式结束后喝啤酒，一起说别人坏话。",
+   "ev": [
+    "C:werewolf|forge|03#01",
+    "C:werewolf|forge|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "mirage",
+   "b": "forge",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "蜃景代镇尼来问，菲尔法克斯研发部接不接武器以外的活。麦金妮说很乐意报上去，还约他喝酒。",
+   "ev": [
+    "C:forge|mirage|01#03",
+    "C:forge|mirage|01#04",
+    "C:forge|mirage|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "forge",
+   "b": "npc:shelly",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "问清比波普是谁造的以后，她先问雪莉小姐找不找工作，听说已经退休，就托比波普带话：活儿干得漂亮。",
+   "ev": [
+    "C:bebop|forge|01#01",
+    "C:bebop|forge|01#03",
+    "C:bebop|forge|01#05"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "maximilian",
+   "en": "Maximilian Fairfax",
+   "zh": "马克西米利安·菲尔法克斯",
+   "who_zh": "菲尔法克斯实业的老板，口袋的父亲。他发掘了麦金妮，也是派她来参加仪式的人。",
+   "ev": [
+    "C:forge|synth|02#06",
+    "C:forge|mirage|03#02",
+    "V:punkgoat_kill_forge_05_hero_3d"
+   ]
+  },
+  {
+   "id": "new_pocket_mother",
+   "en": "Pocket's mother",
+   "zh": "口袋的母亲",
+   "who_zh": "麦金妮的评价很直接：你妈是个十足的泼妇。这段台词没有提她的名字，很可能就是莉莉·菲尔法克斯。",
+   "ev": [
+    "C:forge|synth|03#04",
+    "C:artist|deadpack|03#01"
+   ]
+  },
+  {
+   "id": "new_pocket_sister",
+   "en": "Pocket's sister",
+   "zh": "口袋的妹妹",
+   "who_zh": "口袋是长子女，所以是妹妹。麦金妮说她随妈。",
+   "ev": [
+    "C:forge|synth|03#04",
+    "L:synth::the eldest heir to Fairfax Industries"
+   ]
+  },
+  {
+   "id": "shelly",
+   "en": "Miss Shelly",
+   "zh": "雪莉小姐",
+   "who_zh": "比波普的制造者，麦金妮欣赏她的手艺，想请她来上班。",
+   "ev": [
+    "C:bebop|forge|01#02",
+    "C:bebop|forge|01#03"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:forge_select_04_hero_3d",
+   "zh": "我热爱给菲尔法克斯实业打工吗？不。工资高得离谱吗？对。我晚上睡得着吗？睡得跟婴儿一样香。"
+  },
+  {
+   "ev": "V:forge_select_09_hero_3d",
+   "zh": "道德这东西，是给脑洞不够大的科学家准备的。"
+  },
+  {
+   "ev": "V:forge_unselect_04_hero_3d",
+   "zh": "好极了，我洗澡时又想到一个拿灵魂做武器的新法子，得回趟实验室。"
+  },
+  {
+   "ev": "C:forge|mirage|03#02",
+   "zh": "我挺喜欢他。他自大到觉得自己能扮演上帝，又没自大到以为自己就是上帝。"
+  },
+  {
+   "ev": "V:forge_kill_kelvin_01_hero_3d",
+   "zh": "干掉凯文了。开尔文。他叫开尔文。下次我一定叫对。"
+  },
+  {
+   "ev": "V:forge_near_miss_04_hero_3d",
+   "zh": "跑什么呀？我这儿有几台炮塔想跟你打个招呼。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "悬停时名牌两角“咔”地支起两台黄色小炮塔，炮口跟着光标转，光标移走就收回去。",
+   "ev": [
+    "V:forge_near_miss_04_hero_3d",
+    "V:forge_use_power1_01_ability_3d"
+   ]
+  },
+  {
+   "zh": "名牌背后插着绿色灵魂罐，几缕小幽魂在罐里打转，点击时像弹幕一样喷出来。",
+   "ev": [
+    "V:forge_use_power4_01_ult_3d",
+    "L:forge::a machine that refined the souls of the dead"
+   ]
+  },
+  {
+   "zh": "底座用林肯积木搭成，展开时一根根木条自己垒成一座小楼。",
+   "ev": [
+    "L:forge::At 4 she was using Lincoln Logs to recreate architectural marvels"
+   ]
+  },
+  {
+   "zh": "和开尔文的连线高亮时，标签先冒出“凯文”，再被油笔划掉改成“开尔文”。",
+   "ev": [
+    "C:kelvin|forge|02#01",
+    "V:forge_kill_kelvin_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "一道半透明绿色幻影屏障从名牌边滑出来，偶尔滑错方向，把旁边的人关在外面，附一句“抱歉”。",
+   "ev": [
+    "C:atlas|forge|01#01",
+    "V:forge_ping_pre_game_02_ping_2d"
+   ]
+  },
+  {
+   "zh": "桌角放一瓶啤酒，瓶身压着一叠专利图纸，她唯一爱读的东西。",
+   "ev": [
+    "C:bookworm|forge|03#02",
+    "V:forge_sad_09_hero_3d"
+   ]
+  },
+  {
+   "zh": "名牌做成菲尔法克斯工牌，沾着机油指印，背面夹一张金额很长的工资条。",
+   "ev": [
+    "V:artist_portrait_forge_03_ability_3d",
+    "V:forge_select_04_hero_3d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 说麦金妮指控卡厉可偷她的点子。这句录音文件叫 Mcginnis kill calico 02，不在现行官方台词表里，多半是旧版遗留，没有采用。",
+  "wiki 说她把马克西米利安的妻子和女儿都叫作泼妇。原话只骂了母亲，女儿那半句是“随你妈”。",
+  "wiki 的“已移除内容”一节说她以前常去耶洗别、和炽焱是朋友，依据是删掉的旧台词，没有采用。现行台词里她嫌那儿太高档，还说他的酒吧很烂。",
+  "wiki 说她和所罗门下棋从没赢过。所罗门只说过“继续努力，总有一天你会赢我”，没有明说是下棋。"
+ ],
+ "open_questions": [
+  "马克西米利安为什么派她来，官方没说。她只让口袋去问自己父亲。",
+  "她本人想许什么愿，没有台词明说。",
+  "给盖斯特夫人造结界只出现在视觉小说的一条分支。游戏里莫克双雄夸夫人手臂上现有结界的工匠时，夫人用的是“他”，说明那一道不是麦金妮做的。",
+  "害死鼠王子民的杀鼠剂是谁研发的没有交代，丹尼只说不是自己。",
+  "卡厉可说“今天”不用担心，是否已有人出钱买麦金妮的命，没有定论。",
+  "门侍、孤猎、诛邪者、蝰邪四人和她的对话，官方只收录了对方的话，她的那几句缺失。"
+ ]
+}

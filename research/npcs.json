@@ -1,0 +1,2076 @@
+{
+ "npc:shelly": {
+  "identity_zh": "造出比波普的废品场看守",
+  "status": "alive",
+  "status_zh": "活着，病得很重",
+  "bio": [
+   {
+    "zh": "她在废品场当看守，丈夫已经过世。她亲手造了比波普，把他当成自己没能有的孩子，白天一起干活，晚上一起听爵士。",
+    "ev": [
+     "L:bebop::Forged by the hands of a widowed junk yard attendant",
+     "L:bebop::he was the son she couldn't have",
+     "L:bebop::listen to jazz at night"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "后来她得了重病，如今已经退休。比波普瞒着她晚上出去挣药钱，那些活动她知道了不会同意。",
+    "ev": [
+     "L:bebop::Bebop's creator has fallen ill",
+     "L:bebop::while Miss Shelly wouldn't approve of the activities",
+     "C:bebop|forge|01#04"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "比波普来参加仪式就是为了救她。隐王的使者说，现代医学救不了她，隐王可以。",
+    "ev": [
+     "V:bebop_select_02_hero_3d",
+     "V:patron_male_ally_bebop_start_05_announcer"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "未上线的视觉小说有一条线里，盖斯特夫人劝她接手守誓者来续命。她当面拒绝，说这不是奇迹，是诅咒，她不靠杀人活着。",
+    "ev": [
+     "N:oath::You're not offering me a miracle. You're offering me a curse.",
+     "N:oath::I'm not going to live by becoming a killer"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "比波普为她而战，不少参战者也都惦记着她的病",
+  "quotes": [
+   {
+    "ev": "N:oath::And if you knew anything about me you'd know I traffic in creation, not death.",
+    "zh": "你要是稍微了解我，就该知道我这双手只管造东西，不沾死亡。"
+   },
+   {
+    "ev": "N:oath::That's the problem with making deals with the devil... he always comes to collect.",
+    "zh": "和魔鬼做交易就是这点麻烦……他总会上门讨债。"
+   },
+   {
+    "ev": "N:oath::I'd say it's rude to lock out a visitor.",
+    "zh": "要我说，把客人锁在门外可不礼貌。"
+   }
+  ],
+  "open": [
+   "她得的是什么病，官方没说。",
+   "炽焱说自己不认识她，却特意打听她的身体，原因没有交代。"
+  ]
+ },
+ "npc:johann_jr": {
+  "identity_zh": "盖斯特夫人的孙子，医生",
+  "status": "alive",
+  "status_zh": "活着，在纽约行医",
+  "bio": [
+   {
+    "zh": "他是盖斯特夫人的孙子，管她叫奶奶（Oma），名字随了画家祖父。当医生，奶奶夸他是纽约最好的医生之一。",
+    "ev": [
+     "C:tengu|ghost|01#03",
+     "N:oath::We named him after dad.",
+     "C:frank|ghost|03#03"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "视觉小说里，他接过父亲的笔记和差事，替奶奶看着手臂上锁住守誓者的封印，五年前重新加固过。现在封印越来越弱，他造不出更好的。",
+    "ev": [
+     "N:oath::The notes dad kept on him were meticulous",
+     "N:oath::You reapplied the ward 5 years ago!",
+     "N:oath::the ward is getting weaker",
+     "N:oath::So build a better ward!"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他也是雪莉小姐的医生。视觉小说有一条线里，奶奶想把守誓者转给雪莉，他当场翻脸，还打电话给雪莉提了醒。",
+    "ev": [
+     "C:bebop|ghost|02#01",
+     "N:oath::Because I knew you would never reveal your patients' personal information!",
+     "N:oath::Johann called and told me all about you, Lady Geist."
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他本人没进仪式，奶奶去是为了甩掉守誓者。视觉小说的结局各不相同：一个结局里她拿他献祭，另一个结局里她用自己的命换了他。",
+    "ev": [
+     "V:ghost_ping_pre_game_04_ping_2d",
+     "N:oath::Johann Jr.'s corpse lies in an alleyway.",
+     "N:oath::One life... in exchange for mine, Oathkeeper is banished from this plane!"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "封印靠他维护，奶奶和雪莉都是他的病人",
+  "quotes": [
+   {
+    "ev": "N:oath::Oma, you are a uniquely cruel woman, and Oathkeeper has to respect that on some level.",
+    "zh": "奶奶，你狠得独一份，守誓者多少得服你这一点。"
+   },
+   {
+    "ev": "N:oath::Oathkeeper wasn't named ironically: that thing is like the Patron Saint of Faustian bargains.",
+    "zh": "守誓者这名字可不是反话，那东西简直是浮士德式交易的守护圣人。"
+   },
+   {
+    "ev": "N:oath::You're acting like growing old is a death sentence!",
+    "zh": "你说得好像变老就等于判死刑！"
+   }
+  ],
+  "open": [
+   "盖斯特夫人对青藤说他是孙子，视觉小说也这么写；她对维克多却说“我儿子是医生”。"
+  ]
+ },
+ "npc:oathkeeper": {
+  "identity_zh": "封在手臂里的异域灵体",
+  "status": "alive",
+  "status_zh": "封在盖斯特手臂里",
+  "bio": [
+   {
+    "zh": "它是来自异域的强大灵体。视觉小说里守护神说，很久以前有人用宝书把它召了出来。",
+    "ev": [
+     "L:ghost::A powerful spirit from another plane",
+     "N:oath::Long ago, the Tome was used to conjure Oathkeeper."
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "它和孤猎是老相识，如今还会托盖斯特夫人捎话给他。",
+    "ev": [
+     "C:drifter|ghost|01#05",
+     "C:drifter|ghost|02#01",
+     "C:drifter|ghost|02#03"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "将近五十年前，它找上住在养老院的盖斯特夫人立约：她吸取活人的精气，它还她青春。她签完约就把它锁进了自己的手臂。",
+    "ev": [
+     "L:ghost::he could restore her youth",
+     "L:ghost::after making a pact with Oathkeeper she would bind and ward him",
+     "N:oath::Closer to f... 50."
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "现在封印变弱，它比以往更饿。视觉小说里它放话，脱困之后要她付出代价。",
+    "ev": [
+     "L:ghost::Oathkeeper hungers more than he ever has in the past",
+     "N:oath::And when I am free of this prison, you will answer for it."
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "盖斯特夫人来参加仪式就是为了摆脱它。灰爪和诛邪者要除掉它，孤猎要放它出来。",
+    "ev": [
+     "V:ghost_ping_pre_game_04_ping_2d",
+     "V:orion_kill_ghost_04_hero_3d",
+     "V:priest_kill_ghost_02_hero_3d",
+     "V:drifter_kill_ghost_04_hero_3d"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "盖斯特夫人的青春和债都来自它，好几个人盯着它",
+  "quotes": [
+   {
+    "ev": "N:oath::Life is bought with life... the better the quality, the more time you have.",
+    "zh": "命要用命来买……成色越好，你的时间就越长。"
+   },
+   {
+    "ev": "N:oath::A deal made needs to be honored. It is my nature.",
+    "zh": "说定的交易就得兑现。这是我的天性。"
+   },
+   {
+    "ev": "N:oath::Humanity is so predictable.",
+    "zh": "人类真是太好猜了。"
+   }
+  ],
+  "open": [
+   "视觉小说各条线里它的态度不一样：有时说要找盖斯特算账，有时又说她是自己最喜欢的宿主之一。",
+   "当年是谁用宝书召出它，没有交代。"
+  ]
+ },
+ "npc:johann": {
+  "identity_zh": "盖斯特夫人的亡夫，画家",
+  "status": "dead",
+  "status_zh": "早已去世",
+  "bio": [
+   {
+    "zh": "他是德国画家，作品有《Verloren in der Stille》和《Die Zitadelle》。",
+    "ev": [
+     "V:newscaster_headline_69_newscaster",
+     "C:necro|ghost|01#05",
+     "C:nano|ghost|01#03"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他是盖斯特夫人的丈夫，她的枪就是他送的。两人的孙子沿用了他的名字。",
+    "ev": [
+     "C:necro|ghost|01#02",
+     "C:astro|ghost|01#02",
+     "N:oath::We named him after dad."
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "悖论组织偷走过他的一幅画，盖斯特夫人至今还在讨。",
+    "ev": [
+     "C:ghost|chrono|01#01",
+     "C:ghost|chrono|01#06"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他去世多年，名气还在：现代艺术博物馆要给他办专展，格瑞墓写过关于他的论文，阿紫一心想超过他。",
+    "ev": [
+     "V:newscaster_headline_69_newscaster",
+     "C:necro|ghost|01#03",
+     "V:artist_portrait_ghost_01_ability_3d"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他和仪式没有直接关系。婆婆在仪式里打倒盖斯特夫人时说，约翰会对她很失望，说的应该是他，也可能是同名的孙子。",
+    "ev": [
+     "V:baba_kill_ghost_03_hero_3d"
+    ],
+    "certainty": "implied"
+   }
+  ],
+  "why_zh": "盖斯特夫人至今放不下他，悖论偷画的旧账也因他而起",
+  "quotes": [],
+  "open": [
+   "他怎么去世的，官方没说。",
+   "盖斯特夫人对悖论说“先是我丈夫，现在是我”，指的是偷画还是别的事，没有说清。"
+  ]
+ },
+ "npc:maximilian": {
+  "identity_zh": "菲尔法克斯实业掌门人",
+  "status": "alive",
+  "status_zh": "活着，执掌公司",
+  "bio": [
+   {
+    "zh": "他从父亲沃尔特手里接过菲尔法克斯实业，大约十年后沃尔特去世。",
+    "ev": [
+     "C:baba|deadpack|03#03",
+     "C:baba|deadpack|03#04",
+     "C:baba|deadpack|03#06"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他亲手挑中少年天才麦金妮，她十五岁时就被他带着四处炫耀。他还出钱投过开尔文那次失败的远征。",
+    "ev": [
+     "V:punkgoat_kill_forge_05_hero_3d",
+     "N:oath::you were the brat that Maximilian paraded around incessantly",
+     "N:oath::I was also 15.",
+     "C:deadpack|kelvin|02#01"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "五年前，他的头号继承人口袋在十八岁生日那天中枪。口袋一口咬定是他干的，说那颗子弹就是父亲的生日礼物。",
+    "ev": [
+     "L:synth::the eldest heir to Fairfax Industries",
+     "L:synth::shot and left for dead on their 18th birthday",
+     "V:synth_select_04_hero_3d",
+     "C:vampirebat|synth|01#02"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他自己没进仪式，派了麦金妮来，原因她不肯说。口袋参战是要拦住他，丹尼则把他当信仰。",
+    "ev": [
+     "C:forge|synth|02#06",
+     "C:forge|synth|02#08",
+     "V:synth_select_11_hero_3d",
+     "V:deadpack_desperation_power3_02_ability_3d"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "未上线的视觉小说有一条线里，他和盖斯特夫人签下血契，接手守誓者，还问它准备好改变世界没有。",
+    "ev": [
+     "N:oath::The blood contract has been signed and Oathkeeper is now bound to Fairfax.",
+     "N:oath::Are you ready to change the world?"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "口袋恨他，丹尼崇拜他，麦金妮替他做事，奇能是他旧友",
+  "quotes": [
+   {
+    "ev": "N:oath::my phone doesn't ring unless people want something.",
+    "zh": "我的电话只要一响，准是有人有求于我。"
+   },
+   {
+    "ev": "N:oath::I don't suppose you know where my son is?",
+    "zh": "你该不会知道我儿子在哪吧？"
+   }
+  ],
+  "open": [
+   "口袋说开枪是父亲指使的；背景故事却写口袋不知道是谁要害自己，卡厉可也不肯说雇主是谁。",
+   "视觉小说里他说自己也以为孩子早死了，和口袋的指控对不上。"
+  ]
+ },
+ "npc:hank": {
+  "identity_zh": "耶洗别台球厅老板",
+  "status": "alive",
+  "status_zh": "活着，店快保不住了",
+  "bio": [
+   {
+    "zh": "他是耶洗别台球厅的老板，救过炽焱的命。如今炽焱在他店里干活，两人是过命的朋友。",
+    "ev": [
+     "C:frank|inferno|02#04",
+     "N:oath::Fern and I are trying our best to save the place",
+     "C:werewolf|inferno|01#02"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "酒吧收入不如从前，咒术与炼金局又找上门，视觉小说里限他两周整改，否则关店。",
+    "ev": [
+     "C:ghost|inferno|02#02",
+     "N:infernus::You have two weeks to fix this.",
+     "N:oath::Alchemy Bureau wants to shut us down."
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "炽焱来参加仪式就是为了保住他的店，而且没告诉他，怕他替自己担心。",
+    "ev": [
+     "C:frank|inferno|02#02",
+     "V:inferno_ping_pre_game_06_ping_2d",
+     "C:unicorn|inferno|03#04"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "未上线的视觉小说有一条线里，盖斯特夫人趁他急着保店，开口向他推销守誓者。他接没接，没有演出来。",
+    "ev": [
+     "N:oath::If it meant saving my bar, I'd make a deal with the devil himself.",
+     "N:oath::do I have the deal for you"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "炽焱为保住他的店参战，盖斯特夫人也是他店里的熟客",
+  "quotes": [
+   {
+    "ev": "N:oath::If it meant saving my bar, I'd make a deal with the devil himself.",
+    "zh": "只要能保住我的店，跟魔鬼本人做交易我都干。"
+   },
+   {
+    "ev": "N:infernus::This asshole is trying to shut us down.",
+    "zh": "这混蛋想关了咱们的店。"
+   },
+   {
+    "ev": "N:oath::I dunno if it's too little too late.",
+    "zh": "也不知道现在使劲是不是太晚了。"
+   }
+  ],
+  "open": [
+   "他是什么时候、怎么救了炽焱，没有交代。"
+  ]
+ },
+ "npc:sophia": {
+  "identity_zh": "青藤的妹妹，大学生",
+  "status": "alive",
+  "status_zh": "活着，瞒着家里打工",
+  "bio": [
+   {
+    "zh": "十八年前，年幼的索菲亚和大人被门多萨的人打，刚活过来的石像鬼救了他们。她见它没有名字，就叫它青藤，一家人把它领回了家。",
+    "ev": [
+     "L:tengu::a big human and a small human were being hurt",
+     "L:tengu::I'm going to call you Ivy",
+     "L:tengu::18 years have passed"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "她和青藤以姐妹相称，教过青藤生气时深吸一口气数到四。",
+    "ev": [
+     "C:dynamo|tengu|02#01",
+     "C:astro|tengu|01#03"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "她现在上大学，是奇能的好学生。最近总在课上睡着，说是打工太累。",
+    "ev": [
+     "N:ivy::now that Sophie's going to fancy college",
+     "C:dynamo|tengu|02#03"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "她瞒着青藤在灵魅手下打工。视觉小说里说她是帮忙管账，灵魅出钱供她读书。",
+    "ev": [
+     "C:viper|tengu|03#05",
+     "N:ivy::she's just helping with my books",
+     "N:ivy::financing a smart girl's dreams of higher education"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "她没进仪式。隐王的使者对青藤说，索菲亚的处境比她自己知道的更危险，赢了才能保住她。",
+    "ev": [
+     "V:patron_male_ally_tengu_start_03_announcer"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "青藤的名字是她起的，她又把青藤、奇能和灵魅连在一起",
+  "quotes": [
+   {
+    "ev": "L:tengu::I'm going to call you Ivy.",
+    "zh": "我就叫你青藤吧。"
+   }
+  ],
+  "open": [
+   "使者说她有危险，是什么危险没有说。",
+   "她的学费说法不一：视觉小说里她对青藤说有奖学金，灵魅说是自己出的钱。"
+  ]
+ },
+ "npc:carlos": {
+  "identity_zh": "阿若悠家家长，竞选市长",
+  "status": "alive",
+  "status_zh": "活着，正在竞选",
+  "bio": [
+   {
+    "zh": "阿若悠一家收留了刚活过来的青藤，从此当她是自家人。他从没跟她要过房租。",
+    "ev": [
+     "C:tengu|ghost|03#03",
+     "L:tengu::The family were called The Arroyo's.",
+     "N:ivy::Carlos would never ask me to pay rent"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他教一年级，爱说些打气的话，青藤张口就能引用。",
+    "ev": [
+     "C:tengu|hornet|02#02",
+     "C:tengu|hornet|02#04",
+     "V:tengu_upgrade_power2_07_hero_3d"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他正在竞选纽约市长。青藤替他拉票，还找盖斯特夫人募捐，向门侍打听能不能在酒店办筹款会。",
+    "ev": [
+     "N:ivy::learning why Carlos Arroyo should be New York's next mayor?",
+     "C:tengu|ghost|03#01",
+     "C:doorman|tengu|02#03"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他没进仪式，青藤知道他会替自己担心。两边的使者都拿阿若悠一家的将来劝她出力。",
+    "ev": [
+     "V:tengu_ping_pre_game_03_ping_2d",
+     "V:patron_female_ally_tengu_start_03_announcer",
+     "V:patron_male_ally_tengu_start_01_announcer"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "青藤拿他当做人的榜样，他的竞选也牵动东哈勒姆",
+  "quotes": [],
+  "open": [
+   "比利说他利用青藤抬高东哈勒姆的房价，现在又靠她选市长；青藤说没有这回事。",
+   "门侍说五年内阿若悠家会有一个人死，没说是谁。"
+  ]
+ },
+ "npc:mendoza": {
+  "identity_zh": "门多萨集团的头目",
+  "status": "alive",
+  "status_zh": "被赶出老地盘，还活着",
+  "bio": [
+   {
+    "zh": "他的集团盘踞东哈勒姆，欺压居民，动手打过阿若悠一家，Romero 夫妇就死在他的打手手里。",
+    "ev": [
+     "L:tengu::the people attacking them were called \"The Mendoza Syndicate\"",
+     "C:necro|tengu|03#04"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "炽焱很久以前替他干活，后来脱身，蝰邪接了班。蝰邪替他杀人，光定罪的就有十三起。",
+    "ev": [
+     "C:lash|inferno|02#02",
+     "V:inferno_kill_viper_03_hero_3d",
+     "C:viper|tengu|02#03",
+     "C:viper|tengu|02#06"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他放话说劳什有一场会故意输，灵魅信了去下注，结果赔了一大笔。劳什说他恨自己只比恨青藤少一点。",
+    "ev": [
+     "C:lash|wraith|01#01",
+     "C:lash|wraith|01#03",
+     "C:tengu|lash|01#03"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "青藤花了十八年拆掉他的集团，把他赶出东哈勒姆，但没有杀他。",
+    "ev": [
+     "L:tengu::she made it her mission to dismantle the Mendoza Syndicate",
+     "C:tengu|krill|01#01",
+     "C:ratking|tengu|03#03"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他没进仪式。隐王的使者拿他吓唬青藤，说他早晚会冲着阿若悠一家来报复。",
+    "ev": [
+     "V:patron_male_ally_tengu_start_04_announcer"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "青藤、炽焱、蝰邪、劳什、灵魅都和他有旧账",
+  "quotes": [],
+  "open": [
+   "蝰邪对青藤说自己不替他干了，打倒灵魅时又喊“门多萨向你问好”。",
+   "青藤说集团已经没了；鼠王说没有，新闻也在问它是不是真的消失了。"
+  ]
+ },
+ "npc:troubadour": {
+  "identity_zh": "化鸦逃走的连环杀手",
+  "status": "alive",
+  "status_zh": "在逃，应该往纽约去了",
+  "bio": [
+   {
+    "zh": "他是四处游荡的民谣歌手，在伊利诺伊中部连续杀人，马库姆也遭了殃。死者的胸腔被扯开，内脏像被鸟啄过。",
+    "ev": [
+     "L:astro::a travelling folk musician that the media dubbed \"The Troubadour\"",
+     "L:astro::the bodies were found with their ribcages ripped open",
+     "C:drifter|astro|01#05"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "半年前哈雷黛追到他面前，他炸成一群乌鸦飞走了。",
+    "ev": [
+     "L:astro::exploded into a murder of crows and flew away",
+     "L:astro::That was 6 months ago"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "后来有人看见一群乌鸦飞过，新闻猜他要去纽约。OSIC 要管这个案子，西尔芙要拿他的悬赏。",
+    "ev": [
+     "V:newscaster_headline_45_newscaster",
+     "V:haze_kill_astro_04_hero_3d",
+     "V:werewolf_kill_astro_02_hero_3d"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他没有在仪式里露面。哈雷黛是追着他来的，隐王的使者许诺让他得到报应。",
+    "ev": [
+     "V:astro_select_08_hero_3d",
+     "V:patron_male_ally_astro_start_02_announcer"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "哈雷黛为杀他来到纽约，OSIC 和西尔芙也在追他",
+  "quotes": [],
+  "open": [
+   "哈雷黛死去的姐妹是不是他杀的，台词只有很间接的暗示。",
+   "他是人还是怪物没有说清：背景写他是民谣歌手，卡厉可提到他时用的是“它”。"
+  ]
+ },
+ "npc:murphy": {
+  "identity_zh": "纽约警局警监",
+  "status": "alive",
+  "status_zh": "活着，被大和拿命要挟",
+  "bio": [
+   {
+    "zh": "哈雷黛警告灵魅自己关掉赌场，不然墨菲会来关。视觉小说里他是纽约警局的警监，已婚，是哈雷黛的朋友。",
+    "ev": [
+     "C:astro|wraith|03#07",
+     "N:holliday::I'm here to speak with Captain Murphy",
+     "N:holliday::He's married.",
+     "N:holliday::Connect With Your Cop Friend"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他常跟哈雷黛提起一个“羊头小子”，也就是比利。比利认定他针对自己，哈雷黛说没有。",
+    "ev": [
+     "C:punkgoat|astro|02#01",
+     "C:punkgoat|astro|02#02",
+     "C:punkgoat|astro|02#03"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "未上线的视觉小说有一条线里，哈雷黛来找他谈游吟杀手，马洛走进来，当面把案子接管了。",
+    "ev": [
+     "N:holliday::You've done fine work, Captain, but I'd think your friend from Macomb would agree that you're out of your element."
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他没进仪式，却成了筹码：大和对哈雷黛说，把你的事做好，他就能活命。",
+    "ev": [
+     "C:yamato|astro|02#02",
+     "C:yamato|astro|02#03"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "大和拿他的命逼哈雷黛配合，警局这条线也系在他身上",
+  "quotes": [],
+  "open": [
+   "他为什么老提比利，没有说。",
+   "他和哈雷黛是怎么认识的，官方原文没有交代。"
+  ]
+ },
+ "npc:marlowe": {
+  "identity_zh": "OSIC 探员，岚梦上线",
+  "status": "alive",
+  "status_zh": "活着，仍在 OSIC",
+  "bio": [
+   {
+    "zh": "他是 OSIC 探员，岚梦的上线。婆婆说岚梦是他教出来的，还问他退休了没有。",
+    "ev": [
+     "N:holliday::Agent Marlowe, OSIC.",
+     "C:bookworm|haze|02#02",
+     "V:baba_ally_haze_big_ult_02_hero_3d",
+     "C:baba|haze|03#01"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他和诛邪者是朋友，跟岚梦讲过诛邪者的旧事。婆婆也认识他，叫他老妖怪，来历不肯说。",
+    "ev": [
+     "C:priest|haze|01#01",
+     "C:priest|haze|01#03",
+     "C:baba|haze|03#03",
+     "C:baba|haze|03#05"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他想招揽奇能，托岚梦带话说邀请还算数，奇能回绝了。岚梦还说他很看重所罗门。",
+    "ev": [
+     "C:dynamo|haze|01#01",
+     "C:dynamo|haze|01#04",
+     "V:haze_kill_chessmaster_04_hero_3d"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "未上线的视觉小说有一条线里，他去警局接管游吟杀手的案子，要哈雷黛选：帮忙，还是让路。",
+    "ev": [
+     "N:holliday::Indeed it is, sheriff. That's why we're here.",
+     "N:holliday::I need to know if you're going to help me or if you're going to get out of my way."
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他没有在仪式里露面。岚梦在仪式里打倒阿波罗和门侍，都先想到得告诉他。",
+    "ev": [
+     "V:haze_kill_fencer_02_hero_3d",
+     "V:haze_kill_doorman_01_hero_3d"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "岚梦背后的人，和诛邪者、婆婆、奇能都有来往",
+  "quotes": [
+   {
+    "ev": "N:holliday::I need to know if you're going to help me or if you're going to get out of my way.",
+    "zh": "我得知道，你是来帮我的，还是给我让路的。"
+   },
+   {
+    "ev": "N:holliday::You've done fine work, Captain, but I'd think your friend from Macomb would agree that you're out of your element.",
+    "zh": "警监，你干得不错。不过我想，你这位马库姆来的朋友也会同意，这事超出你的本事了。"
+   }
+  ],
+  "open": [
+   "他和婆婆是怎么认识的，两边都不肯说。"
+  ]
+ },
+ "npc:lich": {
+  "identity_zh": "格瑞墓的死灵术导师",
+  "status": "undead",
+  "status_zh": "只剩一只手，还能传声",
+  "bio": [
+   {
+    "zh": "她的断手被封在铅盒里，埋在范科特兰公园。她花了多年找一个能传授本事的学生。",
+    "ev": [
+     "L:necro::guided her to a lead-lined box buried in Van Cortlandt Park",
+     "L:necro::It had spent years looking to find a student she could pass her knowledge to"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "她用声音引格瑞墓挖出断手，收她当学生，教她死灵术。格瑞墓管她叫最好的朋友。",
+    "ev": [
+     "L:necro::unearth a severed lich hand",
+     "V:necro_upgrade_power1_07_hero_3d",
+     "V:necro_upgrade_power4_01_hero_3d"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "灰爪、诛邪者和劳什都说她在利用格瑞墓，所罗门说绝不能让她回来。格瑞墓一概不听。",
+    "ev": [
+     "V:orion_kill_necro_02_hero_3d",
+     "C:necro|priest|03#01",
+     "V:lash_kill_necro_04_hero_3d",
+     "V:chessmaster_kill_necro_05_hero_3d",
+     "C:necro|priest|03#02"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "格瑞墓带着她的手来参加仪式，说这会让导师高兴。她还要亚伯兰的宝书，格瑞墓替她去抢。",
+    "ev": [
+     "V:necro_select_04_hero_3d",
+     "V:necro_kill_atlas_03_hero_3d",
+     "V:necro_kill_atlas_02_hero_3d"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "格瑞墓的本事是她教的，她又盯上了亚伯兰的宝书",
+  "quotes": [],
+  "open": [
+   "格瑞墓说她是朋友，旁人都说她在利用人；她自己想要什么没有露底。",
+   "她认识灰爪，还提醒格瑞墓当心他，两人以前有什么过节没有说。"
+  ]
+ },
+ "npc:bryce": {
+  "identity_zh": "佩吉失踪的弟弟",
+  "status": "missing",
+  "status_zh": "离家多年，下落不明",
+  "bio": [
+   {
+    "zh": "他是佩吉的弟弟，十几岁时很叛逆，嫌家里太肉麻，更恨父母不许他碰危险的魔法。",
+    "ev": [
+     "L:bookworm::her little brother Bryce did not",
+     "L:bookworm::refusal to let him dabble in magics that they deemed too dangerous"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他干了一件事，被赶出家门。佩吉从图书馆回来时弟弟已经不在，父母在哭，也一直不肯说原因。",
+    "ev": [
+     "L:bookworm::what Bryce did to get kicked out of the house",
+     "L:bookworm::she came home from the library to find her brother gone and her parents crying",
+     "L:bookworm::her parents have remained silent about what happened with Bryce"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他和蝰邪一起混过，还跟她抱怨姐姐绷得太紧。",
+    "ev": [
+     "V:viper_kill_bookworm_02_hero_3d",
+     "V:viper_kill_bookworm_03_hero_3d"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "柒不等佩吉开口就报出他的名字，诛邪者说他已经没救了。台词暗示这两人都知道他后来怎么了。",
+    "ev": [
+     "C:bookworm|gigawatt|02#06",
+     "V:priest_kill_bookworm_03_hero_3d"
+    ],
+    "certainty": "implied"
+   },
+   {
+    "zh": "佩吉来参加仪式就是要找到他、救他，只怕自己来晚了。",
+    "ev": [
+     "V:bookworm_select_03_hero_3d",
+     "V:patron_female_ally_bookworm_start_02_announcer"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "佩吉为他参战，柒、蝰邪、诛邪者都知道他的事",
+  "quotes": [],
+  "open": [
+   "他到底做了什么被赶走，没有明说。佩吉说格瑞墓让她想起他，书店死灵术书少也“说来话长”，像是和死灵术有关。",
+   "柒为什么认得他，只说仪式之后再谈。"
+  ]
+ },
+ "npc:hathorne": {
+  "identity_zh": "霍桑法官和他的同名后人",
+  "status": "alive",
+  "status_zh": "法官已死，后人还活着",
+  "bio": [
+   {
+    "zh": "几百年前的塞勒姆审巫案里，法官约翰·霍桑把无辜的女人送上刑场，薇妲就是其中之一，那时她还是孩子。",
+    "ev": [
+     "L:hornet::A victim of John Hathorne during the Salem Witch Trials",
+     "C:punkgoat|hornet|01#03",
+     "V:hornet_select_06_hero_3d"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "法官的后代建立了人类之友，背景故事把它叫作新的宗教审判庭。",
+    "ev": [
+     "L:hornet::a neo inquisition formed by Hathorne's descendants"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "现在这位约翰·霍桑和法官同名，应该是他的后人，也是人类之友的头面人物，以争议演说出名，上过报纸专访。",
+    "ev": [
+     "V:newscaster_headline_36_newscaster",
+     "V:newscaster_headline_54_newscaster",
+     "C:haze|hornet|03#05"
+    ],
+    "certainty": "implied"
+   },
+   {
+    "zh": "薇妲开枪打死了他的兄弟，当时那人大白天在快艇上喝酒。他自己也躲过一次行刺，接下来要到哥伦比亚演讲。",
+    "ev": [
+     "C:astro|hornet|01#02",
+     "V:newscaster_headline_54_newscaster",
+     "C:dynamo|hornet|03#03"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他没进仪式，却是薇妲和灰爪点名要杀的人。两边的使者都拿霍桑一族的下场来劝薇妲。",
+    "ev": [
+     "V:hornet_ping_pre_game_06_ping_2d",
+     "V:orion_select_02_hero_3d",
+     "V:patron_female_ally_hornet_start_02_announcer",
+     "V:patron_male_ally_hornet_start_02_announcer"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "薇妲和灰爪都要他的命，人类之友也绕着他转",
+  "quotes": [],
+  "open": [
+   "灰爪把一家人的死算在他头上，官方没说凶手是不是他。",
+   "那次行刺是谁干的，新闻没有说。"
+  ]
+ },
+ "npc:talon_family": {
+  "identity_zh": "灰爪的妻儿和孙辈",
+  "status": "dead",
+  "status_zh": "儿子一家遇难，妻子应在世",
+  "bio": [
+   {
+    "zh": "灰爪猎了近四十年怪物，很少陪妻儿。儿子成家后，他退休回来补上时间，每周三给全家做晚饭。",
+    "ev": [
+     "L:orion::he never spent much time with his wife and kid",
+     "L:orion::He cooked dinner for the whole family every Wednesday"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "后来儿子家起火，儿子、儿媳和孙辈都死了，官方说是意外。",
+    "ev": [
+     "L:orion::the fire consumed his son's house",
+     "C:astro|orion|03#02"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "儿媳是动动念头就能灭火的伊克斯亚人，灰爪断定他们在起火前就已经死了。",
+    "ev": [
+     "L:orion::His son's wife was an Ixian who could snuff out flame with a thought",
+     "L:orion::they had to be dead long before there was a fire"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "儿子应该叫 Nathan，岚梦为他向灰爪致哀，还寄过卡片。灰爪的妻子应该还在世。",
+    "ev": [
+     "C:haze|orion|01#03",
+     "V:haze_kill_orion_05_hero_3d",
+     "C:doorman|orion|01#03",
+     "C:dynamo|orion|03#04"
+    ],
+    "certainty": "implied"
+   },
+   {
+    "zh": "灰爪为他们重新拿起弓，来仪式要的就是报仇。源祖的使者许诺让霍桑的门徒偿罪。",
+    "ev": [
+     "L:orion::Grey Talon has picked up his bow once more",
+     "C:astro|orion|01#01",
+     "V:patron_female_ally_orion_start_04_announcer"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "他们的死让灰爪重新出山，他把账算到霍桑头上",
+  "quotes": [],
+  "open": [
+   "凶手是谁没有定论：灰爪点名找霍桑，也当面问过孤猎是不是他干的。"
+  ]
+ },
+ "npc:marla": {
+  "identity_zh": "奇能的妻子",
+  "status": "alive",
+  "status_zh": "活着，等丈夫回家",
+  "bio": [
+   {
+    "zh": "她和奇能结婚快满三十一年。她爱看书，会跟奇能一起打桥牌、看悖论的展览。",
+    "ev": [
+     "C:dynamo|kelvin|03#02",
+     "C:dynamo|kelvin|03#04",
+     "C:dynamo|krill|03#05",
+     "C:dynamo|wraith|02#02",
+     "C:dynamo|chrono|02#03"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "丈夫没了肉身，她照样给他缝外套。他吃不了东西，结婚纪念日她还是给他烤了青柠派。",
+    "ev": [
+     "V:dynamo_melee_kill_03_hero_3d",
+     "C:viper|dynamo|03#02",
+     "C:viper|dynamo|03#04"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "奇能来参加仪式是想拿回身体，让她有个摸得到心跳的丈夫。他说赢了先抱住她三个月不撒手。",
+    "ev": [
+     "C:unicorn|dynamo|02#04",
+     "C:dynamo|lash|03#02"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "她本人没进仪式，也不清楚奇能在干多危险的事。孤猎拿她的命威胁奇能，卡厉可也叫得出她的名字，却说她很安全。",
+    "ev": [
+     "V:dynamo_close_call_04_hero_3d",
+     "C:drifter|dynamo|01#07",
+     "C:nano|dynamo|02#01",
+     "C:nano|dynamo|02#05"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "奇能参加仪式就是为了她，孤猎也拿她当把柄",
+  "quotes": [],
+  "open": [
+   "卡厉可怎么知道她的名字，又凭什么说她安全，没有解释。",
+   "她嫁给奇能时他还有没有肉身，没有交代。"
+  ]
+ },
+ "npc:dion": {
+  "identity_zh": "镇尼大使，蜃景的雇主",
+  "status": "alive",
+  "status_zh": "活着，住在瓶子里",
+  "bio": [
+   {
+    "zh": "她是镇尼派来的大使。镇尼现身超过四十八分钟就得回容器里休息，她平时待在蜃景随身带着的瓶子里。",
+    "ev": [
+     "L:mirage::Employed by Djinn ambassador Nashala Dion",
+     "L:mirage::longer than 48 minutes without resting within a vessel",
+     "C:krill|mirage|01#01"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "她来纽约谈判，想从美国政府手里买下怀俄明的一部分，给族人建国。",
+    "ev": [
+     "V:newscaster_headline_51_newscaster",
+     "L:mirage::negotiate with the US government for a sale of part of Wyoming"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "蜃景给她做了几年保镖，说她完全信任自己。他也抱怨过她有时冲动短视，比如要他信任柒。",
+    "ev": [
+     "C:atlas|mirage|03#02",
+     "C:drifter|mirage|01#04",
+     "C:gigawatt|mirage|03#02",
+     "C:gigawatt|mirage|03#04"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "她提醒过蜃景当心孤猎。蜃景不愿看她和第七月扯上关系，阿波罗则替父亲向她问好。",
+    "ev": [
+     "C:drifter|mirage|02#01",
+     "C:yamato|mirage|02#02",
+     "C:fencer|mirage|01#04"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "蜃景把她带在身边参加仪式，说这样比留在酒店安全。源祖的使者说她身处险境，只有源祖救得了她。",
+    "ev": [
+     "C:bebop|mirage|01#04",
+     "V:patron_female_ally_mirage_start_05_announcer"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "蜃景为她而战，镇尼能不能建国也看她",
+  "quotes": [],
+  "open": [
+   "她为什么要蜃景信任柒，没有说。",
+   "使者说她身处险境，是谁要害她没有说。"
+  ]
+ },
+ "npc:adversary": {
+  "identity_zh": "深海里的捕食者",
+  "status": "alive",
+  "status_zh": "还在深海里猎杀",
+  "bio": [
+   {
+    "zh": "百慕大海底有一座星际大门，从里面出来的东西大多无害。如今却有个黑暗的捕食者在海里四处猎杀，大家只知道它叫恶魔。",
+    "ev": [
+     "L:viscous::it was a shadowline nexus deep underneath the Atlantic Ocean",
+     "L:viscous::something dark and predatory known only as The Adversary"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "它在屠杀深海秘境的居民，居民都吓坏了。",
+    "ev": [
+     "C:atlas|viscous|03#05",
+     "L:viscous::ocean denizens are scared to death"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "魔液说它早晚会吃腻深海，跑上陆地来。所罗门也说它威胁的是所有人。",
+    "ev": [
+     "C:dynamo|viscous|03#02",
+     "C:chessmaster|viscous|02#01"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "魔液上岸参加仪式，就是要召唤守护神除掉它。隐王的使者许诺和魔液一起杀了它。",
+    "ev": [
+     "V:viscous_ping_pre_game_06_ping_2d",
+     "V:patron_male_ally_viscous_start_03_announcer"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "岚梦想在仪式后听魔液讲它的事，说同类也许不止一个，OSIC 得有准备。",
+    "ev": [
+     "C:haze|viscous|01#01",
+     "C:haze|viscous|01#03"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "魔液上岸参战全是为了除掉它，所罗门也因此帮忙",
+  "quotes": [],
+  "open": [
+   "它是谁、为什么要屠杀深海居民，没有人知道。",
+   "比利说没亲眼见到就不信有它；魔液、所罗门和婆婆都当它是真的。"
+  ]
+ },
+ "npc:yamato_bro": {
+  "identity_zh": "香织的哥哥，真正的大和",
+  "status": "dead",
+  "status_zh": "为救妹妹而死",
+  "bio": [
+   {
+    "zh": "他和妹妹香织生在日本犯罪组织的头目家里。父亲死后，兄妹俩平起平坐，一起执掌第七月。",
+    "ev": [
+     "L:yamato::犯罪組織のボスの家に生まれた",
+     "L:yamato::かれらは対等の立場で組織を率いて"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "两人商量好由他去美国开拓，香织留在日本管事。一些手下不服香织，发动了叛乱。",
+    "ev": [
+     "L:yamato::大和がアメリカに渡って",
+     "L:yamato::指揮をとるという計画を快く思わない部下たちがいたことだった"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他为保护香织丢了性命，香织带着几个忠心手下逃到美国。",
+    "ev": [
+     "L:yamato::守るために命を落とし",
+     "V:doorman_power4_on_yamato_ability_3d"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "接头人错把香织叫成大和，她就用下这个名字，要替他把梦做完。",
+    "ev": [
+     "L:yamato::その名を名乗り",
+     "V:patron_male_ally_yamato_start_05_announcer"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他死在仪式之前，香织是带着他的名字来参战的，危急时还会求哥哥保佑。",
+    "ev": [
+     "V:patron_female_ally_yamato_start_01_announcer",
+     "V:yamato_ping_use_ability4_08_ping_2d"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "大和的名字和目标都是从他那里接过来的",
+  "quotes": [],
+  "open": [
+   "雷姆迷迷糊糊地对大和说“我也喜欢你哥哥”，他是在哪见到的没有说。"
+  ]
+ },
+ "npc:lenny": {
+  "identity_zh": "欠下赌债的杂耍艺人",
+  "status": "alive",
+  "status_zh": "活着，卖掉了部分灵魂",
+  "bio": [
+   {
+    "zh": "他外号木头人，在康尼岛杂耍班干活，会扔飞刀。赛凌把他当成自己挑的家人。",
+    "ev": [
+     "L:unicorn::Blockhead Lenny.",
+     "V:unicorn_ally_haze_interrupt_with_finesse_02_hero_3d",
+     "L:unicorn::These were her people."
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他在熊坑吃过劳什的亏，具体怎么回事没有说。蝰邪还欠着他的钱。",
+    "ev": [
+     "V:unicorn_kill_lash_02_hero_3d",
+     "C:unicorn|viper|02#03"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他打欠条赌钱，还不上，卖掉一部分灵魂填窟窿。亚伯兰说他当初就不该借，灵魅说自己事先劝过。",
+    "ev": [
+     "C:unicorn|atlas|01#03",
+     "L:unicorn::sold part of their soul in order to cover a gambling debt",
+     "V:doorman_power4_on_unicorn_ability_3d",
+     "C:unicorn|wraith|01#01"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "赛凌不惜暴露自己的力量来参加仪式，就为赎回他的灵魂。门侍说救得了这回，下回他还会卖。",
+    "ev": [
+     "L:unicorn::Is revealing her power to The Patrons a risk? Yes.",
+     "V:unicorn_use_power4_22_ult_3d",
+     "V:doorman_power4_on_unicorn_ability_3d"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "赛凌为他的灵魂参战，灵魅、劳什、蝰邪也都和他有账",
+  "quotes": [],
+  "open": [
+   "灵魂卖给了谁，没有交代。只知道灵魅拿到了钱。"
+  ]
+ },
+ "npc:coney_family": {
+  "identity_zh": "赛凌在杂耍班的家人",
+  "status": "alive",
+  "status_zh": "在康尼岛杂耍班干活",
+  "bio": [
+   {
+    "zh": "美人鱼珂露芭、鸡翅侠、铁德都在康尼岛杂耍班干活。赛凌藏身在那里，和他们处成了自己挑的家人。",
+    "ev": [
+     "L:unicorn::Keruba the Mermaid.",
+     "L:unicorn::Chickenwing.",
+     "L:unicorn::Ted.",
+     "L:unicorn::the found family she's made at work"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "同班的莱尼卖掉部分灵魂还赌债，消息应该是铁德告诉所罗门的。灵魅也认识铁德，托赛凌带声好。",
+    "ev": [
+     "C:chessmaster|unicorn|01#03",
+     "C:unicorn|wraith|03#01",
+     "C:unicorn|wraith|03#05"
+    ],
+    "certainty": "implied"
+   },
+   {
+    "zh": "他们没进仪式。铁德觉得赛凌来参战很傻，源祖的使者则拿这家人劝她别退缩。",
+    "ev": [
+     "C:unicorn|wraith|03#02",
+     "V:patron_female_ally_unicorn_start_05_announcer"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "他们是赛凌每天起床的理由，也是她参战的理由",
+  "quotes": [],
+  "open": [
+   "珂露芭和鸡翅侠只有名号，他们的来历和本事都没说。"
+  ]
+ },
+ "npc:mikhail": {
+  "identity_zh": "阿波罗之父，北伊克斯亚掌权者",
+  "status": "alive",
+  "status_zh": "活着，在北伊克斯亚",
+  "bio": [
+   {
+    "zh": "他在北伊克斯亚手握大权，阿波罗说相当于总督加将军。格瑞墓管这叫军阀，阿波罗说算是吧。",
+    "ev": [
+     "C:fencer|atlas|01#01",
+     "C:fencer|necro|03#02",
+     "C:fencer|necro|03#04"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他教儿子忠诚就是一切，取胜先要打碎敌人的希望，还把家传的剑交给了他。",
+    "ev": [
+     "C:fencer|nano|02#03",
+     "V:fencer_upgrade_power3_05_hero_3d",
+     "V:fencer_select_11_hero_3d"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "家乡政治暴力频发，他为了安全把阿波罗送到纽约上学。阿波罗在等他召自己回家。",
+    "ev": [
+     "L:fencer::North Ixia is no stranger to brutal political violence",
+     "C:fencer|kelvin|03#04",
+     "L:fencer::his father will call on him to come home"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他没进仪式，阿波罗也说自己不是替他来的。两边的使者都说他对儿子期望很高，阿波罗会超过他。",
+    "ev": [
+     "C:fencer|kelvin|03#02",
+     "V:patron_female_ally_fencer_start_01_announcer",
+     "V:patron_male_ally_fencer_start_01_announcer",
+     "V:patron_female_ally_fencer_start_05_announcer"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "阿波罗以他为荣，灵魅、悖论、卡厉可都想搭上他",
+  "quotes": [],
+  "open": [
+   "阿波罗说自家是王室，又说父亲算是军阀，他到底是什么头衔没有说清。",
+   "亚伯兰听过他的名字，还骂阿波罗是小暴君，对他哪里不满没有说。"
+  ]
+ },
+ "npc:pardoner": {
+  "identity_zh": "纽约血族的子爵",
+  "status": "alive",
+  "status_zh": "在位，有人想取代他",
+  "bio": [
+   {
+    "zh": "他全名西蒙·帕多纳，是纽约的子爵，管着纽约男爵领的血族。",
+    "ev": [
+     "V:shiv_kill_vampirebat_02_hero_3d",
+     "C:vampirebat|orion|01#01",
+     "C:vampirebat|orion|01#03"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他对孤猎下了一道叫猎杀令的令，应该是要族人对付孤猎。孤猎不当回事，张口就叫他西蒙。",
+    "ev": [
+     "C:drifter|vampirebat|01#01",
+     "C:drifter|vampirebat|02#03",
+     "C:drifter|vampirebat|02#04",
+     "V:baba_kill_drifter_03_hero_3d"
+    ],
+    "certainty": "implied"
+   },
+   {
+    "zh": "刚变成血族的米娜平时讨好他，心里盘算着取代他。灰爪劝她别动他，希弗说她疯了。",
+    "ev": [
+     "V:vampirebat_unselect_07_hero_3d",
+     "C:fencer|vampirebat|03#02",
+     "C:vampirebat|orion|01#01",
+     "V:shiv_kill_vampirebat_02_hero_3d"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他没有在仪式里露面，可他的位子是奖品之一：两边的使者都许诺帮米娜当上子爵。",
+    "ev": [
+     "V:patron_female_ally_vampirebat_start_02_announcer",
+     "V:patron_male_ally_vampirebat_start_02_announcer"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "米娜参战要抢他的位子，他又下令对付孤猎",
+  "quotes": [],
+  "open": [
+   "孤猎说他和子爵之间有段好笑的往事，一直没讲。",
+   "猎杀令具体要族人做什么，官方没有解释。"
+  ]
+ },
+ "npc:mira": {
+  "identity_zh": "让希弗付代价的人",
+  "status": "alive",
+  "status_zh": "活着",
+  "bio": [
+   {
+    "zh": "卡厉可问是谁让希弗付了“代价”，希弗说是米拉。照这话看，她应该也是拜克斯特协会的人。",
+    "ev": [
+     "C:nano|shiv|02#01",
+     "C:nano|shiv|02#02"
+    ],
+    "certainty": "implied"
+   },
+   {
+    "zh": "卡厉可说她糟透了，可能快要出意外。希弗承认她不讨喜，但放话谁敢动她，他就杀谁。",
+    "ev": [
+     "C:nano|shiv|02#03",
+     "C:nano|shiv|02#04",
+     "C:nano|shiv|02#05",
+     "C:nano|shiv|02#06"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "她没有在仪式里露面。婆婆打倒希弗时问，米拉知道你在干这个吗。",
+    "ev": [
+     "V:baba_kill_shiv_04_hero_3d"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "希弗护着她，卡厉可讨厌她，婆婆也认识她",
+  "quotes": [],
+  "open": [
+   "“代价”是什么，她在协会里管什么，都没有说。",
+   "卡厉可和她有什么过节，没有交代。"
+  ]
+ },
+ "npc:julian": {
+  "identity_zh": "诛邪者的同僚",
+  "status": "alive",
+  "status_zh": "眼下正被附身",
+  "bio": [
+   {
+    "zh": "他是位神父，诛邪者的同僚。几年前奇能在黑堡和他聊过。",
+    "ev": [
+     "C:priest|dynamo|01#01",
+     "C:priest|dynamo|01#02"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "这回奇能顺口问起他，诛邪者说他眼下正被附身，不过你也知道朱利安这人，口气见怪不怪。",
+    "ev": [
+     "C:priest|dynamo|01#03",
+     "C:priest|dynamo|01#04"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他和仪式的关系只有这一段对话：仪式当天被人提起，本人没有来。奇能说希望他能平安收场。",
+    "ev": [
+     "C:priest|dynamo|01#05"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "诛邪者和奇能都认识他，两人靠他搭上了话",
+  "quotes": [],
+  "open": [
+   "他被什么附了身，没有说。",
+   "他自己是不是诛邪者，只有奇能说的“同僚”一词可以参考。"
+  ]
+ },
+ "npc:ettrick": {
+  "identity_zh": "开尔文失踪的老朋友",
+  "status": "missing",
+  "status_zh": "下落不明",
+  "bio": [
+   {
+    "zh": "他是开尔文的老朋友，在开尔文写的故事里常常出现。开尔文说他做事不计后果。",
+    "ev": [
+     "C:baba|kelvin|02#01",
+     "C:ghost|kelvin|03#01",
+     "C:kelvin|synth|03#07"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他在开尔文的筹款会上大闹过一场，盖斯特夫人嫌他没礼貌。门侍说，开尔文因为他野心太大把他推开了。",
+    "ev": [
+     "C:ghost|kelvin|03#01",
+     "C:ghost|kelvin|03#05",
+     "V:doorman_power4_on_kelvin_short_ability_3d"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "开尔文远征归来后找过他，人像消失了一样，开尔文一直放不下。",
+    "ev": [
+     "C:ghost|kelvin|03#04",
+     "C:ghost|kelvin|03#06"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "开尔文在仪式里说，要杀自己的只会是埃特里克。柒偏偏对他说要杀你的只能是我，台词暗示两人可能是同一个人。",
+    "ev": [
+     "V:kelvin_revenge_kill_hero_3d",
+     "C:gigawatt|kelvin|02#03",
+     "V:gigawatt_ally_kelvin_clutch_heal_02_hero_3d",
+     "V:kelvin_kill_gigawatt_02_hero_3d"
+    ],
+    "certainty": "implied"
+   }
+  ],
+  "why_zh": "开尔文放不下的旧友，台词暗示他可能就是柒",
+  "quotes": [],
+  "open": [
+   "他是不是柒，官方没有证实。柒说过“像从前一样”，开尔文觉得柒眼熟；可开尔文也当面问过柒为什么恨自己，像是没认出来。",
+   "他为什么在筹款会上闹场，没有说。"
+  ]
+ },
+ "npc:savannah": {
+  "identity_zh": "无双魔术师里的妻子",
+  "status": "undead",
+  "status_zh": "已死，和丈夫共用一身",
+  "bio": [
+   {
+    "zh": "她和亨利高中相识，都爱舞台魔术，一起编了节目。亨利在舞会上求婚，两人毕业不久就结了婚。",
+    "ev": [
+     "L:magician::When he was in high school he met Savannah",
+     "L:magician::they married soon after graduation"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他们请血法师把两人的灵魂永远绑在一起。",
+    "ev": [
+     "L:magician::cemented their love for one another by having a blood mystic bind their souls for eternity"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "后来台上出了事故，两人双双丧命。亨利说她站错了位置，她说亨利没等信号就动手。",
+    "ev": [
+     "L:magician::When an on-stage accident claimed both their lives",
+     "L:magician::Henry claims Savannah was out of position",
+     "L:magician::Savannah says Henry didn't wait for his cue"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "灵魂绑着，谁也走不了，两人只好争着用同一副身体。她和亨利一起参加仪式，就是要解开这个绑定。",
+    "ev": [
+     "L:magician::neither one of them have been able to move on",
+     "V:patron_male_ally_magician_killing_streak_01_announcer",
+     "L:magician::undoing their eternal union"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "她是无双魔术师的另一半，两人参战只为分开",
+  "quotes": [
+   {
+    "ev": "V:magician_savannah_select_10_hero_3d",
+    "zh": "你可不会想让亨利来管这副身体，他净做烂决定。"
+   },
+   {
+    "ev": "V:magician_savannah_select_05_hero_3d",
+    "zh": "咱们能不能假装喜欢对方六十分钟？"
+   },
+   {
+    "ev": "V:magician_savannah_respawn_04_hero_3d",
+    "zh": "看看，亨利不害你送命的时候是什么样。"
+   }
+  ],
+  "open": [
+   "台上的事故到底怪谁，两人各执一词，官方没说。"
+  ]
+ },
+ "npc:tome": {
+  "identity_zh": "会夺人性命的古书",
+  "status": "object",
+  "status_zh": "在亚伯兰手里",
+  "bio": [
+   {
+    "zh": "它是一本古书，能吸走人的生命。视觉小说里守护神说，很久以前有人用它召出了守誓者。",
+    "ev": [
+     "C:necro|atlas|01#02",
+     "N:oath::A tome! Something ancient. Something powerful.",
+     "N:oath::Long ago, the Tome was used to conjure Oathkeeper."
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "有人把它放在亚伯兰的办公桌上，附了张黑血字条：别让他们拿到。",
+    "ev": [
+     "L:atlas::found The Tome sitting on his desk",
+     "L:atlas::a brief note scrawled in onyx blood"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "从此亚伯兰家里进贼，办公室被翻了三次，车也被炸了。他打架靠这本书，书却老想飞走。",
+    "ev": [
+     "L:atlas::his office tossed on 3 different occasions, and his car firebombed",
+     "V:atlas_upgrade_power4_06_hero_3d",
+     "V:atlas_upgrade_power4_05_hero_3d"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "格瑞墓替巫妖来抢，悖论也想要。沃督说必须毁掉它，诛邪者怪亚伯兰没有早点交出来。",
+    "ev": [
+     "V:necro_kill_atlas_03_hero_3d",
+     "V:chrono_kill_atlas_03_hero_3d",
+     "V:warden_kill_atlas_03_hero_3d",
+     "C:priest|atlas|01#01"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "亚伯兰来参加仪式就是要摆脱它，两边的使者也拿这个来劝他。",
+    "ev": [
+     "C:familiar|atlas|03#02",
+     "V:patron_female_ally_atlas_start_01_announcer",
+     "V:patron_male_ally_atlas_start_02_announcer"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "亚伯兰想毁掉它，巫妖和悖论想抢，守誓者也出自它",
+  "quotes": [],
+  "open": [
+   "是谁把它放到亚伯兰桌上，没有说。",
+   "字条里的“他们”指谁，巫妖要它做什么，都没有交代。"
+  ]
+ },
+ "npc:victor_creator": {
+  "identity_zh": "造出维克多的神秘人",
+  "status": "unknown",
+  "status_zh": "身份和生死都不明",
+  "bio": [
+   {
+    "zh": "有人用好几个人的尸体拼出了维克多。维克多在停尸台上醒来，不知道是谁造的、为什么造，也不知道身上是谁的零件。",
+    "ev": [
+     "L:frank::he woke up on a mortuary table with no knowledge of his creator",
+     "L:frank::whom he is made of",
+     "V:patron_female_ally_frank_start_02_announcer"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "维克多猜过两种可能：一个想要儿子的笨拙科学家，或者一个连环杀手。柒说过不是自己造的。",
+    "ev": [
+     "V:frank_select_06_hero_3d",
+     "C:frank|gigawatt|01#03"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "维克多来参加仪式，就是想知道是谁造了自己、为什么造。两边的使者都说他是为了某个目的造出来的，赢了就告诉他。",
+    "ev": [
+     "V:frank_select_10_hero_3d",
+     "V:patron_female_ally_frank_start_05_announcer",
+     "V:patron_male_ally_frank_start_05_announcer"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "维克多为见到这个人，什么都肯做",
+  "quotes": [],
+  "open": [
+   "使者说造维克多有目的，门侍说只是某个科学家一时兴起。",
+   "造他的是一个人还是几个人，没有说。"
+  ]
+ },
+ "npc:violet_parents": {
+  "identity_zh": "和阿紫断了联系的父母",
+  "status": "alive",
+  "status_zh": "在世，三年没和她说话",
+  "bio": [
+   {
+    "zh": "他们三年没和阿紫说过话，连她是死是活都没来问。阿紫也不肯先低这个头。",
+    "ev": [
+     "C:artist|bebop|01#04"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "阿紫说，知道爸妈是谁，躲起来才更方便。可她杀疯了会喊，看他们这回还忘不忘得了我。",
+    "ev": [
+     "C:artist|frank|02#06",
+     "V:artist_killstreak_high_03_hero_announcer"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他们不知道阿紫来参加仪式。她说就算还有联系也不会讲，不想吓着他们。",
+    "ev": [
+     "C:artist|baba|03#03",
+     "C:artist|baba|03#04"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "阿紫的心结，她拼命想让他们看见自己",
+  "quotes": [],
+  "open": [
+   "一家人为什么闹翻，没有说。柒猜是父母对她失望，阿紫没有直接承认。"
+  ]
+ },
+ "npc:warden_parents": {
+  "identity_zh": "炼金世家的上一代",
+  "status": "unknown",
+  "status_zh": "生死没有交代",
+  "bio": [
+   {
+    "zh": "沃督家祖上是好战的炼金术士，世代防着神秘灾祸。传到父母这一代，祖训已经被当成老人讲的趣闻。",
+    "ev": [
+     "L:warden::Coming from a lineage of militant alchemists",
+     "L:warden::amusing anecdotes told by their superstitious grandparents"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "五十年前中央公园的传送门打开，他们才知道祖训全是真的，而自己毫无准备。",
+    "ev": [
+     "L:warden::Most people think the supernatural came into the world 50 years ago",
+     "L:warden::Warden's parents realized not only was everything they were told was true, they were unprepared"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他们不许下一代再打瞌睡，从沃督出生起就训练他，只为一件事：不让守护神进入这个世界。",
+    "ev": [
+     "L:warden::Refusing to let the next generation fall asleep on the job",
+     "L:warden::stopping the Patrons from ever entering our world"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "沃督进仪式，是要弥补他们的失败，也怕自己像他们一样失手。",
+    "ev": [
+     "V:warden_select_03_hero_3d",
+     "V:warden_sad_03_hero_3d"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "沃督的使命和恐惧都是他们给的",
+  "quotes": [],
+  "open": [
+   "他们是否还在世没有说。门侍说他们会对沃督很失望，口气像人还在；婆婆说他这样告慰不了父母。"
+  ]
+ },
+ "npc:volker": {
+  "identity_zh": "亥芮的同门，黑渊的人",
+  "status": "dead",
+  "status_zh": "应该死在柒手里",
+  "bio": [
+   {
+    "zh": "他是比利时人，和亥芮护士跟过同一位导师，在关押柒的永寂黑渊任职。柒认得他用的那种力量。",
+    "ev": [
+     "C:nurse|gigawatt|01#01",
+     "C:nurse|gigawatt|01#02",
+     "C:nurse|gigawatt|01#03",
+     "C:nurse|gigawatt|01#04"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "柒屠了黑渊里关押他的人，沃尔克应该就死在其中。",
+    "ev": [
+     "C:punkgoat|gigawatt|02#04",
+     "C:nurse|gigawatt|01#05",
+     "V:gigawatt_kill_nurse_05_hero_3d"
+    ],
+    "certainty": "implied"
+   },
+   {
+    "zh": "他在仪式前就死了。仪式当天柒认出亥芮的本事，说自己不会假惺惺地致哀。亥芮报出了他的全名。",
+    "ev": [
+     "C:nurse|gigawatt|01#04",
+     "C:nurse|gigawatt|01#05"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "亥芮和柒之间的旧账，就是他这条命",
+  "quotes": [],
+  "open": [
+   "柒没有直接承认杀了他，也没说他是怎么死的。",
+   "他和亥芮共同的导师是谁，没有交代。"
+  ]
+ },
+ "npc:mildred": {
+  "identity_zh": "婆婆的死对头",
+  "status": "unknown",
+  "status_zh": "生死说法不一",
+  "bio": [
+   {
+    "zh": "她老说婆婆那招行不通，婆婆一听就知道准行。",
+    "ev": [
+     "V:baba_upgrade_power3_10_hero_3d"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "婆婆骂她没本事，邦科骰子赢不了一把，茶也没人爱喝，打架时还要扯着嗓子骂她一句。",
+    "ev": [
+     "V:baba_upgrade_power3_10_hero_3d",
+     "V:baba_upgrade_power6_06_hero_3d",
+     "V:baba_use_power3_09_ability_3d"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "所罗门一提她的名字，婆婆就知道他在激自己发火。灵瓮夸婆婆时也说，米尔德丽德会嫉妒死。",
+    "ev": [
+     "C:baba|chessmaster|03#01",
+     "C:baba|chessmaster|03#02",
+     "V:spirit_jar_holder_stalls_baba_03_idol"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "她没进仪式。婆婆说，仪式的时候躲在家里的只会是米尔德丽德，而自己不是她。",
+    "ev": [
+     "V:baba_select_06_hero_3d"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "提她的名字就能让婆婆发火，所罗门屡试不爽",
+  "quotes": [],
+  "open": [
+   "婆婆连杀时说她“在地狱里烧着”，像是已经死了；所罗门却问婆婆她近况怎么样。",
+   "两人是怎么结的仇，没有说。"
+  ]
+ },
+ "npc:kelvin_team": {
+  "identity_zh": "开尔文带队的北极远征队",
+  "status": "dead",
+  "status_zh": "全员遇难，只剩开尔文",
+  "bio": [
+   {
+    "zh": "传闻北极藏着第八座星际大门，开尔文召集了同代最聪明的一批人，风风光光地出发。",
+    "ev": [
+     "L:kelvin::an 8th astral gate hidden in the arctic",
+     "L:kelvin::Assembling the brightest minds of his generation"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "马克西米利安和盖斯特夫人都为这次远征出过钱。",
+    "ev": [
+     "C:deadpack|kelvin|02#01",
+     "C:ghost|kelvin|01#03"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他们再也没有回来。一年半后，只有开尔文被渔船发现，没有脉搏却睁开了眼。出过什么事他全不记得。",
+    "ev": [
+     "L:kelvin::They never returned",
+     "L:kelvin::the frozen body of Kelvin was found by a fishing trawler",
+     "L:kelvin::Having no memory of what happened on the expedition"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "开尔文来参加仪式就是要弄清真相。比利、亥芮和所罗门都把队员的死怪在他头上。",
+    "ev": [
+     "C:kelvin|wraith|02#04",
+     "C:punkgoat|kelvin|01#01",
+     "C:nurse|kelvin|03#02",
+     "V:chessmaster_kill_kelvin_05_hero_3d"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "源祖的使者劝他别让队员白死，隐王的使者说远征不算失败，把他带到了今天。",
+    "ev": [
+     "V:patron_female_ally_kelvin_start_04_announcer",
+     "V:patron_male_ally_kelvin_start_01_announcer"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "开尔文的愧疚和疑问都从这支队伍来",
+  "quotes": [],
+  "open": [
+   "队员是怎么死的，没有人知道。",
+   "队里有哪些人，一个名字都没给。"
+  ]
+ },
+ "npc:dealer": {
+  "identity_zh": "奇物店老板，卖枪也卖咒",
+  "status": "alive",
+  "status_zh": "活着，到处摆摊",
+  "bio": [
+   {
+    "zh": "他开着一家奇物店，枪和咒物都卖。家里有老婆，也有孩子。",
+    "ev": [
+     "V:shopkeeper_hotdog_call_out_10_shopkeeper",
+     "V:shopkeeper_hotdog_buy_early_15_shopkeeper",
+     "V:shopkeeper_hotdog_buy_gun_07_shopkeeper",
+     "V:shopkeeper_hotdog_buy_tech_07_shopkeeper"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他的孩子被附过身，应该是亥芮治好的，三年没再犯。他感激得很，就是怕她那只包。",
+    "ev": [
+     "V:shopkeeper_hotdog_t4_nurse_02_shopkeeper",
+     "V:shopkeeper_hotdog_t4_nurse_05_shopkeeper"
+    ],
+    "certainty": "implied"
+   },
+   {
+    "zh": "蝰邪抢过他的店，如今肯掏钱买东西，他反倒挺喜欢她。他自认是烂赌鬼，过节还求灵魅免他一张欠条。",
+    "ev": [
+     "V:shopkeeper_hotdog_t4_viper_01_shopkeeper",
+     "V:shopkeeper_hotdog_t4_viper_05_shopkeeper",
+     "V:shopkeeper_hotdog_t4_wraith_03_shopkeeper",
+     "V:shopkeeper_hotdog_seasonal_t4_wraith_01_shopkeeper"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他吃过雪莉小姐的饼干，会约炽焱在耶洗别碰头，还照所罗门的主意修好了和老婆的关系。",
+    "ev": [
+     "V:shopkeeper_hotdog_seasonal_t4_bebop_02_shopkeeper",
+     "V:shopkeeper_hotdog_t4_inferno_01_shopkeeper",
+     "V:shopkeeper_hotdog_t4_chessmaster_04_shopkeeper"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "仪式当天他在街上开张，吆喝着卖仪式用品。谁有灵魂可换，他就卖给谁。",
+    "ev": [
+     "V:shopkeeper_hotdog_call_out_06_shopkeeper",
+     "V:shopkeeper_hotdog_buy_early_06_shopkeeper"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "参战者都找他买东西，他也知道不少人的家事",
+  "quotes": [
+   {
+    "ev": "V:shopkeeper_hotdog_call_out_10_shopkeeper",
+    "zh": "要咒术？有！要子弹？有！要鲁宾三明治？找熟食店去，奇物店只卖力量和小玩意儿。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_viper_01_shopkeeper",
+    "zh": "我的天，你居然在花钱，不是在抢我。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_nurse_02_shopkeeper",
+    "zh": "都三年了，孩子再没被附过身，真不知道怎么谢你。"
+   }
+  ],
+  "open": [
+   "新闻说有球员因为欠麦迪逊大道一位奇物店主赌债被打断腿，没有点名是不是他。"
+  ]
+ },
+ "npc:urn": {
+  "identity_zh": "会说话的灵魂罐子",
+  "status": "object",
+  "status_zh": "是只瓮，会说话，在当差",
+  "bio": [
+   {
+    "zh": "同事管它叫 Earnest。它在纽约巫政厅任职，自称公务员，专门收拢街上乱跑的灵魂。",
+    "ev": [
+     "V:spirit_jar_holder_stalls_ratking_03_idol",
+     "V:spirit_jar_holder_stalls_forge_01_idol",
+     "V:spirit_jar_idol_holder_takes_big_damage_05_idol",
+     "V:spirit_jar_idol_dropping_08_idol"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "它记得莱昂内尔·麦克拉斯基试过联系守护神，说那是个糟透了的主意。",
+    "ev": [
+     "V:spirit_jar_holder_stalls_baba_04_idol"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "几年前巫政厅想灭掉所有老鼠，它说是自己劝住的。悖论的人想绑走它，巫政厅很不高兴。",
+    "ev": [
+     "V:spirit_jar_holder_stalls_ratking_03_idol",
+     "V:spirit_jar_holder_stalls_chrono_03_idol"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "它早就认识比利，管他叫威廉，嫌他做事老是半途而废。",
+    "ev": [
+     "V:spirit_jar_holder_stalls_punkgoat_02_idol",
+     "V:spirit_jar_holder_stalls_punkgoat_05_idol"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "仪式当天它装满灵魂等人搬运，路上还会挨枪。它抱怨这场仪式耽误了自己的工作。",
+    "ev": [
+     "V:spirit_jar_idol_waiting_in_street_02_idol",
+     "V:spirit_jar_idol_picked_up_on_street_09_idol",
+     "V:spirit_jar_idol_holder_takes_big_damage_04_idol"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "仪式当天到处等人搬运，还知道比利的过去",
+  "quotes": [
+   {
+    "ev": "V:spirit_jar_idol_holder_takes_big_damage_05_idol",
+    "zh": "别打了，我是公务员！"
+   },
+   {
+    "ev": "V:spirit_jar_idol_waiting_in_street_07_idol",
+    "zh": "真是的，来个天象，人就全疯了……"
+   },
+   {
+    "ev": "V:spirit_jar_holder_stalls_punkgoat_02_idol",
+    "zh": "哟，威廉。看来从上次聊过以后，你可真是出息了。"
+   }
+  ],
+  "open": [
+   "它和比利是怎么认识的，没有说。",
+   "它是怎么变成会说话的瓮的，没有交代。"
+  ]
+ },
+ "npc:molenzo": {
+  "identity_zh": "被蝰邪捅过的人",
+  "status": "unknown",
+  "status_zh": "被捅过，死没死没说",
+  "bio": [
+   {
+    "zh": "蝰邪在长岛时，用牙刷柄和床垫弹簧做了把凶器捅了她。灵魅问起，蝰邪承认捅得很狠。",
+    "ev": [
+     "V:viper_upgrade_power1_09_hero_3d",
+     "C:viper|wraith|01#01",
+     "C:viper|wraith|01#04"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "她应该也蹲过瑞克斯岛监狱：大和听说蝰邪坐过那里的牢，就断定蝰邪认识她。",
+    "ev": [
+     "C:yamato|viper|03#01",
+     "C:yamato|viper|03#03"
+    ],
+    "certainty": "implied"
+   },
+   {
+    "zh": "她和仪式的关系只有这一点：仪式快开始时大和还在找她，说有要紧事要谈。蝰邪拿仪式要开始了搪塞过去。",
+    "ev": [
+     "C:yamato|viper|03#03",
+     "C:yamato|viper|03#04"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "蝰邪捅了她，大和正好急着找她",
+  "quotes": [],
+  "open": [
+   "她是死是活没有说，大和找她像是当她还活着。",
+   "大和找她谈什么，没有交代。"
+  ]
+ },
+ "npc:paige_parents": {
+  "identity_zh": "苏荷珍本书店的店主",
+  "status": "alive",
+  "status_zh": "活着，在苏荷开书店",
+  "bio": [
+   {
+    "zh": "夫妻俩在苏荷开珍本书店，店名叫小亚历山大。佩吉在有魔法和故事的温暖家庭里长大，有空还去店里帮忙。",
+    "ev": [
+     "C:bookworm|atlas|02#01",
+     "C:bookworm|atlas|02#02",
+     "L:bookworm::Paige grew up in a loving home that prioritized kindness, magic, and storytelling",
+     "C:necro|bookworm|03#02"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他们不许儿子布莱斯碰危险的魔法。后来布莱斯做了件事，被赶出家门，夫妻俩当天在哭，此后一直不肯说原因。",
+    "ev": [
+     "L:bookworm::refusal to let him dabble in magics that they deemed too dangerous",
+     "L:bookworm::what Bryce did to get kicked out of the house",
+     "L:bookworm::her parents have remained silent about what happened with Bryce"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "亚伯兰为了宝书，最早找过的几个地方里就有他们的店。",
+    "ev": [
+     "C:bookworm|atlas|02#04",
+     "V:atlas_kill_bookworm_01_hero_3d"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "他们不知道佩吉来参加仪式，佩吉说他们知道了会担心死。使者劝她时说，赢了就能治好这个家。",
+    "ev": [
+     "C:bookworm|orion|03#01",
+     "C:bookworm|orion|03#02",
+     "V:patron_female_ally_bookworm_start_05_announcer"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "布莱斯出走的真相在他们手里，佩吉问不出来",
+  "quotes": [],
+  "open": [
+   "儿子是他们赶走的，两人却哭了，背后的原因没有交代。",
+   "亚伯兰说佩吉的父亲本该提醒女儿离宝书远点，两人之间谈过什么没有说。"
+  ]
+ },
+ "npc:seven_lover": {
+  "identity_zh": "想抢走柒命运的旧恋人",
+  "status": "unknown",
+  "status_zh": "下落没有交代",
+  "bio": [
+   {
+    "zh": "柒爱过一个人。奇能说他没爱过才会讲风凉话，柒回答，正因为爱过才这么说。",
+    "ev": [
+     "C:dynamo|gigawatt|01#02",
+     "C:dynamo|gigawatt|01#03"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "源祖的使者说，先是有人不让柒得到应有的命运，后来他的恋人又想把它偷走，据为己有。",
+    "ev": [
+     "V:patron_female_ally_gigawatt_start_05_announcer"
+    ],
+    "certainty": "stated"
+   },
+   {
+    "zh": "这人没有出现在仪式里。使者拿这段旧事劝柒参战，说这回命运终于能归他。",
+    "ev": [
+     "V:patron_female_ally_gigawatt_start_05_announcer"
+    ],
+    "certainty": "stated"
+   }
+  ],
+  "why_zh": "柒把爱看成该切掉的束缚，旧伤应该在这人身上",
+  "quotes": [],
+  "open": [
+   "姓名、性别和下落都没有说。",
+   "柒对卡厉可说“我才是被背叛的那个”，是不是指这个人没有说明。"
+  ]
+ }
+}

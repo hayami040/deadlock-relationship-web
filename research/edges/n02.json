@@ -1,0 +1,1642 @@
+[
+ {
+  "id": "ghost|npc:hank",
+  "a": "ghost",
+  "b": "npc:hank",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "老主顾和老板",
+  "tag_ab": "酒吧老板",
+  "tag_ba": "老位子的常客",
+  "story_zh": "盖斯特是耶洗别的老主顾，见到炽焱先问汉克近况。听说生意变差、咒术与炼金局又来找麻烦，她主动问能帮什么忙。未上线的视觉小说有个结局里，她却趁汉克急着保店，开口向他推销守誓者。",
+  "view_ab": {
+   "score": 1,
+   "zh": "惦记他和他的酒吧，愿意搭把手"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "跟她没什么顾忌，敢开荤玩笑，也肯诉店里的难处"
+  },
+  "quotes": [
+   {
+    "ev": "C:ghost|inferno|02#01",
+    "zh": "汉克最近怎么样？"
+   },
+   {
+    "ev": "C:ghost|inferno|02#03",
+    "zh": "我能帮上什么忙吗？"
+   }
+  ],
+  "note": "汉克的 view 来自他在《守誓者之缚》里的本人台词。推销守誓者只在结局 E，故事停在她开口，汉克没有答应的画面，所以没把 use 写进 also。"
+ },
+ {
+  "id": "ghost|npc:johann",
+  "a": "ghost",
+  "b": "npc:johann",
+  "tier": 1,
+  "type": "love",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "阴阳两隔的夫妻",
+  "tag_ab": "送枪的亡夫",
+  "tag_ba": "追画的遗孀",
+  "story_zh": "约翰是德国画家，生前总拉着她出席筹款派对，她现在用的枪也是他送的。他有幅画被悖论的人偷了，她至今还在讨。谁敢暗示她害了丈夫，她就让谁尸骨无存。",
+  "view_ab": {
+   "score": 3,
+   "zh": "至今深爱，乐意听人夸他的画，容不得别人拿他的死说事"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:astro|ghost|01#02",
+    "zh": "这是我丈夫送我的礼物。"
+   },
+   {
+    "ev": "N:oath::I loved my husband, Detective.",
+    "zh": "我爱我丈夫，侦探。"
+   },
+   {
+    "ev": "V:ghost_kill_chrono_01_hero_3d",
+    "zh": "先是我丈夫，现在又是我……悖论什么时候才肯放过我！"
+   }
+  ],
+  "note": "补上了档案漏掉的一条：画被悖论偷走（C:ghost|chrono|01）。“先是我丈夫”是指偷画还是指他的死，官方没说，正文没引申。怎么去世的也没有交代。"
+ },
+ {
+  "id": "ghost|npc:johann_jr",
+  "a": "ghost",
+  "b": "npc:johann_jr",
+  "tier": 1,
+  "type": "family",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "祖孙，也是医患",
+  "tag_ab": "管封印的孙子",
+  "tag_ba": "杀人的奶奶",
+  "story_zh": "小约翰是医生，一直替奶奶看着锁住守誓者的封印，五年前还重新加固过。如今封印快撑不住了，他又受不了她拿活人续命。视觉小说的不同结局里，她有一次献祭了他，有一次拿自己的命换了他。",
+  "view_ab": {
+   "score": 2,
+   "zh": "嘴上拿他的命吓唬他，嫌他爱说教，心里认他是纽约最好的医生之一"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "肯帮她保命，但看不下去她杀人，跟她吵过不止一次"
+  },
+  "quotes": [
+   {
+    "ev": "C:ghost|inferno|03#02",
+    "zh": "眼下他最爱干两件事：行医，还有装圣人。"
+   },
+   {
+    "ev": "N:oath::Tell that to the last guy...",
+    "zh": "这话你跟上一位说去吧……"
+   },
+   {
+    "ev": "N:oath::Out of respect for your father, I'll let you finish that horrid cup of coffee before I kill you.",
+    "zh": "看在你父亲的分上，我让你喝完那杯难喝的咖啡再杀你。"
+   }
+  ],
+  "note": "辈分按孙子写（C:tengu|ghost|01#03 和视觉小说一致），只有 C:frank|ghost|03#01 她说成“我儿子”。献祭是结局 G，换命是结局 H，互斥，没写进 also。小约翰的 view 来自视觉小说本人台词。"
+ },
+ {
+  "id": "ghost|npc:maximilian",
+  "a": "ghost",
+  "b": "npc:maximilian",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "名流圈的老相识",
+  "tag_ab": "办派对的富豪",
+  "tag_ba": "派对老面孔",
+  "story_zh": "盖斯特常出席菲尔法克斯办的派对，在场子里应付得滴水不漏，两人见面直呼其名。视觉小说有一条线里，她找上门谈交易，签下血契把守誓者转给他，换自己平安。",
+  "view_ab": {
+   "score": 0,
+   "zh": "料定他会拿守誓者当武器，但觉得那是他的麻烦，不是她的"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "当面笑她是自以为正当年的老太婆，有利可图才肯谈"
+  },
+  "quotes": [
+   {
+    "ev": "C:ghost|forge|01#03",
+    "zh": "我见过你在菲尔法克斯的派对上应酬全场，那可真是本事。"
+   },
+   {
+    "ev": "N:oath::my phone doesn't ring unless people want something",
+    "zh": "没事相求，谁会给我打电话。"
+   }
+  ],
+  "note": "正史只有派对这一层；血契只在结局 C，所以没写 also:pact，也没给 1 级。两边的 view 都出自《守誓者之缚》4c、5c。第一句引文是麦金妮说的。"
+ },
+ {
+  "id": "ghost|npc:oathkeeper",
+  "a": "ghost",
+  "b": "npc:oathkeeper",
+  "tier": 1,
+  "type": "pact",
+  "dir": "b>a",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "五十年的血债",
+  "tag_ab": "臂中的债主",
+  "tag_ba": "骗它入笼的人",
+  "story_zh": "盖斯特老得住进养老院时，守誓者找上门立约：她拿活人的命喂它，它还她青春。她签完约就设下结界，把它锁进自己手臂，一锁将近五十年。现在封印越来越弱，它越来越饿，等着脱困算账。",
+  "view_ab": {
+   "score": -2,
+   "zh": "离不开它给的青春，又怕它脱困，参加仪式就为了甩掉它"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "认定她钻了契约的空子，放话脱困之后要她付出代价"
+  },
+  "quotes": [
+   {
+    "ev": "V:ghost_select_02_hero_3d",
+    "zh": "我欠守誓者的债，会还清的。"
+   },
+   {
+    "ev": "V:ghost_ping_pre_game_04_ping_2d",
+    "zh": "我很快就能摆脱你了，守誓者。"
+   },
+   {
+    "ev": "N:oath::And when I am free of this prison, you will answer for it.",
+    "zh": "等我从这牢笼里出去，这笔账我会跟你算。"
+   }
+  ],
+  "note": "立约和封印是正式背景。守誓者的 view 取自视觉小说 3c；但结局 I 里它又说她是自己最喜欢的宿主之一，各结局态度不同，按最一致的“要算账”打分。"
+ },
+ {
+  "id": "ghost|npc:shelly",
+  "a": "ghost",
+  "b": "npc:shelly",
+  "tier": 2,
+  "type": "use",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": "视觉小说《守誓者之缚》去找雪莉的那条线（5d，通向结局 D、E、F）",
+  "title_zh": "被拒绝的续命",
+  "tag_ab": "她挑中的下家",
+  "tag_ba": "推销诅咒的人",
+  "story_zh": "盖斯特偷翻孙子的病历，得知雪莉快不行了，便上门劝她接手守誓者，说这是奇迹。雪莉一口回绝，说这是诅咒。若玩家选择不听劝，盖斯特会扑上去要拿她的命，被比波普拦下。",
+  "view_ab": {
+   "score": -1,
+   "zh": "觉得病重的人走投无路，正好拿来接手守誓者"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "看穿她心里知道这是错的，才急着推给别人"
+  },
+  "quotes": [
+   {
+    "ev": "N:oath::desperate people make wonderful prospects",
+    "zh": "走投无路的人，最适合拿来谈买卖。"
+   },
+   {
+    "ev": "N:oath::You're not offering me a miracle. You're offering me a curse.",
+    "zh": "你给我的不是奇迹，是诅咒。"
+   }
+  ],
+  "note": "两人在正式语音里没有交集。扑杀未遂只在结局 D，所以没写 also:kill。view 都来自视觉小说本人台词。"
+ },
+ {
+  "id": "gigawatt|npc:bryce",
+  "a": "gigawatt",
+  "b": "npc:bryce",
+  "tier": 2,
+  "type": "know",
+  "dir": "a>b",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "一口报出的名字",
+  "tag_ab": "佩吉的弟弟",
+  "tag_ba": "知道内情的人",
+  "story_zh": "佩吉刚说自己有个弟弟，柒就报出了布莱斯的名字。佩吉问他怎么知道，他只说仪式之后来找他。他从哪里认识布莱斯、知道多少，到现在也没说。佩吉说过，绝不让弟弟落得柒的下场。",
+  "view_ab": null,
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:bookworm|gigawatt|02#06",
+    "zh": "布莱斯。"
+   },
+   {
+    "ev": "C:bookworm|gigawatt|02#08",
+    "zh": "仪式结束后来找我。"
+   },
+   {
+    "ev": "V:bookworm_kill_gigawatt_01_hero_3d",
+    "zh": "我不会让我弟弟落得你这个下场，柒。"
+   }
+  ],
+  "note": "名字是他明说的，“认识本人”是推断。柒的档案把布莱斯写成佩吉的哥哥，错了：背景原文是 her little brother。"
+ },
+ {
+  "id": "gigawatt|npc:dion",
+  "a": "gigawatt",
+  "b": "npc:dion",
+  "tier": 2,
+  "type": "know",
+  "dir": "b>a",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "来路不明的信任",
+  "tag_ab": "替他说话的人",
+  "tag_ba": "她肯信的逃犯",
+  "story_zh": "镇尼大使那沙拉要自己的保镖蜃景信任柒，蜃景当着柒的面抱怨，说这是她冲动短视的决定。她为什么信得过一个越狱的重犯，两人之间有没有谈过什么，官方没有交代。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 1,
+   "zh": "要自己的贴身保镖信任他，理由没有说"
+  },
+  "quotes": [
+   {
+    "ev": "C:gigawatt|mirage|03#02",
+    "zh": "还不错。只是那沙拉有时会冲动行事、目光短浅，让人头疼。"
+   },
+   {
+    "ev": "C:gigawatt|mirage|03#04",
+    "zh": "比如叫我信任你。"
+   }
+  ],
+  "note": "她“叫蜃景信任柒”是明说的，两人见过面或有约定只是推断。她的 view 由蜃景转述。"
+ },
+ {
+  "id": "gigawatt|npc:ettrick",
+  "a": "gigawatt",
+  "b": "npc:ettrick",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "疑似同一个人",
+  "tag_ab": "疑似他的旧名",
+  "tag_ba": "疑似他的新名",
+  "story_zh": "官方从没证实，但台词一直在暗示柒就是开尔文失踪的老友埃特里克。开尔文认定要杀自己的只会是埃特里克，柒偏偏对他说，要杀你的人只能是我。开尔文杀掉柒之后，也觉得这人眼熟。",
+  "view_ab": null,
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:kelvin_revenge_kill_hero_3d",
+    "zh": "要说谁会杀了我，那也得是埃特里克，不是你……"
+   },
+   {
+    "ev": "C:gigawatt|kelvin|02#03",
+    "zh": "我是恨你。但要杀你的人，只能是我。"
+   },
+   {
+    "ev": "V:gigawatt_ally_kelvin_clutch_heal_02_hero_3d",
+    "zh": "像从前一样，是吧，开尔文？"
+   }
+  ],
+  "note": "这条不是两个人的关系，是身份猜测。建议画成虚线并标明“官方未证实”；没有把握就别画。反面证据：开尔文当面问柒为什么恨我，像是没认出他。"
+ },
+ {
+  "id": "gigawatt|npc:kinkaid",
+  "a": "gigawatt",
+  "b": "npc:kinkaid",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": "哈雷黛视觉小说的记者线（2b，未上线）",
+  "title_zh": "电力十足的专访",
+  "tag_ab": "写他的女记者",
+  "tag_ba": "疑似她的线人",
+  "story_zh": "《纽约神谕报》预告，艾莉的下一篇采访会“电力十足”。哈雷黛的视觉小说里，艾莉有个死活不肯说名字的线人，自称知道游吟杀手下一步去哪。解锁语音里，柒说艾莉正在写一篇关于他的报道。",
+  "view_ab": {
+   "score": 1,
+   "zh": "乐意让她写，觉得自己本来就引人入胜"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:newscaster_seasonal_headline_16_newscaster",
+    "zh": "本报记者艾莉·金凯德透露，她的下一篇采访会电力十足。"
+   },
+   {
+    "ev": "N:holliday::He's someone with a... unique insight.",
+    "zh": "他这个人，有些……独到的见解。"
+   }
+  ],
+  "note": "最硬的证据是哈雷黛视觉小说解锁语音里柒的“You haven't heard? She's writing a story about me.”，只收在 wiki 的 Holliday/Voice lines，校验脚本不收 W: 编号，所以没放进 quotes。线人就是柒属于推断。 正式播报只有“电力十足”这个暗示，没点柒的名，点名的证据都在视觉小说里，所以填了 branch。"
+ },
+ {
+  "id": "gigawatt|npc:maximilian",
+  "a": "gigawatt",
+  "b": "npc:maximilian",
+  "tier": 2,
+  "type": "know",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "看透菲尔法克斯",
+  "tag_ab": "靠不住的富豪",
+  "tag_ba": "拆他台的逃犯",
+  "story_zh": "柒当面骂丹尼信任菲尔法克斯是犯傻，说谁碍了他的事、谁有了自己的想法，都会被他一脚踢开。他还劝麦金妮别把才华耗在这家公司。他为什么这么了解马克西米利安，没有说。",
+  "view_ab": {
+   "score": -1,
+   "zh": "断定他随时会抛弃手下，谁信他谁是傻子"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:deadpack|gigawatt|02#01",
+    "zh": "信任菲尔法克斯，你是个傻子。"
+   },
+   {
+    "ev": "C:deadpack|gigawatt|02#03",
+    "zh": "等你成了麻烦，或者更糟，敢有自己的想法，他马上就会甩掉你。"
+   }
+  ],
+  "note": "只是看不惯和拆台，没有冲突事实，所以用 know 加单方向，没写 enemy。没有台词说柒替他干过活。"
+ },
+ {
+  "id": "gigawatt|npc:seven_lover",
+  "a": "gigawatt",
+  "b": "npc:seven_lover",
+  "tier": 1,
+  "type": "love",
+  "dir": "both",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "偷他命运的恋人",
+  "tag_ab": "抢命运的旧爱",
+  "tag_ba": "被抢的旧情人",
+  "story_zh": "柒爱过一个人。源祖的使者说，先是有人不许他得到应有的命运，接着恋人又想把它据为己有。这人的姓名和下落都没有说。奇能说他没爱过人，他回答说，正因为爱过才这么说。",
+  "view_ab": {
+   "score": -1,
+   "zh": "不提这个人，只说爱过才知道不值得，爱是该切掉的束缚"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:patron_female_ally_gigawatt_start_05_announcer",
+    "zh": "先是有人不让你得到命运，然后你的恋人想把它据为己有。"
+   },
+   {
+    "ev": "C:dynamo|gigawatt|01#03",
+    "zh": "不。正是爱过的人，才说得这么轻巧。"
+   },
+   {
+    "ev": "C:artist|gigawatt|02#02",
+    "zh": "恐惧和爱这类东西都是自我设限，想成大事就得切掉。"
+   }
+  ],
+  "note": "背叛出自源祖使者之口。原文用 themselves，看不出性别，没写他或她。C:nano|gigawatt|03#02“我才是被背叛的那个”是不是指这人没有说明，没引用。"
+ },
+ {
+  "id": "gigawatt|npc:volker",
+  "a": "gigawatt",
+  "b": "npc:volker",
+  "tier": 1,
+  "type": "kill",
+  "dir": "a>b",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "永寂黑渊的旧账",
+  "tag_ab": "那个比利时人",
+  "tag_ba": "疑似杀他的人",
+  "story_zh": "沃尔克是派驻永寂黑渊的比利时人，和亥芮护士师出同门。柒从亥芮的法术认出了他的路数，说自己就不虚伪地道节哀了。柒越狱那晚屠了在场的人，沃尔克多半就死在里面。",
+  "view_ab": {
+   "score": -1,
+   "zh": "记得他的本事，对他的死没有半点歉意"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:nurse|gigawatt|01#03",
+    "zh": "嗯……我明白了。那个比利时人。"
+   },
+   {
+    "ev": "C:nurse|gigawatt|01#05",
+    "zh": "节哀这种话我就不说了，免得侮辱你。"
+   },
+   {
+    "ev": "V:gigawatt_kill_nurse_05_hero_3d",
+    "zh": "下地狱陪你朋友去吧，亥芮。"
+   }
+  ],
+  "note": "柒没有直接承认杀了他，也没说死在处决当晚，两点都是推断。"
+ },
+ {
+  "id": "haze|npc:marlowe",
+  "a": "haze",
+  "b": "npc:marlowe",
+  "tier": 1,
+  "type": "work",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "探员和她的上司",
+  "tag_ab": "她的特工上司",
+  "tag_ba": "他带出的探员",
+  "story_zh": "马洛是岚梦在 OSIC 的上线。她替他传话，招揽奇能加入，对方没答应。打倒了阿波罗这位外国王子，她头一个发愁怎么跟马洛交代。婆婆认得马洛，说岚梦是他调教出来的。",
+  "view_ab": {
+   "score": 1,
+   "zh": "听他差遣，出了事先发愁怎么向他交代，也爱拿他打趣"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:bookworm|haze|02#02",
+    "zh": "对，我的上线马洛。"
+   },
+   {
+    "ev": "V:haze_kill_fencer_02_hero_3d",
+    "zh": "这事可不好跟马洛解释。"
+   },
+   {
+    "ev": "V:baba_ally_haze_big_ult_02_hero_3d",
+    "zh": "马洛把她教得真不错……"
+   }
+  ],
+  "note": "“他带出来的”出自婆婆一句队友语音，不是正式背景。"
+ },
+ {
+  "id": "hornet|npc:hathorne",
+  "a": "hornet",
+  "b": "npc:hathorne",
+  "tier": 1,
+  "type": "hunt",
+  "dir": "a>b",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "塞勒姆的血仇",
+  "tag_ab": "法官的后人",
+  "tag_ba": "灭他满门的鬼",
+  "story_zh": "塞勒姆审巫案里，法官约翰·霍桑把无辜的薇妲送上刑场，那时她还是个孩子。她死后归来，专杀霍桑的后代。如今同名的后人带着人类之友四处演讲，她杀了他兄弟，还没杀到他本人。",
+  "view_ab": {
+   "score": -3,
+   "zh": "要把霍桑一族杀干净，连改了姓的都不放过"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:hornet_ping_post_game_03_ping_2d",
+    "zh": "别再躲了，霍桑……"
+   },
+   {
+    "ev": "C:punkgoat|hornet|01#03",
+    "zh": "有个法官用手里的权判无辜女人死刑，我正在一个不落地杀光他的血脉。"
+   },
+   {
+    "ev": "C:astro|hornet|01#02",
+    "zh": "霍桑的兄弟大白天在快艇上喝酒，我一枪把他打死了。"
+   }
+  ],
+  "note": "这个 id 合并了三个人：17 世纪的法官、现代同名后人、后人的兄弟。连线按“她追杀现代的约翰·霍桑”画；法官害死她是反方向的 kill，写在故事里。名牌上建议注明不是同一个人。新闻里那次行刺没说凶手，没算到她头上。"
+ },
+ {
+  "id": "inferno|npc:bryce",
+  "a": "inferno",
+  "b": "npc:bryce",
+  "tier": 3,
+  "type": "know",
+  "dir": "a>b",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "听说过他的事",
+  "tag_ab": "佩吉的弟弟",
+  "tag_ba": "替他惋惜的人",
+  "story_zh": "炽焱只在打倒佩吉时说过一句替你弟弟难过，说明他知道布莱斯出了事。两人见没见过、他知道多少都没有台词，不值得单独画线。",
+  "view_ab": null,
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:inferno_kill_bookworm_02_hero_3d",
+    "zh": "你弟弟的事，我很遗憾。"
+   }
+  ],
+  "note": "只有一句击杀台词。"
+ },
+ {
+  "id": "inferno|npc:dealer",
+  "a": "inferno",
+  "b": "npc:dealer",
+  "tier": 3,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "酒吧里的熟客",
+  "tag_ab": "来喝酒的店主",
+  "tag_ba": "相熟的酒保",
+  "story_zh": "奇物商人常去耶洗别喝酒，叫炽焱的小名，约他晚点酒吧见，还说汉克该好好谢他。都是柜台前的寒暄，没有具体的事，不必画线。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 1,
+   "zh": "拿他当熟人，觉得汉克该好好谢谢他"
+  },
+  "quotes": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_inferno_01_shopkeeper",
+    "zh": "阿焱，待会儿耶洗别见？"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_inferno_02_shopkeeper",
+    "zh": "你这么卖力，汉克可得好好谢你啊，阿焱。"
+   }
+  ],
+  "note": "奇物商人自己有台词，view 用的是本人语音。小名原文是 Fern，译名表没写，这里跟着莫克双雄和希弗的档案译“阿焱”。"
+ },
+ {
+  "id": "inferno|npc:hank",
+  "a": "inferno",
+  "b": "npc:hank",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": "work",
+  "branch": null,
+  "title_zh": "过命的交情",
+  "tag_ab": "救过命的老板",
+  "tag_ba": "替他保店的人",
+  "story_zh": "炽焱年轻时混黑道，汉克救过他的命，如今他在汉克的耶洗别当酒保。酒吧被咒术与炼金局刁难，眼看要关门，他就来参加仪式保店，还瞒着汉克，怕汉克替他担心。",
+  "view_ab": {
+   "score": 3,
+   "zh": "救命恩人兼好朋友，为保住他的店可以拼命"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "要是知道他来冒险，一定会为他担心"
+  },
+  "quotes": [
+   {
+    "ev": "C:frank|inferno|02#04",
+    "zh": "汉克救过我的命……我起码得帮他保住生意。"
+   },
+   {
+    "ev": "C:unicorn|inferno|03#04",
+    "zh": "不知道。他要是知道了就会担心我，那更糟。"
+   },
+   {
+    "ev": "V:inferno_ping_pre_game_06_ping_2d",
+    "zh": "这一仗是为了你，汉克。"
+   }
+  ],
+  "note": "汉克的 view 由炽焱转述（C:unicorn|inferno|03#04）。汉克救他的时间和经过没有说，“年轻时混黑道”和“救命”只是并列，没写成因果。"
+ },
+ {
+  "id": "inferno|npc:mendoza",
+  "a": "inferno",
+  "b": "npc:mendoza",
+  "tier": 1,
+  "type": "work",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "从前的黑帮老板",
+  "tag_ab": "以前的老大",
+  "tag_ba": "脱身的老部下",
+  "story_zh": "炽焱很久以前替门多萨干活，后来全身而退，说门多萨没拦是因为识相。接他班的是蝰邪，他很看不上。如今青藤把门多萨的生意搅得半死，他听了还挺高兴。",
+  "view_ab": {
+   "score": -1,
+   "zh": "早就断干净了，看他倒霉有点幸灾乐祸"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:lash|inferno|02#04",
+    "zh": "他知道怎么做对自己好。"
+   },
+   {
+    "ev": "C:viper|inferno|03#05",
+    "zh": "也许我是挺高兴的。"
+   },
+   {
+    "ev": "V:inferno_kill_viper_03_hero_3d",
+    "zh": "真不敢相信，门多萨找了她这种人来顶我的位子。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "inferno|npc:paige_parents",
+  "a": "inferno",
+  "b": "npc:paige_parents",
+  "tier": 3,
+  "type": "know",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "托佩吉带声好",
+  "tag_ab": "佩吉的父母",
+  "tag_ba": "来问好的酒保",
+  "story_zh": "炽焱打倒佩吉时说过一句替我向你爸妈问好，看来认识这对开书店的夫妻。只有这一句，也可能只是损人的客套，不值得画线。",
+  "view_ab": null,
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:inferno_kill_bookworm_01_hero_3d",
+    "zh": "替我向你爸妈问声好。"
+   }
+  ],
+  "note": "档案写 stated，改成 implied：击杀台词，认识与否是推断。"
+ },
+ {
+  "id": "inferno|npc:shelly",
+  "a": "inferno",
+  "b": "npc:shelly",
+  "tier": 2,
+  "type": "know",
+  "dir": "a>b",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "没说出口的关心",
+  "tag_ab": "他打听的老人",
+  "tag_ba": "偷偷打听的人",
+  "story_zh": "仪式开始前，炽焱支支吾吾地向比波普打听废品场老太太的身体。比波普问他们认识吗，他说不认识，只是想确认她还好。他为什么这么上心，一直没有解释。",
+  "view_ab": {
+   "score": 1,
+   "zh": "说自己不认识她，却放心不下她的身体"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:bebop|inferno|01#03",
+    "zh": "她，呃，她身体怎么样？"
+   },
+   {
+    "ev": "C:bebop|inferno|01#05",
+    "zh": "不认识。我就是，呃……就想问问她还好不好。"
+   },
+   {
+    "ev": "V:inferno_kill_bebop_02_hero_3d",
+    "zh": "替我跟雪莉小姐说声对不起。"
+   }
+  ],
+  "note": "档案说他“托比波普道歉、心里有愧”，我没采用：那句对不起是他杀掉比波普时说的，更像为杀了她儿子道歉，不能证明另有旧事。留下的疑点只是他为什么关心一个不认识的人。"
+ },
+ {
+  "id": "kelvin|npc:ettrick",
+  "a": "kelvin",
+  "b": "npc:ettrick",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "闹翻的老朋友",
+  "tag_ab": "找不到的老友",
+  "tag_ba": "推开他的朋友",
+  "story_zh": "埃特里克是开尔文的老朋友，常出现在他的书里，还在他的筹款会上大闹过一场。开尔文嫌他野心太大，把他推开了。远征归来后再找，人已经没了踪影，他一直放不下。",
+  "view_ab": {
+   "score": 1,
+   "zh": "想找他又找不到，还认定要杀自己的只会是他"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:ghost|kelvin|03#04",
+    "zh": "我不知道。回纽约以后我找过他，可他像是凭空消失了。"
+   },
+   {
+    "ev": "V:doorman_power4_on_kelvin_short_ability_3d",
+    "zh": "你嫌埃特里克有野心，把他推开，自己却一直是野心的奴隶。"
+   },
+   {
+    "ev": "V:kelvin_revenge_kill_hero_3d",
+    "zh": "要说谁会杀了我，那也得是埃特里克，不是你……"
+   }
+  ],
+  "note": "“推开他”出自门侍的大招台词。埃特里克疑似就是柒，见 gigawatt|npc:ettrick，这里只写确定的部分。"
+ },
+ {
+  "id": "kelvin|npc:kelvin_team",
+  "a": "kelvin",
+  "b": "npc:kelvin_team",
+  "tier": 1,
+  "type": "work",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "没回来的远征队",
+  "tag_ab": "没回来的队员",
+  "tag_ba": "独活的领队",
+  "story_zh": "开尔文召集了同代最聪明的一批人，去北极找第八座星际大门。一年半后，只有他被渔船从冰里捞出来，没了脉搏却还活着。队员怎么死的他全不记得，比利和亥芮都拿这事骂他。",
+  "view_ab": {
+   "score": 2,
+   "zh": "满心愧疚，愿意拿一切换他们回来，却记不起出了什么事"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:punkgoat|kelvin|01#02",
+    "zh": "比利，我向你保证，只要能改变这件事，我什么都愿意付出。"
+   },
+   {
+    "ev": "C:necro|kelvin|01#04",
+    "zh": "谢谢你，小姐，但不必了。我不想再让那些家属受一次苦。"
+   },
+   {
+    "ev": "C:nurse|kelvin|03#02",
+    "zh": "整支远征队都死在你眼皮底下。"
+   }
+  ],
+  "note": "大门编号按正式背景写第八座（an 8th astral gate）。"
+ },
+ {
+  "id": "kelvin|npc:marla",
+  "a": "kelvin",
+  "b": "npc:marla",
+  "tier": 3,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "隔着奇能的熟人",
+  "tag_ab": "奇能的太太",
+  "tag_ba": "丈夫的熟人",
+  "story_zh": "开尔文见到奇能先问玛拉近况，听说两人快到结婚三十一周年，还问礼物挑好没有。这是老熟人之间的寒暄，重点在他和奇能的交情，这条线不必单画。",
+  "view_ab": {
+   "score": 1,
+   "zh": "见面先问她近况，替她和奇能高兴"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:dynamo|kelvin|03#01",
+    "zh": "玛拉最近怎么样？"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "kelvin|npc:maximilian",
+  "a": "kelvin",
+  "b": "npc:maximilian",
+  "tier": 1,
+  "type": "pact",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "打水漂的投资",
+  "tag_ab": "上次的金主",
+  "tag_ba": "搞砸的探险家",
+  "story_zh": "马克西米利安出钱投过开尔文那次有去无回的北极远征。开尔文托丹尼转达谢意，丹尼劝他最好别提醒老板那次失败。开尔文领这份情，却又替给他打工的麦金妮不值。",
+  "view_ab": {
+   "score": 0,
+   "zh": "感谢他当年出钱，但觉得给他当跟班委屈了麦金妮"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:deadpack|kelvin|02#01",
+    "zh": "要是见到菲尔法克斯先生，请替我谢谢他投资我上次的远征。"
+   },
+   {
+    "ev": "C:deadpack|kelvin|02#02",
+    "zh": "我看最好还是别让他想起你的失败。"
+   },
+   {
+    "ev": "V:kelvin_kill_forge_01_hero_3d",
+    "zh": "麦金妮，你不该只给马克西米利安当个跟班。"
+   }
+  ],
+  "note": "档案只写了感谢，我补上他对麦金妮说的话，所以态度给 0。“last expedition”按北极那次理解。盖斯特也出过钱（C:ghost|kelvin|01#03），他不是唯一金主。"
+ },
+ {
+  "id": "kelvin|npc:paige_parents",
+  "a": "kelvin",
+  "b": "npc:paige_parents",
+  "tier": 3,
+  "type": "know",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "问候佩吉双亲",
+  "tag_ab": "佩吉的父母",
+  "tag_ba": "问候过的名人",
+  "story_zh": "开尔文对佩吉说过一句希望你父母一切都好，看来知道这家人。佩吉那半段对话没有字幕，两边有什么来往看不出来，不值得画线。",
+  "view_ab": null,
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:bookworm|kelvin|03#01",
+    "zh": "希望你父母一切都好，佩吉。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "kelvin|npc:shelly",
+  "a": "kelvin",
+  "b": "npc:shelly",
+  "tier": 2,
+  "type": "admire",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "等新书的老读者",
+  "tag_ab": "等新书的读者",
+  "tag_ba": "爱看的探险家",
+  "story_zh": "雪莉小姐爱读开尔文的探险故事。他失踪那阵子，比波普难过她到死都等不到新的一本。如今开尔文回来了，答应不止再写一本，还说会尽力帮他们母子。",
+  "view_ab": {
+   "score": 1,
+   "zh": "答应给她写不止一本新故事，也愿意尽力救她"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "很爱读他的探险故事"
+  },
+  "quotes": [
+   {
+    "ev": "C:bebop|kelvin|03#03",
+    "zh": "雪莉小姐可爱读你的冒险故事了……现在你回来了，总算有盼头再看一本。"
+   },
+   {
+    "ev": "C:bebop|kelvin|03#04",
+    "zh": "朋友，不会只有一本的。"
+   }
+  ],
+  "note": "雪莉的 view 由比波普转述。"
+ },
+ {
+  "id": "krill|npc:mendoza",
+  "a": "krill",
+  "b": "npc:mendoza",
+  "tier": 2,
+  "type": "work",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "地道里的老主顾",
+  "tag_ab": "坏人好客户",
+  "tag_ba": "跑地道的掮客",
+  "story_zh": "门多萨以前是莫克双雄的客户，地道暗鼠干的就是帮人走私运货。青藤把门多萨赶出东哈勒姆后，克里尔当面跟她说他是个好客户，青藤说他是坏人，克里尔回答这两样不冲突。",
+  "view_ab": {
+   "score": 0,
+   "zh": "做生意是好客户，做人是坏人，两码事"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:tengu|krill|01#03",
+    "zh": "他是个好客户。"
+   },
+   {
+    "ev": "C:tengu|krill|01#05",
+    "zh": "这两样又不冲突。"
+   }
+  ],
+  "note": "从前的客户，具体做过什么买卖没说，所以给 2 级。“走私运货”依据莫克双雄正式背景对地道暗鼠的描述。"
+ },
+ {
+  "id": "lash|npc:dion",
+  "a": "lash",
+  "b": "npc:dion",
+  "tier": 2,
+  "type": "admire",
+  "dir": "b>a",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "托人要的签名",
+  "tag_ab": "要签名的大使",
+  "tag_ba": "她追的拳星",
+  "story_zh": "门侍硬着头皮来求劳什帮忙，要一张八乘十英寸的照片，问到写给谁，报出的是那沙拉大使的名字。看来这位镇尼大使住在巴隆妮斯酒店时，悄悄迷上了劳什。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 1,
+   "zh": "托门侍来要他的签名照，看来是他的粉丝"
+  },
+  "quotes": [
+   {
+    "ev": "C:doorman|lash|03#01",
+    "zh": "劳什，说出来我都难受，但我得求你帮个忙。"
+   },
+   {
+    "ev": "C:doorman|lash|03#03",
+    "zh": "我还要一张八乘十的照片。"
+   },
+   {
+    "ev": "C:doorman|lash|03#05",
+    "zh": "那沙拉大使。"
+   }
+  ],
+  "note": "劳什那半段没有字幕，“签名”和“写给她”都是从门侍的话推出来的。只有一段搞笑对话，算 2 级里最弱的，嫌线多可以先砍。"
+ },
+ {
+  "id": "lash|npc:lenny",
+  "a": "lash",
+  "b": "npc:lenny",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "熊坑里那一次",
+  "tag_ab": "该来求他的人",
+  "tag_ba": "害他吃亏的人",
+  "story_zh": "赛凌打倒劳什时说，这是替莱尼在熊坑的遭遇讨的。劳什在熊坑对莱尼做了什么没有细说，看来是莱尼吃了亏。劳什反倒觉得，莱尼惹上麻烦该来找他帮忙。",
+  "view_ab": {
+   "score": 0,
+   "zh": "觉得他出了事本该来找自己帮忙"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:unicorn_kill_lash_02_hero_3d",
+    "zh": "这是替莱尼还你的，熊坑那次。"
+   },
+   {
+    "ev": "V:lash_kill_unicorn_03_hero_3d",
+    "zh": "莱尼当初就该来找劳什帮忙。"
+   }
+  ],
+  "note": "档案写“交过手”是 stated，原文只有 what you did to Lenny in the Bear Pit，没说是比赛，改成 implied。 也没有两人较劲的证据，所以不用 rival。"
+ },
+ {
+  "id": "lash|npc:lich",
+  "a": "lash",
+  "b": "npc:lich",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "护着格瑞墓",
+  "tag_ab": "缠着孩子的手",
+  "tag_ba": "想揍它的拳手",
+  "story_zh": "劳什一眼看出巫妖不是好东西，在利用格瑞墓这个孩子。他难得正经，跟格瑞墓说那只手要是敢找麻烦就告诉他，他去把它揍个稀烂。格瑞墓嫌他奇怪，最后还是答应了。",
+  "view_ab": {
+   "score": -2,
+   "zh": "认定它是祸害，叫它别缠着那孩子"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:necro|lash|03#03",
+    "zh": "那只巫妖手要是敢找你麻烦，告诉我，我去把它揍个稀烂。"
+   },
+   {
+    "ev": "V:lash_kill_necro_03_hero_3d",
+    "zh": "放过那孩子，巫妖。"
+   },
+   {
+    "ev": "V:lash_kill_necro_04_hero_3d",
+    "zh": "那可怜的孩子被人利用了。"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "id": "lash|npc:mendoza",
+  "a": "lash",
+  "b": "npc:mendoza",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "没打成的假拳",
+  "tag_ab": "要他输的黑帮",
+  "tag_ba": "不肯输的拳手",
+  "story_zh": "门多萨放话说劳什会在一场比赛里假输，灵魅信了去下注，结果劳什赢了，她赔了一大笔。炽焱佩服他敢对门多萨说不。劳什自己说，全纽约门多萨最恨的，除了青藤就是他。",
+  "view_ab": {
+   "score": -2,
+   "zh": "当他满嘴胡话，谁也别想拿捏自己"
+  },
+  "view_ba": {
+   "score": -3,
+   "zh": "按劳什的说法，门多萨恨他只比恨青藤少一点"
+  },
+  "quotes": [
+   {
+    "ev": "C:lash|wraith|01#01",
+    "zh": "门多萨说你那场会假输。"
+   },
+   {
+    "ev": "C:lash|wraith|01#02",
+    "zh": "门多萨整天说些狗屁话。"
+   },
+   {
+    "ev": "C:tengu|lash|01#03",
+    "zh": "全纽约只有你比我更招门多萨恨，这可不容易。"
+   }
+  ],
+  "note": "门多萨的 view 由劳什转述。未上线的青藤视觉小说 4e 里还有门多萨的人来堵劳什，台词残缺，没写进故事。"
+ },
+ {
+  "id": "magician|npc:savannah",
+  "a": "magician",
+  "b": "npc:savannah",
+  "tier": 1,
+  "type": "love",
+  "dir": "both",
+  "implied": false,
+  "also": "rival",
+  "branch": null,
+  "title_zh": "离不成的夫妻",
+  "tag_ab": "站错位的妻子",
+  "tag_ba": "抢拍的丈夫",
+  "story_zh": "亨利和莎瓦娜高中相恋，舞会上求婚，毕业就结婚，还请血法师把灵魂永远绑在一起。后来台上出了事故，两人双双丧命，互相怪对方。如今挤在一副身体里天天吵，来参加仪式就为了解绑。",
+  "view_ab": {
+   "score": -2,
+   "zh": "嫌她每次只出三成半的力，巴不得早点摆脱她"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "嫌他老做烂决定，还说是他害自己送了命"
+  },
+  "quotes": [
+   {
+    "ev": "V:magician_henry_select_10_hero_3d",
+    "zh": "（可别让亨利来控制身体，他净做烂决定。）那当然，我不是娶了你嘛。"
+   },
+   {
+    "ev": "V:magician_savannah_respawn_04_hero_3d",
+    "zh": "现在看看，没有亨利害死你是什么样。"
+   },
+   {
+    "ev": "L:magician::cemented their love for one another by having a blood mystic bind their souls for eternity",
+    "zh": "他们请来血法师，把两人的灵魂永远绑在一起，以此证明相爱。"
+   }
+  ],
+  "note": "英雄本身就是亨利和莎瓦娜两个人，这条按“亨利对莎瓦娜”写，可以考虑画在同一块名牌里。站错位、没等信号是两人各自的指控，官方没说谁对。"
+ },
+ {
+  "id": "mirage|npc:dion",
+  "a": "mirage",
+  "b": "npc:dion",
+  "tier": 1,
+  "type": "work",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "大使和贴身保镖",
+  "tag_ab": "瓶中的雇主",
+  "tag_ba": "拿命护她的人",
+  "story_zh": "那沙拉是镇尼大使，来纽约谈买下怀俄明部分土地建国。镇尼现身不能超过四十八分钟，平时就住在蜃景随身带的瓶子里。蜃景为她做了几年保镖，佩吉问两人是不是一对，他说只是工作关系。",
+  "view_ab": {
+   "score": 2,
+   "zh": "愿意为她死，也愿意为她杀人，偶尔嫌她冲动短视"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "对他完全信任，还会开玩笑说他是自己的财产"
+  },
+  "quotes": [
+   {
+    "ev": "V:mirage_killstreak_mid_03_hero_announcer",
+    "zh": "我愿意为那沙拉去死……替她杀人就更不用说了。"
+   },
+   {
+    "ev": "C:drifter|mirage|01#04",
+    "zh": "她毫无保留地信任我。"
+   },
+   {
+    "ev": "C:bookworm|mirage|02#04",
+    "zh": "哦。呃。不是。我们只是工作关系。"
+   }
+  ],
+  "note": "那沙拉的 view 由蜃景转述（C:drifter|mirage|01#04、C:familiar|mirage|03#04）。"
+ },
+ {
+  "id": "nano|npc:maximilian",
+  "a": "nano",
+  "b": "npc:maximilian",
+  "tier": 1,
+  "type": "work",
+  "dir": "b>a",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "没点破的雇主",
+  "tag_ab": "疑似雇主",
+  "tag_ba": "疑似雇的杀手",
+  "story_zh": "口袋十八岁生日那天，卡厉可朝 TA 开了一枪，口袋说这颗子弹是父亲送的礼物。卡厉可从没说出雇主，只承认和麦克斯差不多算朋友，又说杀了口袋，马克西米利安会有话要问。",
+  "view_ab": {
+   "score": 0,
+   "zh": "有人问是不是他朋友，她只答差不多，不肯细说"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:synth_select_04_hero_3d",
+    "zh": "我爸送我的十八岁生日礼物是胸口一颗子弹。"
+   },
+   {
+    "ev": "C:nano|forge|01#04",
+    "zh": "差不多吧。"
+   },
+   {
+    "ev": "V:nano_kill_synth_04_hero_3d",
+    "zh": "马克西米利安肯定会有话要问……"
+   }
+  ],
+  "note": "口袋认定是父亲指使，开枪的是卡厉可（C:nano|synth|02），但卡厉可没承认是谁下单，所以 implied。C:nano|synth|03#04 她还说真正该提防的另有其人，没点名。"
+ },
+ {
+  "id": "nano|npc:mira",
+  "a": "nano",
+  "b": "npc:mira",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "盼她出点意外",
+  "tag_ab": "讨人嫌的女人",
+  "tag_ba": "盼她出事的人",
+  "story_zh": "卡厉可问是谁让希弗付了那份“代价”，一听是米拉·阿尔丁就嫌弃得不行，说这女人可能快要出意外了。希弗也承认米拉讨厌，但警告她：米拉要是出事，头一个找你算账。",
+  "view_ab": {
+   "score": -2,
+   "zh": "觉得她糟透了，半开玩笑说该让她出场意外"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:nano|shiv|02#03",
+    "zh": "呃。米拉·阿尔丁，这位女士怕是快要出意外了。"
+   },
+   {
+    "ev": "C:nano|shiv|02#05",
+    "zh": "对对，忠诚嘛，我懂。我只是说，那女人真的很糟糕。"
+   }
+  ],
+  "note": "米拉的职位没有明说，看起来是拜克斯特协会的人。两人有什么过节也没说，所以给 2 级。"
+ },
+ {
+  "id": "necro|npc:johann",
+  "a": "necro",
+  "b": "npc:johann",
+  "tier": 2,
+  "type": "admire",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "隔了几代的画迷",
+  "tag_ab": "论文里的画家",
+  "tag_ba": "懂画的高中生",
+  "story_zh": "格瑞墓在人文课上写过约翰·盖斯特的论文，见到盖斯特夫人就问是不是亲戚，还说喜欢《Verloren in der Stille》。盖斯特夫人纠正了她的德语发音，说那也是自己最喜欢的作品之一。",
+  "view_ab": {
+   "score": 2,
+   "zh": "觉得他很有才华，专门为他写过论文"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:necro|ghost|01#03",
+    "zh": "他真的很有才华。我人文课写过一篇关于他的论文。"
+   },
+   {
+    "ev": "C:necro|ghost|01#05",
+    "zh": "《Verloren in der Stille》太棒了。"
+   }
+  ],
+  "note": "作品名是德语，意思是“迷失在寂静里”。盖斯特夫人说的是 one of my favorites。"
+ },
+ {
+  "id": "necro|npc:lich",
+  "a": "necro",
+  "b": "npc:lich",
+  "tier": 1,
+  "type": "mentor",
+  "dir": "b>a",
+  "implied": false,
+  "also": "use",
+  "branch": null,
+  "title_zh": "断手收的学生",
+  "tag_ab": "断手里的导师",
+  "tag_ba": "挖出她的学生",
+  "story_zh": "格瑞墓在墓地听见一个女人的声音，照着指引挖出铅盒里的巫妖断手，从此跟着巫妖学死灵术。她管这位导师叫最好的朋友。灰爪、诛邪者、劳什都说巫妖在利用她，她一概不听。",
+  "view_ab": {
+   "score": 3,
+   "zh": "当她是最好的朋友和导师，听不得别人说她坏话"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "花了多年找传人才等到她；旁人都说她只是在利用这孩子"
+  },
+  "quotes": [
+   {
+    "ev": "V:necro_upgrade_power4_01_hero_3d",
+    "zh": "有个巫妖当最好的朋友，不借用她的力量岂不是白交了？"
+   },
+   {
+    "ev": "C:necro|priest|03#01",
+    "zh": "那个巫妖在利用你。"
+   },
+   {
+    "ev": "V:orion_kill_necro_02_hero_3d",
+    "zh": "不是你在用那只巫妖手，格瑞墓，是它在用你。"
+   }
+  ],
+  "note": "师徒是正式背景，利用是旁人的判断，巫妖的真实打算没有露过底。巫妖的 view 一半来自背景（spent years looking to find a student），一半来自旁人，所以给 0。"
+ },
+ {
+  "id": "necro|npc:oathkeeper",
+  "a": "necro",
+  "b": "npc:oathkeeper",
+  "tier": 2,
+  "type": "know",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "她听见它在尖叫",
+  "tag_ab": "胳膊里的恶灵",
+  "tag_ba": "听见它的女孩",
+  "story_zh": "格瑞墓当面告诉盖斯特夫人，你胳膊里的东西是邪物，它一直在尖叫着说想对人干什么，还报出了守誓者的名字。盖斯特夫人没想到有外人听得见，说这事之后再谈。",
+  "view_ab": {
+   "score": -2,
+   "zh": "认定它是邪物，不许别人把自己喂给它"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "C:necro|ghost|03#03",
+    "zh": "比方说，他一直在尖叫，说想对别人干什么。"
+   },
+   {
+    "ev": "C:necro|ghost|03#05",
+    "zh": "他叫守誓者。"
+   },
+   {
+    "ev": "V:necro_kill_ghost_03_hero_3d",
+    "zh": "你别想拿我喂守誓者。"
+   }
+  ],
+  "note": "档案权重 4，我降到 2 级：只有这一段对话，没有过去。"
+ },
+ {
+  "id": "npc:adversary|viscous",
+  "a": "npc:adversary",
+  "b": "viscous",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "both",
+  "implied": false,
+  "also": "hunt",
+  "branch": null,
+  "title_zh": "深海的生死仗",
+  "tag_ab": "求援的猎物",
+  "tag_ba": "屠杀深海的怪",
+  "story_zh": "百慕大海底的星际大门放出来的东西大多无害，唯独恶魔在海里到处猎杀，深海秘境的居民怕得要死。魔液为此造了一副黏液身体上岸，要召唤守护神除掉它，逢人就警告：它吃腻了这里，就会上陆地来。",
+  "view_ab": null,
+  "view_ba": {
+   "score": -3,
+   "zh": "邪恶又危险，不惜一切代价也要除掉"
+  },
+  "quotes": [
+   {
+    "ev": "C:gigawatt|viscous|03#04",
+    "zh": "那个恶魔……他冲着深海来了。我要是拦不住他，他就会冲着所有人来。"
+   },
+   {
+    "ev": "C:dynamo|viscous|03#02",
+    "zh": "很危险。等他吃腻了深海，上岸来找你们只是时间问题。"
+   },
+   {
+    "ev": "V:viscous_ping_pre_game_06_ping_2d",
+    "zh": "我会阻止恶魔，不惜一切代价。"
+   }
+  ],
+  "note": "背景说恶魔猎杀深海居民，魔液就是其中一员，所以算双向；没有台词说它专门盯上魔液本人。"
+ },
+ {
+  "id": "npc:archmother|priest",
+  "a": "npc:archmother",
+  "b": "priest",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "今天不算敌人",
+  "tag_ab": "借来的猎人",
+  "tag_ba": "暂且放过的神",
+  "story_zh": "诛邪者专猎超自然的祸害。站在源祖一边时，使者谢他明白源祖今天不是他的敌人，言下之意是平时就是。换到隐王一边，使者又请他来阻止源祖。他本人从没提过源祖。",
+  "view_ab": {
+   "score": 1,
+   "zh": "感谢他今天没拿自己当敌人，祝他猎杀隐王顺利"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "按使者的说法，平时当她是敌人，今天先放下"
+  },
+  "quotes": [
+   {
+    "ev": "V:patron_female_ally_priest_start_03_announcer",
+    "zh": "感谢你明白，源祖今天不是你的敌人。"
+   },
+   {
+    "ev": "V:patron_male_ally_priest_start_05_announcer",
+    "zh": "你杀过人们噩梦里的东西，却从没面对过源祖这样的对手。"
+   }
+  ],
+  "note": "全部出自两边使者，隐王那边有一模一样的一句（V:patron_male_ally_priest_start_03_announcer），所以这条是对称的，不是专门针对源祖。档案写 hunt，没有他追猎源祖的证据，改成 enemy。"
+ },
+ {
+  "id": "npc:archmother|warden",
+  "a": "npc:archmother",
+  "b": "warden",
+  "tier": 1,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "不许进门的神",
+  "tag_ab": "生来克她的人",
+  "tag_ba": "必须拦下的神",
+  "story_zh": "沃督从出生起就被训练成杀戮机器，唯一的任务是阻止守护神降临这个世界，源祖也在其中。她的使者知道他恨源祖，只劝他今天先别当她是敌人，联手把隐王彻底除掉。",
+  "view_ab": {
+   "score": 0,
+   "zh": "清楚他恨自己，仍劝他先联手除掉隐王"
+  },
+  "view_ba": {
+   "score": -3,
+   "zh": "认定守护神会终结人类，要亲手杀掉神"
+  },
+  "quotes": [
+   {
+    "ev": "V:patron_female_ally_warden_start_05_announcer",
+    "zh": "沃督，我知道你恨源祖，但今天她不是你的敌人。"
+   },
+   {
+    "ev": "V:warden_select_06_hero_3d",
+    "zh": "放任不管，守护神会带来人类的末日。"
+   },
+   {
+    "ev": "V:warden_ping_pre_game_01_ping_2d",
+    "zh": "该杀个神了。"
+   }
+  ],
+  "note": "他自己的台词说的是两位守护神，没单点源祖；“恨源祖”出自她的使者。"
+ },
+ {
+  "id": "npc:bryce|npc:paige_parents",
+  "a": "npc:bryce",
+  "b": "npc:paige_parents",
+  "tier": 1,
+  "type": "family",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "赶出家门的儿子",
+  "tag_ab": "赶他走的父母",
+  "tag_ba": "闯了祸的儿子",
+  "story_zh": "布莱斯十几岁时很叛逆，嫌家里太肉麻，更恨父母不许他碰危险的魔法。有天佩吉从图书馆回来，弟弟已经被赶出家门，父母在哭。他干了什么，父母这么多年一个字都不肯说。",
+  "view_ab": {
+   "score": -2,
+   "zh": "嫌他们肉麻，恨他们不许自己碰危险魔法"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "把他赶出门后哭了一场，多年来闭口不提原因"
+  },
+  "quotes": [
+   {
+    "ev": "L:bookworm::refusal to let him dabble in magics that they deemed too dangerous",
+    "zh": "他们不许他碰那些在他们看来太危险的魔法。"
+   },
+   {
+    "ev": "L:bookworm::what Bryce did to get kicked out of the house",
+    "zh": "布莱斯到底做了什么，才被赶出家门。"
+   }
+  ],
+  "note": "view 依据佩吉的正式背景，没有当事人台词。"
+ },
+ {
+  "id": "npc:bryce|priest",
+  "a": "npc:bryce",
+  "b": "priest",
+  "tier": 2,
+  "type": "know",
+  "dir": "b>a",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "已经没救的人",
+  "tag_ab": "断他没救的人",
+  "tag_ba": "救不回的人",
+  "story_zh": "佩吉一心要找回弟弟，诛邪者却告诉她，你弟弟已经没救了，她是在为一个不值得的人送命。看来他知道布莱斯变成了什么样，但一个字也没细说。",
+  "view_ab": null,
+  "view_ba": {
+   "score": -2,
+   "zh": "已经没救了，不值得佩吉为他送命"
+  },
+  "quotes": [
+   {
+    "ev": "V:priest_kill_bookworm_03_hero_3d",
+    "zh": "对不起，佩吉，你弟弟已经没救了。"
+   },
+   {
+    "ev": "V:priest_kill_bookworm_04_hero_3d",
+    "zh": "她在白白送命，去救一个不配的人。"
+   }
+  ],
+  "note": "态度是明说的，两人打过照面与否只是推断。"
+ },
+ {
+  "id": "npc:bryce|viper",
+  "a": "npc:bryce",
+  "b": "viper",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "一起混过的人",
+  "tag_ab": "混过的女杀手",
+  "tag_ba": "她的旧玩伴",
+  "story_zh": "蝰邪和布莱斯一起混过，说他比佩吉好玩多了。布莱斯还跟她抱怨过，说自己姐姐绷得太紧。什么时候的事、一起干过什么，蝰邪没说。",
+  "view_ab": null,
+  "view_ba": {
+   "score": 1,
+   "zh": "比他姐姐好玩多了，也赞同他说姐姐绷得太紧"
+  },
+  "quotes": [
+   {
+    "ev": "V:viper_kill_bookworm_02_hero_3d",
+    "zh": "跟她弟弟混可好玩多了……"
+   },
+   {
+    "ev": "V:viper_kill_bookworm_03_hero_3d",
+    "zh": "哎，她弟弟说得对，她真是绷得太紧了。"
+   }
+  ],
+  "note": "蝰邪的档案写成佩吉的哥哥，错了，是弟弟（L:bookworm::her little brother Bryce did not）。"
+ },
+ {
+  "id": "npc:carlos|punkgoat",
+  "a": "npc:carlos",
+  "b": "punkgoat",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "利用青藤的指控",
+  "tag_ab": "骂他的朋克",
+  "tag_ba": "装好人的政客",
+  "story_zh": "比利当着青藤的面骂卡洛斯：先靠她这个守护者抬高东哈勒姆的房价，现在又拿她当活广告选市长。青藤说没这回事，比利骂她是走狗。卡洛斯有没有回应过，没有说。",
+  "view_ab": null,
+  "view_ba": {
+   "score": -2,
+   "zh": "认定他是拿青藤炒房、铺路当市长的政客"
+  },
+  "quotes": [
+   {
+    "ev": "C:punkgoat|tengu|01#01",
+    "zh": "哟，这不是卡洛斯·阿若悠选市长的活广告嘛。"
+   },
+   {
+    "ev": "C:punkgoat|tengu|01#03",
+    "zh": "他先利用你抬高东哈勒姆的房价，现在又利用你坐进市长官邸。"
+   }
+  ],
+  "note": "这是比利的一面之词，青藤当场否认，官方没有其他佐证。"
+ },
+ {
+  "id": "npc:carlos|tengu",
+  "a": "npc:carlos",
+  "b": "tengu",
+  "tier": 1,
+  "type": "family",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "捡回家的石像鬼",
+  "tag_ab": "收留的石像鬼",
+  "tag_ba": "收留她的恩人",
+  "story_zh": "十八年前，刚活过来的青藤打跑了门多萨的打手，被救的阿若悠一家请她回家，从此当她是自家人。如今卡洛斯竞选市长，她替他拉票募捐，拿不定主意时先想他会怎么做。",
+  "view_ab": {
+   "score": 3,
+   "zh": "当她是自家人，从不肯收她房租，她去冒险他会担心"
+  },
+  "view_ba": {
+   "score": 3,
+   "zh": "像家人也像榜样，全纽约最信得过他"
+  },
+  "quotes": [
+   {
+    "ev": "C:tengu|ghost|03#03",
+    "zh": "他们收留了我，让我成了家里人。"
+   },
+   {
+    "ev": "V:tengu_concerned_01_hero_3d",
+    "zh": "换作卡洛斯会怎么做……"
+   },
+   {
+    "ev": "V:tengu_ping_pre_game_03_ping_2d",
+    "zh": "天哪，卡洛斯要担心我了……"
+   }
+  ],
+  "note": "卡洛斯的 view 由青藤转述（V:tengu_ping_pre_game_03、N:ivy::Carlos would never ask me to pay rent）。背景没点名那晚被救的大人是谁，所以写“阿若悠一家”。官方没用过“养父”，标签写恩人。"
+ },
+ {
+  "id": "npc:coney_family|unicorn",
+  "a": "npc:coney_family",
+  "b": "unicorn",
+  "tier": 1,
+  "type": "family",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "自己挑的家人",
+  "tag_ab": "家里的台柱子",
+  "tag_ba": "杂耍班的家人",
+  "story_zh": "赛凌藏身康尼岛杂耍班，美人鱼珂露芭、鸡翅侠、铁德这帮同事成了她自己选的家人。其中一个家人卖了部分灵魂还赌债，她来参加仪式就是要把它赎回来。铁德说她犯傻，但还是把消息告诉了所罗门。",
+  "view_ab": {
+   "score": 2,
+   "zh": "铁德觉得她来冒险很傻，还是替她找了帮手"
+  },
+  "view_ba": {
+   "score": 3,
+   "zh": "这些就是她的家人，每天起床的理由"
+  },
+  "quotes": [
+   {
+    "ev": "V:unicorn_select_01_hero_3d",
+    "zh": "我喜欢在杂耍班干活……他们，呃，他们是我的自己人，你懂吧？"
+   },
+   {
+    "ev": "C:unicorn|wraith|03#02",
+    "zh": "他挺好的。觉得我干这事很蠢。"
+   }
+  ],
+  "note": "这个 id 是合并名牌，只有铁德有具体的事。卖掉灵魂的是木头人莱尼，另有名牌。铁德告诉所罗门由 C:chessmaster|unicorn|01#03 推出。"
+ },
+ {
+  "id": "npc:dealer|npc:paige_parents",
+  "a": "npc:dealer",
+  "b": "npc:paige_parents",
+  "tier": 3,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "瞒着老爸的买卖",
+  "tag_ab": "佩吉的老爸",
+  "tag_ba": "偷偷卖货的人",
+  "story_zh": "奇物商人托佩吉向她爸问好，卖给她东西时又叮嘱别告诉她爸。看来两人认识，但都是柜台上的玩笑话，没有具体的事，不必画线。",
+  "view_ab": {
+   "score": 1,
+   "zh": "认识她爸，托佩吉带声好"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:shopkeeper_hotdog_t4_bookworm_04_shopkeeper",
+    "zh": "替我向你老爸问声好。"
+   },
+   {
+    "ev": "V:shopkeeper_hotdog_t4_bookworm_05_shopkeeper",
+    "zh": "别告诉你爸这是我卖给你的，行不？"
+   }
+  ],
+  "note": ""
+ }
+]

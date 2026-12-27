@@ -1,0 +1,1065 @@
+{
+ "code": "bebop",
+ "real_name": null,
+ "identity_zh": "废品场的废铁魔像，为给母亲治病打黑拳",
+ "life": [
+  {
+   "zh": "他是废品场看守、寡妇雪莉小姐亲手造出来的魔像。她没法有孩子，把他当儿子。",
+   "ev": [
+    "L:bebop::Forged by the hands of a widowed junk yard attendant",
+    "L:bebop::he was the son she couldn't have"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "据他自己说，他的诞生靠的是手艺、意志和牺牲，这条路别人照着也能走。牺牲了什么，他没讲。",
+   "ev": [
+    "C:bebop|kelvin|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "雪莉小姐喜欢音乐，给他起名 Bebop，也就是爵士乐里的比波普。",
+   "ev": [
+    "C:bebop|chrono|03#01",
+    "C:bebop|chrono|03#02",
+    "L:bebop::listen to jazz at night"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "她没给他下任何强制守规矩的束缚。他不拿激光扫射人类，只是因为那样会让她失望。",
+   "ev": [
+    "C:bebop|forge|03#03",
+    "C:bebop|forge|03#06",
+    "C:bebop|forge|03#07",
+    "C:bebop|forge|03#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "白天两人一起在废铁场干活，晚上一起听爵士乐。",
+   "ev": [
+    "L:bebop::Together they would work in the iron yard during the day, and listen to jazz at night"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "后来雪莉小姐病倒，他开始瞒着她，靠晚上打黑拳挣药费。",
+   "ev": [
+    "L:bebop::Bebop's creator has fallen ill",
+    "L:bebop::the activities that Bebop does at night to pay for her medicine",
+    "V:bebop_select_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "隐王使者告诉他，现代医学救不了她，而且时间不多了，他只能来求守护神。视觉小说里雪莉小姐自己也承认快要死了。",
+   "ev": [
+    "N:oath::You're going to die.",
+    "V:patron_male_ally_bebop_start_05_announcer",
+    "V:patron_male_ally_bebop_start_02_announcer"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "晚上的活就是在地下格斗场熊坑打擂台，挣奖金。他只收钱打架，不收钱杀人，也不接灵魅那种来路不正的活。",
+   "ev": [
+    "C:fencer|bebop|02#01",
+    "C:fencer|bebop|02#02",
+    "C:fencer|bebop|02#06",
+    "C:bebop|nano|02#01",
+    "C:bebop|nano|02#02",
+    "C:bebop|wraith|01#01",
+    "C:bebop|wraith|01#02",
+    "C:bebop|wraith|01#03",
+    "V:bebop_upgrade_power1_07_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "和劳什在熊坑交过手：赢过他一次，也输给过他。他坚持说输的那次是劳什走运。",
+   "ev": [
+    "C:lash|wraith|02#02",
+    "C:lash|wraith|02#03",
+    "V:bebop_kill_lash_03_hero_3d",
+    "V:artist_enemy_bebop_kill_mid_laser_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "打倒西尔芙后说，这不是他头一回把狼人揍得满地找牙。",
+   "ev": [
+    "V:bebop_kill_werewolf_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "常给雪莉小姐烤饼干，仪式当天早上还做了肉桂糖饼干，身上一股肉桂味。",
+   "ev": [
+    "C:werewolf|bebop|02#02",
+    "C:werewolf|bebop|02#03",
+    "C:werewolf|bebop|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "趁雪莉小姐在家休息，偷偷跑来参加仪式，知道她多半不会同意。",
+   "ev": [
+    "V:bebop_ping_pre_game_05_ping_2d",
+    "V:bebop_select_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "视觉小说《The Binding of Oathkeeper》的一条分支里，盖斯特夫人扑向雪莉小姐，端着巧克力饼干进门的他出手拦下，砸碎了关押守誓者的结界。",
+   "ev": [
+    "N:oath::I brought some chocolate biscuits for you and your guest",
+    "N:oath::Bebop intervenes and smashes Oathkeeper's ward."
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "求守护神治好造他的雪莉小姐。药已经救不了她，这是唯一的指望。事成之后他就不用再去熊坑打拳了。",
+  "ev": [
+   "V:bebop_select_02_hero_3d",
+   "V:patron_male_ally_bebop_start_05_announcer",
+   "C:bebop|krill|02#04",
+   "C:bebop|wraith|03#02"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "对熟人彬彬有礼，对对手嘴毒手狠，瞧不起脆弱的“有机体”，但什么都听妈妈的。",
+  "ev": [
+   "C:bebop|dynamo|03#01",
+   "C:bebop|dynamo|03#02",
+   "V:bebop_sad_01_hero_3d",
+   "V:bebop_upgrade_power3_05_hero_3d",
+   "C:bebop|forge|03#08"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "bear_pit",
+   "role_zh": "拳手",
+   "status": "member",
+   "ev": [
+    "C:werewolf|bebop|01#02",
+    "C:werewolf|bebop|01#04",
+    "V:bebop_kill_werewolf_04_hero_3d",
+    "C:bebop|krill|02#04"
+   ]
+  },
+  {
+   "org": "new_scrapyard",
+   "role_zh": "在雪莉小姐看守的废品场干活，也住在那儿",
+   "status": "employee",
+   "ev": [
+    "C:punkgoat|bebop|02#01",
+    "C:punkgoat|bebop|02#02",
+    "C:bebop|inferno|01#01",
+    "C:bebop|inferno|01#02"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "atlas",
+   "score": 1,
+   "weight": 1,
+   "zh": "问清对方也是靠拳头吃饭，立刻觉得会很好玩。嘴上还是担心有机体不经打。",
+   "ev": [
+    "C:atlas|bebop|03#02",
+    "C:atlas|bebop|03#03",
+    "C:atlas|bebop|03#04",
+    "C:atlas|bebop|02#01",
+    "V:bebop_kill_atlas_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 2,
+   "zh": "承认他剑术好，但说为得分打和为吃饭打是两回事，进了熊坑多半挨揍。背后说他有劳什的自大，没劳什的本事。",
+   "ev": [
+    "C:fencer|bebop|02#04",
+    "C:fencer|bebop|02#06",
+    "V:bebop_kill_fencer_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -2,
+   "weight": 2,
+   "zh": "比利刚提到造他的老太太，就被他喝令闭嘴。说他是廉价版劳什，是个可悲的家伙。",
+   "ev": [
+    "C:punkgoat|bebop|01#01",
+    "C:punkgoat|bebop|01#02",
+    "V:bebop_kill_punkgoat_03_hero_3d",
+    "V:bebop_kill_punkgoat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": 0,
+   "weight": 2,
+   "zh": "她劝他改行当杀手，他说自己不收钱杀人。收钱把人打进医院可以，这条线很随意，但他守着。",
+   "ev": [
+    "C:bebop|nano|02#01",
+    "C:bebop|nano|02#02",
+    "C:bebop|nano|02#03",
+    "C:bebop|nano|02#04",
+    "V:bebop_kill_nano_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 1,
+   "weight": 3,
+   "zh": "她要送他和雪莉小姐演出票，他很领情。只是不懂她的同事怎么会迷劳什。",
+   "ev": [
+    "C:unicorn|bebop|03#01",
+    "C:unicorn|bebop|03#02",
+    "C:unicorn|bebop|03#04",
+    "C:unicorn|bebop|01#01",
+    "C:unicorn|bebop|01#02",
+    "V:bebop_kill_unicorn_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -1,
+   "weight": 3,
+   "zh": "见他风尘仆仆，好心请他事后来废品场吃饭。另一次又问他打算待多久，恨不得他早点走。杀了他会说那东西是邪物。",
+   "ev": [
+    "C:drifter|bebop|01#03",
+    "C:drifter|bebop|03#01",
+    "C:drifter|bebop|03#02",
+    "C:drifter|bebop|03#03",
+    "V:bebop_kill_drifter_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 2,
+   "weight": 2,
+   "zh": "以为碰上了同类，听说他的身体不是造出来的还有点失落。很敬重这位教授，对上了会遗憾没在一边。",
+   "ev": [
+    "C:bebop|dynamo|01#01",
+    "C:bebop|dynamo|01#03",
+    "C:bebop|dynamo|01#05",
+    "C:bebop|dynamo|03#04",
+    "C:bebop|dynamo|03#06",
+    "V:bebop_kill_dynamo_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 0,
+   "weight": 2,
+   "zh": "像大人管小孩，问她爸妈知不知道她在外面，被回敬一句机器伪君子。觉得她怪瘆人，也觉得她缺爸妈一个拥抱。",
+   "ev": [
+    "C:necro|bebop|01#01",
+    "C:necro|bebop|01#03",
+    "C:necro|bebop|01#04",
+    "V:bebop_kill_necro_03_hero_3d",
+    "V:bebop_kill_necro_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 1,
+   "weight": 2,
+   "zh": "听过他的传闻，知道很多人怕他，对他在拜克斯特协会的往事好奇。对方把他当异类看，他当场顶了回去。",
+   "ev": [
+    "C:bebop|orion|01#02",
+    "C:bebop|orion|02#01",
+    "C:bebop|orion|02#03",
+    "C:bebop|orion|03#01",
+    "C:bebop|orion|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 0,
+   "weight": 3,
+   "zh": "怕事后 OSIC 把他从雪莉小姐身边带走，专门问她要个保证。她说 OSIC 不当怪物，他反问你们不是在梦里杀人吗。",
+   "ev": [
+    "C:bebop|haze|03#01",
+    "C:bebop|haze|03#02",
+    "C:bebop|haze|03#03",
+    "C:bebop|haze|02#01",
+    "C:bebop|haze|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 1,
+   "weight": 1,
+   "zh": "管她叫牛仔，被纠正是警长，说警长不就是戴徽章的牛仔。两人商量好他拉人、她套绳。",
+   "ev": [
+    "C:bebop|astro|01#02",
+    "C:bebop|astro|01#06",
+    "C:bebop|astro|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 0,
+   "weight": 2,
+   "zh": "不明白这个酒保为什么打听雪莉小姐，照实说她身体不好。嫌队友是酒保，说还不如来个保安。",
+   "ev": [
+    "C:bebop|inferno|01#04",
+    "C:bebop|inferno|01#06",
+    "C:bebop|inferno|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 1,
+   "weight": 3,
+   "zh": "她问他为什么收钱打架，他反问一句，两人算是说通了。她请他带雪莉小姐去阿若悠家吃饭，他很乐意。",
+   "ev": [
+    "C:bebop|tengu|02#01",
+    "C:bebop|tengu|02#02",
+    "C:bebop|tengu|02#03",
+    "C:bebop|tengu|02#04",
+    "C:bebop|tengu|03#01",
+    "C:bebop|tengu|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 2,
+   "weight": 3,
+   "zh": "谢他回来：雪莉小姐最爱读他的探险故事，他失踪后，比波普一直难过她临终前读不到新的。",
+   "ev": [
+    "C:bebop|kelvin|03#01",
+    "C:bebop|kelvin|03#03",
+    "C:bebop|kelvin|02#01",
+    "C:bebop|kelvin|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": 0,
+   "weight": 3,
+   "zh": "一眼看出她和约翰医生眼睛一样，问她是不是他姐妹。被她叫自动机，就用法语回敬。",
+   "ev": [
+    "C:bebop|ghost|02#01",
+    "C:bebop|ghost|02#03",
+    "C:bebop|ghost|01#01",
+    "C:bebop|ghost|01#02",
+    "C:bebop|ghost|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -3,
+   "weight": 5,
+   "zh": "死对头，连着打赢几个人都要喊劳什来看。为了雪莉小姐能忍着和他同队，但盼他死在仪式里。问他为什么恨，他只说：因为他是劳什。",
+   "ev": [
+    "C:bebop|lash|03#02",
+    "C:bebop|synth|03#01",
+    "C:bebop|synth|03#02",
+    "V:bebop_select_07_hero_3d",
+    "V:bebop_killstreak_high_03_hero_announcer",
+    "V:bebop_unselect_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 1,
+   "weight": 3,
+   "zh": "喜欢她对火力的热情，本想请她和雪莉小姐聊聊，也想过让她给自己调校一下。",
+   "ev": [
+    "C:bebop|forge|02#01",
+    "C:bebop|forge|02#03",
+    "C:bebop|forge|01#01",
+    "C:bebop|forge|01#02",
+    "C:bebop|forge|01#05",
+    "V:bebop_kill_forge_03_hero_3d",
+    "V:bebop_kill_forge_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -2,
+   "weight": 2,
+   "zh": "她笑雪莉小姐大概很穷，他立刻翻脸，不许她这样说自己母亲。觉得她该学点谦虚。",
+   "ev": [
+    "C:vampirebat|bebop|01#04",
+    "C:vampirebat|bebop|01#05",
+    "C:vampirebat|bebop|01#06",
+    "V:bebop_kill_vampirebat_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 0,
+   "weight": 2,
+   "zh": "质问他既然在乎那沙拉的安全，为什么还带她上战场。",
+   "ev": [
+    "C:bebop|mirage|01#01",
+    "C:bebop|mirage|01#03",
+    "C:bebop|mirage|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 2,
+   "weight": 4,
+   "zh": "熟人，喊他们兄弟。他们看他打拳，舍不得他退出，还想着靠他下注。他们也帮过雪莉小姐，虽然没帮上多少，他说试过就够了。",
+   "ev": [
+    "C:bebop|krill|02#01",
+    "C:bebop|krill|02#02",
+    "C:bebop|krill|02#04",
+    "C:bebop|krill|03#01",
+    "C:bebop|krill|03#03",
+    "C:bebop|krill|03#04",
+    "C:bebop|krill|01#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 2,
+   "weight": 3,
+   "zh": "请她有空来给雪莉小姐读书，觉得母亲会喜欢她。听她说起布莱斯，就说他若像她，一定是好人。",
+   "ev": [
+    "C:bookworm|bebop|01#01",
+    "C:bookworm|bebop|01#03",
+    "C:bookworm|bebop|01#05",
+    "C:bookworm|bebop|02#05",
+    "C:bookworm|bebop|02#07",
+    "V:bebop_kill_bookworm_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": 1,
+   "weight": 2,
+   "zh": "她夸他做工精美，他说该看看他打架。聊到想玩音乐，他说自己这双手太粗，弹不了。",
+   "ev": [
+    "C:bebop|chrono|01#01",
+    "C:bebop|chrono|01#02",
+    "C:bebop|chrono|03#02",
+    "C:bebop|chrono|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 2,
+   "weight": 3,
+   "zh": "看出口袋没处可去，小心地问要不要事后来住，被婉拒了。",
+   "ev": [
+    "C:bebop|synth|02#01",
+    "C:bebop|synth|02#02",
+    "C:frank|bebop|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 1,
+   "weight": 2,
+   "zh": "耐心回答小家伙的怪问题，说事情顺利的话可以带去见雪莉小姐。",
+   "ev": [
+    "C:familiar|bebop|01#04",
+    "C:familiar|bebop|01#06",
+    "C:familiar|bebop|02#01",
+    "C:familiar|bebop|02#02",
+    "C:familiar|bebop|02#03",
+    "C:familiar|bebop|02#04",
+    "V:bebop_kill_familiar_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -2,
+   "weight": 3,
+   "zh": "盯着他不放。柒说真要对付他，会从雪莉小姐下手，他让柒离她远点。",
+   "ev": [
+    "C:bebop|gigawatt|01#02",
+    "C:bebop|gigawatt|01#03",
+    "C:bebop|gigawatt|01#04",
+    "C:bebop|gigawatt|03#01",
+    "C:bebop|gigawatt|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得他是打擂台的料，劝他去熊坑试试。他说现在这条路挺好，比波普也不勉强。",
+   "ev": [
+    "C:bebop|shiv|01#02",
+    "C:bebop|shiv|01#03",
+    "C:bebop|shiv|01#04",
+    "C:bebop|shiv|02#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": 1,
+   "weight": 2,
+   "zh": "聊得来，都靠打架挣钱。被她闻出一身肉桂味，佩服她的鼻子。说她下手够狠，但熊坑里有更硬的。",
+   "ev": [
+    "C:werewolf|bebop|01#02",
+    "C:werewolf|bebop|01#03",
+    "C:werewolf|bebop|01#04",
+    "C:werewolf|bebop|02#02",
+    "C:werewolf|bebop|02#04",
+    "C:werewolf|bebop|02#06",
+    "V:bebop_kill_werewolf_01_hero_3d",
+    "V:bebop_kill_werewolf_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chessmaster",
+   "score": 1,
+   "weight": 4,
+   "zh": "认识雪莉小姐的老人家，答应有些事不跟她说，还劝他别把自己绷得太紧。比波普自己的几句台词缺失，好感是从对话推出来的。",
+   "ev": [
+    "C:chessmaster|bebop|01#01",
+    "C:chessmaster|bebop|01#03",
+    "C:chessmaster|bebop|02#02",
+    "C:chessmaster|bebop|03#01",
+    "C:chessmaster|bebop|03#03"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "doorman",
+   "score": 1,
+   "weight": 3,
+   "zh": "他要请雪莉小姐去巴隆妮斯做水疗，比波普觉得很贴心。真杀了他，想到的是得取消母亲的早午餐。",
+   "ev": [
+    "C:doorman|bebop|01#01",
+    "C:doorman|bebop|01#02",
+    "C:doorman|bebop|01#04",
+    "V:bebop_kill_doorman_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": 1,
+   "weight": 3,
+   "zh": "说自己不信教，连人都不是，还是请他为雪莉小姐祷告。祷词比他想的凶残得多。",
+   "ev": [
+    "C:priest|bebop|02#01",
+    "C:priest|bebop|02#02",
+    "C:priest|bebop|02#03",
+    "C:priest|bebop|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 2,
+   "weight": 3,
+   "zh": "同情他不知道是谁造了自己，执意要介绍他认识雪莉小姐，说咱们这样的人得抱团。",
+   "ev": [
+    "C:frank|bebop|01#04",
+    "C:frank|bebop|01#06",
+    "C:frank|bebop|02#01",
+    "V:bebop_kill_frank_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 0,
+   "weight": 2,
+   "zh": "在报上看过她的事，问清枪击是她干的。听她说心里只想着杀人，就识趣地走开了。",
+   "ev": [
+    "C:bebop|hornet|02#01",
+    "C:bebop|hornet|02#03",
+    "C:bebop|hornet|02#05",
+    "C:bebop|hornet|03#01",
+    "C:bebop|hornet|03#02",
+    "C:bebop|hornet|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": 0,
+   "weight": 1,
+   "zh": "她想在他身上画画，让他带去下一场比赛。他自己的回答在文本里缺失，看不出态度。",
+   "ev": [
+    "C:artist|bebop|02#01",
+    "C:artist|bebop|02#03",
+    "C:artist|bebop|02#05"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "viscous",
+   "score": 2,
+   "weight": 3,
+   "zh": "谢他关心雪莉小姐，请他事后来家里，说会烤饼干。",
+   "ev": [
+    "C:bebop|viscous|01#03",
+    "C:bebop|viscous|01#04",
+    "C:bebop|viscous|01#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -2,
+   "weight": 2,
+   "zh": "她提出倒卖雪莉小姐的药，他一口回绝。觉得她讨厌透顶，奇怪她怎么还没被人捅死。",
+   "ev": [
+    "C:viper|bebop|01#03",
+    "C:viper|bebop|01#04",
+    "V:bebop_kill_viper_02_hero_3d",
+    "V:bebop_kill_viper_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": -1,
+   "weight": 1,
+   "zh": "没交情，说他那点小革命到此为止。",
+   "ev": [
+    "V:bebop_kill_warden_02_hero_3d",
+    "V:bebop_kill_warden_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": 0,
+   "weight": 3,
+   "zh": "她找他干活，他说正经活才接。她说他一直在骗雪莉小姐，他嘴硬不认。",
+   "ev": [
+    "C:bebop|wraith|01#02",
+    "C:bebop|wraith|01#03",
+    "C:bebop|wraith|02#02",
+    "C:bebop|wraith|02#03",
+    "C:bebop|wraith|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": 0,
+   "weight": 2,
+   "zh": "她把雪莉小姐说成他的主人，他纠正是母亲。她让他别丢人，他说自己不在乎，他是为雪莉小姐来的。",
+   "ev": [
+    "C:yamato|bebop|01#01",
+    "C:yamato|bebop|01#02",
+    "C:yamato|bebop|01#03",
+    "C:yamato|bebop|01#04",
+    "C:yamato|bebop|03#03",
+    "C:yamato|bebop|03#04"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "npc:shelly",
+   "b": "bebop",
+   "type": "creator",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "雪莉小姐亲手造了他，把他当儿子，他也只认她是母亲，不是主人。他打黑拳、来参加仪式，全是为了救她的命。",
+   "ev": [
+    "L:bebop::Forged by the hands of a widowed junk yard attendant",
+    "L:bebop::he was the son she couldn't have",
+    "C:yamato|bebop|01#01",
+    "C:yamato|bebop|01#02",
+    "V:bebop_select_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "bebop",
+   "b": "lash",
+   "type": "rival",
+   "dir": "both",
+   "weight": 5,
+   "zh": "熊坑里的死对头，互有胜负，互相恨不得对方死。比波普盼他死在仪式里，劳什说赢了要许愿世上没有比波普。",
+   "ev": [
+    "C:bebop|lash|02#04",
+    "C:bebop|lash|03#02",
+    "C:lash|wraith|02#02",
+    "C:lash|wraith|02#03",
+    "V:bebop_kill_lash_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:johann_jr",
+   "b": "npc:shelly",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "约翰·盖斯特是她的医生。比波普应该见过他，所以能认出盖斯特夫人的眼睛和他一样。",
+   "ev": [
+    "N:oath::Because I knew you would never reveal your patients' personal information!",
+    "N:oath::That woman. Is sick.",
+    "C:bebop|ghost|02#01",
+    "C:bebop|ghost|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "ghost",
+   "b": "npc:shelly",
+   "type": "use",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "只发生在视觉小说的一条分支：她偷看孙子的病历，想趁雪莉小姐快死了，把守誓者转手给她，被当面拒绝。",
+   "ev": [
+    "N:oath::Which means she's desperate! And desperate people make wonderful prospects.",
+    "N:oath::You're not offering me a miracle. You're offering me a curse."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "bebop",
+   "b": "krill",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "莫克双雄看他打拳，把他当成能下注的好手，还想办法帮过雪莉小姐，只是没帮上多少。",
+   "ev": [
+    "C:bebop|krill|02#01",
+    "C:bebop|krill|02#05",
+    "C:bebop|krill|03#01",
+    "C:bebop|krill|03#03",
+    "C:bebop|krill|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "bebop",
+   "b": "chessmaster",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "所罗门认识雪莉小姐，想去探望她，也答应替他瞒着。瞒的是仪式还是打拳，因为比波普那半边台词缺失，不能确定。他以前常去所罗门待的那个公园。",
+   "ev": [
+    "C:chessmaster|bebop|01#01",
+    "C:chessmaster|bebop|01#03",
+    "C:chessmaster|bebop|02#02",
+    "C:chessmaster|bebop|03#01",
+    "V:chessmaster_kill_bebop_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "baba",
+   "b": "npc:shelly",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "婆婆直呼她雪莉，说杀了比波普她会气坏，还说要另想办法帮她。",
+   "ev": [
+    "V:baba_kill_bebop_01_hero_3d",
+    "V:baba_kill_bebop_03_hero_3d",
+    "V:baba_kill_bebop_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "wraith",
+   "b": "bebop",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "灵魅在熊坑押他赢，想招揽他，也听说他打算退出。",
+   "ev": [
+    "C:lash|wraith|02#01",
+    "C:lash|wraith|02#02",
+    "C:bebop|wraith|01#01",
+    "C:bebop|wraith|01#02",
+    "C:bebop|wraith|03#01",
+    "C:bebop|wraith|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:shelly",
+   "b": "kelvin",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "她是开尔文探险故事的忠实读者。开尔文答应会有不止一本新的，还说会尽力帮他们母子。",
+   "ev": [
+    "C:bebop|kelvin|03#03",
+    "C:bebop|kelvin|03#04",
+    "C:bebop|kelvin|01#02",
+    "C:bebop|kelvin|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "bebop",
+   "b": "frank",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "都是被人造出来的。比波普说要带他见雪莉小姐，维克多道了谢。",
+   "ev": [
+    "C:frank|bebop|01#04",
+    "C:frank|bebop|01#06",
+    "C:frank|bebop|01#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "bebop",
+   "b": "viscous",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "约好仪式后来家里做客吃饼干，魔液高兴地说自己交到朋友了。",
+   "ev": [
+    "C:bebop|viscous|01#06",
+    "C:bebop|viscous|01#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "npc:shelly",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "门侍想请她去巴隆妮斯酒店做水疗，说可惜自己帮不了更多。",
+   "ev": [
+    "C:doorman|bebop|01#01",
+    "C:doorman|bebop|01#03",
+    "V:bebop_kill_doorman_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "gigawatt",
+   "b": "bebop",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "柒拿雪莉小姐威胁他，说如果把他当成威胁，会先从她下手。",
+   "ev": [
+    "C:bebop|gigawatt|01#01",
+    "C:bebop|gigawatt|01#03",
+    "C:bebop|gigawatt|01#04",
+    "C:bebop|gigawatt|01#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "drifter",
+   "b": "npc:shelly",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "比波普好心请他来家里吃饭。他杀了比波普以后，却说等不及要去见见雪莉小姐，听着就是要拿她当猎物。",
+   "ev": [
+    "V:drifter_kill_bebop_04_hero_3d",
+    "C:drifter|bebop|01#03"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "npc:dealer",
+   "b": "npc:shelly",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "奇物商人认识她，说她是好人，吃过她让比波普送来的饼干。",
+   "ev": [
+    "V:shopkeeper_hotdog_t4_bebop_02_shopkeeper",
+    "V:shopkeeper_hotdog_seasonal_t4_bebop_02_shopkeeper"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "shelly",
+   "en": "Miss Shelly / Shelly Fisher",
+   "zh": "雪莉小姐（雪莉·费舍尔）",
+   "who_zh": "比波普的制造者和母亲，是女性。守寡的废品场看守，爱听爵士乐，手艺好到麦金妮想挖她，现已退休。得了重病，病名没说，普通医药救不了，时间不多。她自己看得很开，说死神来敲门她就跟着走。",
+   "ev": [
+    "L:bebop::while Miss Shelly wouldn't approve of the activities",
+    "V:patron_female_ally_bebop_start_04_announcer",
+    "V:patron_male_ally_bebop_start_02_announcer",
+    "V:patron_male_ally_bebop_start_05_announcer",
+    "V:priest_kill_bebop_02_hero_3d",
+    "C:bebop|forge|01#03",
+    "C:bebop|forge|01#04",
+    "C:bebop|forge|01#05",
+    "N:oath::if death comes knockin', I'll come runnin'."
+   ]
+  },
+  {
+   "id": "johann_jr",
+   "en": "Dr. Johann Geist (Jr.)",
+   "zh": "约翰·盖斯特医生",
+   "who_zh": "给雪莉小姐看病的医生，盖斯特夫人的孙子。他打电话提醒过雪莉小姐，要提防自己的祖母。",
+   "ev": [
+    "C:bebop|ghost|02#01",
+    "C:bebop|ghost|02#03",
+    "C:bebop|ghost|02#04",
+    "N:oath::Johann called and told me all about you, Lady Geist."
+   ]
+  },
+  {
+   "id": "new_shelly_husband",
+   "en": "Miss Shelly's late husband",
+   "zh": "雪莉小姐的亡夫",
+   "who_zh": "没有名字，先她去世。她说并不急着再见到他。",
+   "ev": [
+    "L:bebop::a widowed junk yard attendant",
+    "N:oath::I buried my husband, and while I'm not eager to see him again"
+   ]
+  },
+  {
+   "id": "oathkeeper",
+   "en": "Oathkeeper",
+   "zh": "守誓者",
+   "who_zh": "盖斯特夫人手臂里的恶魔。在视觉小说的一条分支里，比波普为护住雪莉小姐砸碎结界，把它放了出来，它让他带着雪莉小姐离开。",
+   "ev": [
+    "N:oath::Automaton, take your charge and leave."
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:bebop_select_03_hero_3d",
+   "zh": "雪莉小姐是好人，大概不会赞成我为了钱去打血腥擂台。不过我不受人类道德的束缚，还觉得这活挺有意思。"
+  },
+  {
+   "ev": "V:bebop_select_05_hero_3d",
+   "zh": "大家都误会我了。我不是为了暴力而暴力，我是为了钱而暴力。"
+  },
+  {
+   "ev": "C:bebop|lash|03#02",
+   "zh": "我对雪莉小姐的爱，比对你的恨多。这场咱们会赢……我只盼你死在半道上。"
+  },
+  {
+   "ev": "C:yamato|bebop|01#02",
+   "zh": "是我母亲。不是我主人。"
+  },
+  {
+   "ev": "V:bebop_upgrade_power3_02_hero_3d",
+   "zh": "有时候我把这玩意儿粘人身上，他们就喊“糟了我该怎么办”。没办法，老兄，你要炸了。"
+  },
+  {
+   "ev": "V:bebop_ping_post_game_04_ping_2d",
+   "zh": "我这就回家，雪莉小姐……"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "名牌是废铁板铆起来的，悬停时铁钩从左边射出，把雪莉小姐的小名牌轻轻拉到身边，而不是像打架那样猛拽。",
+   "ev": [
+    "V:bebop_upgrade_power2_04_hero_3d",
+    "V:bebop_hook_lands_10_ability_3d"
+   ]
+  },
+  {
+   "zh": "一碟刚出炉的肉桂糖饼干冒着热气，点一下少一块。",
+   "ev": [
+    "C:werewolf|bebop|02#02",
+    "C:werewolf|bebop|02#03",
+    "C:werewolf|bebop|02#04",
+    "C:bebop|viscous|01#06"
+   ]
+  },
+  {
+   "zh": "背景放一台老唱机，悬停时唱片转起来，飘出歪歪扭扭的爵士音符。",
+   "ev": [
+    "L:bebop::listen to jazz at night",
+    "C:bebop|chrono|03#02"
+   ]
+  },
+  {
+   "zh": "两面牌：正面系围裙端饼干的乖儿子，背面熊坑聚光灯下的拳手海报。对应门侍说的双重生活。",
+   "ev": [
+    "V:doorman_power4_on_bebop_ability_3d",
+    "V:artist_portrait_bebop_04_ability_3d"
+   ]
+  },
+  {
+   "zh": "和劳什的连线上挂一块比分牌，两边的数字互相抢着往上跳，永远定不下来。",
+   "ev": [
+    "C:lash|wraith|02#02",
+    "C:lash|wraith|02#03",
+    "V:bebop_kill_lash_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "名牌角上粘一颗滴答响的粘性炸弹，久悬不动就炸出一团烟，名牌晃两下又装作没事。",
+   "ev": [
+    "V:bebop_desperation_power3_04_ability_3d",
+    "V:bebop_use_power3_05_ability_3d"
+   ]
+  },
+  {
+   "zh": "一瓶贴着 Miss Shelly 标签的药，瓶里剩得不多，旁边堆着几枚拳赛奖金。",
+   "ev": [
+    "L:bebop::to pay for her medicine",
+    "V:bebop_upgrade_power1_07_hero_3d"
+   ]
+  },
+  {
+   "zh": "点击时绿色的眼睛亮起，激光把名牌边缘烧出一道红热的切口，再慢慢冷却。",
+   "ev": [
+    "V:bebop_upgrade_power4_01_hero_3d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "不是 Mr. Shelly：官方文本一律是 Miss Shelly，视觉小说文字稿写 Ms. Shelly，全名 Shelly Fisher，女性。",
+  "wiki 说莫克双雄一直押比波普赢。台词只说他们看他打拳，把他当成能下注的本事，没说每次都押他。",
+  "wiki 说他会法语，并写出了具体句子。解包文本里这句只标着 Speaks French，会法语可以确认，内容以 wiki 听写为准。",
+  "wiki 说他有灵魂，依据是奇能说两人都是铁壳里飘着的灵魂，那是奇能的说法，比波普只是附和。"
+ ],
+ "open_questions": [
+  "雪莉小姐得的是什么病，官方没说。",
+  "造他时的“牺牲”指什么，没有交代。",
+  "他和劳什结仇的起因不明，两人都不解释。交手总次数也不清楚，只知道互有胜负。",
+  "雪莉小姐到底知不知道他打黑拳。背景说她不知道，灵魅说他是在骗自己，暗示未必瞒得住。",
+  "视觉小说是多结局，盖斯特夫人登门、他砸碎结界只在其中一条线成立，不能当成游戏正史。约翰是她的医生，这是剧情开始前就有的事，不受玩家选择影响，所以当作背景采用。",
+  "他对佩吉、所罗门、阿紫的对话各缺一半台词，所罗门和阿紫那边缺的是他自己的话，态度只能推断。"
+ ]
+}

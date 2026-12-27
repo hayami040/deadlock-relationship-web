@@ -1,0 +1,1163 @@
+{
+ "code": "orion",
+ "real_name": {
+  "en": "Wesley Grey Talon",
+  "zh": "卫斯理·灰爪",
+  "ev": [
+   "L:orion::Wesley Grey Talon spent close to 40 years hunting monsters"
+  ]
+ },
+ "identity_zh": "拜克斯特协会创始人之一，为儿子一家复仇的老猎人",
+ "life": [
+  {
+   "zh": "参与创办拜克斯特协会，之后将近 40 年都在猎杀吃人的怪物。",
+   "ev": [
+    "L:orion::A founding member of",
+    "L:orion::spent close to 40 years hunting monsters that preyed on man",
+    "C:bebop|orion|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "常年在外，很少陪妻子和儿子。",
+   "ev": [
+    "L:orion::he never spent much time with his wife and kid"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "和孤猎斗了很多年，在俄克拉荷马有过一次让他耿耿于怀的交手。",
+   "ev": [
+    "C:drifter|orion|02#02",
+    "V:drifter_kill_orion_05_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "儿子成家，娶了一位伊克斯亚人。他觉得这是陪家人的最后机会，挑好接班人希弗，放下弓退休。",
+   "ev": [
+    "L:orion::this was his last chance to reconnect with the people he loved",
+    "C:atlas|orion|02#02",
+    "C:atlas|orion|02#03",
+    "V:orion_kill_shiv_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "退休后补偿妻子，宠着孙辈，每周三给全家做晚饭，过得很开心。",
+   "ev": [
+    "L:orion::He made up for lost time with his wife",
+    "L:orion::He cooked dinner for the whole family every Wednesday"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "有天接到电话，说儿子家失火，一家人都没逃出来，官方说是意外。",
+   "ev": [
+    "L:orion::Then he got the call.",
+    "L:orion::a freak accident"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "他不信。儿媳动个念头就能灭火，遗体要是烧焦的，人一定在起火前就死了。",
+   "ev": [
+    "L:orion::an Ixian who could snuff out flame with a thought",
+    "L:orion::they had to be dead long before there was a fire"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "重新拿起弓，追查凶手，并开始对人类之友下手。",
+   "ev": [
+    "L:orion::picked up his bow once more",
+    "C:krill|orion|01#01",
+    "C:krill|orion|01#02"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "灵魅转述的传闻说，他退休时确认击杀数是协会第一。他答如果只传了这些，那他比传闻危险得多。",
+   "ev": [
+    "C:orion|wraith|02#03",
+    "C:orion|wraith|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "救过希弗的命，让他接自己的班，顶着协会内外的质疑替他担保。",
+   "ev": [
+    "C:unicorn|shiv|01#04",
+    "C:orion|shiv|01#05",
+    "C:priest|orion|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "到处杀人类之友的成员，烧安全屋、剪刹车线、藏尸体、蹲点盯梢。",
+   "ev": [
+    "C:inferno|orion|02#02",
+    "V:orion_unselect_06_hero_3d",
+    "V:orion_unselect_07_hero_3d",
+    "V:orion_unselect_01_hero_3d",
+    "V:orion_unselect_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "波士顿一场人类之友集会，有人把与会者锁在楼里放火，保安身上插着箭。他装糊涂，说谁都可能干。",
+   "ev": [
+    "C:fencer|orion|03#03",
+    "C:fencer|orion|03#04",
+    "C:fencer|orion|03#05",
+    "C:fencer|orion|03#06"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "zh": "和协会撇清关系，说这次是私事，希弗请他回去也没答应。",
+   "ev": [
+    "C:haze|orion|03#04",
+    "C:orion|shiv|03#02",
+    "C:inferno|orion|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "私下安排后手：托莫克双雄找人，托格瑞墓跟死者说话，把弓许给魔液当信物。",
+   "ev": [
+    "C:krill|orion|02#01",
+    "C:necro|orion|01#03",
+    "C:orion|viscous|02#06"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "替儿子、儿媳和孙辈复仇，要让害死他们的人血债血偿。他认定的仇家是霍桑和人类之友。明说自己要的不是公道。",
+  "ev": [
+   "V:orion_select_10_hero_3d",
+   "V:orion_ping_pre_game_05_ping_2d",
+   "V:orion_select_02_hero_3d",
+   "C:orion|synth|01#04",
+   "V:patron_male_ally_orion_start_04_announcer"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "沉稳寡言，一开口就很重。被悲痛和怒火推着走，不听劝，对晚辈和善良的人还留着温和。",
+  "ev": [
+   "C:inferno|orion|03#02",
+   "C:kelvin|orion|01#02",
+   "V:orion_select_03_hero_3d",
+   "C:bookworm|orion|03#05",
+   "C:tengu|orion|01#01"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "baxter",
+   "role_zh": "创始成员，已退休，这次行动与协会无关",
+   "status": "founder",
+   "ev": [
+    "L:orion::A founding member of",
+    "C:bebop|orion|03#02",
+    "C:orion|chrono|01#02",
+    "C:inferno|orion|01#02"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "atlas",
+   "score": 1,
+   "weight": 2,
+   "zh": "说亚伯兰让他想起自己的儿媳。亚伯兰不知道他家出了事，说活下来请全家喝酒，他一时说不出话。觉得换个日子两人能当盟友。",
+   "ev": [
+    "C:atlas|orion|02#01",
+    "C:atlas|orion|02#04",
+    "C:atlas|orion|02#05",
+    "V:orion_kill_atlas_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": 1,
+   "weight": 3,
+   "zh": "阿波罗为他的孙辈表示愤慨，他说不需要安慰，需要你的剑，对方答应了。儿媳生前爱看王室八卦，所以他认得阿波罗。波士顿的事他装糊涂。",
+   "ev": [
+    "C:fencer|orion|01#02",
+    "C:fencer|orion|01#03",
+    "C:fencer|orion|02#03",
+    "C:fencer|orion|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 1,
+   "weight": 1,
+   "zh": "头一回和魔像共事，问得冒失，被他一句话说得自觉像个混蛋。之后挺喜欢这家伙的脑子。",
+   "ev": [
+    "C:bebop|orion|01#03",
+    "V:orion_ally_bebop_uppercut_towards_boss_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -2,
+   "weight": 2,
+   "zh": "直说守护神不讨厌你，讨厌你的是我。比利说拜克斯特协会是骗局，他回：你是白痴，跟我创办协会没关系。",
+   "ev": [
+    "C:punkgoat|orion|01#04",
+    "C:punkgoat|orion|02#04",
+    "C:punkgoat|orion|03#04",
+    "V:orion_kill_punkgoat_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": 0,
+   "weight": 4,
+   "zh": "协会旧同事，叫他卫斯理。她为没去葬礼道歉，他说你现在来了更重要。但他始终可惜她为了钱丢掉理想，也不想再替她操心。",
+   "ev": [
+    "C:nano|orion|01#03",
+    "C:nano|orion|01#04",
+    "C:nano|orion|03#02",
+    "V:orion_kill_nano_04_hero_3d",
+    "V:orion_kill_nano_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 1,
+   "weight": 1,
+   "zh": "被她叫“可怜的老混蛋”，他认了。她说是来帮朋友的，他说自己没那么无私。倒下时他夸她无所畏惧。",
+   "ev": [
+    "C:unicorn|orion|01#03",
+    "C:unicorn|orion|03#03",
+    "V:orion_kill_unicorn_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -3,
+   "weight": 5,
+   "zh": "见面第一句就问“是你干的吗”。孤猎说真要杀你孙子孙女，会绑着你让你看。他当场说要杀了孤猎，等这一天等了很久。",
+   "ev": [
+    "C:drifter|orion|01#01",
+    "C:drifter|orion|01#02",
+    "C:drifter|orion|01#03",
+    "V:orion_kill_drifter_01_hero_3d",
+    "V:orion_kill_drifter_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 2,
+   "weight": 3,
+   "zh": "佩服这位教授遭过大罪还能照常过日子，说真希望能像你一样。教授约两家太太一起旅行，他婉拒了。",
+   "ev": [
+    "C:dynamo|orion|02#03",
+    "C:dynamo|orion|02#05",
+    "C:dynamo|orion|03#05",
+    "V:orion_kill_dynamo_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": -1,
+   "weight": 3,
+   "zh": "一眼认出那只巫妖断手，警告她那东西不是朋友，还算她能活多久。同时又放下身段求她：要是活下来，替我跟某个人说说话。",
+   "ev": [
+    "C:necro|orion|03#01",
+    "C:necro|orion|03#03",
+    "C:necro|orion|02#05",
+    "C:necro|orion|01#03",
+    "V:orion_kill_necro_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 1,
+   "weight": 4,
+   "zh": "老相识，她叫他卫斯理，为 Nathan 的死来致哀，他说收到她的卡片了。两人都清楚，要不是出了这种事不会再见。他还说协会用得上她这样的人。",
+   "ev": [
+    "C:haze|orion|01#01",
+    "C:haze|orion|01#04",
+    "C:haze|orion|02#02",
+    "V:orion_ally_haze_big_ult_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 2,
+   "weight": 3,
+   "zh": "都是来复仇的，他劝她别理会别人讲的那套正义和复仇的区别：复仇是为了活着的人。也肯告诉她自己失去了谁。",
+   "ev": [
+    "C:astro|orion|01#03",
+    "C:astro|orion|02#03",
+    "C:astro|orion|03#02",
+    "V:orion_kill_astro_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 2,
+   "weight": 3,
+   "zh": "儿媳是伊克斯亚人，他对伊克斯亚人格外亲近，说和炽焱共事是荣幸，想念伊克斯亚的孩子们，不愿再让他们流血。",
+   "ev": [
+    "V:orion_ally_inferno_burns_down_objective_01_hero_3d",
+    "V:orion_ally_inferno_burns_down_objective_02_hero_3d",
+    "V:orion_kill_inferno_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 2,
+   "weight": 2,
+   "zh": "夸她心地好，又叫她今天别听自己的心，仁慈只会碍事。她拿他当英雄，他说自己离当年那个英雄很远了，说的不是年纪。",
+   "ev": [
+    "C:tengu|orion|01#01",
+    "C:tengu|orion|01#05",
+    "C:tengu|orion|03#06",
+    "V:orion_kill_tengu_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": -1,
+   "weight": 3,
+   "zh": "开尔文劝他愤怒换不回家人，又叫他别玷污协会的名声。他让对方收起廉价的安慰，还逼对方把冰穹当成屠宰场用。",
+   "ev": [
+    "C:kelvin|orion|01#02",
+    "C:kelvin|orion|02#03",
+    "C:kelvin|orion|03#03",
+    "C:kelvin|orion|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -2,
+   "weight": 3,
+   "zh": "一眼认出她手臂上的结界，知道她和守誓者的交易。说协会要是知道早把她埋了，还暗示真正失控的怪物是她。",
+   "ev": [
+    "C:ghost|orion|01#01",
+    "C:ghost|orion|03#01",
+    "C:ghost|orion|03#03",
+    "V:orion_kill_ghost_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -2,
+   "weight": 2,
+   "zh": "承认他有本事进协会，然后讲了一遍他会怎么死：自信膨胀，最后被兄弟们在葡萄牙或者丹麦的蓄水池里找到剥了皮的尸体。背后叫他有用的白痴。",
+   "ev": [
+    "C:lash|orion|02#02",
+    "C:lash|orion|02#06",
+    "V:orion_ally_lash_pass_on_zipline_01_hero_3d",
+    "V:orion_kill_lash_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": -1,
+   "weight": 2,
+   "zh": "被她叫“杀手爷爷”，又被操心会不会中风摔断胯骨，他只让她安静。配合起来倒认可她的脑子。",
+   "ev": [
+    "C:forge|orion|02#05",
+    "C:forge|orion|03#01",
+    "C:forge|orion|03#02",
+    "V:orion_ally_forge_wall_stun_kill_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 3,
+   "zh": "知道她想篡西蒙的位，劝她许愿要名要钱都行，别搅乱整个纽约领地。对她拿年纪开玩笑很不耐烦。",
+   "ev": [
+    "C:vampirebat|orion|01#01",
+    "C:vampirebat|orion|01#03",
+    "C:vampirebat|orion|03#02",
+    "V:orion_kill_vampirebat_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 1,
+   "weight": 2,
+   "zh": "把自己的教训讲给他听：职责是个陷阱，会偷走你的人生，等发现时已经晚了。说这话是因为“我懂你”。",
+   "ev": [
+    "C:mirage|orion|03#03",
+    "C:mirage|orion|03#05",
+    "C:mirage|orion|02#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 1,
+   "weight": 3,
+   "zh": "对方谢他让人类之友日子难过。他托他们：今天要是失败了，帮我找一个人。他们答应帮忙打听。",
+   "ev": [
+    "C:krill|orion|01#02",
+    "C:krill|orion|01#03",
+    "C:krill|orion|02#01",
+    "C:krill|orion|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 2,
+   "weight": 3,
+   "zh": "说佩吉让他想起自己很喜欢的儿媳。劝她趁早回家，劝不动就说会尽力护着她，她反过来说要护着他。",
+   "ev": [
+    "C:bookworm|orion|01#01",
+    "C:bookworm|orion|01#03",
+    "C:bookworm|orion|03#05",
+    "C:bookworm|orion|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -1,
+   "weight": 3,
+   "zh": "悖论想让他带路进协会的 The Manor House，他说绝不可能。对这个组织的评价是花架子多过真本事。",
+   "ev": [
+    "C:orion|chrono|02#02",
+    "C:orion|chrono|02#04",
+    "C:orion|chrono|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 0,
+   "weight": 2,
+   "zh": "口袋问他是不是来讨公道，他说公道是给不懂世道的孩子讲的。也笑话 TA 像穿着爸爸外套去上班的小孩。真下手时会道歉。",
+   "ev": [
+    "C:orion|synth|01#04",
+    "C:orion|synth|03#02",
+    "V:orion_kill_synth_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 1,
+   "weight": 2,
+   "zh": "雷姆邀他当午睡搭档，他说自己确实喜欢午睡。雷姆要他保护，他说我尽量，小家伙。",
+   "ev": [
+    "C:familiar|orion|02#02",
+    "C:familiar|orion|03#02",
+    "V:orion_kill_familiar_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -2,
+   "weight": 3,
+   "zh": "说自己要是还在协会，多半会被派去追杀柒。可今天需要的正是这种狠劲，所以很高兴他在。站到对面就骂他是怪物。",
+   "ev": [
+    "C:gigawatt|orion|01#01",
+    "C:gigawatt|orion|03#01",
+    "C:gigawatt|orion|03#03",
+    "V:orion_kill_gigawatt_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 2,
+   "weight": 5,
+   "zh": "亲手挑的接班人。叫他熬住，说协会迟早会接受他，还说除了你没有更想并肩作战的人，被戳穿后改口成“前八名”。希弗劝他回协会，他不接话。",
+   "ev": [
+    "C:orion|shiv|01#05",
+    "C:orion|shiv|02#02",
+    "C:orion|shiv|02#06",
+    "C:orion|shiv|03#05",
+    "V:orion_ally_shiv_unkillable_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": -1,
+   "weight": 4,
+   "zh": "旧相识，叫得出她的名字莉拉，嫌她嘴毒、一直是个麻烦。她怪他替“那种人”说话，他说没必要跟你解释。",
+   "ev": [
+    "C:werewolf|orion|01#02",
+    "C:werewolf|orion|03#01",
+    "C:werewolf|orion|03#02",
+    "V:orion_kill_werewolf_02_hero_3d",
+    "V:orion_kill_werewolf_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": 0,
+   "weight": 1,
+   "zh": "两人没有对话，只听他念叨过一句：他们真该停一停，别老互相拌嘴。",
+   "ev": [
+    "V:orion_ally_magician_pass_on_zipline_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": -1,
+   "weight": 3,
+   "zh": "平时会问候巴隆妮斯酒店的近况。门侍说想坐前排看他为复仇送命，又搬出他太太，他让他闭嘴。",
+   "ev": [
+    "C:doorman|orion|02#01",
+    "C:doorman|orion|01#01",
+    "C:doorman|orion|01#03",
+    "C:doorman|orion|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": 1,
+   "weight": 4,
+   "zh": "互相知根知底的同行，会问对方组织里有没有办太多葬礼。神父质疑他挑希弗当接班人，说出了岔子不会放过希弗，他两次咬定“他会做好的”。",
+   "ev": [
+    "C:priest|orion|02#03",
+    "C:priest|orion|03#02",
+    "C:priest|orion|03#04",
+    "C:priest|orion|03#06",
+    "V:orion_kill_priest_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 1,
+   "weight": 2,
+   "zh": "维克多看出他心里难受。他答应掩护，说你不是一个人在打，维克多说那就是一个人去死，他答差不多。倒下时说自己了结了他的痛苦。",
+   "ev": [
+    "C:frank|orion|01#01",
+    "C:frank|orion|02#03",
+    "C:frank|orion|02#05",
+    "V:orion_kill_frank_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 3,
+   "weight": 4,
+   "zh": "一起对付人类之友的搭档，当她是朋友。她说要是有你这样的父亲自己当年就不会死，他说你值得更好的，对不起。她倒下他会说替她报仇。",
+   "ev": [
+    "C:orion|hornet|01#02",
+    "C:orion|hornet|02#04",
+    "C:orion|hornet|03#02",
+    "V:orion_ally_hornet_killed_in_lane_02_hero_3d",
+    "V:orion_kill_hornet_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "artist",
+   "score": 0,
+   "weight": 1,
+   "zh": "两人的对话里他的台词没有文本，只看得到阿紫问他是慈祥的爷爷还是吓人的爷爷，听完回答连忙道歉。",
+   "ev": [
+    "C:artist|orion|03#01",
+    "C:artist|orion|03#03"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "viscous",
+   "score": 1,
+   "weight": 3,
+   "zh": "承认自己难过，谢绝了钻进方块的邀请。答应它：要是仪式失败，带着我的弓去找拜克斯特协会，他们会听你说。",
+   "ev": [
+    "C:orion|viscous|01#02",
+    "C:orion|viscous|01#04",
+    "C:orion|viscous|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -2,
+   "weight": 2,
+   "zh": "她说他心脏病发作也不会救，他说谢谢告知。看不起她专挑弱者下手，说她就该待在牢里。",
+   "ev": [
+    "C:viper|orion|01#03",
+    "C:viper|orion|01#04",
+    "V:orion_kill_viper_04_hero_3d",
+    "V:orion_kill_viper_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": 1,
+   "weight": 3,
+   "zh": "问他这是不是你自己想选的人生，听完说抱歉，说我们俩才是过着空洞日子的人。佩服他的信念，也担心执念会毁了他。",
+   "ev": [
+    "C:orion|warden|01#01",
+    "C:orion|warden|01#03",
+    "C:orion|warden|02#04",
+    "V:orion_kill_warden_01_hero_3d",
+    "V:orion_kill_warden_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": 0,
+   "weight": 1,
+   "zh": "没兴趣跟她闲聊，战术倒谈得拢。她说他退休时杀敌数全协会第一，他说要是只传了这些，那我比传闻危险得多。",
+   "ev": [
+    "C:orion|wraith|01#02",
+    "C:orion|wraith|02#03",
+    "C:orion|wraith|02#04",
+    "V:orion_kill_wraith_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": 1,
+   "weight": 2,
+   "zh": "说她是个掠食者，她回你也是，两人就算互相懂了。一把剑一张弓，自嘲是现代社会的标志。打倒她时说，很遗憾你辜负了你哥哥。",
+   "ev": [
+    "C:yamato|orion|01#01",
+    "C:yamato|orion|01#02",
+    "C:yamato|orion|01#03",
+    "C:yamato|orion|03#01",
+    "V:orion_kill_yamato_01_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "orion",
+   "b": "npc:talon_family",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "退休后他每周三给全家做晚饭，宠着孙辈。后来儿子、儿媳和孙辈全死了，官方说是火灾意外，他断定是有人先杀人再放火。",
+   "ev": [
+    "L:orion::He cooked dinner for the whole family every Wednesday",
+    "L:orion::the fire consumed his son's house",
+    "C:astro|orion|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "npc:new_talon_wife",
+   "type": "family",
+   "dir": "both",
+   "weight": 4,
+   "zh": "妻子应该还在世，门侍拿她刺他，奇能约两家太太出游他也没应。他当猎人时很少陪她。",
+   "ev": [
+    "L:orion::he never spent much time with his wife and kid",
+    "C:doorman|orion|01#03",
+    "C:dynamo|orion|03#04",
+    "C:dynamo|orion|03#05"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "orion",
+   "b": "npc:hathorne",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "他点名要找霍桑算账，说今天带来的死亡跟霍桑将要面对的相比不算什么。",
+   "ev": [
+    "V:orion_select_02_hero_3d",
+    "V:orion_killstreak_high_02_hero_announcer"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "org:foh",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "正在一个个杀人类之友的人，烧他们的安全屋。有人问是不是他，他没否认。",
+   "ev": [
+    "C:inferno|orion|02#02",
+    "C:krill|orion|01#02",
+    "V:orion_unselect_06_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:foh",
+   "b": "npc:talon_family",
+   "type": "kill",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "他把账算在霍桑和人类之友头上，源祖使者也说霍桑的门徒要为罪行付出代价。但背景故事没说凶手是谁，他还问过孤猎是不是他干的，所以不是定论。",
+   "ev": [
+    "V:patron_female_ally_orion_start_01_announcer",
+    "L:orion::when he finds who's responsible",
+    "V:patron_female_ally_orion_start_04_announcer",
+    "V:orion_select_02_hero_3d",
+    "C:drifter|orion|01#01"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "orion",
+   "b": "shiv",
+   "type": "mentor",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "救过希弗的命，又挑他当自己在拜克斯特协会的接班人。协会里很多人不服，他一直替希弗担保；希弗也想向他证明自己。",
+   "ev": [
+    "C:unicorn|shiv|01#04",
+    "V:orion_ally_shiv_unkillable_01_hero_3d",
+    "V:orion_kill_shiv_02_hero_3d",
+    "C:priest|orion|03#06",
+    "V:shiv_ping_pre_game_04_ping_2d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "hornet",
+   "type": "ally",
+   "dir": "both",
+   "weight": 4,
+   "zh": "两个人都在杀人类之友的人，外人分不清是谁下的手。她信任他、敬爱他，他当她是朋友，都知道仪式后可能再也见不到。",
+   "ev": [
+    "C:bebop|hornet|02#04",
+    "C:orion|hornet|02#01",
+    "C:orion|hornet|02#04",
+    "C:priest|hornet|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "drifter",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 5,
+   "zh": "多年的死对头，在俄克拉荷马有过一笔旧账。灰爪当年没能拦住他，他也等了很久要杀灰爪。",
+   "ev": [
+    "C:drifter|orion|02#02",
+    "V:drifter_kill_orion_05_hero_3d",
+    "V:drifter_kill_nano_05_hero_3d",
+    "V:orion_kill_drifter_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "nano",
+   "type": "work",
+   "dir": "both",
+   "weight": 4,
+   "zh": "拜克斯特协会的旧同事。她转行当了收钱的杀手，他失望但还看重她；葬礼她觉得自己不合适露面，就没去。",
+   "ev": [
+    "C:nano|hornet|02#02",
+    "C:nano|hornet|02#05",
+    "C:nano|orion|01#03",
+    "V:orion_kill_nano_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "haze",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "以前就认识，她寄过吊唁卡片。怎么认识的没交代。",
+   "ev": [
+    "C:haze|orion|01#01",
+    "C:haze|orion|01#03",
+    "C:haze|orion|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "priest",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "两个猎怪组织的老熟人，他管这叫友好的较劲。神父担心他正盯着深渊，也警告说希弗要是走偏，自己不会留情。",
+   "ev": [
+    "C:priest|orion|01#05",
+    "C:priest|orion|02#01",
+    "C:priest|orion|03#05",
+    "V:orion_kill_priest_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "werewolf",
+   "type": "know",
+   "dir": "both",
+   "weight": 4,
+   "zh": "旧相识。她气他替“那种人”出头，说他会自食其果。她没点名，结合她和希弗的仇，说的应该是希弗。",
+   "ev": [
+    "C:werewolf|orion|02#01",
+    "C:werewolf|orion|03#01",
+    "C:werewolf|orion|03#03",
+    "C:werewolf|shiv|03#01"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "warden",
+   "b": "orion",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "沃督说自己曾经仰慕过他。",
+   "ev": [
+    "V:warden_kill_orion_02_hero_3d",
+    "V:warden_kill_orion_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "dynamo",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "羡慕教授受了重创还能相信日子会好起来。",
+   "ev": [
+    "C:dynamo|orion|02#03",
+    "C:dynamo|orion|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "astro",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "两个来复仇的人互相看懂了对方，一个劝她别理会说教，一个说早就知道喜欢你，都盼着今天能得到平静。",
+   "ev": [
+    "C:astro|orion|01#02",
+    "C:astro|orion|01#03",
+    "C:astro|orion|02#04",
+    "C:astro|orion|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "fencer",
+   "type": "ally",
+   "dir": "both",
+   "weight": 3,
+   "zh": "阿波罗答应把剑借给他复仇，也猜到波士顿的事是他干的。",
+   "ev": [
+    "C:fencer|orion|01#02",
+    "C:fencer|orion|01#03",
+    "C:fencer|orion|03#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "necro",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "约好要是活下来，她替他跟一位死者说话。他没说是谁。",
+   "ev": [
+    "C:necro|orion|01#03",
+    "C:necro|orion|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "npc:lich",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "他对巫妖很了解，格瑞墓背后那位导师也提醒过她要当心他，还托她问好。两边有什么过节没说。",
+   "ev": [
+    "C:necro|orion|03#03",
+    "C:necro|orion|03#05",
+    "V:necro_kill_orion_03_hero_3d",
+    "V:necro_kill_orion_05_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "orion",
+   "b": "krill",
+   "type": "ally",
+   "dir": "both",
+   "weight": 3,
+   "zh": "仪式要是失败，莫克双雄答应帮他打听一个人的下落。",
+   "ev": [
+    "C:krill|orion|02#01",
+    "C:krill|orion|02#02",
+    "C:krill|orion|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "viscous",
+   "type": "ally",
+   "dir": "both",
+   "weight": 3,
+   "zh": "把弓当信物：仪式失败就带着它去找协会，请他们帮忙对付恶魔。",
+   "ev": [
+    "C:orion|viscous|02#03",
+    "C:orion|viscous|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "bookworm",
+   "type": "ally",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她像他的儿媳，两人抢着说要保护对方。",
+   "ev": [
+    "C:bookworm|orion|01#01",
+    "C:bookworm|orion|03#05",
+    "C:bookworm|orion|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "ghost",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "知道她和守誓者的交易，说协会要是知道了多半会把她埋进土里；真到动手时喊的是“去死吧”。",
+   "ev": [
+    "C:ghost|orion|02#01",
+    "C:ghost|orion|03#01",
+    "C:ghost|orion|03#03",
+    "V:orion_kill_ghost_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "npc:oathkeeper",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "认得守誓者，认为它必须被消灭。",
+   "ev": [
+    "V:orion_kill_ghost_04_hero_3d",
+    "V:orion_kill_ghost_03_hero_3d",
+    "C:ghost|orion|02#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "orion",
+   "b": "doorman",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "他清楚巴隆妮斯的旧事，拜克斯特协会在那里出过手。门侍一边客气一边拿他太太刺他。",
+   "ev": [
+    "C:doorman|orion|02#01",
+    "C:doorman|orion|02#02",
+    "C:doorman|orion|01#03"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "talon_family",
+   "en": "Grey Talon's family",
+   "zh": "灰爪的家人",
+   "who_zh": "儿子、伊克斯亚儿媳和孙辈，官方说死于意外火灾，灰爪断定是谋杀。儿子应该叫 Nathan（岚梦致哀时提到的名字）。儿媳爱看王室八卦。",
+   "ev": [
+    "C:astro|orion|03#02",
+    "L:orion::an Ixian who could snuff out flame with a thought",
+    "C:haze|orion|01#03",
+    "C:fencer|orion|02#03"
+   ]
+  },
+  {
+   "id": "new_talon_wife",
+   "en": "Grey Talon's wife",
+   "zh": "灰爪的妻子",
+   "who_zh": "从台词看应该还在世。他退休后才补上陪她的时间，她对复仇怎么想没有直接交代。",
+   "ev": [
+    "L:orion::He made up for lost time with his wife",
+    "C:doorman|orion|01#03",
+    "C:dynamo|orion|03#04"
+   ]
+  },
+  {
+   "id": "hathorne",
+   "en": "John Hathorne",
+   "zh": "约翰·霍桑",
+   "who_zh": "人类之友的头面人物，灰爪点名要杀的人。",
+   "ev": [
+    "V:orion_select_02_hero_3d",
+    "C:bebop|hornet|02#03",
+    "C:haze|hornet|03#05"
+   ]
+  },
+  {
+   "id": "new_rohan",
+   "en": "Rohan",
+   "zh": "Rohan（猫头鹰）",
+   "who_zh": "他放出去追踪敌人的猫头鹰，有名字。",
+   "ev": [
+    "V:orion_ping_use_ability4_06_ping_2d",
+    "V:orion_ping_use_ability4_08_ping_2d"
+   ]
+  },
+  {
+   "id": "lich",
+   "en": "The Lich",
+   "zh": "巫妖",
+   "who_zh": "格瑞墓那只断手的主人。灰爪了解这类东西，它也提醒过格瑞墓当心灰爪。",
+   "ev": [
+    "C:necro|orion|03#03",
+    "V:necro_kill_orion_03_hero_3d"
+   ]
+  },
+  {
+   "id": "oathkeeper",
+   "en": "Oathkeeper",
+   "zh": "守誓者",
+   "who_zh": "被封在盖斯特夫人手臂里的灵体，灰爪认为必须除掉它。",
+   "ev": [
+    "C:ghost|orion|03#01",
+    "V:orion_kill_ghost_04_hero_3d"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:orion_select_10_hero_3d",
+   "zh": "被夺走的，我补不回来。但我能让他们付出代价。"
+  },
+  {
+   "ev": "C:astro|orion|02#03",
+   "zh": "会有人告诉你，正义和复仇不是一回事，说你堕落到凶手那一步，就是玷污死者……别理他们。复仇不是为了死人，是为了活人。"
+  },
+  {
+   "ev": "V:orion_ping_pre_game_05_ping_2d",
+   "zh": "今天，有人要用血来还我孙儿们的债。"
+  },
+  {
+   "ev": "C:mirage|orion|03#03",
+   "zh": "职责是个陷阱。你以为它填满了你，给了你意义，其实它只是在偷你的时间，等你发现人生已经从身边溜走，就太晚了。"
+  },
+  {
+   "ev": "V:orion_unselect_07_hero_3d",
+   "zh": "刹车线可不会自己断。"
+  },
+  {
+   "ev": "V:orion_select_08_hero_3d",
+   "zh": "我还以为，我已经挣到了安稳日子……"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "猫头鹰 Rohan 蹲在名牌上，悬停时睁眼、转头，沿着关系线飞到人类之友那边再飞回来。",
+   "ev": [
+    "V:orion_ping_use_ability4_06_ping_2d",
+    "V:orion_ping_use_ability4_07_ping_2d"
+   ]
+  },
+  {
+   "zh": "一本翻到星期三的日历，格子里写着全家晚餐，悬停时纸页边缘慢慢烧焦。",
+   "ev": [
+    "L:orion::He cooked dinner for the whole family every Wednesday",
+    "L:orion::the fire consumed his son's house"
+   ]
+  },
+  {
+   "zh": "名牌边缘是弓的弧线，悬停时弓弦拉满，箭头指向霍桑。",
+   "ev": [
+    "V:orion_select_02_hero_3d"
+   ]
+  },
+  {
+   "zh": "一根被剪断的刹车线垂在角落，点一下弹出那句“刹车线可不会自己断”。",
+   "ev": [
+    "V:orion_unselect_07_hero_3d"
+   ]
+  },
+  {
+   "zh": "一张岚梦寄来的吊唁卡片插在相框边，点开能看到两人的对话。",
+   "ev": [
+    "C:haze|orion|01#04"
+   ]
+  },
+  {
+   "zh": "希弗的名牌旁边挂一个小榜单，写着“前八名”，先显示“前五”，再划掉改成“前八”。",
+   "ev": [
+    "C:orion|shiv|02#04",
+    "C:orion|shiv|02#06"
+   ]
+  },
+  {
+   "zh": "雷姆靠近时，两块名牌一起打盹，冒出两串 Z。",
+   "ev": [
+    "C:familiar|orion|02#02",
+    "C:familiar|orion|02#03"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 把“儿子叫 Nathan”写得接近定论。官方只有岚梦说为 Nathan 难过、他答谢的两句，这里按 implied 处理。",
+  "wiki 说霍桑主使了谋杀。官方背景只说他要找出凶手，指向霍桑的是他自己的台词和源祖使者的话，这里写成他认定。",
+  "wiki 收录了输掉时的一句“原谅我，我的儿子”，现有官方语音文本里没有，没有采用。",
+  "亚伯兰那段对话里他说的是 step daughter，按背景和其他台词看指的就是儿媳。",
+  "wiki 收录的大和日语台词（敬佩他是老当益壮的战士）官方文本只标了 Speaks Japanese，没有采用。"
+ ],
+ "open_questions": [
+  "凶手没有定论：他追杀人类之友，却也问过孤猎是不是他干的，还托莫克双雄找一个没说名字的人。源祖使者对他说“你的过去找上门来了”，也可能指他当猎人时结下的仇。",
+  "想托格瑞墓跟谁说话没有说明，可能是遇害的家人。",
+  "俄克拉荷马发生过什么没有交代。",
+  "他和岚梦是怎么认识的没有交代。",
+  "西尔芙说的“那种人”没有点名，按上下文多半是希弗。"
+ ]
+}

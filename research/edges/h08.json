@@ -1,0 +1,1145 @@
+[
+ {
+  "id": "fencer|necro",
+  "a": "fencer",
+  "b": "necro",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": "rival",
+  "branch": null,
+  "title_zh": "实验课搭档",
+  "tag_ab": "逃课的搭档",
+  "tag_ba": "嘴欠的金童",
+  "story_zh": "布莱克莫的同学，还是实验搭档。她昨天没来上课，阿波罗注意到了，嘴上却只肯说怕她病了打不好。两人都拿对方的父亲戳痛处，格瑞墓又承认自己没那么恨他。",
+  "view_ab": {
+   "score": 0,
+   "zh": "觉得她当搭档还凑合，会留意她缺课，转头又嫌她散漫、不上进"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "骂他混蛋、金童，笑他会找爸爸哭，可惜就是没法真的恨他"
+  },
+  "quotes": [
+   {
+    "ev": "V:necro_kill_fencer_02_hero_3d",
+    "zh": "我真希望自己能更讨厌他一点。"
+   },
+   {
+    "ev": "V:fencer_kill_necro_03_hero_3d",
+    "zh": "她这个实验搭档，还算过得去。"
+   },
+   {
+    "ev": "C:fencer|necro|02#01",
+    "zh": "你昨天没来上课。"
+   }
+  ],
+  "note": "两边档案一致，照原判。她说他父亲是军阀，他没否认，只说英文里没有对应的词；这是出身话题，不算敌视。"
+ },
+ {
+  "id": "necro|priest",
+  "a": "necro",
+  "b": "priest",
+  "tier": 2,
+  "type": "hunt",
+  "dir": "b>a",
+  "implied": false,
+  "also": "enemy",
+  "branch": null,
+  "title_zh": "交出巫妖之手",
+  "tag_ab": "带枪的疯神父",
+  "tag_ba": "巫妖的棋子",
+  "story_zh": "诛邪者当面要格瑞墓交出巫妖之手，说巫妖在利用她，再这样下去她活不长。格瑞墓一口回绝，把这话当成威胁。他说自己是想救她的命。",
+  "view_ab": {
+   "score": -2,
+   "zh": "嫌他思想封闭又管得宽，说他是个疯子，只想让他别来烦自己"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "当她是被巫妖骗上歪路的孩子，陷得太深，想救她，也下得了手"
+  },
+  "quotes": [
+   {
+    "ev": "C:necro|priest|01#03",
+    "zh": "把巫妖的手给我。"
+   },
+   {
+    "ev": "C:necro|priest|01#04",
+    "zh": "想都别想。"
+   },
+   {
+    "ev": "C:necro|priest|03#07",
+    "zh": "威胁你？我是在救你的命。"
+   }
+  ],
+  "note": "档案写互为仇敌，改成诛邪者单方面索要那只手（hunt，b>a），敌对放第二层：他对她本人没有恨意，03#07 明说是救人。"
+ },
+ {
+  "id": "bookworm|necro",
+  "a": "bookworm",
+  "b": "necro",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "像极了布莱斯",
+  "tag_ab": "像弟弟的丫头",
+  "tag_ba": "多管闲事的人",
+  "story_zh": "佩吉劝格瑞墓别碰那只巫妖的手，被一句句顶了回来，那口气让她想起失踪的弟弟布莱斯。格瑞墓反问她家书店的死灵术专区怎么那么烂，佩吉只说说来话长。",
+  "view_ab": {
+   "score": 1,
+   "zh": "知道她是想帮人，只怕她走错路，觉得这姑娘就是缺个拥抱"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "嫌她阳光过头、天真得离谱，那只手的事轮不到她管"
+  },
+  "quotes": [
+   {
+    "ev": "C:necro|bookworm|01#05",
+    "zh": "你说话跟布莱斯一模一样。"
+   },
+   {
+    "ev": "C:necro|bookworm|01#06",
+    "zh": "不管那是谁，反正比你酷。"
+   },
+   {
+    "ev": "C:necro|bookworm|03#04",
+    "zh": "这个嘛……说来话长。"
+   }
+  ],
+  "note": "格瑞墓不认识布莱斯（01#06“whoever that is”）。死灵术专区那句像在暗示布莱斯碰过死灵术，wiki 也这么推，但官方没有明说，正文没写成事实。"
+ },
+ {
+  "id": "frank|necro",
+  "a": "frank",
+  "b": "necro",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "想求她帮忙",
+  "tag_ab": "能帮我的法师",
+  "tag_ba": "该来找我的人",
+  "story_zh": "维克多听说过这位布莱克莫的死灵法师，盼着她能帮上自己，打算等仪式结束就去找她。格瑞墓也说他早该来找自己。两人想到了一处，却在仪式上成了对手。",
+  "view_ab": {
+   "score": 1,
+   "zh": "指望她能帮自己，可那只手他一步都不想靠近"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "觉得他挺酷，死人堆拼成的人本该找她，好歹止住了他的痛"
+  },
+  "quotes": [
+   {
+    "ev": "V:frank_kill_necro_05_hero_3d",
+    "zh": "可惜。我本来还指望她能帮上我。"
+   },
+   {
+    "ev": "V:necro_kill_frank_02_hero_3d",
+    "zh": "你早该来找我帮忙的，维克多。"
+   }
+  ],
+  "note": "两人没有对话，全靠击杀台词。档案写结盟，证据不够（没碰过头，也没谈成），改成 know。他想让她帮什么没有明说，“弄清自己是谁”是前人的推断，正文没写。"
+ },
+ {
+  "id": "familiar|necro",
+  "a": "familiar",
+  "b": "necro",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "跟紧我",
+  "tag_ab": "会照顾我的人",
+  "tag_ba": "想养的小家伙",
+  "story_zh": "仪式前雷姆有点紧张，格瑞墓让他跟着自己，说会照顾他。他问死人做不做梦、自己为什么没法跟他们说话，她都一本正经地答。只是他很怕她手里那只死人手。",
+  "view_ab": {
+   "score": 1,
+   "zh": "跟她聊得来，还觉得她像会打保龄球的人，可那只手太吓人"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "想罩着他，巴不得养来当宠物，打倒他会难受好一阵子"
+  },
+  "quotes": [
+   {
+    "ev": "C:familiar|necro|01#03",
+    "zh": "那你跟紧我，我会照顾你的。"
+   },
+   {
+    "ev": "V:familiar_kill_necro_04_hero_3d",
+    "zh": "那只手看起来不像好人。"
+   },
+   {
+    "ev": "V:necro_kill_familiar_04_hero_3d",
+    "zh": "这事得让我难受好一阵子。"
+   }
+  ],
+  "note": "雷姆的态度由 0 调到 1：三段对话都是他主动搭话，怕的是那只手，不是她。"
+ },
+ {
+  "id": "doorman|necro",
+  "a": "doorman",
+  "b": "necro",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": "use",
+  "branch": null,
+  "title_zh": "门随时开着",
+  "tag_ab": "有潜力的孩子",
+  "tag_ba": "瘆人的假门侍",
+  "story_zh": "门侍替一个叫保罗的人给格瑞墓带过问候，又破例告诉她很有潜力，想聊聊随时可以来。困住她时他说得更直白：你控制不了那只巫妖，留在巴隆妮斯，让我来教你。",
+  "view_ab": {
+   "score": 1,
+   "zh": "看出她缺人管、又控制不住巫妖，愿意教她，也劝她赶紧离开"
+  },
+  "view_ba": {
+   "score": -1,
+   "zh": "觉得他让人发毛，还自作聪明，说那东西绝不是什么门侍"
+  },
+  "quotes": [
+   {
+    "ev": "C:necro|doorman|03#03",
+    "zh": "想找人聊聊的话，这扇门随时为你开着。"
+   },
+   {
+    "ev": "V:doorman_power4_on_necro_ability_3d",
+    "zh": "留在巴隆妮斯，让我来当你的老师。"
+   },
+   {
+    "ev": "V:necro_kill_doorman_03_hero_3d",
+    "zh": "我不知道那是个什么鬼东西，反正不是门侍。"
+   }
+  ],
+  "note": "两边档案矛盾：一边说利用，一边说旧识。对话里的关心没有附带条件，困人时的话是他对谁都用的攻心话术，所以主类取 know，利用放第二层。三段对话都缺格瑞墓那一半，她答没答应不知道，保罗是谁也不知道，没有写成师徒。"
+ },
+ {
+  "id": "doorman|fencer",
+  "a": "doorman",
+  "b": "fencer",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "酒店的老主顾",
+  "tag_ab": "抠小费的贵客",
+  "tag_ba": "体面的老门侍",
+  "story_zh": "阿波罗一家住过巴隆妮斯，门侍夸他们礼数第一，小费给得最差。阿波罗上周末刚给过他小费，到头来还是挨了打。困住他时，门侍专拿伊克斯亚童谣里他母亲被钉在树上的事戳他。",
+  "view_ab": {
+   "score": 0,
+   "zh": "敬重他家的礼数，会问候他父亲，看他本人却像看毛头小子"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "挺喜欢他的体面，也佩服他受得了白眼，挨了打才骂他没品"
+  },
+  "quotes": [
+   {
+    "ev": "C:fencer|doorman|02#03",
+    "zh": "你们家给小费可太抠了。不过很有礼貌，这也算个优点。"
+   },
+   {
+    "ev": "V:fencer_kill_doorman_06_hero_3d",
+    "zh": "我上周末才给过他小费，他居然想杀我？没品。"
+   }
+  ],
+  "note": "档案给门侍 +1，我降到 0：对话里客气，困人台词却拿他母亲的惨死攻心，击杀台词也看不起他。母亲之死只有童谣这一个出处。"
+ },
+ {
+  "id": "fencer|priest",
+  "a": "fencer",
+  "b": "priest",
+  "tier": 2,
+  "type": "enemy",
+  "dir": "a>b",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "谁才是怪物",
+  "tag_ab": "信不过的神父",
+  "tag_ba": "自负的好苗子",
+  "story_zh": "阿波罗当面说信不过诛邪者，因为他这种人管自己的同胞叫恶魔。诛邪者说不在乎他的出身长相，但谁要是像怪物一样行事，他就动手。阿波罗听完更不信了。",
+  "view_ab": {
+   "score": -2,
+   "zh": "把他当成那种见了异类就喊恶魔的人，不肯像吸血鬼一样被他猎杀"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "不计较出身，嫌他没本事还摆架子，又可惜他这块好料"
+  },
+  "quotes": [
+   {
+    "ev": "C:fencer|priest|02#02",
+    "zh": "你们这种人管我们这样的人叫恶魔，所以对，我信不过你。"
+   },
+   {
+    "ev": "C:fencer|priest|02#03",
+    "zh": "你就算长得像怪物我也不在乎……可你要是像怪物那样行事，我就除掉你。"
+   }
+  ],
+  "note": "档案写互相敌对，改成阿波罗单方面。诛邪者明说不看出身，所以他不算因为北伊克斯亚敌视阿波罗；“people like me”按上下文指伊克斯亚人，没有专指北边。"
+ },
+ {
+  "id": "fencer|viscous",
+  "a": "fencer",
+  "b": "viscous",
+  "tier": 2,
+  "type": "pact",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "误打误撞的请柬",
+  "tag_ab": "蹭晚宴的软泥",
+  "tag_ba": "气派的东道主",
+  "story_zh": "魔液夸阿波罗打扮气派，阿波罗随口说想看气派该去他父亲的晚宴。魔液当场答应，阿波罗才发现自己说漏了嘴，只好去想办法安排。",
+  "view_ab": {
+   "score": 0,
+   "zh": "嫌深海的事不值一提，被他一句话绕进去，也只能认账"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "觉得他气派极了，一想到自己也能那么气派就高兴"
+  },
+  "quotes": [
+   {
+    "ev": "C:fencer|viscous|01#05",
+    "zh": "你说我该去，我说了好。"
+   },
+   {
+    "ev": "C:fencer|viscous|01#06",
+    "zh": "你……说得还真没错。我尽量安排吧。"
+   }
+  ],
+  "note": "只写到“尽量安排”，原文没有保证能去成。"
+ },
+ {
+  "id": "bookworm|frank",
+  "a": "bookworm",
+  "b": "frank",
+  "tier": 2,
+  "type": "friend",
+  "dir": "a>b",
+  "implied": false,
+  "also": "admire",
+  "branch": null,
+  "title_zh": "主动伸手帮忙",
+  "tag_ab": "日记里的男主",
+  "tag_ba": "想帮忙的书虫",
+  "story_zh": "佩吉说维克多像从自己高中日记里走出来的男主角，又对他的身世满肚子问题。后来她认真问他要不要帮忙，因为看得出他难过，她懂那种滋味。维克多谢了她的好意。",
+  "view_ab": {
+   "score": 2,
+   "zh": "嘴上犯花痴，心里是真心疼他，不愿跟他打"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "一开始被她问得吃不消，后来觉得她很贴心"
+  },
+  "quotes": [
+   {
+    "ev": "C:bookworm|frank|03#05",
+    "zh": "你就是……看起来很难过，我知道那是什么滋味。"
+   },
+   {
+    "ev": "C:bookworm|frank|03#06",
+    "zh": "你真好心。谢谢你。"
+   }
+  ],
+  "note": "维克多只道了谢，没有明确答应让她查，所以写成单向。"
+ },
+ {
+  "id": "artist|punkgoat",
+  "a": "artist",
+  "b": "punkgoat",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "集会好哥们",
+  "tag_ab": "带球棒的哥们",
+  "tag_ba": "画仓鼠的酒友",
+  "story_zh": "两人常互相报备周末干了什么：他揍了越过罢工纠察线的工贼，她嗑嗨了画了一墙仓鼠。约好仪式后去喝啤酒，晚点还要一起去集会，阿紫只提醒他这次别又被抓。",
+  "view_ab": {
+   "score": 2,
+   "zh": "爱死这个羊头男了，揍人的事只回一句“酷”，想让人看到他的另一面"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "叫她 Vi，说好就是单纯喝酒，打倒她会先道歉"
+  },
+  "quotes": [
+   {
+    "ev": "C:artist|punkgoat|01#01",
+    "zh": "仪式完了去喝杯啤酒？"
+   },
+   {
+    "ev": "C:artist|punkgoat|02#05",
+    "zh": "这次可别又被抓了。"
+   },
+   {
+    "ev": "V:punkgoat_kill_artist_01_hero_3d",
+    "zh": "对不住了，Vi。"
+   }
+  ],
+  "note": "档案给比利 +3，降到 2：是真朋友，但没到家人的程度。集会是跟人类之友对着干还是对方办的，原文没说清。"
+ },
+ {
+  "id": "chessmaster|punkgoat",
+  "a": "chessmaster",
+  "b": "punkgoat",
+  "tier": 1,
+  "type": "rival",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "公园那盘棋",
+  "tag_ab": "输钱的愣头青",
+  "tag_ba": "下套的老头",
+  "story_zh": "比利在公园跟所罗门赌棋，以为碰上了好宰的老头，结果自己输了钱，到现在还说被坑了。所罗门劝他吃一堑长一智，他叫所罗门去死。",
+  "view_ab": {
+   "score": 0,
+   "zh": "觉得他火气太大、羊头太蠢，劝他别把青春耗在跟世界怄气上"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "记恨那盘棋，烦他一副高人一等、爱讲道理的样子"
+  },
+  "quotes": [
+   {
+    "ev": "C:chessmaster|punkgoat|01#03",
+    "zh": "你坑我。"
+   },
+   {
+    "ev": "C:chessmaster|punkgoat|01#06",
+    "zh": "我可没逼你下注。你以为我是冤大头，你看走眼了。长点记性吧。"
+   }
+  ],
+  "note": "一边写较劲，一边写旧识，取较劲。所罗门这边其实没有敌意。"
+ },
+ {
+  "id": "baba|punkgoat",
+  "a": "baba",
+  "b": "punkgoat",
+  "tier": 2,
+  "type": "admire",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "中央公园的偶像",
+  "tag_ab": "忠心的羊头仔",
+  "tag_ba": "纽约的活招牌",
+  "story_zh": "比利能跟中央公园的鸽子夫人并肩打架，乐得合不拢嘴。他说谁敢找婆婆麻烦就砸烂谁的脑袋，听说她朝晨跑的市长扔过砖头，更是佩服得不行。",
+  "view_ab": {
+   "score": 2,
+   "zh": "不知道自己哪来这么忠心的粉丝，不愿跟同是纽约人的他打"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "当她是纽约的活招牌，越打听越觉得她酷"
+  },
+  "quotes": [
+   {
+    "ev": "C:baba|punkgoat|01#01",
+    "zh": "谁找你麻烦就告诉我，我砸烂他的脑袋。"
+   },
+   {
+    "ev": "C:baba|punkgoat|03#03",
+    "zh": "你比我想的还要酷。"
+   },
+   {
+    "ev": "V:baba_kill_punkgoat_02_hero_3d",
+    "zh": "真不想跟另一个纽约人动手……"
+   }
+  ],
+  "note": "扔砖头的事她没承认，只说律师不让谈，正文写成比利听说的。"
+ },
+ {
+  "id": "punkgoat|ratking",
+  "a": "punkgoat",
+  "b": "ratking",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "长岛君子协定",
+  "tag_ab": "不卖房的鼠王",
+  "tag_ba": "九成是人的羊",
+  "story_zh": "鼠王打算占下长岛、杀光岛上的人。比利答应帮忙，条件是放过他在那边的几个熟人，鼠王应了。比利还想搬去住，鼠王嫌他九成是人，只准来玩，不准买房。",
+  "view_ab": {
+   "score": 0,
+   "zh": "一起骂外地人很痛快，成了对手就叫他别碰长岛和纽约"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "讲义气，肯保他的熟人，但羊头再像也不算自己人"
+  },
+  "quotes": [
+   {
+    "ev": "C:ratking|punkgoat|02#03",
+    "zh": "我帮你可以，但不许伤着他们。"
+   },
+   {
+    "ev": "C:ratking|punkgoat|01#04",
+    "zh": "这样吧，你可以来玩，但不能买房。"
+   },
+   {
+    "ev": "C:ratking|punkgoat|01#05",
+    "zh": "成交。"
+   }
+  ],
+  "note": "两边档案一致。对手时比利会翻脸保长岛（V:punkgoat_kill_ratking_02、03）。"
+ },
+ {
+  "id": "artist|frank",
+  "a": "artist",
+  "b": "frank",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "写生课熟人",
+  "tag_ab": "最爱画的模特",
+  "tag_ba": "画我裸体的人",
+  "story_zh": "维克多在写生课上当裸体模特，阿紫说他是自己最喜欢画的一个。她答应帮他介绍纹身师，他则想不通，她明明知道父母是谁，怎么就是不联系。",
+  "view_ab": {
+   "score": 2,
+   "zh": "最喜欢的模特，画过他很多次，打倒他会连声道歉"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "觉得她人很好，说话不用客气，还欠她一次当模特"
+  },
+  "quotes": [
+   {
+    "ev": "V:artist_kill_frank_01_hero_3d",
+    "zh": "他还是我最喜欢的写生模特呢。"
+   },
+   {
+    "ev": "V:frank_kill_artist_02_hero_3d",
+    "zh": "对不起，阿紫。我欠你一次当模特。"
+   },
+   {
+    "ev": "C:artist|frank|02#05",
+    "zh": "是，可我不知道他们是谁。你知道。"
+   }
+  ],
+  "note": "两边档案一致。"
+ },
+ {
+  "id": "artist|familiar",
+  "a": "artist",
+  "b": "familiar",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "梦里来过",
+  "tag_ab": "闯我梦的小鬼",
+  "tag_ba": "梦很好玩的人",
+  "story_zh": "听说阿紫要参加仪式，雷姆昨晚就溜进她梦里，看她被毛根做的小人拿着毛根刀追杀，觉得挺好玩。阿紫请他别再来了，他冲她吐舌头。",
+  "view_ab": {
+   "score": 1,
+   "zh": "觉得他可爱，但请别再进她的梦，也不该出现在这种地方"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "喜欢她，想让自己妈妈也收养她，就是她的画有点吓人"
+  },
+  "quotes": [
+   {
+    "ev": "C:artist|familiar|03#05",
+    "zh": "听说你要参加仪式，我就决定闯进你的梦里，还挺好玩的！"
+   },
+   {
+    "ev": "C:artist|familiar|03#06",
+    "zh": "你能不能别再这么干了？"
+   },
+   {
+    "ev": "V:familiar_kill_artist_02_hero_3d",
+    "zh": "不知道我妈妈会不会也收养她。"
+   }
+  ],
+  "note": "有一次明说的过往（昨晚闯梦），但分量轻，放 2。"
+ },
+ {
+  "id": "artist|ratking",
+  "a": "artist",
+  "b": "ratking",
+  "tier": 2,
+  "type": "pact",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "保命换肖像",
+  "tag_ab": "保我命的金主",
+  "tag_ba": "王座厅的画师",
+  "story_zh": "鼠王想在王座厅挂一幅自己的肖像，阿紫开价：保我不死就画。鼠王当场拍板。她又说小时候养过宠物鼠，被鼠王骂成奴隶主，急着解释那是朋友。",
+  "view_ab": {
+   "score": 0,
+   "zh": "这买卖划算，画得也得意，但觉得他更像罪犯，不像国王"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "嫌她拿画笔打仗、嘴又贫，可肖像还得靠她"
+  },
+  "quotes": [
+   {
+    "ev": "C:artist|ratking|02#05",
+    "zh": "我的王座厅要挂幅肖像。"
+   },
+   {
+    "ev": "C:artist|ratking|02#06",
+    "zh": "保我别被人打死，就成交。"
+   },
+   {
+    "ev": "C:artist|ratking|03#03",
+    "zh": "它们不是奴隶，是我朋友！"
+   }
+  ],
+  "note": "画他时说的“This is for you, Tianjiu”像是献给小时候的宠物鼠，没有出处坐实，正文没写。"
+ },
+ {
+  "id": "artist|viscous",
+  "a": "artist",
+  "b": "viscous",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": "pact",
+  "branch": null,
+  "title_zh": "用黏液画画",
+  "tag_ab": "可爱的绿颜料",
+  "tag_ba": "要画我的画家",
+  "story_zh": "阿紫问魔液能不能讨点黏液，想拿来作画，魔液高兴地喊自己要变成一幅画了。他问她是不是要许愿成名，她说那样不算自己挣来的，她只要一次机会。",
+  "view_ab": {
+   "score": 2,
+   "zh": "觉得他可爱得不行，一直惦记着拿他的黏液作画"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "喜欢她的墨水和颜色，以为两人会成为朋友"
+  },
+  "quotes": [
+   {
+    "ev": "C:artist|viscous|03#03",
+    "zh": "我想试试拿它来创作。"
+   },
+   {
+    "ev": "C:artist|viscous|03#04",
+    "zh": "我要变成一幅画啦！"
+   },
+   {
+    "ev": "V:viscous_kill_artist_03_hero_3d",
+    "zh": "我还以为我们会成为朋友。"
+   }
+  ],
+  "note": "档案写契约，改成朋友：讨黏液是随口的请求，没有对价，两边好感更明显。"
+ },
+ {
+  "id": "artist|chessmaster",
+  "a": "artist",
+  "b": "chessmaster",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "公园里的熟面孔",
+  "tag_ab": "沉稳的老棋手",
+  "tag_ba": "装谦虚的画家",
+  "story_zh": "所罗门见过阿紫在公园画画，说她画得好就是好，别假谦虚。他约她下棋，她说自己很烂，一听能赌钱，连房租都敢押上。真打起来，他只劝她回学校去。",
+  "view_ab": {
+   "score": 1,
+   "zh": "有他在就觉得踏实，但不服他仗着年纪大就管人"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "欣赏她的画和脾气，觉得她不该掺和这种事"
+  },
+  "quotes": [
+   {
+    "ev": "C:artist|chessmaster|02#01",
+    "zh": "我见过你在公园画画，画得不错。"
+   },
+   {
+    "ev": "C:artist|chessmaster|02#03",
+    "zh": "假谦虚不适合你。你画得好，你自己也清楚。"
+   },
+   {
+    "ev": "C:artist|chessmaster|03#01",
+    "zh": "有你在真好。"
+   }
+  ],
+  "note": "公园那次只是他单方面见过她，两人之前认不认识没有说，所以不放 1。"
+ },
+ {
+  "id": "artist|baba",
+  "a": "artist",
+  "b": "baba",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "奶奶式盘问",
+  "tag_ab": "公园的老太太",
+  "tag_ba": "吓坏了的丫头",
+  "story_zh": "阿紫紧张得吐过一回，婆婆全看在眼里，问她爸妈知不知道她在这。阿紫承认好几年没跟他们说话了。她还觉得自己在公园里画过这位老太太。",
+  "view_ab": {
+   "score": 1,
+   "zh": "紧张时会向她讨建议，打倒她又担心以后在公园见面尴尬"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "像奶奶一样操心，看破她的逞强，顶嘴就罚她禁足"
+  },
+  "quotes": [
+   {
+    "ev": "C:artist|baba|03#01",
+    "zh": "你爸妈知道你在这儿吗？"
+   },
+   {
+    "ev": "C:artist|baba|03#04",
+    "zh": "不知道……我好几年没跟他们说话了。"
+   },
+   {
+    "ev": "V:artist_portrait_baba_01_ability_3d",
+    "zh": "我以前画过她吗？让我想起在公园画的一幅。"
+   }
+  ],
+  "note": "“旧识”只有阿紫自己不确定的一句“以前画过她吗”，所以标推断；讨建议和盘问父母是明说的。"
+ },
+ {
+  "id": "fencer|nano",
+  "a": "fencer",
+  "b": "nano",
+  "tier": 2,
+  "type": "use",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "不肯引见",
+  "tag_ab": "求引见的刺客",
+  "tag_ba": "不松口的王子",
+  "story_zh": "卡厉可想让阿波罗牵线，见见他父亲。阿波罗说父亲不跟刺客同桌吃饭，更怕哪天有人雇她去杀他。卡厉可承认这担心很合理，盼他过了今天会改主意。",
+  "view_ab": {
+   "score": -1,
+   "zh": "喜欢她的猫，信不过她的行当，叫她离自己家人远点"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "看中他父亲的门路，对他本人没恶意，只可惜白杀了个王子没钱拿"
+  },
+  "quotes": [
+   {
+    "ev": "C:fencer|nano|03#01",
+    "zh": "我想见见你父亲。"
+   },
+   {
+    "ev": "C:fencer|nano|03#06",
+    "zh": "等哪天有人雇你去杀他，就不是这么回事了。"
+   },
+   {
+    "ev": "V:nano_kill_fencer_05_hero_3d",
+    "zh": "真讨厌，杀了个王室成员还没钱拿。"
+   }
+  ],
+  "note": "档案写旧识，但没有证据说两人以前认识，改成卡厉可想借他攀关系（use）。她是明着请求，算不上操纵；嫌太重可以退回 know。阿波罗的态度从 -2 调到 -1，三段对话都客气。"
+ },
+ {
+  "id": "inferno|werewolf",
+  "a": "inferno",
+  "b": "werewolf",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "一起救酒吧",
+  "tag_ab": "爱闹的熟客",
+  "tag_ba": "吧台老朋友",
+  "story_zh": "西尔芙是耶洗别的酒客，喊酒保炽焱叫“阿焱”。她说汉克有他这样的朋友是福气，约他一起召唤神明，保住酒吧。炽焱跟她交了底：他不怕动手，就怕自己会喜欢上。",
+  "view_ab": {
+   "score": 2,
+   "zh": "信得过她，肯说心里话，她喝多了闹事他也知道怎么收拾"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "夸他够朋友、调酒好，打倒他还说回头多给小费"
+  },
+  "quotes": [
+   {
+    "ev": "C:werewolf|inferno|01#03",
+    "zh": "怎么样，咱们去召唤个神明，救一家酒吧？"
+   },
+   {
+    "ev": "C:werewolf|inferno|02#04",
+    "zh": "我只怕自己会喜欢上。"
+   },
+   {
+    "ev": "V:werewolf_kill_inferno_03_hero_3d",
+    "zh": "回头我一定多给点小费。"
+   }
+  ],
+  "note": "两边档案一致。她“大概不记得了”可能指喝断片，也可能指变狼，没写进正文。"
+ },
+ {
+  "id": "inferno|kelvin",
+  "a": "inferno",
+  "b": "kelvin",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "酒吧里庆功",
+  "tag_ab": "北极归来的客",
+  "tag_ba": "洗手的纵火犯",
+  "story_zh": "开尔文看到耶洗别还开着很高兴，约好打完仪式去店里庆祝，也知道炽焱以前放火的事。他为伊克斯亚的战事慰问炽焱，却忘了人家生在纽约，自己也觉得失言。",
+  "view_ab": {
+   "score": 1,
+   "zh": "老主顾，处得来，被当成外乡人时不太痛快"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "喜欢跟他搭档，夸他是好酒保，见他又放火就觉得可惜"
+  },
+  "quotes": [
+   {
+    "ev": "C:kelvin|inferno|02#02",
+    "zh": "我很期待到时候在店里跟你庆祝。"
+   },
+   {
+    "ev": "C:kelvin|inferno|03#04",
+    "zh": "我生在纽约，这儿就是我家。"
+   },
+   {
+    "ev": "V:kelvin_kill_inferno_03_hero_3d",
+    "zh": "我还以为你早就不放火了，炽焱……"
+   }
+  ],
+  "note": "北极之行前就是熟客，是从“还开着”“以前那一套”推出来的，没有明说，所以放 2。"
+ },
+ {
+  "id": "lash|nano",
+  "a": "lash",
+  "b": "nano",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "事后喝一杯",
+  "tag_ab": "最危险的女人",
+  "tag_ba": "自大的拳手",
+  "story_zh": "劳什笑卡厉可杀人时是不是还翘着小拇指，她没想到他能说出这么机灵的话。他顺势约她仪式后喝一杯，她想了想说：为什么不呢。",
+  "view_ab": {
+   "score": 1,
+   "zh": "冲着“全世界最危险的女人”的名头来，等不及看她动手"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "嫌他粗鲁自大，承认他有点天赋，偶尔还能逗乐她"
+  },
+  "quotes": [
+   {
+    "ev": "C:nano|lash|02#05",
+    "zh": "晚点去喝一杯，不就知道了。"
+   },
+   {
+    "ev": "C:nano|lash|02#06",
+    "zh": "行啊，为什么不呢。"
+   },
+   {
+    "ev": "V:nano_kill_lash_01_hero_3d",
+    "zh": "劳什，你迟早毁在自己的自大上。"
+   }
+  ],
+  "note": "只有一个酒约，没有过去，2 和 3 之间，线嫌多时可以先砍这条。没有证据说是恋爱，没写 love。"
+ },
+ {
+  "id": "bebop|viscous",
+  "a": "bebop",
+  "b": "viscous",
+  "tier": 2,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "饼干之约",
+  "tag_ab": "吃饼干的客人",
+  "tag_ba": "新交的朋友",
+  "story_zh": "魔液惦记生病的雪莉小姐，问她会不会喜欢待在立方里。比波普说没准会，请他仪式后来家里打个招呼，自己烤饼干招待。魔液当场宣布：我交到朋友了。",
+  "view_ab": {
+   "score": 2,
+   "zh": "谢谢他关心雪莉小姐，愿意请他上门做客"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "一口认定了这个朋友，还操心他被劳什讨厌会不会难过"
+  },
+  "quotes": [
+   {
+    "ev": "C:bebop|viscous|01#06",
+    "zh": "等仪式结束，过来打个招呼吧。我烤饼干。"
+   },
+   {
+    "ev": "C:bebop|viscous|01#07",
+    "zh": "我交到朋友了。"
+   }
+  ],
+  "note": "档案给魔液 +3，降到 2：刚交上的朋友，成了对手他还会说那机器人不太友好。"
+ },
+ {
+  "id": "drifter|viper",
+  "a": "drifter",
+  "b": "viper",
+  "tier": 2,
+  "type": "admire",
+  "dir": "b>a",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "牢里的传说",
+  "tag_ab": "可悲的仰慕者",
+  "tag_ba": "监狱里的传奇",
+  "story_zh": "蝰邪在俄克拉何马城坐过牢，那边把孤猎传成活生生的夜魔。能跟他一起杀人，她激动得像坐在莫扎特旁边看他弹琴，又想趁他心情好赶紧躲远，除非他请喝酒。",
+  "view_ab": {
+   "score": -1,
+   "zh": "当面客客气气，背后说她可悲，死了也没人惦记"
+  },
+  "view_ba": {
+   "score": 1,
+   "zh": "当他是杀人的大师，又崇拜又害怕，还自作多情地先把他拒了"
+  },
+  "quotes": [
+   {
+    "ev": "C:drifter|viper|01#03",
+    "zh": "老兄，你在那儿是个传奇，货真价实的夜魔。"
+   },
+   {
+    "ev": "V:drifter_kill_viper_01_hero_3d",
+    "zh": "可悲的东西。"
+   }
+  ],
+  "note": "蝰邪的态度由 0 调到 1：崇拜是主调，但成了对手时她巴不得他早点离开纽约。"
+ },
+ {
+  "id": "baba|inferno",
+  "a": "baba",
+  "b": "inferno",
+  "tier": 2,
+  "type": "know",
+  "dir": "both",
+  "implied": true,
+  "also": null,
+  "branch": null,
+  "title_zh": "放火的老手艺",
+  "tag_ab": "放火的好酒保",
+  "tag_ba": "鸽子夫人",
+  "story_zh": "婆婆喊炽焱叫“阿焱”，认识他老板汉克，也知道他以前放火。看他一把火烧掉目标，她说像回到十五岁；真对上了，又劝他别再走老路，说回头去跟汉克道歉。",
+  "view_ab": {
+   "score": 2,
+   "zh": "夸他酒调得好、火放得更好，又担心他走回头路"
+  },
+  "view_ba": null,
+  "quotes": [
+   {
+    "ev": "V:baba_ally_inferno_burns_down_objective_01_hero_3d",
+    "zh": "我怎么说的，阿焱，放火就跟骑车一样，忘不了。"
+   },
+   {
+    "ev": "V:baba_kill_inferno_03_hero_3d",
+    "zh": "别再走回这条路，炽焱。"
+   },
+   {
+    "ev": "V:baba_kill_inferno_02_hero_3d",
+    "zh": "回头我去跟汉克道个歉。"
+   }
+  ],
+  "note": "两人没有对话，炽焱只报过一句她被击倒，没有态度，写 null。怎么认识的没说，旧交情全靠推断，档案权重 4 降到 2。"
+ },
+ {
+  "id": "inferno|tengu",
+  "a": "inferno",
+  "b": "tengu",
+  "tier": 1,
+  "type": "know",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "信不过的旧识",
+  "tag_ab": "还没信我的人",
+  "tag_ba": "说洗手的酒保",
+  "story_zh": "炽焱以前向青藤保证过自己变了，不再干这种事，结果在仪式上被她撞见。他说是为了救汉克，她说自己这回是为了自己。她坦白信不过他，但很想信，他说自己活该。",
+  "view_ab": {
+   "score": 1,
+   "zh": "认她的不信任是自己应得的，叫她保重，也支持卡洛斯选市长"
+  },
+  "view_ba": {
+   "score": 0,
+   "zh": "想相信他改了，可看他又放火就信不起来，绝不让他烧了这座城"
+  },
+  "quotes": [
+   {
+    "ev": "C:tengu|inferno|02#01",
+    "zh": "我以为你不会再干这种事了，炽焱。"
+   },
+   {
+    "ev": "C:tengu|inferno|03#01",
+    "zh": "我信不过你。"
+   },
+   {
+    "ev": "C:tengu|inferno|03#02",
+    "zh": "我活该。"
+   }
+  ],
+  "note": "她为什么信不过他，原文没说。青藤档案里写成因为他给门多萨干过活，那是从劳什的对话推的，正文没写。"
+ },
+ {
+  "id": "inferno|unicorn",
+  "a": "inferno",
+  "b": "unicorn",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "各救各的朋友",
+  "tag_ab": "杂耍班老朋友",
+  "tag_ba": "帮莱尼的酒保",
+  "story_zh": "炽焱和康尼岛杂耍班的人都熟，听说莱尼陷得很深，说那就拉这小子一把。赛凌也惦记汉克的酒吧，约他下周末来看看大伙。两人来仪式都是为了帮自己人。",
+  "view_ab": {
+   "score": 2,
+   "zh": "老朋友，也关心她的伙伴，真对上了会盼她原谅自己"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "喊他阿焱，喜欢跟他搭档，说他想来杂耍班干活随时开口"
+  },
+  "quotes": [
+   {
+    "ev": "C:unicorn|inferno|01#05",
+    "zh": "那咱们就拉这小子一把。"
+   },
+   {
+    "ev": "C:unicorn|inferno|03#01",
+    "zh": "汉克还撑得住吗？"
+   },
+   {
+    "ev": "V:inferno_kill_unicorn_02_hero_3d",
+    "zh": "咱俩都只是想帮自己人，赛凌，不是冲你来的。"
+   }
+  ],
+  "note": "两边档案一致。"
+ },
+ {
+  "id": "inferno|krill",
+  "a": "inferno",
+  "b": "krill",
+  "tier": 1,
+  "type": "friend",
+  "dir": "both",
+  "implied": false,
+  "also": null,
+  "branch": null,
+  "title_zh": "牌桌老朋友",
+  "tag_ab": "帮忙的老牌友",
+  "tag_ba": "最爱的酒保",
+  "story_zh": "莫克双雄是炽焱的老牌友，问他怎么好久没来牌局。炽焱说得离灵魅远点，怕她一开口自己就动摇。听说耶洗别有难，他们主动要帮忙，炽焱说你们已经在帮了。",
+  "view_ab": {
+   "score": 2,
+   "zh": "当兄弟看，说得出真心话，打了他们也说以后会补偿"
+  },
+  "view_ba": {
+   "score": 2,
+   "zh": "喊他阿焱，说他是最喜欢的酒保，惦记着汉克的店"
+  },
+  "quotes": [
+   {
+    "ev": "C:inferno|krill|01#04",
+    "zh": "我知道她想拉我回去。我怕的是我会听。"
+   },
+   {
+    "ev": "C:inferno|krill|03#06",
+    "zh": "你已经在帮了，兄弟。"
+   },
+   {
+    "ev": "V:krill_ally_inferno_killed_in_lane_02_hero_3d",
+    "zh": "那可是我们最喜欢的酒保……"
+   }
+  ],
+  "note": "两边档案一致。"
+ },
+ {
+  "id": "drifter|unicorn",
+  "a": "drifter",
+  "b": "unicorn",
+  "tier": 1,
+  "type": "hunt",
+  "dir": "a>b",
+  "implied": false,
+  "also": "pact",
+  "branch": null,
+  "title_zh": "独角兽的血",
+  "tag_ab": "还想再喝的血",
+  "tag_ba": "馋我血的疯子",
+  "story_zh": "赛凌问孤猎是不是想杀她尝尝独角兽的血，他说不是，是因为尝过才要杀。她提议留她一命、想喝随时来，也省得烧掉半张脸。孤猎承认有道理，但没说死。",
+  "view_ab": {
+   "score": 1,
+   "zh": "喜欢杂耍班的人不装，也享受追猎，被她的提议说动了"
+  },
+  "view_ba": {
+   "score": -2,
+   "zh": "当面冷静谈条件，背后说他是疯子，绝不许他碰自己的朋友"
+  },
+  "quotes": [
+   {
+    "ev": "C:unicorn|drifter|02#02",
+    "zh": "不，我打算仪式后杀了你，是因为我知道独角兽的血是什么味道。"
+   },
+   {
+    "ev": "C:unicorn|drifter|02#03",
+    "zh": "好，你听我说：要是我直接给你血呢？"
+   },
+   {
+    "ev": "C:unicorn|drifter|02#06",
+    "zh": "你说得很有说服力。"
+   }
+  ],
+  "note": "一边写交易，一边写追杀，取追杀为主、交易为辅：他只说有说服力，没有答应。他尝过的是哪只独角兽的血，没有说。"
+ }
+]

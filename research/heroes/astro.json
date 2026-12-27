@@ -1,0 +1,1105 @@
+{
+ "code": "astro",
+ "real_name": null,
+ "identity_zh": "马库姆的小镇警长，来纽约追杀游吟杀手",
+ "life": [
+  {
+   "zh": "10 岁时是马库姆丰收节的玉米公主。",
+   "ev": [
+    "C:vampirebat|astro|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "从没见过自己的祖父。父亲把祖父那把左轮传给她，也教会她怎么用。",
+   "ev": [
+    "V:astro_select_02_hero_3d",
+    "V:astro_upgrade_power3_04_hero_3d",
+    "C:astro|krill|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "结过婚，她拿第一段婚姻跟炸药比，说炸药更不稳定一点。",
+   "ev": [
+    "V:astro_upgrade_power1_10_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "在伊利诺伊州中部的马库姆当警长，日子安稳，只有县集市表演花式射击时才动枪。",
+   "ev": [
+    "L:astro::the only time she had to use her gun was when trick shooting at the county fair",
+    "C:atlas|astro|01#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "镇上开始死人，尸体的胸腔被撕开，内脏像被鸟啄过。凶手是个四处游荡的民谣歌手，媒体叫他“游吟杀手”。",
+   "ev": [
+    "L:astro::the bodies were found with their ribcages ripped open",
+    "L:astro::a travelling folk musician that the media dubbed"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "她追到凶手面前，对方炸成一群乌鸦飞走了。她觉得是自己辜负了镇子。",
+   "ev": [
+    "L:astro::exploded into a murder of crows and flew away",
+    "V:astro_select_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "她的姐妹也死了，死因和时间没有交代。",
+   "ev": [
+    "C:astro|tengu|01#04",
+    "V:familiar_kill_astro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "六个月过去，伊利诺伊中部不再死人，她认为凶手正往纽约去，于是追了过来。",
+   "ev": [
+    "L:astro::That was 6 months ago",
+    "L:astro::She believes that The Troubadour is travelling to New York"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "视觉小说里她不肯坐飞艇，整夜开车到纽约，跟拉里报了平安。想睡一觉，像是做了噩梦惊醒，凌晨就出门查案。",
+   "ev": [
+    "N:holliday::What did you do to them?",
+    "N:holliday::that would have meant getting on an airship",
+    "N:holliday::Been driving all night. Just got here.",
+    "N:holliday::Maybe if I'm lucky, I won't dream.",
+    "N:holliday::I can't waste any more time."
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "查出游吟杀手的身份并当面对峙，让他跑了；这次发誓不再让人逃掉。",
+   "ev": [
+    "L:astro::Holliday tracked down the killer",
+    "V:astro_upgrade_power2_07_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "到处打听游吟杀手，问过卡厉可和希弗，被人一次次劝退，她说听烦了。",
+   "ev": [
+    "C:nano|astro|02#03",
+    "C:astro|shiv|02#01",
+    "C:drifter|astro|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "出了自己的辖区还在执法：说要查盖斯特夫人、交出柒、逮捕薇妲、关掉灵魅的赌场。",
+   "ev": [
+    "C:astro|ghost|03#05",
+    "C:gigawatt|astro|03#01",
+    "C:astro|hornet|01#05",
+    "C:astro|wraith|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "视觉小说有两条分支：凌晨三点去警局找墨菲，撞上 OSIC 的马洛；或者去华夫饼店找记者艾莉要线索。",
+   "ev": [
+    "N:holliday::At 3 in the morning?",
+    "N:holliday::Deep Conversations At The Waffle House"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "几天没合眼还在硬撑，被阿波罗当面点破。",
+   "ev": [
+    "C:fencer|astro|01#01"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "要守护神帮她找到游吟杀手并亲手杀掉他。她对灰爪说得很直白：要的是复仇。两边使者许诺她的也是这件事。",
+  "ev": [
+   "C:astro|orion|01#02",
+   "V:astro_select_09_hero_3d",
+   "V:astro_select_04_hero_3d",
+   "V:patron_male_ally_astro_start_02_announcer",
+   "V:patron_female_ally_astro_start_05_announcer"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "话少、嘴硬、火气大，讨厌纽约和闲聊。心里还是想护着普通人，对孩子尤其心软。",
+  "ev": [
+   "C:nano|astro|03#02",
+   "C:astro|tengu|01#02",
+   "V:astro_select_01_hero_3d",
+   "C:familiar|astro|02#03",
+   "C:astro|synth|01#03"
+  ]
+ },
+ "affiliations": [],
+ "stances": [
+  {
+   "to": "atlas",
+   "score": 2,
+   "weight": 2,
+   "zh": "亚伯兰一见面就为马库姆的事向她致哀，还认出了她的姓氏，说“咱们别给他丢脸”。两人定的战术也合她胃口：她抓人，他砸脑袋。站到对面时她会跟这位侦探道歉。",
+   "ev": [
+    "C:atlas|astro|01#03",
+    "C:atlas|astro|02#03",
+    "C:atlas|astro|03#05",
+    "V:astro_kill_atlas_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 2,
+   "zh": "阿波罗当面说她是精神快垮的人、在执行自杀任务，纪律远不如灰爪。她回了一句“你真是个混蛋，小子”。",
+   "ev": [
+    "C:fencer|astro|01#03",
+    "C:fencer|astro|01#06",
+    "V:astro_kill_fencer_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 1,
+   "weight": 1,
+   "zh": "叫他“铁皮人”，喜欢他“我拉过来你来抓”的思路，只求他别一拉到人就挥拳。",
+   "ev": [
+    "C:bebop|astro|02#03",
+    "C:bebop|astro|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 2,
+   "zh": "早从墨菲嘴里听过这个“山羊小子”，替墨菲解释他并没有针对比利。比利一口一个“猪”（骂警察的话），她懒得吵，对方说会救她一命，她也只答“明白”。",
+   "ev": [
+    "C:punkgoat|astro|02#01",
+    "C:punkgoat|astro|02#03",
+    "C:punkgoat|astro|03#02",
+    "V:astro_kill_punkgoat_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -1,
+   "weight": 3,
+   "zh": "打听到她待过拜克斯特协会，就问她知不知道游吟杀手，得到的回答是离它远点。她觉得卡厉可该进监狱，倒是替那只猫不值。",
+   "ev": [
+    "C:nano|astro|02#03",
+    "C:nano|astro|02#04",
+    "V:astro_kill_nano_04_hero_3d",
+    "V:astro_kill_nano_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 0,
+   "weight": 1,
+   "zh": "赛凌夸她有“悬崖边警察”的味道，又想给她撒亮粉。她不讨厌，但明说自己不是玩亮粉的人。",
+   "ev": [
+    "C:unicorn|astro|01#02",
+    "C:unicorn|astro|03#04",
+    "V:astro_kill_unicorn_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -2,
+   "weight": 3,
+   "zh": "他劝她别去找游吟杀手，说对方一旦知道她放不下，就会拿她当消遣。她不领情，也不听他指挥，在她眼里他就是另一个连环杀手。",
+   "ev": [
+    "C:drifter|astro|01#04",
+    "C:drifter|astro|01#05",
+    "C:drifter|astro|02#02",
+    "V:astro_kill_drifter_01_hero_3d",
+    "V:astro_kill_drifter_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 2,
+   "zh": "这位教授真心盼她抓到凶手，她却不想谈马库姆，只纠正他一句：不是抓，是杀。平时愿意替他的黑洞把漏网的人拖回来。",
+   "ev": [
+    "C:dynamo|astro|03#02",
+    "C:dynamo|astro|03#04",
+    "C:dynamo|astro|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": 0,
+   "weight": 2,
+   "zh": "看不下去一个高中生拿着断手来参加仪式，嘴上刻薄，话里是要她走：这里不安全。真打死她以后会质问自己在干什么。",
+   "ev": [
+    "C:necro|astro|02#05",
+    "C:necro|astro|02#07",
+    "V:astro_kill_necro_02_hero_3d",
+    "V:astro_kill_necro_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "orion",
+   "score": 2,
+   "weight": 3,
+   "zh": "她从眼神就看出有人被从灰爪身边夺走了。灰爪告诉她复仇是为了活着的人，不用理会说教，她答“我就知道我喜欢你”。不得不动手时她很难受。",
+   "ev": [
+    "C:astro|orion|02#04",
+    "C:astro|orion|03#01",
+    "C:astro|orion|03#03",
+    "V:astro_kill_orion_02_hero_3d",
+    "V:astro_kill_orion_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 1,
+   "weight": 3,
+   "zh": "岚梦看过她的档案，评价是“能胜任”，还谈起合作。她对 OSIC 存着戒心，说只要不挡路跟谁都能合作；岚梦救场后她承认“你虽然是联邦的人，人倒不坏”。",
+   "ev": [
+    "C:haze|astro|01#04",
+    "C:haze|astro|02#02",
+    "V:astro_ally_haze_interrupt_with_finesse_01_hero_3d",
+    "V:astro_kill_haze_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 2,
+   "weight": 3,
+   "zh": "佩服他是为了帮朋友才来的，说这很高尚。也猜到他当酒保前没少干出格的事，但说这里不归她管。两人约好打完去酒吧聊聊，炽焱说这像约会。",
+   "ev": [
+    "C:astro|inferno|01#01",
+    "C:astro|inferno|01#03",
+    "C:astro|inferno|02#01",
+    "C:astro|inferno|02#03",
+    "C:astro|inferno|02#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 2,
+   "weight": 2,
+   "zh": "在新闻里见过这位打击犯罪的石像鬼，觉得很难不说她的好话。青藤劝她生气时数到四，她回“我妹妹（姐姐）死了”，场面一下僵住；约她观光也没应。",
+   "ev": [
+    "C:astro|tengu|02#05",
+    "C:astro|tengu|01#04",
+    "C:astro|tengu|03#02",
+    "V:astro_kill_tengu_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得他比自己还不像纽约人，问起他的遭遇。他说只是在找答案，她接“谁不是呢”。",
+   "ev": [
+    "C:astro|kelvin|01#01",
+    "C:astro|kelvin|02#03",
+    "V:astro_kill_kelvin_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": -2,
+   "weight": 4,
+   "zh": "当面叫她怪物，说等解决了游吟杀手就回头查她干过的那些事。击倒她时说她不比游吟杀手强。",
+   "ev": [
+    "C:astro|ghost|03#03",
+    "C:astro|ghost|03#05",
+    "V:astro_kill_ghost_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -2,
+   "weight": 2,
+   "zh": "被他拿套索和“身体数”开黄腔，烦到直说恨他，最后开条件：少跟我说话，我就不打掉你的牙。",
+   "ev": [
+    "C:astro|lash|01#02",
+    "C:astro|lash|02#04",
+    "C:astro|lash|03#03",
+    "V:astro_kill_lash_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 1,
+   "weight": 2,
+   "zh": "知道她当年是天才少女，好奇给菲尔法克斯打工是什么滋味，聊得还算投机。可惜她的才华用错了地方。",
+   "ev": [
+    "C:astro|forge|01#01",
+    "C:astro|forge|02#01",
+    "V:astro_kill_forge_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 1,
+   "zh": "没心情听她点评穿着，觉得她是被爸妈惯坏的小孩。倒是对着她说出了自己 10 岁当过玉米公主的事。",
+   "ev": [
+    "C:vampirebat|astro|01#02",
+    "C:vampirebat|astro|03#04",
+    "V:astro_kill_vampirebat_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": -1,
+   "weight": 2,
+   "zh": "蜃景说她被仇恨蒙了眼，会因此送命，她只敷衍一句“谢谢建议”。对镇尼想买怀俄明的事也不以为然。",
+   "ev": [
+    "C:astro|mirage|02#01",
+    "C:astro|mirage|02#04",
+    "C:astro|mirage|01#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 0,
+   "weight": 2,
+   "zh": "Krill 想买她的左轮，她说这是祖父的，不卖。对方又推销情报生意，她先问价钱，说“知道了”。还分不清谁是 Mo 谁是 Krill。",
+   "ev": [
+    "C:astro|krill|01#02",
+    "C:astro|krill|01#04",
+    "C:astro|krill|02#04",
+    "C:astro|krill|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 0,
+   "weight": 2,
+   "zh": "佩吉那边的台词没有文本，从她的回答看是在劝她逛逛纽约。她说游吟杀手没埋进土里之前，什么布鲁克林大桥都不关心。觉得这孩子陷得太深，不该来。",
+   "ev": [
+    "C:bookworm|astro|02#04",
+    "C:bookworm|astro|03#04",
+    "V:astro_kill_bookworm_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -1,
+   "weight": 2,
+   "zh": "悖论怕她找麻烦，她说对你和你那帮朋友没兴趣。悖论主动提醒她别信 OSIC。她拿对方头上的“鱼缸”开涮，打倒对方时说什么时间窃贼，不过是个小偷。",
+   "ev": [
+    "C:astro|chrono|01#02",
+    "C:astro|chrono|02#03",
+    "C:astro|chrono|03#03",
+    "V:astro_kill_chrono_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 1,
+   "weight": 2,
+   "zh": "当小孩看，先问要不要自己照应。口袋说不用，但很高兴有人这么问。看出 TA 经历过不少事，也愿意听。",
+   "ev": [
+    "C:astro|synth|01#03",
+    "C:astro|synth|02#03",
+    "V:astro_kill_synth_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 2,
+   "weight": 3,
+   "zh": "雷姆说自己迷路了，偏要找她帮忙。她让雷姆跟紧自己，仪式结束后再说，还答应尽量保护他。",
+   "ev": [
+    "C:familiar|astro|02#03",
+    "C:familiar|astro|03#06",
+    "V:astro_kill_familiar_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -2,
+   "weight": 4,
+   "zh": "知道他是从永寂黑渊逃出来的犯人，不想跟他说话，明说事成之后要把他交出去。",
+   "ev": [
+    "C:gigawatt|astro|01#02",
+    "C:gigawatt|astro|02#02",
+    "C:gigawatt|astro|03#01",
+    "V:astro_kill_gigawatt_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 0,
+   "weight": 3,
+   "zh": "质问拜克斯特协会为什么不管游吟杀手，说你们拖着不动，无辜的人在死。希弗请她活下来就去协会，她答“我考虑考虑”。",
+   "ev": [
+    "C:astro|shiv|02#03",
+    "C:astro|shiv|03#04",
+    "V:astro_kill_shiv_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": 0,
+   "weight": 3,
+   "zh": "两人都像是会把自己毁掉的人，西尔芙想聊她不肯，说自己才不是一团糟。她保证不碰对方的赏金目标。心里觉得换个日子本可以做朋友。",
+   "ev": [
+    "C:werewolf|astro|02#04",
+    "C:werewolf|astro|03#03",
+    "V:astro_kill_werewolf_02_hero_3d",
+    "V:astro_kill_werewolf_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": -1,
+   "weight": 1,
+   "zh": "讨厌魔术师，嫌他们本事差，还补一句“难怪你老婆离开你”。",
+   "ev": [
+    "C:magician|astro|02#01",
+    "C:magician|astro|03#05",
+    "V:astro_kill_magician_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": 0,
+   "weight": 3,
+   "zh": "门侍听说她住地狱厨房最便宜的旅馆，坚持请她免费住巴隆妮斯，她收下了。但他拿“据我的经验”谈马库姆的创伤，她当场顶了回去。",
+   "ev": [
+    "C:doorman|astro|01#05",
+    "C:doorman|astro|01#06",
+    "C:doorman|astro|03#04",
+    "V:astro_kill_doorman_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": 2,
+   "weight": 3,
+   "zh": "开战前两人一起祷告过，没能让她平静，但她感激这份心意。神父说马库姆不是她的错，叫她别被怒火吞掉，她说自己没法不在乎。",
+   "ev": [
+    "C:priest|astro|03#01",
+    "C:priest|astro|03#03",
+    "C:priest|astro|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 0,
+   "weight": 1,
+   "zh": "跟他说心里压着一堆事，但他帮不上忙。维克多不介意沉默，她也省得寒暄。",
+   "ev": [
+    "C:frank|astro|01#01",
+    "C:frank|astro|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": -1,
+   "weight": 4,
+   "zh": "薇妲说自己射杀了在快艇上喝酒的霍桑的兄弟，她听完就说现在得逮捕你了。枪法她是服的，也觉得这位女士很吓人。",
+   "ev": [
+    "C:astro|hornet|01#05",
+    "V:astro_ally_hornet_far_snipe_01_hero_3d",
+    "V:astro_ally_hornet_far_snipe_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 1,
+   "weight": 2,
+   "zh": "答应赢了就把帽子借它戴。它问复仇是不是像待在方块里一样暖和，她说不暖和，也不好受，只是别的什么都做不了。",
+   "ev": [
+    "C:astro|viscous|01#04",
+    "C:astro|viscous|03#06",
+    "C:astro|viscous|03#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -1,
+   "weight": 2,
+   "zh": "直接说她是罪犯，要不是眼下需要帮忙，准会从背后捅自己一刀。蝰邪反倒佩服她看人准。",
+   "ev": [
+    "C:viper|astro|03#01",
+    "C:viper|astro|03#05",
+    "V:astro_kill_viper_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": 0,
+   "weight": 2,
+   "zh": "拿他开玩笑，说他像万圣节打扮、在家上学的怪小孩。觉得他有点毛病，但在自己这边是好事；打倒他时可惜没能合作。",
+   "ev": [
+    "C:astro|warden|02#03",
+    "C:astro|warden|02#05",
+    "V:astro_ally_warden_big_ult_02_hero_3d",
+    "V:astro_kill_warden_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -2,
+   "weight": 3,
+   "zh": "本来只为游吟杀手而来，被她嘲笑是没见过自来水的乡下警察后，改口说也许会留下来对付她的赌场，还警告她不收手墨菲会来收拾。",
+   "ev": [
+    "C:astro|wraith|01#05",
+    "C:astro|wraith|03#07",
+    "V:astro_ally_wraith_kill_in_lift_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -2,
+   "weight": 4,
+   "zh": "大和拿墨菲的命要挟她配合。她也听说大和在跟其他家族开战，提醒她不会有好下场。",
+   "ev": [
+    "C:yamato|astro|02#02",
+    "C:yamato|astro|02#03",
+    "C:yamato|astro|03#03",
+    "V:astro_kill_yamato_01_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "astro",
+   "b": "npc:troubadour",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "在马库姆追到他面前，他炸成一群乌鸦飞走。六个月后她追到纽约，不打算逮捕，只要他死。",
+   "ev": [
+    "L:astro::exploded into a murder of crows and flew away",
+    "L:astro::when she finds him she's going to kill that evil son of a bitch",
+    "C:dynamo|astro|03#04",
+    "V:astro_select_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "npc:holliday_sister",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "她的姐妹已经死了，青藤无意间提起姐姐时她才说出口。英文没说是姐姐还是妹妹。",
+   "ev": [
+    "C:astro|tengu|01#04",
+    "V:familiar_kill_astro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:troubadour",
+   "b": "npc:holliday_sister",
+   "type": "kill",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "没有台词明说凶手是谁，连暗示都很间接：她对灰爪说自己要的是复仇，又问他“他们从你那里夺走了谁”，而她恨的人就是游吟杀手。",
+   "ev": [
+    "C:astro|tengu|01#04",
+    "C:astro|orion|01#02",
+    "C:astro|orion|03#01"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "astro",
+   "b": "npc:holliday_grandfather",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "祖父是个传奇人物，她从没见过他，却用着他留下的左轮，一心想让他骄傲。别人也爱拿他来鼓励她或者羞辱她。",
+   "ev": [
+    "V:astro_select_02_hero_3d",
+    "C:astro|krill|01#02",
+    "V:haze_kill_astro_02_hero_3d",
+    "C:atlas|astro|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "npc:new_holliday_father",
+   "type": "family",
+   "dir": "both",
+   "weight": 3,
+   "zh": "把那把左轮传给她、教会她开枪的人。",
+   "ev": [
+    "V:astro_upgrade_power3_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "npc:murphy",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "纽约警察局的朋友，她平时听他念叨过比利，大和就是拿他的命来压她。未上线的视觉小说里，有一条分支是她凌晨三点去警局找他。",
+   "ev": [
+    "N:holliday::I'm here to speak with Captain Murphy",
+    "N:holliday::your friend from Macomb would agree that you're out of your element",
+    "C:punkgoat|astro|02#01",
+    "C:yamato|astro|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "npc:kinkaid",
+   "type": "pact",
+   "dir": "both",
+   "weight": 4,
+   "zh": "记者朋友。艾莉给她游吟杀手的线索，她答应等那东西死了、自己还活着，就接受采访。艾莉不肯说消息来自谁。这段出自未上线的视觉小说。",
+   "ev": [
+    "N:holliday::Connect With Your Reporter Friend",
+    "N:holliday::If that thing's dead and I'm alive, you can have all the time you want.",
+    "N:holliday::I can't tell you."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "npc:new_larry",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她到纽约后第一个打电话报平安的人，催她睡觉，叫她别死。身份没有交代。",
+   "ev": [
+    "N:holliday::Let you know I got in safe.",
+    "N:holliday::You need to get some sleep.",
+    "N:holliday::Don't die."
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:marlowe",
+   "b": "astro",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "OSIC 探员，接手游吟杀手案。见面就知道她来自马库姆，要她和墨菲要么帮忙要么让路。这段出自未上线的视觉小说。",
+   "ev": [
+    "N:holliday::you're going to help me or if you're going to get out of my way",
+    "N:holliday::How did he know I was from Macomb?"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "orion",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "两个来复仇的人互相看懂了对方，一个劝她别理会说教，一个说早就知道喜欢你，都盼着今天能得到平静。",
+   "ev": [
+    "C:astro|orion|01#02",
+    "C:astro|orion|01#03",
+    "C:astro|orion|02#04",
+    "C:astro|orion|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "haze",
+   "type": "ally",
+   "dir": "both",
+   "weight": 3,
+   "zh": "岚梦代表 OSIC 提出合作，她答应，条件是别挡路。OSIC 有她的档案，敌对时岚梦会叫她把游吟杀手留给专业人士。",
+   "ev": [
+    "C:haze|astro|01#03",
+    "C:haze|astro|02#02",
+    "C:haze|astro|02#03",
+    "V:haze_kill_astro_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "hornet",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "听她承认杀了霍桑的兄弟，哈雷黛说得逮捕她；薇妲答应事后欢迎来试。",
+   "ev": [
+    "C:astro|hornet|01#02",
+    "C:astro|hornet|01#05",
+    "C:astro|hornet|01#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "gigawatt",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "他是逃犯，她说事成之后要把他交出去；柒说你要送命我乐意收下。",
+   "ev": [
+    "C:gigawatt|astro|01#02",
+    "C:gigawatt|astro|03#01",
+    "C:gigawatt|astro|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "ghost",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "认定她做过可怕的事，处理完游吟杀手就去查。盖斯特夫人只回了句“祝你好运”。",
+   "ev": [
+    "C:astro|ghost|03#05",
+    "C:astro|ghost|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "yamato",
+   "b": "astro",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 4,
+   "zh": "大和用墨菲的命逼她配合：演好你的角色，他就能活。",
+   "ev": [
+    "C:yamato|astro|02#02",
+    "C:yamato|astro|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "wraith",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "一个警察一个赌场老板。哈雷黛要她关掉赌场，灵魅说你就是个笑话。",
+   "ev": [
+    "C:astro|wraith|01#05",
+    "C:astro|wraith|03#06",
+    "C:astro|wraith|03#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "drifter",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "他认得她手里那把枪，劝她放手；她把他当成顺手该除掉的另一个连环杀手。他还说改天要去马库姆转转。",
+   "ev": [
+    "C:drifter|astro|01#07",
+    "C:drifter|astro|03#05",
+    "V:astro_kill_drifter_01_hero_3d",
+    "V:drifter_kill_astro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "werewolf",
+   "type": "rival",
+   "dir": "both",
+   "weight": 3,
+   "zh": "西尔芙盯着游吟杀手的悬赏，不许她抢；哈雷黛说自己只要他，不碰别的赏金。",
+   "ev": [
+    "C:werewolf|astro|02#04",
+    "V:werewolf_kill_astro_02_hero_3d",
+    "V:werewolf_kill_astro_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "inferno",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "敬重他为朋友出头，两人约好打完去酒吧聊聊。",
+   "ev": [
+    "C:astro|inferno|01#03",
+    "C:astro|inferno|02#04",
+    "C:astro|inferno|02#05"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "astro",
+   "b": "priest",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "仪式前一起祷告过。他也以过来人的身份劝她管住怒火。",
+   "ev": [
+    "C:priest|astro|03#01",
+    "C:priest|astro|01#03",
+    "C:priest|astro|01#05"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "shiv",
+   "b": "astro",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "知道她在追杀游吟杀手，说协会用得上她这样的人，邀请她活下来就去找拜克斯特协会，她说会考虑。",
+   "ev": [
+    "C:astro|shiv|03#03",
+    "C:astro|shiv|03#04",
+    "V:shiv_kill_astro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "astro",
+   "b": "familiar",
+   "type": "ally",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "答应保护迷路的雷姆，仪式结束再帮他想办法。",
+   "ev": [
+    "C:familiar|astro|02#03",
+    "C:familiar|astro|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "doorman",
+   "b": "astro",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "请她免费住进巴隆妮斯，她答应了。",
+   "ev": [
+    "C:doorman|astro|01#05",
+    "C:doorman|astro|01#06"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "troubadour",
+   "en": "The Troubadour",
+   "zh": "游吟杀手",
+   "who_zh": "四处游荡的民谣歌手，连环杀手，能化成一群乌鸦。在马库姆犯下血案，被哈雷黛追到后逃走。",
+   "ev": [
+    "L:astro::a travelling folk musician that the media dubbed",
+    "L:astro::exploded into a murder of crows and flew away",
+    "V:newscaster_headline_45_newscaster"
+   ]
+  },
+  {
+   "id": "holliday_sister",
+   "en": "Holliday's sister",
+   "zh": "哈雷黛的姐妹",
+   "who_zh": "已经去世，没有名字。英文只说 sister，长幼不明，死因也没有明说。",
+   "ev": [
+    "C:astro|tengu|01#04",
+    "V:familiar_kill_astro_03_hero_3d"
+   ]
+  },
+  {
+   "id": "holliday_grandfather",
+   "en": "Holliday's grandfather",
+   "zh": "哈雷黛的祖父",
+   "who_zh": "名声很大的传奇人物，哈雷黛的左轮就是他的。她没见过他，却一直活在他的影子里。",
+   "ev": [
+    "V:astro_select_02_hero_3d",
+    "C:astro|krill|01#02",
+    "V:haze_kill_astro_02_hero_3d",
+    "V:patron_female_ally_astro_start_01_announcer"
+   ]
+  },
+  {
+   "id": "new_holliday_father",
+   "en": "Holliday's father",
+   "zh": "哈雷黛的父亲",
+   "who_zh": "把祖传左轮交给她，也教她用枪。",
+   "ev": [
+    "V:astro_upgrade_power3_04_hero_3d"
+   ]
+  },
+  {
+   "id": "murphy",
+   "en": "Captain Murphy",
+   "zh": "墨菲警监",
+   "who_zh": "纽约警察局的警监，哈雷黛的朋友，已婚。大和拿他的命要挟她。",
+   "ev": [
+    "N:holliday::I'm here to speak with Captain Murphy",
+    "N:holliday::He's married.",
+    "C:yamato|astro|02#03",
+    "C:astro|wraith|03#07"
+   ]
+  },
+  {
+   "id": "kinkaid",
+   "en": "Allie Kinkaid",
+   "zh": "艾莉·金凯德",
+   "who_zh": "哈雷黛的记者朋友，用线索换采访，坚持不透露线人。只在未上线的视觉小说里出场。",
+   "ev": [
+    "N:holliday::And you'll do the interview?",
+    "N:holliday::this is not the time for journalistic integrity"
+   ]
+  },
+  {
+   "id": "marlowe",
+   "en": "Agent Marlowe",
+   "zh": "马洛探员",
+   "who_zh": "OSIC 探员，也是岚梦的上线。在视觉小说里要接管游吟杀手案。",
+   "ev": [
+    "N:holliday::Agent Marlowe, OSIC.",
+    "C:bookworm|haze|02#02"
+   ]
+  },
+  {
+   "id": "new_larry",
+   "en": "Larry",
+   "zh": "拉里",
+   "who_zh": "哈雷黛到纽约后打电话联系的人，关心她睡没睡、会不会死。身份没说。",
+   "ev": [
+    "N:holliday::So what's your plan?",
+    "N:holliday::You need to get some sleep."
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:astro_select_04_hero_3d",
+   "zh": "等我找到要找的人，我不会带他回去。我会送他上路。"
+  },
+  {
+   "ev": "V:astro_select_01_hero_3d",
+   "zh": "天哪，我真讨厌这座城市……"
+  },
+  {
+   "ev": "V:astro_select_02_hero_3d",
+   "zh": "我没见过我爷爷……但我知道，我会让他骄傲的。"
+  },
+  {
+   "ev": "C:astro|viscous|03#08",
+   "zh": "因为除了这个，我什么都做不了。"
+  },
+  {
+   "ev": "V:astro_upgrade_power1_10_hero_3d",
+   "zh": "这玩意儿比我第一段婚姻还不稳定……"
+  },
+  {
+   "ev": "V:astro_ping_pre_game_01_ping_2d",
+   "zh": "计划很简单：我抓人，你们开枪。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "一群乌鸦停在名牌上沿，鼠标移上去就轰地散开飞走，飞到边缘又落回来，停在她够不到的地方。",
+   "ev": [
+    "L:astro::exploded into a murder of crows and flew away"
+   ]
+  },
+  {
+   "zh": "背板做成软木板，钉着黑白照片，用红线连起来。灵瓮猜她准有这么一块。悬停时红线一根根绷紧，都指向一只乌鸦。",
+   "ev": [
+    "V:spirit_jar_holder_stalls_astro_05_idol"
+   ]
+  },
+  {
+   "zh": "祖父的左轮横放在名牌下方，悬停时转轮转一格，咔哒停住。",
+   "ev": [
+    "C:astro|krill|01#02",
+    "V:astro_upgrade_power3_06_hero_3d"
+   ]
+  },
+  {
+   "zh": "套索当边框，悬停时绳圈甩出去套住相邻的名牌往回拽一下。",
+   "ev": [
+    "V:astro_ping_use_ability4_08_ping_2d"
+   ]
+  },
+  {
+   "zh": "警徽形状的铭牌，角落刻马库姆，点一下冒出一顶纸做的玉米公主小王冠，很快又收起来。",
+   "ev": [
+    "C:vampirebat|astro|03#04",
+    "C:bebop|astro|01#05"
+   ]
+  },
+  {
+   "zh": "帽子可以被掀起来：点魔液的名牌时，帽子飞过去扣在它头上。她答应过赢了就借。",
+   "ev": [
+    "C:astro|viscous|01#04"
+   ]
+  },
+  {
+   "zh": "一张回家的灰狗巴士车票夹在边上，日期空着。",
+   "ev": [
+    "V:astro_ping_post_game_04_ping_2d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 直接写她是 Doc Holliday 的孙女。官方语音和背景故事只说祖父是传奇人物、留下一把有来历的枪，亚伯兰问“你该不会是……的亲戚”时被打断，孤猎问过姓氏是一个 l 还是两个 l，从没说出 Doc。本地化文本里她的武器套装叫 Doc's Orders，算侧面呼应。",
+  "wiki 收录的视觉小说专用对话（岚梦钻进她脑子、“你没让我越线”、柒认识艾莉、OSIC 想招募游吟杀手、她和墨菲的绯闻）在现有官方语音文本里找不到，没有采用。wiki 说艾莉的线人是柒，也只靠这批对话。",
+  "wiki 说墨菲是她的旧同事。官方文本只能看出两人是朋友，没说共事过。",
+  "wiki 暗示姐妹死于游吟杀手，官方没有明说，这里只写成 implied。",
+  "大和用日语说的那句，wiki 译作“你是墨菲的女人吧”，官方英文文本只标了 Speaks Japanese，没有采用。"
+ ],
+ "open_questions": [
+  "姐妹是不是死在游吟杀手手里，是姐姐还是妹妹，都没有明说。",
+  "祖父是不是历史上的 Doc Holliday，官方只有暗示。",
+  "视觉小说没做完，也没上线，走墨菲线还是艾莉线、最后杀没杀游吟杀手都没有定论。",
+  "拉里是她的什么人没有交代。",
+  "OSIC 想拿游吟杀手做什么没有定论。悖论提醒过她，OSIC 的目标和她不一致。"
+ ]
+}

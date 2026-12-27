@@ -1,0 +1,990 @@
+{
+ "code": "artist",
+ "real_name": null,
+ "identity_zh": "拿全额奖学金的美院学生，冒名顶替感很重的画家",
+ "life": [
+  {
+   "zh": "12岁移民到纽约，一开始不适应，很快就爱上了这座城市。",
+   "ev": [
+    "L:artist::immigrated to The Cursed Apple when she was 12"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "小时候养过宠物老鼠，她坚持说那是朋友，不是奴隶。",
+   "ev": [
+    "C:artist|ratking|03#01",
+    "C:artist|ratking|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "拿全额奖学金进了美术学院，学校叫Jamie West。",
+   "ev": [
+    "L:artist::First, a full ride to art school.",
+    "C:artist|nurse|02#01",
+    "V:artist_kill_dynamo_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "和父母断了联系，到现在三年，对方也没来确认过她是死是活。",
+   "ev": [
+    "C:artist|bebop|01#04",
+    "C:artist|baba|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "两年前左右靠心理治疗把家里的事理清了，现在还在看治疗师。",
+   "ev": [
+    "C:artist|synth|02#05",
+    "V:artist_kill_anyhero_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "大三那年作品入选现代艺术博物馆的学生艺术家展“新秀画廊”。",
+   "ev": [
+    "L:artist::inclusion in MOMA'S prestigious celebration of student artists"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "翘课来参加仪式，还专门问奇能认不认识Jamie West的老师，怕他告状。",
+   "ev": [
+    "C:artist|dynamo|03#01",
+    "C:artist|dynamo|03#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "嗑嗨了画过一整面仓鼠壁画：打麻将的、缝被子的、窥视幽影的，还有两只大概是投行的，在换偶派对上。",
+   "ev": [
+    "C:artist|punkgoat|03#05",
+    "C:artist|punkgoat|03#07",
+    "C:artist|punkgoat|03#09"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "暑假在海边木板道上给人画过漫画像赚钱。",
+   "ev": [
+    "V:artist_upgrade_power3_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "会去公园里画画，所罗门见过。",
+   "ev": [
+    "C:artist|chessmaster|02#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "和比利一起去集会，还提醒他这次别又被抓。",
+   "ev": [
+    "C:artist|punkgoat|02#01",
+    "C:artist|punkgoat|02#05",
+    "V:artist_kill_punkgoat_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "战斗中给每个对手画肖像，边画边点评自己的笔法。",
+   "ev": [
+    "V:artist_portrait_general_10_ability_3d",
+    "V:artist_killstreak_high_01_hero_announcer"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "不许愿出名，那样就不算自己挣来的。她只要一次让人看见作品的机会：就算大家看了讨厌，也能知道是自己不够好，不是没碰上运气。",
+  "ev": [
+   "C:artist|viscous|01#02",
+   "C:artist|viscous|01#04",
+   "L:artist::just to have a chance to show the world what she can do"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "嘴利、紧张、爱自嘲，明知自己有本事又总怕是骗子；讨厌被长辈和权威教训。",
+  "ev": [
+   "V:artist_killstreak_start_03_hero_announcer",
+   "C:artist|ghost|03#02",
+   "C:artist|kelvin|02#04",
+   "V:chessmaster_kill_artist_04_hero_3d"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "new_jamie_west",
+   "role_zh": "Jamie West美术学院学生",
+   "status": "student",
+   "ev": [
+    "C:artist|nurse|02#01",
+    "V:artist_kill_dynamo_02_hero_3d"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "punkgoat",
+   "score": 2,
+   "weight": 4,
+   "zh": "朋友。约好仪式后喝酒，一起去集会，听他周末揍工贼也只说一句“酷”。画他是想让人看到比利的另一面。",
+   "ev": [
+    "C:artist|punkgoat|01#04",
+    "C:artist|punkgoat|02#01",
+    "C:artist|punkgoat|03#03",
+    "V:artist_portrait_punkgoat_04_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 2,
+   "weight": 4,
+   "zh": "他是她人体写生课上最喜欢的模特。她答应介绍纹身师给他，杀了他会连声道歉。",
+   "ev": [
+    "C:artist|frank|01#01",
+    "C:artist|frank|03#04",
+    "V:artist_kill_frank_01_hero_3d",
+    "V:artist_kill_frank_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": 2,
+   "weight": 3,
+   "zh": "铁杆粉丝，去过三次悖论博物馆，盼着自己的画有天值得被偷。",
+   "ev": [
+    "C:artist|chrono|02#01",
+    "V:artist_kill_chrono_01_hero_3d",
+    "V:artist_portrait_chrono_02_ability_3d",
+    "V:artist_kill_chrono_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": 1,
+   "weight": 3,
+   "zh": "因为崇拜她亡夫约翰的画而敬她，也盼着她来赞助自己。",
+   "ev": [
+    "C:artist|ghost|01#01",
+    "V:artist_kill_ghost_02_hero_3d",
+    "V:artist_portrait_ghost_04_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 2,
+   "weight": 3,
+   "zh": "粉丝，觉得她酷、头发好看、独一无二，很爱画她。",
+   "ev": [
+    "V:artist_kill_unicorn_01_hero_3d",
+    "V:artist_kill_unicorn_05_hero_3d",
+    "V:artist_portrait_unicorn_05_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 1,
+   "weight": 3,
+   "zh": "嫌他一上来就劝人别记仇，但听说他要请自己给下一本书画封面，说很荣幸。",
+   "ev": [
+    "C:artist|kelvin|02#04",
+    "C:artist|kelvin|03#04",
+    "C:artist|kelvin|03#06",
+    "V:artist_portrait_kelvin_03_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nurse",
+   "score": 0,
+   "weight": 3,
+   "zh": "朋友小时候是她的病人。觉得她处处审判人，像又爱又怕的教授，庆幸自己父母没听说过她。",
+   "ev": [
+    "C:artist|nurse|01#03",
+    "C:artist|nurse|02#03",
+    "V:artist_kill_nurse_01_hero_3d",
+    "V:artist_kill_nurse_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "baba",
+   "score": 1,
+   "weight": 3,
+   "zh": "紧张时会找她要建议，也肯承认自己多年没和父母说话。她记得好像在公园里画过这位老太太。",
+   "ev": [
+    "C:artist|baba|02#03",
+    "C:artist|baba|03#04",
+    "V:artist_portrait_baba_01_ability_3d",
+    "V:artist_kill_baba_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": -1,
+   "weight": 3,
+   "zh": "一眼看穿TA嘴上不在乎家业、心里还想要爸妈认可，当面戳破。",
+   "ev": [
+    "C:artist|synth|02#01",
+    "C:artist|synth|02#05",
+    "V:artist_kill_synth_03_hero_3d",
+    "V:artist_portrait_synth_04_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": -1,
+   "weight": 3,
+   "zh": "嫌她是学校里一抓一大把的哥特少女，但也劝她：爸妈只是不在身边，不算坏，该知足。",
+   "ev": [
+    "C:artist|necro|02#05",
+    "C:artist|necro|02#09",
+    "V:artist_kill_necro_02_hero_3d",
+    "V:artist_kill_necro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -2,
+   "weight": 3,
+   "zh": "骂他是杀人犯，不想让他碰到任何愿望。他劝她世界不值得，她说先看看这话是谁讲的。",
+   "ev": [
+    "C:artist|gigawatt|01#02",
+    "C:artist|gigawatt|01#06",
+    "V:artist_kill_gigawatt_02_hero_3d",
+    "V:artist_kill_gigawatt_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "deadpack",
+   "score": -1,
+   "weight": 3,
+   "zh": "想不通怎么会有人把自己献给一家公司，说大概是讨厌他。可他一提能洗油画颜料的去渍剂，她又心动了。",
+   "ev": [
+    "C:artist|deadpack|02#04",
+    "V:artist_kill_deadpack_01_hero_3d",
+    "V:artist_kill_deadpack_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 0,
+   "weight": 3,
+   "zh": "被她盯着盘问是不是线人，吓得赶紧说自己只是学生。最怕得罪OSIC之后绿卡泡汤，也谢过她肯护着自己。",
+   "ev": [
+    "C:artist|haze|01#05",
+    "C:artist|haze|03#04",
+    "V:artist_kill_haze_02_hero_3d",
+    "V:artist_portrait_haze_05_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chessmaster",
+   "score": 1,
+   "weight": 3,
+   "zh": "有他在就觉得安心，敢拿房租跟他赌棋。但不服他仗着年纪大就管人。",
+   "ev": [
+    "C:artist|chessmaster|01#04",
+    "C:artist|chessmaster|03#03",
+    "V:artist_kill_chessmaster_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ratking",
+   "score": 0,
+   "weight": 3,
+   "zh": "答应给他的王座厅画肖像，换他保自己不死。被骂养老鼠的是奴隶主，她急着辩解。",
+   "ev": [
+    "C:artist|ratking|02#06",
+    "C:artist|ratking|03#03",
+    "V:artist_kill_ratking_03_hero_3d",
+    "V:artist_portrait_ratking_02_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 2,
+   "weight": 3,
+   "zh": "觉得它可爱，想讨点黏液来作画。",
+   "ev": [
+    "C:artist|viscous|03#01",
+    "C:artist|viscous|03#03",
+    "V:artist_portrait_viscous_03_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -2,
+   "weight": 3,
+   "zh": "两人聊到让不让家里满意时谈崩，她当面骂了句婊子，骂完立刻后悔。认定她是个杀人不眨眼的疯子。",
+   "ev": [
+    "C:artist|yamato|03#02",
+    "C:artist|yamato|03#08",
+    "C:artist|yamato|03#10",
+    "V:artist_kill_yamato_04_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "bebop",
+   "score": 1,
+   "weight": 2,
+   "zh": "想在他下次大赛前给他全身作画，也跟他说过父母三年没打过电话。",
+   "ev": [
+    "C:artist|bebop|02#01",
+    "C:artist|bebop|01#02",
+    "V:artist_portrait_bebop_02_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "atlas",
+   "score": 1,
+   "weight": 2,
+   "zh": "爱他的胡子和香烟，说会雇他，但也当面笑他不算个好侦探。",
+   "ev": [
+    "C:artist|atlas|01#05",
+    "V:artist_portrait_atlas_01_ability_3d",
+    "V:artist_portrait_atlas_02_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": -1,
+   "weight": 2,
+   "zh": "嫌他自负，骂他是布莱克莫混蛋，说美术生最会对付装腔作势的人。",
+   "ev": [
+    "C:artist|fencer|02#07",
+    "V:artist_kill_fencer_03_hero_3d",
+    "V:artist_kill_fencer_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 1,
+   "weight": 2,
+   "zh": "把他当可以吐槽学业的教授，只怕他跟学校告状害自己被开除。",
+   "ev": [
+    "C:artist|dynamo|02#02",
+    "C:artist|dynamo|03#03",
+    "V:artist_kill_dynamo_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得他可爱，但请他别再闯进自己梦里。",
+   "ev": [
+    "C:artist|familiar|03#06",
+    "V:artist_portrait_familiar_01_ability_3d",
+    "V:artist_kill_familiar_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": 0,
+   "weight": 2,
+   "zh": "看她有钱，想让她当赞助人；怕她记仇，倒是特别爱画她的猫艾娃。",
+   "ev": [
+    "C:artist|nano|01#03",
+    "V:artist_kill_nano_03_hero_3d",
+    "V:artist_portrait_nano_ava_02_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 1,
+   "weight": 2,
+   "zh": "以为他们问陶轮是为了作案，发现是真想做陶，连忙道歉并答应借用。觉得这对搭档很棒。",
+   "ev": [
+    "C:artist|krill|01#04",
+    "C:artist|krill|01#06",
+    "C:artist|krill|01#08",
+    "V:artist_portrait_krill_01_ability_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "orion",
+   "score": 1,
+   "weight": 2,
+   "zh": "问他是和蔼爷爷还是吓人爷爷，问完发现说错话赶紧道歉。画他时看出他像在哀悼。",
+   "ev": [
+    "C:artist|orion|03#01",
+    "C:artist|orion|03#03",
+    "V:artist_portrait_orion_02_ability_3d",
+    "V:artist_kill_orion_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 1,
+   "weight": 2,
+   "zh": "想和她做朋友，觉得她像更神经质的白人版自己，劝她为家人不值得。",
+   "ev": [
+    "V:artist_portrait_bookworm_03_ability_3d",
+    "V:artist_kill_bookworm_01_hero_3d",
+    "V:artist_kill_bookworm_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": -2,
+   "weight": 2,
+   "zh": "讨厌他这类肌肉男，打倒他很解气，不过承认他的踩踏确实帅。",
+   "ev": [
+    "V:artist_kill_lash_04_hero_3d",
+    "V:artist_kill_lash_05_hero_3d",
+    "V:artist_ally_lash_see_massive_stomp_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": 1,
+   "weight": 2,
+   "zh": "当她是时尚偶像，想跟她合作，还惦记着给她画时装图，也知道她被酒保查证件的糗事。",
+   "ev": [
+    "V:artist_kill_vampirebat_01_hero_3d",
+    "V:artist_portrait_vampirebat_01_ability_3d",
+    "V:artist_portrait_vampirebat_05_ability_3d",
+    "V:artist_kill_inferno_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -2,
+   "weight": 2,
+   "zh": "怕他，说再也不敢吹口哨，也不想把画猎食男人当成自己的路子。",
+   "ev": [
+    "V:artist_kill_drifter_01_hero_3d",
+    "V:artist_kill_drifter_05_hero_3d",
+    "V:artist_portrait_drifter_05_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 0,
+   "weight": 2,
+   "zh": "讨厌菲尔法克斯实业，又觉得自己父母准会喜欢她这样的人。",
+   "ev": [
+    "V:artist_kill_forge_01_hero_3d",
+    "V:artist_kill_forge_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 1,
+   "weight": 2,
+   "zh": "敬她是东哈勒姆的救星，但跟她说家庭不是一切。",
+   "ev": [
+    "V:artist_portrait_tengu_03_ability_3d",
+    "V:artist_kill_tengu_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": 1,
+   "weight": 2,
+   "zh": "理解她的恨，说换成自己也会恨霍桑家。",
+   "ev": [
+    "V:artist_kill_hornet_01_hero_3d",
+    "V:artist_portrait_hornet_03_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": 0,
+   "weight": 2,
+   "zh": "看出他走的是别人铺好的路，猜他也被父母逼着学过乐器，劝他为自己活。",
+   "ev": [
+    "V:artist_kill_warden_03_hero_3d",
+    "V:artist_kill_warden_05_hero_3d",
+    "V:artist_portrait_warden_04_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -1,
+   "weight": 2,
+   "zh": "说他是自己不碰宗教组织的又一个理由，让他去猎怪物，别追美术生。",
+   "ev": [
+    "V:artist_kill_priest_04_hero_3d",
+    "V:artist_kill_priest_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -1,
+   "weight": 2,
+   "zh": "新的人生目标是别变成她，说她像兄弟会派对成了精。",
+   "ev": [
+    "V:artist_kill_viper_02_hero_3d",
+    "V:artist_kill_viper_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": 1,
+   "weight": 2,
+   "zh": "打起来怕得要命，画起来又着迷，说人人都爱带疤的女人。",
+   "ev": [
+    "V:artist_kill_werewolf_02_hero_3d",
+    "V:artist_portrait_werewolf_02_ability_3d",
+    "V:artist_portrait_werewolf_03_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得她吓人，但喜欢那份自信，说她很迷人。",
+   "ev": [
+    "V:artist_kill_wraith_03_hero_3d",
+    "V:artist_portrait_wraith_03_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 1,
+   "weight": 2,
+   "zh": "想问能不能借耶洗别台球厅办展，把他打倒后只好作罢。觉得他好像就是查过米娜证件的那个人。",
+   "ev": [
+    "V:artist_kill_inferno_05_hero_3d",
+    "V:artist_kill_inferno_02_hero_3d",
+    "V:artist_portrait_inferno_05_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 0,
+   "weight": 1,
+   "zh": "怕打了警长会留案底。",
+   "ev": [
+    "V:artist_kill_astro_02_hero_3d",
+    "V:artist_kill_astro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": -1,
+   "weight": 2,
+   "zh": "路过酒店时觉得他挺和气，打起来才发现瘆人。",
+   "ev": [
+    "V:artist_kill_doorman_03_hero_3d",
+    "V:artist_kill_doorman_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 0,
+   "weight": 1,
+   "zh": "嫌他一板一眼、唯命是从。",
+   "ev": [
+    "V:artist_kill_mirage_02_hero_3d",
+    "V:artist_kill_mirage_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "shiv",
+   "score": 0,
+   "weight": 1,
+   "zh": "打趣他的飞机头，说他该学维克多不穿上衣。",
+   "ev": [
+    "V:artist_portrait_shiv_02_ability_3d",
+    "V:artist_portrait_shiv_04_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": 0,
+   "weight": 1,
+   "zh": "嫌这对夫妻吵个没完，庆幸他们没孩子。",
+   "ev": [
+    "V:artist_kill_magician_02_hero_3d",
+    "V:artist_kill_magician_03_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "artist",
+   "b": "npc:new_violet_parents",
+   "type": "family",
+   "dir": "both",
+   "weight": 5,
+   "zh": "阿紫和父母断联三年，谁也没先打电话。她嘴上不在意，连杀时还是会说看他们还敢不敢忘了自己。",
+   "ev": [
+    "C:artist|bebop|01#04",
+    "C:artist|baba|03#04",
+    "C:artist|frank|02#06",
+    "V:artist_killstreak_high_03_hero_announcer"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "artist",
+   "b": "punkgoat",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "朋友。一起参加集会，约好仪式后去喝啤酒，比利叫她Vi。",
+   "ev": [
+    "C:artist|punkgoat|01#01",
+    "C:artist|punkgoat|02#01",
+    "V:artist_kill_punkgoat_02_hero_3d",
+    "V:punkgoat_kill_artist_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "artist",
+   "b": "frank",
+   "type": "friend",
+   "dir": "both",
+   "weight": 4,
+   "zh": "维克多给她的写生课当裸体模特，两人很熟，她画过他很多次，还答应帮他介绍纹身师。",
+   "ev": [
+    "C:artist|frank|01#01",
+    "C:artist|frank|01#02",
+    "C:artist|frank|03#04",
+    "V:artist_portrait_frank_01_ability_3d",
+    "V:frank_kill_artist_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "artist",
+   "b": "chrono",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "阿紫是悖论的粉丝，去过三次悖论博物馆。悖论答应仪式后让她提前看下一场快闪展。",
+   "ev": [
+    "C:artist|chrono|02#01",
+    "C:artist|chrono|02#04",
+    "C:artist|chrono|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "artist",
+   "b": "npc:johann",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "把画家约翰·盖斯特当成偶像兼追赶对象，边画盖斯特夫人边喊“约翰，我来收拾你了”。",
+   "ev": [
+    "C:artist|ghost|01#01",
+    "V:artist_kill_ghost_02_hero_3d",
+    "V:artist_portrait_ghost_01_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "artist",
+   "b": "kelvin",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "开尔文想写一本仪式纪实，请阿紫画封面，她答应了。",
+   "ev": [
+    "C:artist|kelvin|03#04",
+    "C:artist|kelvin|03#05",
+    "C:artist|kelvin|03#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "artist",
+   "b": "ratking",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "当场成交：鼠王保她不死，她给王座厅画一幅肖像。",
+   "ev": [
+    "C:artist|ratking|02#05",
+    "C:artist|ratking|02#06",
+    "C:artist|ratking|02#07"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "artist",
+   "b": "viscous",
+   "type": "pact",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她想拿魔液的黏液作画，魔液高兴得喊自己要变成一幅画了。",
+   "ev": [
+    "C:artist|viscous|03#01",
+    "C:artist|viscous|03#03",
+    "C:artist|viscous|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "artist",
+   "b": "chessmaster",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "她在公园画画时被所罗门看见过，说她明知自己画得好就别假谦虚。",
+   "ev": [
+    "C:artist|chessmaster|02#01",
+    "C:artist|chessmaster|02#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "artist",
+   "b": "baba",
+   "type": "know",
+   "dir": "both",
+   "weight": 3,
+   "zh": "两人都常在公园。阿紫觉得自己以前画过她，还担心以后在公园见面尴尬。",
+   "ev": [
+    "V:artist_portrait_baba_01_ability_3d",
+    "V:artist_kill_baba_02_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "artist",
+   "b": "npc:new_nick_tsai",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "尼克是她的朋友，小时候在附身科被亥芮护士治过。",
+   "ev": [
+    "C:artist|nurse|01#03",
+    "C:artist|nurse|01#07",
+    "C:artist|nurse|01#08"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "artist",
+   "b": "npc:new_jenny_patrick",
+   "type": "rival",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "得手后会喊“看珍妮·帕特里克做不做得到”，大概是她暗中较劲的对象。",
+   "ev": [
+    "V:artist_kill_anyhero_07_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "artist",
+   "b": "npc:new_tianjiu",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "给鼠王画像时说“这幅献给你，Tianjiu”，应该是她小时候养的老鼠。",
+   "ev": [
+    "V:artist_portrait_ratking_02_ability_3d",
+    "C:artist|ratking|03#01"
+   ],
+   "certainty": "implied"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "new_violet_parents",
+   "en": "Violet's parents",
+   "zh": "阿紫的父母",
+   "who_zh": "和她断联三年的父母，官方没给名字。柒猜她来这里是因为父母对她失望。",
+   "ev": [
+    "C:artist|bebop|01#04",
+    "C:artist|baba|03#04",
+    "C:artist|gigawatt|03#01"
+   ]
+  },
+  {
+   "id": "new_nick_tsai",
+   "en": "Nick (Nicholas) Tsai",
+   "zh": "尼克·蔡",
+   "who_zh": "阿紫的朋友，小时候是亥芮护士的病人，养过一只叫Jellybean的仓鼠。",
+   "ev": [
+    "C:artist|nurse|01#07",
+    "C:artist|nurse|01#08"
+   ]
+  },
+  {
+   "id": "new_jenny_patrick",
+   "en": "Jenny Patrick",
+   "zh": "珍妮·帕特里克",
+   "who_zh": "阿紫得手后拿来比较的人，身份没交代，可能是同学。",
+   "ev": [
+    "V:artist_kill_anyhero_07_hero_3d"
+   ]
+  },
+  {
+   "id": "new_tianjiu",
+   "en": "Tianjiu",
+   "zh": "Tianjiu（汉字未知）",
+   "who_zh": "阿紫画鼠王时献画的对象，应是她小时候的宠物老鼠。",
+   "ev": [
+    "V:artist_portrait_ratking_02_ability_3d",
+    "C:artist|ratking|03#01"
+   ]
+  },
+  {
+   "id": "johann",
+   "en": "Johann Geist",
+   "zh": "约翰·盖斯特",
+   "who_zh": "盖斯特夫人的亡夫，阿紫最想超越的画家。",
+   "ev": [
+    "C:artist|ghost|01#01",
+    "V:artist_portrait_ghost_01_ability_3d"
+   ]
+  },
+  {
+   "id": "lili_fairfax",
+   "en": "Lili Fairfax",
+   "zh": "莉莉·菲尔法克斯",
+   "who_zh": "阿紫听说她送了女儿一幅沃特豪斯的画当生日礼物，觉得离谱。",
+   "ev": [
+    "C:artist|deadpack|03#01",
+    "C:artist|deadpack|03#03"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:artist_select_07_hero_3d",
+   "zh": "我不会假装自己不怕……但也不会假装我做不到。"
+  },
+  {
+   "ev": "C:artist|viscous|01#04",
+   "zh": "我不要施舍，只要一个机会。大家看了讨厌我也没办法，但起码我知道，输是因为我不够好，不是因为没抓住瓶子里的闪电。"
+  },
+  {
+   "ev": "V:artist_killstreak_high_02_hero_announcer",
+   "zh": "我的冒名顶替综合征好像治好了。"
+  },
+  {
+   "ev": "V:artist_killstreak_high_03_hero_announcer",
+   "zh": "看我爸妈现在还敢不敢忘了有我这个人……"
+  },
+  {
+   "ev": "V:artist_unselect_08_hero_3d",
+   "zh": "算了，我还是找小写p的patron（赞助人）吧。"
+  },
+  {
+   "ev": "V:artist_use_power1_01_ability_3d",
+   "zh": "纽约就是我的画布。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "悬停时笔刷扫过，墨迹铺成名牌底色，收笔处溅几滴墨。",
+   "ev": [
+    "V:artist_use_power1_01_ability_3d",
+    "V:artist_use_power2_08_ability_3d"
+   ]
+  },
+  {
+   "zh": "仓鼠壁画彩蛋：墨点变成一排小仓鼠，有的打麻将，有的缝被子，有两只系着领带。",
+   "ev": [
+    "C:artist|punkgoat|03#07",
+    "C:artist|punkgoat|03#09"
+   ]
+  },
+  {
+   "zh": "悬停别人时，她的名牌上飞快画出对方的速写肖像，再盖一句她的点评。",
+   "ev": [
+    "V:artist_use_power3_06_ability_3d",
+    "V:artist_portrait_general_10_ability_3d"
+   ]
+  },
+  {
+   "zh": "角落贴一张没交的房租单或颜料价签，数字被墨点盖住。",
+   "ev": [
+    "V:artist_pick_up_gold_04_hero_3d",
+    "V:artist_pick_up_gold_03_hero_3d"
+   ]
+  },
+  {
+   "zh": "一部没响过的电话，显示三年无来电。",
+   "ev": [
+    "C:artist|bebop|01#02",
+    "C:artist|bebop|01#04"
+   ]
+  },
+  {
+   "zh": "画框下角一只戴王冠的小老鼠，铭牌刻着For Tianjiu。",
+   "ev": [
+    "V:artist_portrait_ratking_02_ability_3d"
+   ]
+  },
+  {
+   "zh": "连杀时自信条冲满，过一会儿又自己掉回去。",
+   "ev": [
+    "V:artist_killstreak_high_02_hero_announcer",
+    "V:artist_unselect_05_hero_3d"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki称她是华裔移民，依据是海报和造型。官方背景只写12岁移民到纽约，没说从哪来。",
+  "wiki称父母大概还关心她，台词里没有依据，只有三年没来过电话。",
+  "wiki称岚梦怀疑她是外国特工。原话是在判断她是不是asset（线人、可用之人），没提外国。",
+  "wiki引了出场动画台词（和室友同住、与家人疏远没人会劝阻她），解包文本里没有这批字幕，本档案没有引用。"
+ ],
+ "open_questions": [
+  "比利要去的集会是跟人类之友对着干，还是人类之友自己办的，没说清；阿紫会去，但她本人没表过对人类之友的态度。",
+  "父母和她闹翻的原因没交代，她对大和只说“肯定挺恶心的”，前文缺对方台词。",
+  "她的涂鸦惹过谁：官方文本只有嗑嗨画壁画一处，没说画在哪，也没说惹了人。",
+  "她和赛凌对话里赛凌觉得她眼熟，又问她为什么不干了。结合她在木板道画过漫画像，可能在康尼岛见过，但阿紫那几句缺文本。",
+  "和亚伯兰、阿波罗、比波普、卡厉可、赛凌、奇能、格瑞墓、灰爪、盖斯特夫人、莫克双雄、口袋、大和的对话只收录了单方台词，上下文不全。",
+  "她还没拿到绿卡，但现在是什么身份没说。"
+ ]
+}

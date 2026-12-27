@@ -1,0 +1,2008 @@
+[
+ {
+  "id": "coven",
+  "en": "Municipal Coven",
+  "zh": "市政女巫团",
+  "what_zh": "纽约市政下属的女巫团，管着市政杂务：灵瓮由它的成员负责送交，还开流浪使魔收容所。台词把它的人称作女巫。",
+  "wants_zh": "无",
+  "leader": [],
+  "members": [
+   {
+    "who": "npc:urn",
+    "status": "member",
+    "role_zh": "灵瓮“Earnest”，自称是信誉良好的女巫团成员",
+    "ev": [
+     "V:spirit_jar_holder_stalls_forge_01_idol",
+     "V:spirit_jar_holder_stalls_ratking_03_idol"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "oracle",
+    "type": "know",
+    "zh": "通过《纽约神谕报》发布招募志愿者的消息",
+    "ev": [
+     "V:newscaster_seasonal_headline_22_newscaster"
+    ]
+   },
+   {
+    "to": "ratking",
+    "type": "hunt",
+    "zh": "几年前想把鼠群全部灭掉，灵瓮说是自己劝住的",
+    "ev": [
+     "V:spirit_jar_holder_stalls_ratking_03_idol"
+    ]
+   },
+   {
+    "to": "paradox_org",
+    "type": "enemy",
+    "zh": "悖论组织有人想掳走灵瓮，女巫团很不高兴",
+    "ev": [
+     "V:spirit_jar_holder_stalls_chrono_03_idol"
+    ]
+   },
+   {
+    "to": "vampires",
+    "type": "know",
+    "zh": "灵瓮担心惹上子爵，让女巫团难做",
+    "ev": [
+     "V:spirit_jar_holder_stalls_drifter_02_idol"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "wiki 页面没有给出标志",
+   "colors_zh": "苏荷收容所、灵瓮等处wiki 文字没有说明",
+   "motifs_zh": [
+    "灵瓮（装魂魄的罐子，成员之一）",
+    "苏荷的流浪使魔收容所",
+    "给女巫团的捐款"
+   ],
+   "wiki_files": [
+    "Soul_Urn.png",
+    "Soul_Urn_Render.png"
+   ]
+  },
+  "facts": [
+   {
+    "zh": "灵瓮明说女巫团里有女巫。",
+    "ev": [
+     "V:spirit_jar_holder_stalls_vampirebat_04_idol"
+    ]
+   },
+   {
+    "zh": "哈雷黛说自己对女巫团的伙计没意见；口袋说回头给市政女巫团捐点钱。",
+    "ev": [
+     "V:astro_kill_trapper_03_hero_3d",
+     "V:synth_kill_trapper_05_hero_3d"
+    ]
+   },
+   {
+    "zh": "市政女巫团和苏荷女巫团是不是同一个组织，官方没有说。两者名称不同：市政女巫团在苏荷设有使魔收容所，苏荷女巫团的台词从不提市政职能。图上建议分开画，最多加一条“关系不明”。",
+    "ev": [
+     "V:newscaster_seasonal_headline_22_newscaster",
+     "V:newscaster_headline_19_newscaster"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "soho_coven",
+  "en": "The Soho Coven",
+  "zh": "苏荷女巫团",
+  "what_zh": "纽约苏荷区的女巫结社，外界传说首领是在中央公园喂鸽子的婆婆。",
+  "wants_zh": "婆婆带着女巫团的责任参战；隐王的使者许诺完成仪式能让日渐衰落的苏荷女巫团重新兴旺。",
+  "leader": [],
+  "members": [
+   {
+    "who": "baba",
+    "status": "member",
+    "role_zh": "成员，很可能是首领",
+    "ev": [
+     "V:baba_upgrade_power1_05_hero_3d",
+     "V:baba_unselect_02_hero_3d",
+     "V:baba_ping_pre_game_04_ping_2d"
+    ]
+   },
+   {
+    "who": "npc:new_soho_tattooist",
+    "status": "former",
+    "role_zh": "苏荷的纹身师，以前给女巫团干活，现在自己开店（店名大概叫 The Wizard's Sleeve）",
+    "ev": [
+     "C:baba|frank|02#03"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "seventh_moon",
+    "type": "enemy",
+    "zh": "婆婆放话不许第七月进苏荷",
+    "ev": [
+     "V:baba_kill_yamato_03_hero_3d"
+    ]
+   },
+   {
+    "to": "osic",
+    "type": "know",
+    "zh": "岚梦说得去查一查苏荷女巫团",
+    "ev": [
+     "V:haze_kill_baba_03_hero_3d"
+    ]
+   },
+   {
+    "to": "atlas",
+    "type": "know",
+    "zh": "婆婆邀亚伯兰帮女巫团办一场生育仪式",
+    "ev": [
+     "C:baba|atlas|01#03"
+    ]
+   },
+   {
+    "to": "unicorn",
+    "type": "rival",
+    "zh": "赛凌打倒婆婆后担心她的女巫团找上门",
+    "ev": [
+     "V:unicorn_kill_baba_03_hero_3d"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "wiki 没有单独页面，没有官方标志描述",
+   "colors_zh": "wiki 文字没有说明",
+   "motifs_zh": [
+    "中央公园的灵鸽和长椅",
+    "占卜和派对两用的 Bunko 游戏",
+    "苏荷街区"
+   ],
+   "wiki_files": []
+  },
+  "facts": [
+   {
+    "zh": "传言她是首领，官方背景故意不下定论；她自己说知道怎么管束团里姐妹。",
+    "ev": [
+     "L:baba::Is she REALLY the leader of The Soho Coven?",
+     "V:baba_upgrade_power1_05_hero_3d"
+    ]
+   },
+   {
+    "zh": "隐王使者说苏荷女巫团正在枯萎。",
+    "ev": [
+     "V:patron_male_ally_baba_start_05_announcer"
+    ]
+   },
+   {
+    "zh": "鼠王嘲讽苏荷女巫团大不如前。",
+    "ev": [
+     "V:ratking_kill_baba_04_hero_3d"
+    ]
+   },
+   {
+    "zh": "《神谕报》说 Bunko 对苏荷女巫团来说既是派对游戏也是仪式用具。",
+    "ev": [
+     "V:newscaster_headline_19_newscaster"
+    ]
+   },
+   {
+    "zh": "纹身师台词里只说给“the coven”干过活，按上下文指苏荷女巫团，属推断。",
+    "ev": [
+     "C:baba|frank|02#01",
+     "C:baba|frank|02#03"
+    ]
+   },
+   {
+    "zh": "和市政女巫团的关系官方没有说。",
+    "ev": [
+     "V:baba_unselect_02_hero_3d",
+     "V:newscaster_seasonal_headline_22_newscaster"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "oracle",
+  "en": "The New York Oracle",
+  "zh": "《纽约神谕报》",
+  "what_zh": "纽约的报纸，办了二十多年，五分钱一份，打着预知未来的招牌卖新闻。街边报摊的报童喊头条。",
+  "wants_zh": "无；做旁观和报道者。记者艾莉·金凯德手里有关于游吟杀手的线人。",
+  "leader": [],
+  "members": [
+   {
+    "who": "npc:kinkaid",
+    "status": "employee",
+    "role_zh": "记者",
+    "ev": [
+     "V:newscaster_headline_61_newscaster",
+     "N:holliday::Allie: And you'll do the interview?"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "astro",
+    "type": "pact",
+    "zh": "艾莉用游吟杀手的线索换哈雷黛事后接受专访",
+    "ev": [
+     "N:holliday::Allie: And you'll do the interview?",
+     "N:holliday::Holliday: If that thing's dead and I'm alive, you can have all the time you want."
+    ]
+   },
+   {
+    "to": "npc:maximilian",
+    "type": "know",
+    "zh": "艾莉独家专访马克西米利安·菲尔法克斯",
+    "ev": [
+     "V:newscaster_headline_61_newscaster"
+    ]
+   },
+   {
+    "to": "dynamo",
+    "type": "know",
+    "zh": "刊登对奇能教授的独家专访",
+    "ev": [
+     "V:newscaster_headline_16_newscaster"
+    ]
+   },
+   {
+    "to": "npc:hathorne",
+    "type": "know",
+    "zh": "刊登对霍桑的独家专访，问他是政坛新星还是新猎巫审判的发起人",
+    "ev": [
+     "V:newscaster_headline_36_newscaster"
+    ]
+   },
+   {
+    "to": "gigawatt",
+    "type": "know",
+    "zh": "调查永寂黑渊囚犯越狱的传闻",
+    "ev": [
+     "V:newscaster_headline_67_newscaster"
+    ]
+   },
+   {
+    "to": "fairfax",
+    "type": "know",
+    "zh": "调查菲尔法克斯旗下雇佣兵公司是否犯下战争罪",
+    "ev": [
+     "V:newscaster_headline_65_newscaster"
+    ]
+   },
+   {
+    "to": "coven",
+    "type": "know",
+    "zh": "替市政女巫团发招募消息",
+    "ev": [
+     "V:newscaster_seasonal_headline_22_newscaster"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "有官方报头 Logo（NYO_Logo.png），具体图样以图片为准",
+   "colors_zh": "以图片为准，wiki 文字没有说明",
+   "motifs_zh": [
+    "水晶球报摊",
+    "“把未来带到今天”的广告语",
+    "五分钱一份",
+    "路边和楼顶广告牌",
+    "Oracle 大楼"
+   ],
+   "wiki_files": [
+    "NYO_Logo.png",
+    "New_York_Oracle_Building.png",
+    "New_york_Oracle_billboard.png",
+    "NYO_Archmother_Billboard.png",
+    "NYO_Newspaper_Texture_01.png",
+    "NYO_Newspaper_Texture_02.png",
+    "NYO_Sign_Texture_01.png",
+    "NYO_Variety_Textures.png",
+    "Newscaster.png",
+    "Newscaster.jpg",
+    "Newscaster_CNS.png"
+   ]
+  },
+  "facts": [
+   {
+    "zh": "广告语是二十多年来把未来带到今天。",
+    "ev": [
+     "V:newscaster_headline_06_newscaster"
+    ]
+   },
+   {
+    "zh": "售价五分钱。",
+    "ev": [
+     "V:newscaster_headline_02_newscaster"
+    ]
+   },
+   {
+    "zh": "下一篇专访预告“电力十足”，wiki 认为采访对象是柒，只是推断。",
+    "ev": [
+     "V:newscaster_seasonal_headline_16_newscaster"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ixia_north",
+  "en": "North Ixia",
+  "zh": "北伊克斯亚",
+  "what_zh": "异域空间伊克斯亚的北部主权地区，传统深厚，政治暴力频发，眼下正在打仗。阿波罗的父亲在伊克斯亚手握军政大权。",
+  "wants_zh": "无。官方没说阿波罗代表北伊克斯亚参战；源祖使者只是说让所有人见识伊克斯亚的力量。",
+  "leader": [
+   {
+    "who": "npc:mikhail",
+    "ev": [
+     "C:fencer|necro|03#02",
+     "C:fencer|necro|03#04",
+     "C:fencer|atlas|01#01"
+    ]
+   }
+  ],
+  "members": [
+   {
+    "who": "fencer",
+    "status": "member",
+    "role_zh": "王族子弟，被送到纽约避祸",
+    "ev": [
+     "L:fencer::North Ixia is no stranger to brutal political violence",
+     "V:patron_female_ally_fencer_start_02_announcer"
+    ]
+   },
+   {
+    "who": "npc:mikhail",
+    "status": "leader",
+    "role_zh": "阿波罗之父，按儿子的说法“算是”军阀，手握总督兼将军之权",
+    "ev": [
+     "C:fencer|necro|03#02",
+     "C:fencer|necro|03#04"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "fairfax",
+    "type": "work",
+    "zh": "菲尔法克斯和北伊克斯亚有军火合同往来",
+    "ev": [
+     "V:deadpack_kill_fencer_01_hero_3d",
+     "V:deadpack_kill_fencer_04_hero_3d"
+    ]
+   },
+   {
+    "to": "deadpack",
+    "type": "know",
+    "zh": "空骨丹尼设想自家机器飞越北伊克斯亚战场",
+    "ev": [
+     "V:deadpack_kill_anyhero_09_hero_3d"
+    ]
+   },
+   {
+    "to": "haze",
+    "type": "know",
+    "zh": "岚梦在北伊克斯亚执行过任务",
+    "ev": [
+     "C:deadpack|haze|01#04"
+    ]
+   },
+   {
+    "to": "djinn",
+    "type": "know",
+    "zh": "阿波罗打倒蜃景时放话替父亲向大使问好；蜃景打倒阿波罗时则担心伤到两边关系",
+    "ev": [
+     "V:fencer_kill_mirage_01_hero_3d",
+     "V:mirage_kill_fencer_04_hero_3d"
+    ]
+   },
+   {
+    "to": "foh",
+    "type": "enemy",
+    "zh": "人类之友集会要求美国停止援助异域空间的战事",
+    "ev": [
+     "V:newscaster_headline_64_newscaster"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "没有官方标志",
+   "colors_zh": "wiki 文字没有说明",
+   "motifs_zh": [
+    "阿波罗的家传佩剑",
+    "伊克斯亚语",
+    "伊克斯亚式拱形公寓",
+    "受政治刺杀威胁的王室"
+   ],
+   "wiki_files": [
+    "Arch_apartment_Ixia.png",
+    "Ixia_hair_braiding.png"
+   ]
+  },
+  "facts": [
+   {
+    "zh": "阿波罗的父亲名叫米哈伊尔。",
+    "ev": [
+     "V:atlas_kill_fencer_02_hero_3d",
+     "C:fencer|atlas|01#01"
+    ]
+   },
+   {
+    "zh": "亚伯兰是伊克斯亚人、会说伊克斯亚语，但没说来自北部还是南部。",
+    "ev": [
+     "V:fencer_kill_atlas_02_hero_3d",
+     "C:fencer|atlas|04#04"
+    ]
+   },
+   {
+    "zh": "炽焱是纽约出生的伊克斯亚人，父母离开了伊克斯亚，南北没有说。",
+    "ev": [
+     "C:fencer|inferno|01#06",
+     "C:fencer|inferno|04#06"
+    ]
+   },
+   {
+    "zh": "灰爪的儿媳是能一念掐灭火焰的伊克斯亚人，南北没有说。",
+    "ev": [
+     "L:orion::His son's wife was an Ixian who could snuff out flame with a thought."
+    ]
+   },
+   {
+    "zh": "Krill 叫阿波罗“北伊克斯亚王储”，阿波罗说那不是他的头衔。米哈伊尔是否就是北部最高统治者，官方台词没有明说。",
+    "ev": [
+     "C:fencer|krill|03#01",
+     "C:fencer|krill|03#02"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ixia_south",
+  "en": "South Ixia",
+  "zh": "南伊克斯亚",
+  "what_zh": "伊克斯亚南部，五年前加入美国成为第 52 个州。战火还没烧到这里。",
+  "wants_zh": "无",
+  "leader": [],
+  "members": [],
+  "relations": [
+   {
+    "to": "ixia_north",
+    "type": "know",
+    "zh": "北部在打仗，有人主张为保南部州备战",
+    "ev": [
+     "V:deadpack_select_08_hero_3d"
+    ]
+   },
+   {
+    "to": "fairfax",
+    "type": "ally",
+    "zh": "空骨丹尼推销用嵌合体一号保卫第 52 州",
+    "ev": [
+     "V:deadpack_select_08_hero_3d"
+    ]
+   },
+   {
+    "to": "dynamo",
+    "type": "know",
+    "zh": "奇能听说南伊克斯亚风景很美",
+    "ev": [
+     "C:dynamo|orion|03#02"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "没有官方标志",
+   "colors_zh": "wiki 文字没有说明",
+   "motifs_zh": [
+    "美国第 52 州",
+    "建州五周年庆祝",
+    "异域旅游胜地"
+   ],
+   "wiki_files": []
+  },
+  "facts": [
+   {
+    "zh": "《神谕报》预告建州五周年。",
+    "ev": [
+     "V:newscaster_headline_63_newscaster"
+    ]
+   },
+   {
+    "zh": "没有任何英雄被官方明说出身南伊克斯亚。",
+    "ev": [
+     "V:newscaster_headline_63_newscaster"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "djinn",
+  "en": "The Djinn",
+  "zh": "镇尼",
+  "what_zh": "现代世界里的一个族群，力量大但离开容器只能维持实体 48 分钟，常雇人类做保镖。他们想向美国政府买下怀俄明的一部分建国。",
+  "wants_zh": "让蜃景代为出战，借守护神之力给镇尼一个家园。",
+  "leader": [],
+  "members": [
+   {
+    "who": "npc:dion",
+    "status": "member",
+    "role_zh": "大使，蜃景的雇主，正在纽约谈判",
+    "ev": [
+     "L:mirage::Employed by Djinn ambassador Nashala Dion",
+     "V:newscaster_headline_51_newscaster"
+    ]
+   },
+   {
+    "who": "mirage",
+    "status": "employee",
+    "role_zh": "大使的人类保镖，代镇尼出战",
+    "ev": [
+     "L:mirage::Mirage is one such bodyguard.",
+     "V:mirage_select_05_hero_3d"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "paradox_org",
+    "type": "enemy",
+    "zh": "蜃景称不拆掉悖论组织镇尼不会罢休，悖论想要抢镇尼",
+    "ev": [
+     "V:mirage_kill_chrono_03_hero_3d",
+     "V:chrono_kill_mirage_02_hero_3d"
+    ]
+   },
+   {
+    "to": "osic",
+    "type": "rival",
+    "zh": "岚梦不满镇尼绕过官方渠道",
+    "ev": [
+     "V:haze_kill_mirage_01_hero_3d",
+     "V:haze_kill_mirage_03_hero_3d"
+    ]
+   },
+   {
+    "to": "fairfax",
+    "type": "know",
+    "zh": "想请菲尔法克斯研发部做一个不是武器的项目",
+    "ev": [
+     "C:forge|mirage|01#03"
+    ]
+   },
+   {
+    "to": "the_deep",
+    "type": "know",
+    "zh": "蜃景说镇尼与深海秘境无仇，但非做不可",
+    "ev": [
+     "V:mirage_kill_viscous_02_hero_3d"
+    ]
+   },
+   {
+    "to": "gigawatt",
+    "type": "know",
+    "zh": "柒看不上镇尼只会请求不会动手",
+    "ev": [
+     "V:gigawatt_kill_mirage_01_hero_3d"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "没有官方组织标志；有两张以镇尼命名的道具图标",
+   "colors_zh": "wiki 文字没有说明",
+   "motifs_zh": [
+    "装着大使的瓶子",
+    "48 分钟的实体时限",
+    "怀俄明",
+    "外交使团"
+   ],
+   "wiki_files": [
+    "Nashala.png",
+    "Djinn's_Mark.png",
+    "Djinns_Reach.png"
+   ]
+  },
+  "facts": [
+   {
+    "zh": "镇尼离开容器最多维持实体 48 分钟。",
+    "ev": [
+     "L:mirage::incapable of maintaining corporeal form for longer than 48 minutes"
+    ]
+   },
+   {
+    "zh": "源祖使者说那沙拉身处险境，蜃景自己救不了她。",
+    "ev": [
+     "V:patron_female_ally_mirage_start_05_announcer"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "blackmore",
+  "en": "Blackmore Academy",
+  "zh": "布莱克莫学院",
+  "what_zh": "曼哈顿的贵族中学，学生多是富家子弟。在校生和校友里好几个人卷进了仪式。",
+  "wants_zh": "无",
+  "leader": [],
+  "members": [
+   {
+    "who": "necro",
+    "status": "student",
+    "role_zh": "在校生，一边写作业一边做见习死灵法师",
+    "ev": [
+     "L:necro::balances not only her homework at Blackmore Academy"
+    ]
+   },
+   {
+    "who": "fencer",
+    "status": "student",
+    "role_zh": "在校生，击剑队队长",
+    "ev": [
+     "L:fencer::trains as captain of the Blackmore fencing team"
+    ]
+   },
+   {
+    "who": "vampirebat",
+    "status": "former",
+    "role_zh": "校友",
+    "ev": [
+     "V:necro_kill_vampirebat_05_hero_3d",
+     "V:vampirebat_kill_fencer_04_hero_3d"
+    ]
+   },
+   {
+    "who": "synth",
+    "status": "former",
+    "role_zh": "以前在这里读书",
+    "ev": [
+     "C:fencer|synth|02#02",
+     "C:fencer|synth|02#03"
+    ]
+   },
+   {
+    "who": "npc:new_spencer_fontaine",
+    "status": "student",
+    "role_zh": "阿波罗的同学，欠了灵魅钱",
+    "ev": [
+     "C:fencer|wraith|01#03",
+     "C:fencer|wraith|01#04"
+    ]
+   },
+   {
+    "who": "ghost",
+    "status": "client",
+    "role_zh": "给学校捐钱的赞助人",
+    "ev": [
+     "C:necro|ghost|02#03"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "wraith_org",
+    "type": "know",
+    "zh": "学生去灵魅的场子打牌、欠钱",
+    "ev": [
+     "C:necro|inferno|02#07",
+     "C:fencer|wraith|01#03"
+    ]
+   },
+   {
+    "to": "jezebels",
+    "type": "enemy",
+    "zh": "炽焱见了布莱克莫的孩子就往外赶",
+    "ev": [
+     "C:fencer|inferno|01#04"
+    ]
+   },
+   {
+    "to": "yamato",
+    "type": "know",
+    "zh": "阿波罗嫌学院里没人能当他的对手，想和大和切磋",
+    "ev": [
+     "C:yamato|fencer|02#01"
+    ]
+   },
+   {
+    "to": "punkgoat",
+    "type": "enemy",
+    "zh": "比利直说布莱克莫烂透了",
+    "ev": [
+     "C:necro|punkgoat|03#01"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "有官方校徽（Blackmore_Crest.png）",
+   "colors_zh": "wiki 文字没有说明；以校徽图片为准",
+   "motifs_zh": [
+    "校徽",
+    "校服外套",
+    "击剑馆",
+    "赶上仪式这天放假"
+   ],
+   "wiki_files": [
+    "Blackmore_Crest.png"
+   ]
+  },
+  "facts": [
+   {
+    "zh": "莫克双雄里的 Krill 称这里是曼哈顿顶级自恋狂的培养基地。",
+    "ev": [
+     "V:krill_kill_fencer_04_hero_3d"
+    ]
+   },
+   {
+    "zh": "格瑞墓和阿波罗是实验课搭档。",
+    "ev": [
+     "V:fencer_kill_necro_03_hero_3d"
+    ]
+   },
+   {
+    "zh": "阿紫不是这里的学生，她常骂布莱克莫的人过得太容易。",
+    "ev": [
+     "V:artist_kill_necro_05_hero_3d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "umbria",
+  "en": "Umbria University",
+  "zh": "昂布里亚大学",
+  "what_zh": "游戏地图上格林威治一带的一所大学建筑。官方台词和背景故事里没有提到过它。",
+  "wants_zh": "无",
+  "leader": [],
+  "members": [],
+  "relations": [],
+  "visual": {
+   "emblem_zh": "没有官方标志描述",
+   "colors_zh": "wiki 文字没有说明",
+   "motifs_zh": [
+    "地图上的校园建筑"
+   ],
+   "wiki_files": [
+    "UmbriaUniversity_green.jpeg",
+    "Greenwich_university.jpg"
+   ]
+  },
+  "facts": [
+   {
+    "zh": "目前只能从地图画面确认它存在，没有任何角色与它有出处可查的关系。建议图上不放，或只当地标。",
+    "ev": [
+     "W:Cursed_Apple::Umbria University"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "columbia",
+  "en": "Columbia College",
+  "zh": "哥伦比亚学院",
+  "what_zh": "纽约的大学，奇能在这里任终身教授。",
+  "wants_zh": "无",
+  "leader": [],
+  "members": [
+   {
+    "who": "dynamo",
+    "status": "employee",
+    "role_zh": "终身教授",
+    "ev": [
+     "L:dynamo::A tenured professor at Columbia College"
+    ]
+   },
+   {
+    "who": "npc:sophia",
+    "status": "student",
+    "role_zh": "奇能的学生",
+    "ev": [
+     "V:tengu_kill_dynamo_03_hero_3d",
+     "V:tengu_kill_dynamo_04_hero_3d",
+     "V:tengu_ping_pre_game_05_ping_2d"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "npc:hathorne",
+    "type": "know",
+    "zh": "霍桑即将到哥伦比亚演讲，奇能对此很无奈，薇妲记下了",
+    "ev": [
+     "C:dynamo|hornet|03#02",
+     "C:dynamo|hornet|03#03",
+     "C:dynamo|hornet|03#04"
+    ]
+   },
+   {
+    "to": "punkgoat",
+    "type": "enemy",
+    "zh": "比利认定大学是骗局，老拿奇能在哥大教书说事",
+    "ev": [
+     "V:punkgoat_kill_dynamo_04_hero_3d",
+     "C:punkgoat|dynamo|01#01"
+    ]
+   },
+   {
+    "to": "frank",
+    "type": "know",
+    "zh": "维克多打听哥大医学院的尸体从哪来",
+    "ev": [
+     "C:frank|dynamo|02#05"
+    ]
+   },
+   {
+    "to": "ghost",
+    "type": "know",
+    "zh": "盖斯特夫人到奇能的课上找他",
+    "ev": [
+     "N:oath::Lady Geist visits Dynamo during one of his lectures at Columbia University."
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "没有官方标志",
+   "colors_zh": "wiki 文字没有说明",
+   "motifs_zh": [
+    "讲堂和黑板",
+    "教工聚餐",
+    "寒假",
+    "奇能的西装外套"
+   ],
+   "wiki_files": []
+  },
+  "facts": [
+   {
+    "zh": "官方背景写作 Columbia College，视觉小说写作 Columbia University。",
+    "ev": [
+     "L:dynamo::A tenured professor at Columbia College",
+     "N:oath::Columbia University"
+    ]
+   },
+   {
+    "zh": "阿紫提到的 Jamie West 是另一所学校（她的美术院校），不要并到这里。",
+    "ev": [
+     "C:artist|nurse|02#01"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "baroness",
+  "en": "The Baroness Hotel",
+  "zh": "巴隆妮斯酒店",
+  "what_zh": "百老汇上的豪华酒店，以闹鬼出名。门侍从开业起就在这里工作，能把人拖进酒店的异界走廊。",
+  "wants_zh": "门侍想早点办完仪式回去上班；酒店本身的立场没有说。",
+  "leader": [],
+  "members": [
+   {
+    "who": "doorman",
+    "status": "employee",
+    "role_zh": "门侍，开业至今",
+    "ev": [
+     "L:doorman::the humble Doorman of The Baroness Hotel",
+     "C:bookworm|doorman|02#02"
+    ]
+   },
+   {
+    "who": "mirage",
+    "status": "client",
+    "role_zh": "和那沙拉下榻在此",
+    "ev": [
+     "V:mirage_kill_doorman_01_hero_3d",
+     "V:mirage_kill_doorman_03_hero_3d"
+    ]
+   },
+   {
+    "who": "npc:dion",
+    "status": "client",
+    "role_zh": "下榻的大使",
+    "ev": [
+     "V:mirage_kill_doorman_03_hero_3d"
+    ]
+   },
+   {
+    "who": "astro",
+    "status": "client",
+    "role_zh": "门侍免费请她住",
+    "ev": [
+     "C:doorman|astro|01#05"
+    ]
+   },
+   {
+    "who": "wraith",
+    "status": "client",
+    "role_zh": "出手大方的常客",
+    "ev": [
+     "V:doorman_kill_wraith_02_hero_3d"
+    ]
+   },
+   {
+    "who": "nano",
+    "status": "client",
+    "role_zh": "称这里仍是曼哈顿最好的酒店，还托门侍在出事时照顾 Ava",
+    "ev": [
+     "V:nano_kill_doorman_02_hero_3d",
+     "C:doorman|nano|03#01",
+     "C:doorman|nano|03#02"
+    ]
+   },
+   {
+    "who": "viper",
+    "status": "client",
+    "role_zh": "被赶出去过，扬言要把酒店偷光",
+    "ev": [
+     "V:viper_kill_doorman_02_hero_3d",
+     "C:doorman|viper|01#01"
+    ]
+   },
+   {
+    "who": "werewolf",
+    "status": "client",
+    "role_zh": "因为喝太多含羞草鸡尾酒被禁止吃早午餐",
+    "ev": [
+     "C:doorman|krill|01#01",
+     "C:doorman|krill|01#02"
+    ]
+   },
+   {
+    "who": "npc:shelly",
+    "status": "client",
+    "role_zh": "订过酒店的早午餐",
+    "ev": [
+     "V:bebop_kill_doorman_02_hero_3d"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "baxter",
+    "type": "pact",
+    "zh": "酒店请拜克斯特协会出过手，之后运转正常",
+    "ev": [
+     "C:doorman|orion|02#02"
+    ]
+   },
+   {
+    "to": "fairfax",
+    "type": "know",
+    "zh": "菲尔法克斯的董事常在这里给团队办活动",
+    "ev": [
+     "C:doorman|forge|02#01"
+    ]
+   },
+   {
+    "to": "arroyos",
+    "type": "know",
+    "zh": "门侍说酒店要超脱政治，卡洛斯的竞选募款不接，社区活动可以谈",
+    "ev": [
+     "C:doorman|tengu|02#04"
+    ]
+   },
+   {
+    "to": "chrono",
+    "type": "enemy",
+    "zh": "悖论想闯进去探秘，一直进不去",
+    "ev": [
+     "V:chrono_kill_doorman_03_hero_3d"
+    ]
+   },
+   {
+    "to": "drifter",
+    "type": "enemy",
+    "zh": "门侍警告孤猎，仪式若失败不许他踏进酒店一步",
+    "ev": [
+     "C:drifter|doorman|02#04"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "有酒店广告画（Baroness_poster.png），设计以图片为准",
+   "colors_zh": "wiki 文字没有说明",
+   "motifs_zh": [
+    "无限续杯的含羞草鸡尾酒",
+    "早午餐",
+    "桑拿和埃及棉床单",
+    "客房钥匙",
+    "闹鬼走廊"
+   ],
+   "wiki_files": [
+    "Baroness_Broadway.png",
+    "Baroness_poster.png",
+    "Baroness_Hotel_Guest_Interior.png",
+    "Baroness_Small_Camp.png",
+    "Baroness_Medium_Camp.png",
+    "Baroness_Out_of_Bounds.png",
+    "Hotel_Guest.png"
+   ]
+  },
+  "facts": [
+   {
+    "zh": "所罗门提到酒店里困过一只被附身的温迪戈。",
+    "ev": [
+     "C:baba|chessmaster|01#03"
+    ]
+   },
+   {
+    "zh": "酒店曾是全美闹鬼最凶的，马库姆出事后只能算三州地区第一。",
+    "ev": [
+     "C:doorman|orion|03#01",
+     "C:doorman|orion|03#02"
+    ]
+   },
+   {
+    "zh": "门侍说自己以前折磨人太久，现在伺候人很新鲜。",
+    "ev": [
+     "C:bookworm|doorman|02#04"
+    ]
+   },
+   {
+    "zh": "员工里有调马天尼的 Francis；酒店另有管理层，但没有点名。",
+    "ev": [
+     "V:doorman_unselect_10_hero_3d",
+     "C:doorman|ghost|01#04"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "jezebels",
+  "en": "Jezebel's",
+  "zh": "耶洗别台球厅",
+  "what_zh": "汉克开的台球厅兼酒吧，炽焱在这里调酒兼看场子。眼下因为炼金局的问题面临关门。",
+  "wants_zh": "保住店：炽焱参加仪式就是为了汉克。",
+  "leader": [
+   {
+    "who": "npc:hank",
+    "ev": [
+     "C:inferno|forge|01#03",
+     "C:inferno|viscous|02#05"
+    ]
+   }
+  ],
+  "members": [
+   {
+    "who": "npc:hank",
+    "status": "leader",
+    "role_zh": "老板",
+    "ev": [
+     "C:inferno|viscous|02#05"
+    ]
+   },
+   {
+    "who": "inferno",
+    "status": "employee",
+    "role_zh": "酒保兼保镖",
+    "ev": [
+     "V:inferno_select_05_hero_3d",
+     "V:inferno_ping_pre_game_06_ping_2d",
+     "L:inferno::He's happy working at a bar with good live music"
+    ]
+   },
+   {
+    "who": "ghost",
+    "status": "client",
+    "role_zh": "熟客，问起汉克、主动要帮忙",
+    "ev": [
+     "C:ghost|inferno|02#01",
+     "C:ghost|shiv|01#05"
+    ]
+   },
+   {
+    "who": "viper",
+    "status": "client",
+    "role_zh": "被禁止进店",
+    "ev": [
+     "V:inferno_kill_viper_02_hero_3d"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "viscous",
+    "type": "know",
+    "zh": "炽焱邀魔液来店里坐坐",
+    "ev": [
+     "C:inferno|viscous|02#03"
+    ]
+   },
+   {
+    "to": "tunnel_rats",
+    "type": "ally",
+    "zh": "Krill 表示店里有难可以帮忙",
+    "ev": [
+     "C:inferno|krill|03#05"
+    ]
+   },
+   {
+    "to": "werewolf",
+    "type": "ally",
+    "zh": "西尔芙要和炽焱一起召唤守护神保住酒吧",
+    "ev": [
+     "C:werewolf|inferno|01#03"
+    ]
+   },
+   {
+    "to": "forge",
+    "type": "know",
+    "zh": "麦金妮嫌这里太高档",
+    "ev": [
+     "C:inferno|forge|01#02"
+    ]
+   },
+   {
+    "to": "wraith",
+    "type": "rival",
+    "zh": "灵魅笑合法生意太无聊，但承认汉克是好人",
+    "ev": [
+     "C:inferno|wraith|02#02",
+     "C:inferno|wraith|02#04"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "没有官方标志；视觉小说里有店内场景画",
+   "colors_zh": "wiki 文字没有说明；以场景画为准",
+   "motifs_zh": [
+    "台球桌",
+    "吧台和调酒杯",
+    "现场音乐",
+    "教堂改建的店面（wiki 说法）",
+    "炼金局罚单"
+   ],
+   "wiki_files": [
+    "Jezebels_vn.png",
+    "Jezebels_-_bar-min.png",
+    "Jezebels_-_biliards-min.png",
+    "Jezebels_-_booth-min.png",
+    "Jezebels_-_backroom.png",
+    "Hank_Visual.png"
+   ]
+  },
+  "facts": [
+   {
+    "zh": "炼金局要让这家店关门。",
+    "ev": [
+     "N:oath::Alchemy Bureau wants to shut us down."
+    ]
+   },
+   {
+    "zh": "炽焱说汉克救过他的命。",
+    "ev": [
+     "C:frank|inferno|02#04"
+    ]
+   },
+   {
+    "zh": "炽焱没把参加仪式的事告诉汉克。",
+    "ev": [
+     "C:unicorn|inferno|03#04"
+    ]
+   },
+   {
+    "zh": "《神谕报》说节日期间打台球送热巧克力。",
+    "ev": [
+     "V:newscaster_seasonal_headline_19_newscaster"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "coney",
+  "en": "Coney Island Side Show",
+  "zh": "康尼岛杂耍班",
+  "what_zh": "康尼岛上的怪奇杂耍班，赛凌在这里当台柱，班里的人是她的家人。",
+  "wants_zh": "赛凌为班里的莱尼赎回卖掉的部分灵魂而参战。",
+  "leader": [],
+  "members": [
+   {
+    "who": "unicorn",
+    "status": "member",
+    "role_zh": "台柱“炫目赛凌”",
+    "ev": [
+     "L:unicorn::The Dazzling Celeste"
+    ]
+   },
+   {
+    "who": "npc:lenny",
+    "status": "member",
+    "role_zh": "班里演员，为还赌债卖掉了部分灵魂",
+    "ev": [
+     "L:unicorn::Blockhead Lenny.",
+     "C:unicorn|atlas|01#03"
+    ]
+   },
+   {
+    "who": "npc:keruba",
+    "status": "member",
+    "role_zh": "美人鱼",
+    "ev": [
+     "L:unicorn::Keruba the Mermaid."
+    ]
+   },
+   {
+    "who": "npc:chickenwing",
+    "status": "member",
+    "role_zh": "同班演员",
+    "ev": [
+     "L:unicorn::Chickenwing."
+    ]
+   },
+   {
+    "who": "npc:ted",
+    "status": "member",
+    "role_zh": "同班伙伴，通风报信找过所罗门",
+    "ev": [
+     "L:unicorn::Ted.",
+     "C:chessmaster|unicorn|01#03"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "lash",
+    "type": "enemy",
+    "zh": "赛凌要为莱尼在熊坑挨的打找劳什算账",
+    "ev": [
+     "V:unicorn_kill_lash_02_hero_3d"
+    ]
+   },
+   {
+    "to": "wraith_org",
+    "type": "know",
+    "zh": "灵魅事先劝过莱尼，劝不住",
+    "ev": [
+     "C:unicorn|wraith|01#01",
+     "C:unicorn|wraith|01#03"
+    ]
+   },
+   {
+    "to": "inferno",
+    "type": "ally",
+    "zh": "炽焱愿意帮莱尼一把",
+    "ev": [
+     "C:unicorn|inferno|01#05"
+    ]
+   },
+   {
+    "to": "chessmaster",
+    "type": "ally",
+    "zh": "所罗门认识班里的人，为莱尼的事到场",
+    "ev": [
+     "C:chessmaster|unicorn|01#05"
+    ]
+   },
+   {
+    "to": "viper",
+    "type": "know",
+    "zh": "赛凌的场子被蝰邪惦记着当避风头的地方",
+    "ev": [
+     "C:unicorn|viper|03#01"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "没有官方标志",
+   "colors_zh": "wiki 文字没有说明",
+   "motifs_zh": [
+    "飞刀",
+    "棉花糖",
+    "戏票",
+    "过山车旋风号"
+   ],
+   "wiki_files": []
+  },
+  "facts": [
+   {
+    "zh": "莱尼欠的赌债具体欠给谁，官方没有点名；灵魅的台词暗示和她的生意有关，属推断。",
+    "ev": [
+     "C:unicorn|wraith|01#01",
+     "V:wraith_kill_unicorn_04_hero_3d"
+    ]
+   },
+   {
+    "zh": "赛凌想招西尔芙来顶班里退休的狼人。",
+    "ev": [
+     "C:unicorn|werewolf|01#01"
+    ]
+   },
+   {
+    "zh": "莱尼在熊坑打过架并被劳什打伤。",
+    "ev": [
+     "V:unicorn_kill_lash_02_hero_3d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "marblehill",
+  "en": "Marble Hill Possession Ward",
+  "zh": "马布尔山附身科病房",
+  "what_zh": "专治超自然附身的病房，亥芮护士是这里受敬重的顶梁柱。",
+  "wants_zh": "无。亥芮护士惦记尽快回病房；两位使者都拿病人和纽约的苦痛劝她。",
+  "leader": [],
+  "members": [
+   {
+    "who": "nurse",
+    "status": "employee",
+    "role_zh": "护士，疗法严厉但有效",
+    "ev": [
+     "L:nurse::A respected pillar at the Marble Hill Possession Ward",
+     "V:nurse_unselect_08_hero_3d"
+    ]
+   },
+   {
+    "who": "npc:new_nick_tsai",
+    "status": "client",
+    "role_zh": "小时候的病人，阿紫的朋友",
+    "ev": [
+     "C:artist|nurse|01#03",
+     "C:artist|nurse|01#07",
+     "C:artist|nurse|01#08"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "artist",
+    "type": "know",
+    "zh": "阿紫的朋友在这里治好过",
+    "ev": [
+     "C:artist|nurse|01#03"
+    ]
+   },
+   {
+    "to": "haze",
+    "type": "know",
+    "zh": "岚梦问她在病房干得顺不顺心，两人都认为手段不讨喜但能救人",
+    "ev": [
+     "C:nurse|haze|03#01",
+     "C:nurse|haze|03#02",
+     "C:nurse|haze|03#03"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "没有官方标志",
+   "colors_zh": "wiki 文字没有说明",
+   "motifs_zh": [
+    "护士的医疗包（里面存着病人的痛苦）",
+    "驱魔疗程"
+   ],
+   "wiki_files": []
+  },
+  "facts": [
+   {
+    "zh": "病人被完全吞没时，她向病房、家属和当局报告，由他们决定。",
+    "ev": [
+     "C:nurse|gigawatt|02#02"
+    ]
+   },
+   {
+    "zh": "商贩说家里孩子三年没再被附身，向她道谢。",
+    "ev": [
+     "V:shopkeeper_hotdog_t4_nurse_02_shopkeeper"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bear_pit",
+  "en": "The Bear Pit",
+  "zh": "熊坑",
+  "what_zh": "纽约的地下格斗场，可以下注。里面没有熊。",
+  "wants_zh": "无；比波普打拳给雪莉小姐挣药钱，若仪式成功就不用再打。",
+  "leader": [],
+  "members": [
+   {
+    "who": "bebop",
+    "status": "member",
+    "role_zh": "拳手",
+    "ev": [
+     "V:bebop_select_03_hero_3d",
+     "C:bebop|krill|02#04",
+     "C:familiar|bebop|03#03"
+    ]
+   },
+   {
+    "who": "lash",
+    "status": "member",
+    "role_zh": "自称冠军的拳手",
+    "ev": [
+     "C:gigawatt|lash|03#01",
+     "C:gigawatt|lash|03#02",
+     "C:frank|lash|01#03"
+    ]
+   },
+   {
+    "who": "npc:lenny",
+    "status": "former",
+    "role_zh": "上场打过，挨了劳什的打",
+    "ev": [
+     "V:unicorn_kill_lash_02_hero_3d"
+    ]
+   },
+   {
+    "who": "npc:new_father_payne",
+    "status": "member",
+    "role_zh": "劳什说这位神父是在熊坑打拳的诛邪者，诛邪者否认有这种事",
+    "ev": [
+     "C:priest|lash|02#01",
+     "C:priest|lash|02#03"
+    ]
+   },
+   {
+    "who": "krill",
+    "status": "client",
+    "role_zh": "押比波普的赌客",
+    "ev": [
+     "C:bebop|krill|02#01",
+     "C:bebop|krill|02#05"
+    ]
+   },
+   {
+    "who": "wraith",
+    "status": "client",
+    "role_zh": "押比波普的赌客",
+    "ev": [
+     "C:lash|wraith|02#01"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "mendoza_syndicate",
+    "type": "know",
+    "zh": "门多萨放风说劳什要打假拳，结果劳什赢了",
+    "ev": [
+     "C:lash|wraith|01#01",
+     "C:lash|wraith|01#02"
+    ]
+   },
+   {
+    "to": "wraith_org",
+    "type": "know",
+    "zh": "灵魅在劳什那场输了一大笔",
+    "ev": [
+     "C:lash|wraith|01#03"
+    ]
+   },
+   {
+    "to": "unicorn",
+    "type": "know",
+    "zh": "赛凌记着莱尼在熊坑挨打的账",
+    "ev": [
+     "V:unicorn_kill_lash_02_hero_3d"
+    ]
+   },
+   {
+    "to": "fencer",
+    "type": "know",
+    "zh": "阿波罗问比波普自己行不行，比波普说他多半会挨揍",
+    "ev": [
+     "C:fencer|bebop|02#04"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "没有官方标志",
+   "colors_zh": "wiki 文字没有说明",
+   "motifs_zh": [
+    "圆形场地（雷姆说既没有熊也没有坑）",
+    "下注单",
+    "拳头和铁钩",
+    "观众"
+   ],
+   "wiki_files": []
+  },
+  "facts": [
+   {
+    "zh": "雷姆亲眼见过：就是两个人在一个圈里对打。",
+    "ev": [
+     "C:familiar|bebop|03#03"
+    ]
+   },
+   {
+    "zh": "劳什承认输给过比波普一次。",
+    "ev": [
+     "C:lash|wraith|02#02",
+     "C:lash|wraith|02#03"
+    ]
+   },
+   {
+    "zh": "劳什说自己是冠军，柒叫他打拳的时候他还纠正措辞。",
+    "ev": [
+     "C:gigawatt|lash|03#01",
+     "C:gigawatt|lash|03#02"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wraith_org",
+  "en": "Wraith's gambling organization",
+  "zh": "灵魅的赌场",
+  "what_zh": "灵魅手里的赌博生意，牵着贿赂、敲诈和保护费，是纽约公开的秘密，官面上动不了她。",
+  "wants_zh": "灵魅求钱和帝国的延续；源祖使者说她知道四面的墙正在合拢。",
+  "leader": [
+   {
+    "who": "wraith",
+    "ev": [
+     "L:wraith::Wraith's organization is about as open a secret as it comes"
+    ]
+   }
+  ],
+  "members": [
+   {
+    "who": "wraith",
+    "status": "founder",
+    "role_zh": "老大",
+    "ev": [
+     "L:wraith::Wraith's organization is about as open a secret as it comes",
+     "V:wraith_select_02_hero_3d"
+    ]
+   },
+   {
+    "who": "atlas",
+    "status": "client",
+    "role_zh": "周日牌局的常客",
+    "ev": [
+     "C:atlas|wraith|01#01",
+     "V:atlas_kill_wraith_04_hero_3d"
+    ]
+   },
+   {
+    "who": "krill",
+    "status": "client",
+    "role_zh": "牌友，欠着灵魅钱",
+    "ev": [
+     "C:atlas|krill|02#01",
+     "C:atlas|krill|02#03"
+    ]
+   },
+   {
+    "who": "npc:new_spencer_fontaine",
+    "status": "client",
+    "role_zh": "欠债的学生",
+    "ev": [
+     "C:fencer|wraith|01#03"
+    ]
+   },
+   {
+    "who": "ratking",
+    "status": "former",
+    "role_zh": "被赶出过赌场",
+    "ev": [
+     "V:ratking_kill_wraith_02_hero_3d"
+    ]
+   },
+   {
+    "who": "viper",
+    "status": "target",
+    "role_zh": "抢过她的牌室，账还没了结",
+    "ev": [
+     "C:viper|wraith|02#03",
+     "C:viper|wraith|02#04"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "nypd",
+    "type": "pact",
+    "zh": "靠贿赂警察保平安",
+    "ev": [
+     "V:wraith_kill_astro_01_hero_3d",
+     "V:shopkeeper_hotdog_seasonal_t4_wraith_02_shopkeeper",
+     "L:wraith::a non-trivial amount of bribes"
+    ]
+   },
+   {
+    "to": "astro",
+    "type": "enemy",
+    "zh": "哈雷黛劝她收手，否则墨菲来关",
+    "ev": [
+     "C:astro|wraith|03#03",
+     "C:astro|wraith|03#07"
+    ]
+   },
+   {
+    "to": "osic",
+    "type": "know",
+    "zh": "岚梦说她的小赌场不归 OSIC 管",
+    "ev": [
+     "C:haze|wraith|01#02"
+    ]
+   },
+   {
+    "to": "tunnel_rats",
+    "type": "pact",
+    "zh": "莫克双雄和她有过约定",
+    "ev": [
+     "V:krill_kill_wraith_01_hero_3d"
+    ]
+   },
+   {
+    "to": "coney",
+    "type": "know",
+    "zh": "莱尼的事她事先劝过",
+    "ev": [
+     "C:unicorn|wraith|01#01"
+    ]
+   },
+   {
+    "to": "dynamo",
+    "type": "enemy",
+    "zh": "奇能要她离自己的学生远点",
+    "ev": [
+     "V:dynamo_kill_wraith_04_hero_3d"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "没有官方组织标志",
+   "colors_zh": "wiki 文字没有说明",
+   "motifs_zh": [
+    "扑克牌（她的武器）",
+    "筹码和欠条",
+    "周日牌局",
+    "博彩牌照"
+   ],
+   "wiki_files": []
+  },
+  "facts": [
+   {
+    "zh": "灵瓮说给她送件并不能让博彩牌照快点批下来。",
+    "ev": [
+     "V:spirit_jar_holder_stalls_wraith_02_idol"
+    ]
+   },
+   {
+    "zh": "她说手下有个和阿波罗差不多大的人，没点名。",
+    "ev": [
+     "C:fencer|wraith|03#02"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nypd",
+  "en": "NYPD",
+  "zh": "纽约警察局",
+  "what_zh": "纽约的警察系统。哈雷黛在这里的联系人是墨菲警监。",
+  "wants_zh": "无",
+  "leader": [],
+  "members": [
+   {
+    "who": "npc:murphy",
+    "status": "employee",
+    "role_zh": "警监，帮哈雷黛追游吟杀手",
+    "ev": [
+     "N:holliday::Hey, I'm here to speak with Captain Murphy.",
+     "N:holliday::You've done fine work, Captain"
+    ]
+   },
+   {
+    "who": "astro",
+    "status": "ally",
+    "role_zh": "外地警长，和墨菲合作",
+    "ev": [
+     "N:holliday::Hey, I'm here to speak with Captain Murphy.",
+     "C:astro|wraith|03#07"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "osic",
+    "type": "rival",
+    "zh": "马洛探员到警局接手案子，让墨菲要么帮忙要么让开",
+    "ev": [
+     "N:holliday::I need to know if you're going to help me or if you're going to get out of my way."
+    ]
+   },
+   {
+    "to": "yamato",
+    "type": "enemy",
+    "zh": "大和拿墨菲的命要挟哈雷黛配合",
+    "ev": [
+     "C:yamato|astro|02#02",
+     "C:yamato|astro|02#03"
+    ]
+   },
+   {
+    "to": "wraith_org",
+    "type": "pact",
+    "zh": "有警察在拿灵魅的钱",
+    "ev": [
+     "V:shopkeeper_hotdog_seasonal_t4_wraith_02_shopkeeper"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "没有官方警徽描述",
+   "colors_zh": "wiki 文字没有说明",
+   "motifs_zh": [
+    "值班前台",
+    "凌晨三点的警局",
+    "警监办公室"
+   ],
+   "wiki_files": []
+  },
+  "facts": [
+   {
+    "zh": "墨菲在视觉小说里的台词文字稿是空缺的，他的态度只能从旁人话里看。",
+    "ev": [
+     "N:holliday::Captain Murphy:"
+    ]
+   },
+   {
+    "zh": "亚伯兰是私家侦探，比利问他是不是警察，他否认。不要把他归进纽约警察局。",
+    "ev": [
+     "C:punkgoat|atlas|01#02",
+     "L:atlas::Detective Abrams has been a fixture"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lost_whisper",
+  "en": "Lost Whisper",
+  "zh": "永寂黑渊",
+  "what_zh": "关押最危险神秘学者的地牢。柒在处决之夜从这里杀了出去。",
+  "wants_zh": "无",
+  "leader": [],
+  "members": [
+   {
+    "who": "gigawatt",
+    "status": "prisoner",
+    "role_zh": "曾被关押，已越狱",
+    "ev": [
+     "L:gigawatt::what Seven did to land himself in Lost Whisper"
+    ]
+   },
+   {
+    "who": "npc:new_volker",
+    "status": "employee",
+    "role_zh": "比利时人Edmund Volker，驻守过这里，和亥芮同一个师父",
+    "ev": [
+     "C:nurse|gigawatt|01#02",
+     "C:nurse|gigawatt|01#04"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "gigawatt",
+    "type": "enemy",
+    "zh": "柒屠了看守他的人",
+    "ev": [
+     "L:gigawatt::He laughed as he massacred his tormentors.",
+     "C:punkgoat|gigawatt|02#04"
+    ]
+   },
+   {
+    "to": "fairfax",
+    "type": "rival",
+    "zh": "菲尔法克斯竞标过这里的合同，没拿到",
+    "ev": [
+     "V:deadpack_kill_gigawatt_01_hero_3d"
+    ]
+   },
+   {
+    "to": "nurse",
+    "type": "know",
+    "zh": "亥芮认识在那里任职的人",
+    "ev": [
+     "C:nurse|gigawatt|01#02"
+    ]
+   },
+   {
+    "to": "oracle",
+    "type": "know",
+    "zh": "《神谕报》追查越狱传闻",
+    "ev": [
+     "V:newscaster_headline_67_newscaster"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "没有官方标志",
+   "colors_zh": "wiki 文字没有说明",
+   "motifs_zh": [
+    "七国仪式师设下的结界",
+    "行刑约束具",
+    "电光",
+    "“固若金汤”的地牢"
+   ],
+   "wiki_files": []
+  },
+  "facts": [
+   {
+    "zh": "盖斯特夫人怕落得关进 OSIC 地牢（oubliette）的下场。这是否就是永寂黑渊、永寂黑渊是否归 OSIC 管，只是推测。",
+    "ev": [
+     "N:oath::What good is eternal life if I spend it in an OSIC oubliette?"
+    ]
+   },
+   {
+    "zh": "处决用的结界由七个国家最强的仪式师布置，本想连灵魂一起抹掉，失败了。",
+    "ev": [
+     "L:gigawatt::Wards placed by the most powerful ritualists of 7 different nations"
+    ]
+   },
+   {
+    "zh": "Volker 大概死于越狱当夜：柒说不会假惺惺地致哀。属推断。",
+    "ev": [
+     "C:nurse|gigawatt|01#05"
+    ]
+   },
+   {
+    "zh": "由哪个机构运营，官方没有明说；柒只说是政府。",
+    "ev": [
+     "C:punkgoat|gigawatt|02#04"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "the_deep",
+  "en": "The Deep",
+  "zh": "深海秘境",
+  "what_zh": "百慕大三角海底的星际大门节点。原本出来的东西大多无害（比如尼斯湖水怪），现在有个叫恶魔的猎食者在屠杀这里的居民。",
+  "wants_zh": "魔液代表深海秘境出战，想请守护神除掉恶魔。",
+  "leader": [],
+  "members": [
+   {
+    "who": "viscous",
+    "status": "member",
+    "role_zh": "通灵海葵，操纵一团灵质黏液上岸求援",
+    "ev": [
+     "L:viscous::One of those inhabitants, a psychic sea anemone"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "npc:adversary",
+    "type": "enemy",
+    "zh": "恶魔在屠杀深海居民",
+    "ev": [
+     "L:viscous::something dark and predatory known only as The Adversary hunts the seas",
+     "C:atlas|viscous|03#05"
+    ]
+   },
+   {
+    "to": "osic",
+    "type": "ally",
+    "zh": "岚梦认真对待此事，要事后听取情报；OSIC 此前也提防过深海生物",
+    "ev": [
+     "C:haze|viscous|01#01",
+     "C:haze|viscous|01#03",
+     "V:haze_kill_viscous_05_hero_3d"
+    ]
+   },
+   {
+    "to": "chessmaster",
+    "type": "ally",
+    "zh": "所罗门认为恶魔威胁所有人，因此和魔液站在一起",
+    "ev": [
+     "C:chessmaster|viscous|02#03"
+    ]
+   },
+   {
+    "to": "baxter",
+    "type": "ally",
+    "zh": "灰爪让魔液带自己的弓去找拜克斯特协会",
+    "ev": [
+     "C:orion|viscous|02#06"
+    ]
+   },
+   {
+    "to": "nano",
+    "type": "know",
+    "zh": "卡厉可说深海该派个更称职的使者",
+    "ev": [
+     "V:nano_kill_viscous_04_hero_3d"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "没有官方标志",
+   "colors_zh": "wiki 文字没有说明",
+   "motifs_zh": [
+    "海葵",
+    "黏液方块",
+    "百慕大三角",
+    "尼斯湖水怪"
+   ],
+   "wiki_files": []
+  },
+  "facts": [
+   {
+    "zh": "魔液说恶魔迟早会厌倦深海来找陆上的人。",
+    "ev": [
+     "C:dynamo|viscous|03#02"
+    ]
+   },
+   {
+    "zh": "魔液说深海里的同类大多觉得腿很瘆人。",
+    "ev": [
+     "V:viscous_select_03_hero_3d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "warden_family",
+  "en": "Warden's family",
+  "zh": "沃督家族",
+  "what_zh": "世代好战的炼金术士家系，一直为超自然浩劫做准备；几代人渐渐当成老人迷信，中央公园大门打开时父母才发现自己毫无准备。",
+  "wants_zh": "沃督为家族补课：阻止守护神降临，弥补父母的失败。",
+  "leader": [],
+  "members": [
+   {
+    "who": "warden",
+    "status": "member",
+    "role_zh": "从出生就被当作超自然杀戮兵器训练的后代",
+    "ev": [
+     "L:warden::Warden was trained since birth to be a supernatural killing machine",
+     "V:warden_select_02_hero_3d"
+    ]
+   },
+   {
+    "who": "npc:new_warden_parents",
+    "status": "member",
+    "role_zh": "沃督的父母，发现预言成真后把孩子从小训练成兵器",
+    "ev": [
+     "L:warden::Warden's parents realized not only was everything they were told was true, they were unprepared."
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "to": "doorman",
+    "type": "know",
+    "zh": "门侍拿他的父母和没了的童年戳他",
+    "ev": [
+     "V:doorman_kill_warden_02_hero_3d",
+     "V:doorman_power4_on_warden_ability_3d"
+    ]
+   },
+   {
+    "to": "baba",
+    "type": "know",
+    "zh": "婆婆知道他父母",
+    "ev": [
+     "V:baba_kill_warden_01_hero_3d"
+    ]
+   },
+   {
+    "to": "ghost",
+    "type": "know",
+    "zh": "盖斯特夫人认出他出身好战炼金术士",
+    "ev": [
+     "V:ghost_kill_warden_05_hero_3d"
+    ]
+   }
+  ],
+  "visual": {
+   "emblem_zh": "没有官方家徽",
+   "colors_zh": "wiki 文字没有说明",
+   "motifs_zh": [
+    "曲颈瓶和蒸馏器",
+    "炼金烧瓶",
+    "斗篷和枪",
+    "从小开始的训练"
+   ],
+   "wiki_files": []
+  },
+  "facts": [
+   {
+    "zh": "沃督说家族以前没能守住这座城。",
+    "ev": [
+     "V:warden_select_02_hero_3d"
+    ]
+   },
+   {
+    "zh": "家族姓氏和父母名字官方没有给。",
+    "ev": [
+     "L:warden::Coming from a lineage of militant alchemists"
+    ]
+   }
+  ]
+ }
+]

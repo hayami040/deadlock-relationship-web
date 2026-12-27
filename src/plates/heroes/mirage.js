@@ -1,0 +1,48 @@
+// 蜃景：镇尼大使的保镖。名牌右边被风沙啃掉，背后插着他那把长手枪，左边用红绶带挂着镇尼之印。
+// 指到他：脚下卷起沙龙卷吞掉名牌，挪到旁边散开（大招 Traveler），他先背着身，转过来，再一步一步走回原位；火圣甲虫顺着边爬
+import { flame, hash, noise, ease, seg, lerp, TAU, INK, poly, puff } from '../kit/draw.js';
+const F = 'fx/mirage/', P = 9, D = 138, SAND = ['#8a5a30', '#c7924f', '#e6c58a', '#f3dfae'], VIO = '#5a3286';
+// 名牌此刻在哪：dx 横移，lift 离地，rot 歪，sx 左右翻，cov 沙子盖住多少，cx 龙卷中心，sp 散开
+function pose(T) {
+  const o = { dx: 0, lift: 0, rot: 0, sx: 1, h: 0, cx: 0, burst: 0, walk: 0 }; if (T < 1.62) { o.h = ease.out(seg(T, .02, .5)); const mv = ease.io(seg(T, .5, 1.02)); o.cx = D * mv; o.burst = seg(T, 1.04, 1.6); }
+  if (T < .5) { o.rot = Math.sin(T * 60) * 2.4 * seg(T, .05, .4); o.lift = 7 * ease.in(seg(T, .2, .5)); } else if (T < 1.04) { o.dx = o.cx; o.sx = Math.cos((T - .5) / .54 * Math.PI * 5); o.lift = 9; } else if (T < 1.85) { o.dx = D; o.sx = -1; const u = seg(T, 1.04, 1.4); o.lift = 9 * (1 - ease.back(u)); o.rot = -5 * (1 - ease.elastic(seg(T, 1.1, 1.8))); } else if (T < 2.1) { o.dx = D; o.sx = -Math.cos(ease.io(seg(T, 1.85, 2.1)) * Math.PI); o.lift = 5 * Math.sin(seg(T, 1.85, 2.1) * Math.PI); }
+  else if (T < 3.75) { const N = 5, u = seg(T, 2.15, 3.7) * N, i = Math.min(N - 1, Math.floor(u)), f = Math.min(1, u - i); o.dx = D * (1 - (i + ease.io(f)) / N); o.lift = Math.abs(Math.sin(f * Math.PI)) * 8; o.rot = (i % 2 ? 1 : -1) * 4.2 * Math.sin(f * Math.PI); o.walk = i + f; } return o;
+}
+// 一圈圈沙带。front 画前半圈，否则画后半圈
+function devil(g, cx, base, H, t, { front, burst = 0, low = 0, k = 1, R = [66, 126] }) {
+  const n = low || 12; for (let i = 0; i < n; i++) { const v = i / (n - 1 || 1), y = base - (low ? i * 5 : v * 292 * H); if (!low && v > H * 1.05) continue; const r = (lerp(R[0], R[1], v ** .7) + 9 * Math.sin(t * 5 + i * 1.3)) * (1 + burst * (.5 + .3 * hash(i))) * (low ? .86 + i * .1 : .55 + .45 * H), ry = r * (low ? .15 : .2), x = cx + Math.sin(t * 6 - i * .62) * 9 * (1 - burst * .5), th = (low ? 8.5 : 38) * (1 - burst) ** 1.4 * k; if (th < .6) continue;
+    for (let j = 0; j < (low ? 3 : 2); j++) { const w = 7.5 + 2 * hash(i, j), ph = t * w + i * 2.1 + j * (low ? 2.1 : Math.PI), L = low ? 1 + 1.1 * hash(i, j, 4) : 2.9, m = 16; let run = []; const flush = () => { if (run.length > 1) { const top = run.map(q => [q[0], q[1] - q[2] / 2]), bot = run.map(q => [q[0], q[1] + q[2] / 2]).reverse(), c = front ? (i % 5 === 3 && j ? VIO : SAND[1 + (i + j) % 3]) : (i % 5 === 3 && j ? '#39205a' : SAND[0]); if (front && !low) { poly(g, [...top.map(q => [q[0], q[1] + 7]), ...bot.map(q => [q[0], q[1] + 7])]); g.fillStyle = 'rgba(40,18,6,.45)'; g.fill(); } poly(g, [...top, ...bot]); g.fillStyle = c; g.fill(); } run = []; };
+      for (let q = 0; q <= m; q++) { const u = q / m, a = ph + u * L, s = Math.sin(a); if ((s > -.02) === front) run.push([x + Math.cos(a) * r, y + s * ry, th * Math.sin(Math.PI * Math.min(1, u * 1.02 + .02)) ** .55 * (1 + .25 * (hash(i, j, q) - .5))]); else flush(); } flush(); } }
+}
+const chips = (g, cx, t, k, b) => { for (let i = 0; i < 26; i++) { const a = hash(i, 1) * TAU + t * 7, r = 96 + 40 * hash(i, 2) + b * (60 + 90 * hash(i, 5)), v = (hash(i, 3) + t * .5) % 1, x = cx + Math.cos(a) * r, y = 262 - v * 280 + b * b * 50; if (Math.sin(a) < -.3 && !b) continue; const z = (2 + 4 * hash(i, 4)) * (1 - b) * k; poly(g, [[x - z, y], [x, y - z * .7], [x + z * 1.3, y + z * .2], [x, y + z * .8]]); g.fillStyle = SAND[1 + i % 3]; g.fill(); } };
+// 圣甲虫沿着名牌四边走；u 是走了多长
+const PATH = [[8, 250], [6, 10], [186, 8], [188, 250]]; const LEN = PATH.map((p, i) => { const q = PATH[(i + 1) % 4]; return Math.hypot(q[0] - p[0], q[1] - p[1]); }), TOT = LEN.reduce((a, b) => a + b);
+function onEdge(u) { u = ((u % TOT) + TOT) % TOT; for (let i = 0; i < 4; i++) { if (u <= LEN[i]) { const p = PATH[i], q = PATH[(i + 1) % 4], f = u / LEN[i]; return [lerp(p[0], q[0], f), lerp(p[1], q[1], f), Math.atan2(q[1] - p[1], q[0] - p[0]), i === 3]; } u -= LEN[i]; } return [8, 250, 0, true]; }
+function bug(g, im, x, y, a, t, sd, w, al) { g.save(); g.globalAlpha = al; g.translate(x, y); g.rotate(a + Math.PI / 2 + Math.sin(t * 22 + sd) * .13); g.save(); g.translate(0, w * .22); g.rotate(Math.PI); flame(g, 0, 0, w * .6, w * .95, t * 1.4, sd, ['#8f2412', '#ee6426', '#ffcf5c']); g.restore(); g.fillStyle = 'rgba(0,0,0,.45)'; g.beginPath(); g.ellipse(2, 4, w * .4, w * .36, 0, 0, TAU); g.fill(); if (im.width) { g.scale(1 + Math.sin(t * 40 + sd) * .06, 1); g.drawImage(im, -w / 2, -w / 2, w, w); } g.restore(); }
+export default {
+  id: 'mirage', tilt: -1.2, rough: 2.1, border: '#DDC08B', borderW: 6,
+  cut: [[5, 8], [120, 4], [178, 7], [184, 13], [192, 22], [185, 27], [189, 44], [176, 52], [180, 57], [195, 63], [190, 84], [186, 88], [193, 104], [172, 118], [179, 124], [196, 131], [193, 158], [184, 163], [187, 171], [197, 178], [195, 206], [181, 214], [189, 221], [196, 228], [194, 253], [90, 257], [4, 255]], box: [[5, 8], [186, 7], [190, 253], [4, 255]], logo: { x: 97, maxW: 150 }, strip: { x: 98 },
+  back: ({ A }) => `<img src="${A}${F}gun.webp" alt="" style="left:62px;top:-44px;width:190px;transform:rotate(-60deg);filter:drop-shadow(-6px 2px 0 rgb(0 0 0/.5))">`,
+  mid: ({ svgEl }) => svgEl(`<path d="M-24 262L-14 249L6 238L26 243L44 252L62 262Z" fill="${SAND[1]}"/><path d="M-24 262L-14 249L6 238L12 246L2 254L10 262Z" fill="${SAND[2]}"/><path d="M134 263L150 252L168 243L186 232L204 241L216 252L226 263Z" fill="${SAND[1]}"/><path d="M186 232L204 241L216 252L226 263H196L200 250Z" fill="${SAND[0]}"/><path d="M134 263L150 252L168 243L186 232L184 244L166 254L160 263Z" fill="${SAND[2]}"/>`, { x: -30, y: 225, w: 262, h: 42 }),
+  front: ({ A, svgEl }) => svgEl([[200, 34, 5], [208, 52, 3.4], [199, 76, 4], [213, 88, 2.6], [203, 118, 5], [215, 132, 3], [198, 141, 2.6], [206, 168, 4.4], [219, 180, 2.4], [203, 200, 3.4], [212, 216, 4.6]].map(([x, y, z], i) => `<path d="M${x - z} ${y}L${x} ${y - z * .8}L${x + z * 1.4} ${y - z * .1}L${x + z * .3} ${y + z * .9}Z" fill="${SAND[1 + i % 3]}"/>`).join(''), { x: 180, y: 20, w: 50, h: 210 })
+    + `<span class="ds"><svg style="left:-34px;top:-20px" width="76" height="116" viewBox="-34 -20 76 116" aria-hidden="true"><path d="M-9 28L-20 84L-9 76L-3 88L6 30Z" fill="#000" opacity=".5" transform="translate(3 5)"/><path d="M-9 28L-20 84L-9 76L-3 88L4 30Z" fill="#8e2732"/><path d="M4 28L5 80L13 71L23 80L15 26Z" fill="#a9323c"/><path d="M-3 30L-10 76L-7 80L1 32ZM9 28L13 71L16 74L13 28Z" fill="#eadbb4"/>${[['#000', 5, 7, .5], ['#8a6228', 0, 0, 1]].map(([c, x, y, o]) => `<path d="M4 -17L18 -14L29 -4L33 10L28 24L17 33L3 36L-11 32L-22 23L-26 9L-21 -5L-10 -14Z" fill="${c}" opacity="${o}" transform="translate(${x} ${y})"/>`).join('')}<path d="M4 -17L18 -14L29 -4L3 9L-26 9L-21 -5L-10 -14Z" fill="#d9ab52"/><path d="M4 -10L15 -8L23 0L26 10L22 20L14 27L3 29L-8 26L-16 19L-19 9L-15 -1L-7 -8Z" fill="#f0d594"/><path d="M26 10L22 20L14 27L3 29L-8 26L-16 19Z" fill="#dcb56a"/></svg><img src="${A}${F}mark.webp" alt="" style="left:-15px;top:-9px;width:37px"></span>`,
+  css: `.p-mirage .ds{position:absolute;left:6px;top:134px;width:10px;height:10px;transform:rotate(-7deg)}.p-mirage>.pl-fx{position:absolute;pointer-events:none}`,
+  leave(api) { api.world?.nudge?.('npc:dion', { x: 0, y: 0, r: 0 }); },
+  tick(api, s) { // 画布挪到名牌外层：龙卷不跟着名牌翻身
+    const b = api.body, c = api.$('.pl-fx'); if (c && c.parentNode === b) api.el.append(c); if (s.reduced) return; const o = pose(s.t % P), k = s.k, S = s.st; if (s.on) S.p = o; const q = s.on ? o : S.p || o;
+    if (k <= 0) { b.style.translate = b.style.rotate = b.style.scale = ''; return; } const e = s.on ? 1 : k * k; b.style.translate = `${(q.dx * e).toFixed(1)}px ${(-q.lift * e).toFixed(1)}px`; b.style.rotate = `${(q.rot * e).toFixed(2)}deg`; b.style.scale = `${(s.on ? Math.sign(q.sx || 1) * Math.max(.04, Math.abs(q.sx)) : lerp(1, q.sx, e)).toFixed(3)} 1`;
+    if (s.on) { const T = s.t % P, on = T > .1 && T < 1.1; if (on) api.world?.nudge?.('npc:dion', { x: Math.sin(T * 50) * 2, y: 0, r: Math.sin(T * 38) * 1.4 }); else if (S.nd) api.world?.nudge?.('npc:dion', { x: 0, y: 0, r: 0 }); S.nd = on; }
+  },
+  world(g, s, api) {
+    const T = s.reduced ? 5 : s.t % P, o = pose(T), t = s.reduced ? 1 : s.t; g.globalAlpha = 1; if (o.h > 0) devil(g, 100 + o.cx, 264, o.h, t, { front: false, burst: o.burst, k: s.k }); const lo = s.reduced ? 1 : seg(T, 1.3, 1.8) * (1 - seg(T, P - .3, P)); if (lo > 0) devil(g, 100 + o.dx, 266, 0, t * .55, { front: false, low: 3, k: s.k * lo, R: [112, 112] });
+  },
+  fx(g, s, api) {
+    const S = s.st, T = s.reduced ? 5 : s.t % P, o = s.on || !S.p ? pose(T) : { ...pose(T), dx: S.p.dx * s.k * s.k }, t = s.reduced ? 1 : s.t, im = api.image(F + 'scarab.webp');
+    const lo = s.reduced ? 1 : seg(T, 1.3, 1.8) * (1 - seg(T, P - .3, P)); if (lo > 0) devil(g, 100 + o.dx, 266, 0, t * .55, { front: true, low: 3, k: s.k * lo, R: [112, 112] });
+    // 火圣甲虫：落地之后从底边爬出来，绕着边走
+    const bg = s.reduced ? 1 : seg(T, 1.5, 1.8) * (1 - seg(T, P - .35, P - .05)); if (bg > 0) for (let i = 0; i < 5; i++) { const u = (s.reduced ? 160 : (T - 1.5) * (62 + 9 * i)) + i * 178 + 30 + Math.sin(t * 2 + i * 2) * 8, [x, y, a, hid] = onEdge(u); if (hid) continue; bug(g, im, x + o.dx, y - o.lift, a, t, i * 3.1, 27 + 5 * hash(i, 6), s.k * bg); }
+    // 走路扬起的沙
+    if (o.walk > 0) for (let i = 0; i < 5; i++) { const f = o.walk - i - .9; if (f < 0 || f > 1.1) continue; const x = 100 + D * (1 - (i + 1) / 5) + (i % 2 ? 48 : -48); for (let j = 0; j < 4; j++) puff(g, x + (j - 1.5) * 13 * (1 + f), 268 - f * 22 * hash(i, j), (10 + 7 * hash(j, i)) * (1 - f / 1.1) * s.k, i + j, SAND[1 + j % 3]); }
+    if (o.h > 0) { devil(g, 100 + o.cx, 264, o.h, t, { front: true, burst: o.burst, k: s.k }); g.globalAlpha = 1; chips(g, 100 + o.cx, t, s.k * o.h, o.burst); }
+  },
+};

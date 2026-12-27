@@ -1,0 +1,909 @@
+{
+ "code": "shiv",
+ "real_name": null,
+ "identity_zh": "前杀手，灰爪选中的继任者，拜克斯特协会怪物猎人",
+ "life": [
+  {
+   "zh": "以前是罪犯，背着不少血债。官方背景只写了“犯罪前科”，使者说他“过去沾满鲜血”，西尔芙和诛邪者说他有很多罪要还，赛凌说他毁了很多人的一生。",
+   "ev": [
+    "L:shiv::criminal past",
+    "V:patron_male_ally_shiv_start_02_announcer",
+    "V:werewolf_kill_shiv_02_hero_3d",
+    "V:priest_kill_shiv_03_hero_3d",
+    "V:unicorn_kill_shiv_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "那段日子他跟着孤猎。孤猎叫他“老朋友”，他自己说的是“再也不会被你捏在手心里”。",
+   "ev": [
+    "C:drifter|shiv|03#01",
+    "V:shiv_kill_drifter_03_hero_3d",
+    "V:shiv_kill_drifter_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "赏金猎人西尔芙追过他和孤猎，没拦住，死了很多人。他后来说，那时候自己没什么可活的，西尔芙都杀不了他。",
+   "ev": [
+    "V:doorman_power4_on_werewolf_ability_3d",
+    "V:shiv_kill_werewolf_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "灰爪救了他一命，细节他只说“很血腥”，约了岚梦喝酒时再讲。",
+   "ev": [
+    "C:unicorn|shiv|01#04",
+    "C:haze|shiv|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "灰爪退休前要找接班人，挑中了他。",
+   "ev": [
+    "L:orion::deciding to find a replacement",
+    "C:astro|shiv|01#02",
+    "V:orion_kill_shiv_01_hero_3d",
+    "V:orion_kill_shiv_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "为加入协会付了所谓的“代价”（The Price），经手人是米拉·阿尔丁，不是灰爪。",
+   "ev": [
+    "C:nano|shiv|02#01",
+    "C:nano|shiv|02#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "入会没几年。卡厉可在他加入之前就走了。诛邪者听说，协会里四分之三的人想不通灰爪看中他什么。",
+   "ev": [
+    "C:atlas|shiv|01#02",
+    "C:nano|shiv|01#02",
+    "C:priest|shiv|02#02",
+    "C:priest|shiv|02#03"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "deeds": [
+  {
+   "zh": "在北美各地跑，专杀猎食活人的怪物。",
+   "ev": [
+    "L:shiv::travels across North America looking to put down creatures that prey on the living"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "推掉比波普介绍的地下格斗，说换成以前也许会去，现在喜欢自己走的新路。",
+   "ev": [
+    "C:bebop|shiv|01#02",
+    "C:bebop|shiv|01#03"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "警告卡厉可：米拉要是出了什么怪事，就算在她头上，要她的命。",
+   "ev": [
+    "C:nano|shiv|02#04",
+    "C:nano|shiv|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "考虑过出卖同队的柒，最后没做。理由是 OSIC 已经盯上柒，他抢先动手，联邦的人会以为协会故意让他们难堪。",
+   "ev": [
+    "C:gigawatt|shiv|01#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "劝哈雷黛办完游吟杀手的事以后来协会看看，还说过要替她宰了游吟杀手。",
+   "ev": [
+    "C:astro|shiv|03#03",
+    "V:shiv_kill_astro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "zh": "向哈雷黛透露协会正忙着清理内部的麻烦，收拾不好的话，后果会比游吟杀手更糟。",
+   "ev": [
+    "C:astro|shiv|02#02",
+    "C:astro|shiv|02#04"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "motive": {
+  "zh": "说是协会派他来的。他想向灰爪和协会证明自己配得上这个位置，让看不起他的人改观。具体要向守护神许什么愿，没有明说。",
+  "ev": [
+   "V:shiv_select_03_hero_3d",
+   "V:shiv_ping_pre_game_04_ping_2d",
+   "V:shiv_ping_post_game_04_ping_2d",
+   "V:shiv_ping_post_game_06_ping_2d"
+  ],
+  "certainty": "stated"
+ },
+ "personality": {
+  "zh": "嘴贫，爱臭美，刀子不离手。对协会和灰爪是认真的，也清楚旧账迟早会找上门。",
+  "ev": [
+   "C:atlas|shiv|02#02",
+   "C:krill|shiv|02#02",
+   "C:orion|shiv|01#06"
+  ]
+ },
+ "affiliations": [
+  {
+   "org": "baxter",
+   "role_zh": "灰爪的继任者，资历最浅、最不受信任的猎人",
+   "status": "member",
+   "ev": [
+    "L:shiv::A loyal member of \"The Baxter Society\"",
+    "C:priest|shiv|02#02",
+    "C:inferno|shiv|01#01"
+   ]
+  }
+ ],
+ "stances": [
+  {
+   "to": "orion",
+   "score": 3,
+   "weight": 5,
+   "zh": "救命恩人兼师父。嘴上叫老头，心里最想得到他的认可，被他一句话劝住就肯收声。",
+   "ev": [
+    "C:unicorn|shiv|01#04",
+    "C:orion|shiv|01#06",
+    "C:orion|shiv|03#05",
+    "V:shiv_ping_pre_game_04_ping_2d",
+    "V:shiv_kill_orion_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "drifter",
+   "score": -3,
+   "weight": 5,
+   "zh": "恨透了这个旧搭档。不想跟他说话，说他还是从前那个变态，死成那样算便宜他。",
+   "ev": [
+    "C:drifter|shiv|01#02",
+    "C:drifter|shiv|03#02",
+    "V:shiv_kill_drifter_01_hero_3d",
+    "V:shiv_kill_drifter_02_hero_3d",
+    "V:shiv_kill_drifter_03_hero_3d",
+    "V:shiv_kill_drifter_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "nano",
+   "score": -2,
+   "weight": 4,
+   "zh": "张口就骂叛徒，怪她败坏协会名声。她拿米拉的命开玩笑，他当场放话要她偿命。",
+   "ev": [
+    "C:nano|shiv|01#01",
+    "C:nano|shiv|01#03",
+    "C:nano|shiv|02#04",
+    "C:nano|shiv|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "werewolf",
+   "score": -1,
+   "weight": 5,
+   "zh": "叫得出她的名字莉拉，觉得她困在过去出不来，也不认为她拦得住自己。",
+   "ev": [
+    "V:shiv_kill_werewolf_01_hero_3d",
+    "V:shiv_kill_werewolf_02_hero_3d",
+    "V:shiv_kill_werewolf_03_hero_3d",
+    "V:shiv_kill_werewolf_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "priest",
+   "score": -1,
+   "weight": 4,
+   "zh": "防着他。随他怎么说，可他真要动手就不会客气。被问还能装多久，答“一辈子”。",
+   "ev": [
+    "C:priest|shiv|01#02",
+    "C:priest|shiv|02#06",
+    "C:priest|shiv|03#04",
+    "V:shiv_kill_priest_02_hero_3d",
+    "V:shiv_kill_priest_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "astro",
+   "score": 2,
+   "weight": 3,
+   "zh": "欣赏她，想拉她进协会，击倒她时还可惜没能合作。顺便喜欢她的帽子。",
+   "ev": [
+    "C:astro|shiv|03#03",
+    "V:shiv_kill_astro_02_hero_3d",
+    "V:shiv_kill_astro_03_hero_3d",
+    "V:shiv_kill_astro_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "inferno",
+   "score": 2,
+   "weight": 3,
+   "zh": "炽焱不翻他的旧账，他认真道了谢。动手时叫他“阿焱”（阿焱），不愿意打他。",
+   "ev": [
+    "C:inferno|shiv|01#04",
+    "V:shiv_kill_inferno_01_hero_3d",
+    "V:shiv_kill_inferno_02_hero_3d",
+    "V:shiv_kill_inferno_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "haze",
+   "score": 1,
+   "weight": 3,
+   "zh": "她懂刀，他难得遇到协会外的知音，约她喝酒讲灰爪怎么救的自己。",
+   "ev": [
+    "C:haze|shiv|02#02",
+    "C:haze|shiv|03#02",
+    "C:haze|shiv|03#04"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "ghost",
+   "score": 0,
+   "weight": 3,
+   "zh": "同队时跟她打情骂俏，约好事后喝一杯。对上她又骂她是吸血水蛭，说她专挑弱者下手，该下地狱。",
+   "ev": [
+    "C:ghost|shiv|01#06",
+    "C:ghost|shiv|03#04",
+    "V:shiv_ally_ghost_killed_in_lane_02_hero_3d",
+    "V:shiv_kill_ghost_03_hero_3d",
+    "V:shiv_kill_ghost_04_hero_3d",
+    "V:shiv_kill_ghost_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "gigawatt",
+   "score": -2,
+   "weight": 3,
+   "zh": "说他又邪又吓人，动过出卖他的念头。两人同队只是互相威胁着相安无事。",
+   "ev": [
+    "C:gigawatt|shiv|01#04",
+    "C:gigawatt|shiv|01#06",
+    "V:shiv_kill_gigawatt_01_hero_3d",
+    "V:shiv_kill_gigawatt_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "kelvin",
+   "score": 1,
+   "weight": 3,
+   "zh": "开尔文托他一件事：自己哪天失控，请协会了结他。希弗觉得他高尚得一眼就能看穿。",
+   "ev": [
+    "C:kelvin|shiv|01#03",
+    "C:kelvin|shiv|01#05",
+    "V:shiv_kill_kelvin_04_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "to": "atlas",
+   "score": 1,
+   "weight": 2,
+   "zh": "能跟他说点真话，承认入会不容易，盼着再过几年大家能看得起自己。",
+   "ev": [
+    "C:atlas|shiv|01#04",
+    "C:atlas|shiv|03#01"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bebop",
+   "score": 0,
+   "weight": 2,
+   "zh": "看过他打地下格斗，觉得他挺会作秀，但不想回到那种日子。",
+   "ev": [
+    "C:bebop|shiv|01#01",
+    "C:bebop|shiv|01#03",
+    "V:shiv_kill_bebop_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "fencer",
+   "score": 0,
+   "weight": 2,
+   "zh": "觉得他是没杀过人的富家子弟，但话里有过来人的提醒：你确定要开这个头？",
+   "ev": [
+    "C:fencer|shiv|02#07",
+    "C:fencer|shiv|02#09",
+    "C:fencer|shiv|03#06",
+    "V:shiv_kill_fencer_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "krill",
+   "score": 1,
+   "weight": 2,
+   "zh": "聊得来，还跟他们说了心里话：旧账肯定会来，提前发愁只是浪费眼下的好日子。",
+   "ev": [
+    "C:krill|shiv|02#02",
+    "C:krill|shiv|01#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "synth",
+   "score": 1,
+   "weight": 2,
+   "zh": "碰面时说有点尴尬。知道 TA 的双亲不是好人，同情这孩子，但不会让路。",
+   "ev": [
+    "C:synth|shiv|01#01",
+    "V:shiv_kill_synth_03_hero_3d",
+    "V:shiv_kill_synth_04_hero_3d",
+    "V:shiv_kill_synth_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viper",
+   "score": -1,
+   "weight": 2,
+   "zh": "觉得她讲不通道理，搞不好比孤猎还糟。",
+   "ev": [
+    "V:shiv_kill_viper_01_hero_3d",
+    "V:shiv_kill_viper_03_hero_3d",
+    "V:shiv_kill_viper_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "vampirebat",
+   "score": -1,
+   "weight": 2,
+   "zh": "见过真正可怕的血族，她排不进前五十。还说她想顶替帕多纳当子爵是疯了。",
+   "ev": [
+    "V:shiv_kill_vampirebat_01_hero_3d",
+    "V:shiv_kill_vampirebat_02_hero_3d",
+    "V:shiv_kill_vampirebat_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "warden",
+   "score": -1,
+   "weight": 2,
+   "zh": "认定他会毁了这座城，不能让他得手。",
+   "ev": [
+    "V:shiv_kill_warden_02_hero_3d",
+    "V:shiv_kill_warden_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "doorman",
+   "score": -1,
+   "weight": 2,
+   "zh": "浑身不自在，说自己一眼就能认出反社会的人。",
+   "ev": [
+    "V:shiv_kill_doorman_02_hero_3d",
+    "V:shiv_kill_doorman_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "necro",
+   "score": -1,
+   "weight": 2,
+   "zh": "讨厌死灵法师，也劝她别拿那只手当榜样。",
+   "ev": [
+    "V:shiv_kill_necro_01_hero_3d",
+    "V:shiv_kill_necro_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "hornet",
+   "score": -1,
+   "weight": 2,
+   "zh": "说死人就该好好埋着。",
+   "ev": [
+    "V:shiv_kill_hornet_03_hero_3d",
+    "V:shiv_ally_hornet_killed_in_lane_01_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "yamato",
+   "score": -1,
+   "weight": 2,
+   "zh": "嘴上说不怕第七月，击倒她又发愁第七月要来找自己。",
+   "ev": [
+    "V:shiv_kill_yamato_01_hero_3d",
+    "V:shiv_kill_yamato_02_hero_3d",
+    "V:shiv_kill_yamato_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "mirage",
+   "score": 0,
+   "weight": 2,
+   "zh": "觉得彼此都是在替人办事，没有私怨。",
+   "ev": [
+    "V:shiv_kill_mirage_04_hero_3d",
+    "V:shiv_kill_mirage_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "tengu",
+   "score": 1,
+   "weight": 2,
+   "zh": "觉得她人不错，击倒她心里过意不去。",
+   "ev": [
+    "V:shiv_kill_tengu_01_hero_3d",
+    "V:shiv_kill_tengu_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "bookworm",
+   "score": 1,
+   "weight": 2,
+   "zh": "击倒她会道歉，说她不该落得这个下场。",
+   "ev": [
+    "V:shiv_kill_bookworm_01_hero_3d",
+    "V:shiv_kill_bookworm_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "unicorn",
+   "score": 0,
+   "weight": 1,
+   "zh": "她把灰爪的名字叫错，他当场纠正。",
+   "ev": [
+    "C:unicorn|shiv|01#02",
+    "C:unicorn|shiv|01#04",
+    "V:shiv_kill_unicorn_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "dynamo",
+   "score": 0,
+   "weight": 1,
+   "zh": "叫他教授，配合没问题，只担心他见不得血。",
+   "ev": [
+    "C:dynamo|shiv|02#01",
+    "C:dynamo|shiv|01#01",
+    "V:shiv_kill_dynamo_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "lash",
+   "score": 0,
+   "weight": 1,
+   "zh": "觉得他处处不如自己，不过承认他有胆子。",
+   "ev": [
+    "V:shiv_kill_lash_03_hero_3d",
+    "V:shiv_kill_lash_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "forge",
+   "score": 0,
+   "weight": 1,
+   "zh": "承认她是天才，但再也不想看见炮台。",
+   "ev": [
+    "V:shiv_kill_forge_02_hero_3d",
+    "V:shiv_kill_forge_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "magician",
+   "score": 0,
+   "weight": 1,
+   "zh": "怕被变成兔子，也不服他们复制自己。",
+   "ev": [
+    "V:shiv_kill_magician_03_hero_3d",
+    "V:shiv_kill_magician_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "familiar",
+   "score": -1,
+   "weight": 1,
+   "zh": "嫌这个扔枕头的小鬼烦人。",
+   "ev": [
+    "V:shiv_kill_familiar_01_hero_3d",
+    "V:shiv_kill_familiar_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "punkgoat",
+   "score": -1,
+   "weight": 1,
+   "zh": "笑他装狠，说他惹错了杀手。",
+   "ev": [
+    "V:shiv_kill_punkgoat_01_hero_3d",
+    "V:shiv_kill_punkgoat_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "wraith",
+   "score": -1,
+   "weight": 1,
+   "zh": "笑她带着扑克牌来拼刀，也受不了她的念力。",
+   "ev": [
+    "V:shiv_kill_wraith_02_hero_3d",
+    "V:shiv_kill_wraith_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "frank",
+   "score": 0,
+   "weight": 1,
+   "zh": "觉得没什么可失去的死人最难对付。",
+   "ev": [
+    "V:shiv_kill_frank_04_hero_3d",
+    "V:shiv_kill_frank_05_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "viscous",
+   "score": 0,
+   "weight": 1,
+   "zh": "没有私怨，劝他还是待在深海。",
+   "ev": [
+    "V:shiv_kill_viscous_01_hero_3d",
+    "V:shiv_kill_viscous_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "to": "chrono",
+   "score": -1,
+   "weight": 1,
+   "zh": "叫她时间窃贼，嫌时间墙烦人。",
+   "ev": [
+    "V:shiv_kill_chrono_01_hero_3d",
+    "V:shiv_kill_chrono_04_hero_3d"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "ties": [
+  {
+   "a": "orion",
+   "b": "shiv",
+   "type": "mentor",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "灰爪救过他的命，退休时选他接班，还对诛邪者替他担保。希弗的头号心愿就是不让老头失望。",
+   "ev": [
+    "C:unicorn|shiv|01#04",
+    "C:orion|shiv|01#05",
+    "C:priest|orion|03#02",
+    "C:priest|orion|03#06",
+    "V:orion_ally_shiv_unkillable_01_hero_3d",
+    "V:shiv_ping_pre_game_04_ping_2d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "drifter",
+   "b": "shiv",
+   "type": "use",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "希弗当年听孤猎摆布，两人一起背着人命。孤猎至今想把从前那个希弗叫回来。",
+   "ev": [
+    "V:shiv_kill_drifter_03_hero_3d",
+    "C:drifter|shiv|03#03",
+    "C:werewolf|drifter|01#04",
+    "V:doorman_power4_on_werewolf_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "shiv",
+   "b": "drifter",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "加入协会后彻底翻脸。希弗说没给他一刀就该知足，孤猎说协会把他养软了。",
+   "ev": [
+    "C:drifter|shiv|03#02",
+    "V:shiv_kill_drifter_01_hero_3d",
+    "V:shiv_kill_drifter_04_hero_3d",
+    "V:drifter_kill_shiv_03_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "werewolf",
+   "b": "shiv",
+   "type": "hunt",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "西尔芙当年没能拦住他和孤猎，至今想亲手杀了他。她说仪式一完就动手，协会也护不住他。",
+   "ev": [
+    "C:werewolf|shiv|01#04",
+    "C:werewolf|shiv|03#01",
+    "C:werewolf|shiv|03#03",
+    "V:doorman_power4_on_werewolf_ability_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "org:baxter",
+   "b": "shiv",
+   "type": "work",
+   "dir": "a>b",
+   "weight": 5,
+   "zh": "协会救了他，也让他有了新身份，但听说里面四分之三的人看不上他。使者说他怕协会哪天翻脸。",
+   "ev": [
+    "L:shiv::A loyal member of \"The Baxter Society\"",
+    "V:shiv_select_06_hero_3d",
+    "C:priest|shiv|02#03",
+    "V:patron_female_ally_shiv_start_04_announcer",
+    "V:patron_male_ally_shiv_start_03_announcer"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "npc:mira",
+   "b": "shiv",
+   "type": "know",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "入会时让他付“代价”的人。他觉得米拉不讨喜，但谁敢动她，他就杀谁。",
+   "ev": [
+    "C:nano|shiv|02#01",
+    "C:nano|shiv|02#02",
+    "C:nano|shiv|02#04",
+    "C:nano|shiv|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "shiv",
+   "b": "nano",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "一个是协会的叛徒，一个是协会还不肯接纳的新人。卡厉可说他装得再像也成不了自己人，又拿米拉的命开玩笑，被他警告。",
+   "ev": [
+    "C:nano|shiv|01#01",
+    "C:nano|shiv|01#04",
+    "C:nano|shiv|02#03",
+    "C:nano|shiv|02#06"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "priest",
+   "b": "shiv",
+   "type": "enemy",
+   "dir": "a>b",
+   "weight": 4,
+   "zh": "诛邪者认为他早该死了，不信他会改。灰爪作保也没用，只要希弗走偏一步，诛邪者一方就会动手。",
+   "ev": [
+    "C:priest|orion|03#03",
+    "C:priest|orion|03#05",
+    "C:priest|shiv|03#01",
+    "V:priest_kill_shiv_04_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "inferno",
+   "b": "shiv",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "两个都有黑历史的人。炽焱说只看他现在是什么人，希弗叫他阿焱（阿焱），听口气也去过他的酒吧。",
+   "ev": [
+    "C:inferno|shiv|01#03",
+    "C:inferno|shiv|01#04",
+    "V:shiv_kill_inferno_01_hero_3d",
+    "V:shiv_kill_inferno_05_hero_3d"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "haze",
+   "b": "shiv",
+   "type": "friend",
+   "dir": "both",
+   "weight": 3,
+   "zh": "因为爱刀聊到一起，说好找时间喝酒，听他讲灰爪的旧事。",
+   "ev": [
+    "C:haze|shiv|02#02",
+    "C:haze|shiv|02#03",
+    "C:haze|shiv|03#01",
+    "C:haze|shiv|03#02"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "shiv",
+   "b": "astro",
+   "type": "admire",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "希弗觉得协会用得上她这样的人，开口邀她加入，她说会考虑。",
+   "ev": [
+    "C:astro|shiv|03#03",
+    "C:astro|shiv|03#04",
+    "V:shiv_kill_astro_02_hero_3d"
+   ],
+   "certainty": "stated"
+  },
+  {
+   "a": "kelvin",
+   "b": "shiv",
+   "type": "pact",
+   "dir": "a>b",
+   "weight": 3,
+   "zh": "开尔文请他答应：自己一旦失去本心，就由协会来了结。希弗那句回答没有字幕，但开尔文向他道了谢。",
+   "ev": [
+    "C:kelvin|shiv|01#01",
+    "C:kelvin|shiv|01#03",
+    "C:kelvin|shiv|01#05"
+   ],
+   "certainty": "implied"
+  },
+  {
+   "a": "gigawatt",
+   "b": "shiv",
+   "type": "enemy",
+   "dir": "both",
+   "weight": 3,
+   "zh": "同队也互相提防。柒问他什么时候拿自己去讨好协会，希弗承认想过，并提醒柒别先翻脸。",
+   "ev": [
+    "C:gigawatt|shiv|01#01",
+    "C:gigawatt|shiv|01#04",
+    "C:gigawatt|shiv|01#05",
+    "C:gigawatt|shiv|01#06"
+   ],
+   "certainty": "stated"
+  }
+ ],
+ "npcs": [
+  {
+   "id": "mira",
+   "en": "Mira Al-din",
+   "zh": "米拉·阿尔丁",
+   "who_zh": "让希弗付“代价”入会的女人，卡厉可和希弗都嫌她难相处，但希弗护着她。婆婆也认识她，问过希弗：米拉知道你在干这个吗？",
+   "ev": [
+    "C:nano|shiv|02#02",
+    "C:nano|shiv|02#05",
+    "C:nano|shiv|02#06",
+    "V:baba_kill_shiv_04_hero_3d"
+   ]
+  }
+ ],
+ "quotes": [
+  {
+   "ev": "V:shiv_select_05_hero_3d",
+   "zh": "外头吓人的东西多着呢，小子……我只是比它们更吓人。"
+  },
+  {
+   "ev": "V:shiv_select_06_hero_3d",
+   "zh": "拜克斯特协会救了我的命……现在轮到我来救你的命。"
+  },
+  {
+   "ev": "V:shiv_upgrade_power3_06_hero_3d",
+   "zh": "放倒一个。理理头发。再放倒一个。"
+  },
+  {
+   "ev": "C:krill|shiv|02#02",
+   "zh": "旧账肯定会找上门，这我知道。成天琢磨它哪天来，只会糟蹋眼下的好日子。"
+  },
+  {
+   "ev": "V:shiv_kill_werewolf_04_hero_3d",
+   "zh": "西尔芙，我了无牵挂的时候你都杀不了我，现在你更别想拦住我。"
+  },
+  {
+   "ev": "V:shiv_unselect_01_hero_3d",
+   "zh": "我的活儿是猎怪物，不是召一个出来。"
+  }
+ ],
+ "plate_ideas": [
+  {
+   "zh": "大背头伸出名牌边框。悬停时飞机头弹一下，一把梳子从后往前理顺，一根头发都不乱。",
+   "ev": [
+    "C:atlas|shiv|02#02",
+    "V:shiv_kill_anyhero_10_hero_3d",
+    "V:nurse_ally_shiv_unkillable_02_hero_3d"
+   ]
+  },
+  {
+   "zh": "飞刀一把接一把钉在名牌边上，每悬停一次多一把，刀口往下渗血。",
+   "ev": [
+    "V:shiv_ping_pre_game_05_ping_2d",
+    "V:shiv_leave_base_04_hero_3d",
+    "V:shiv_upgrade_power1_07_hero_3d"
+   ]
+  },
+  {
+   "zh": "腰间的血匣（reliquary）是一块红玻璃，红色液面随悬停慢慢升高，满了就亮起来。",
+   "ev": [
+    "V:shiv_ping_use_ability3_ping_2d",
+    "V:shiv_use_power3_02_ability_3d",
+    "V:shiv_desperation_power3_05_ability_3d"
+   ]
+  },
+  {
+   "zh": "灰爪的排名梗：小字从“前五”划掉改成“前八”，后面补一句“真心的”。",
+   "ev": [
+    "C:orion|shiv|02#04",
+    "C:orion|shiv|02#05",
+    "C:orion|shiv|02#06"
+   ]
+  },
+  {
+   "zh": "名牌右侧闪过一道残影，隔一拍再沿原路冲回来，对应满怒气时的冲刺回声。",
+   "ev": [
+    "V:shiv_upgrade_power2_06_hero_3d",
+    "V:shiv_multi_dash_01_hero_3d"
+   ]
+  },
+  {
+   "zh": "角落停一辆摩托，车灯在悬停时亮起。阿紫想画他坐在车上的样子，哈雷黛叫他破骑摩托的。",
+   "ev": [
+    "V:artist_portrait_shiv_03_ability_3d",
+    "V:astro_kill_shiv_02_hero_3d"
+   ]
+  },
+  {
+   "zh": "休息日彩蛋：一颗保龄球滚过，撞倒一排波本酒瓶。",
+   "ev": [
+    "V:shiv_unselect_07_hero_3d",
+    "V:shiv_unselect_09_hero_3d"
+   ]
+  },
+  {
+   "zh": "圣诞版：戴圣诞帽，礼物拆开全是刀。",
+   "ev": [
+    "V:newscaster_seasonal_shiv_unlock_01_seasonal_unlock",
+    "V:shopkeeper_hotdog_seasonal_t4_shiv_03_shopkeeper"
+   ]
+  }
+ ],
+ "wiki_conflicts": [
+  "wiki 琐事栏提到协会三人右臂都是义肢，猜测这就是“代价”，自己也注明未证实。官方文本里没有任何一句解释“代价”是什么，不能写成事实。",
+  "wiki 说他和孤猎“在全美各地”杀人。官方台词只证实两人是旧搭档、背着很多人命，没提范围。",
+  "wiki 的“移除内容”说他做过父亲、有过怪兽形态。现行字幕里已没有父亲一说。开尔文的“那是什么东西”（V:kelvin_enemy_shiv_unkillable_02_hero_3d）和哈雷黛的“那东西”（V:astro_ally_shiv_unkillable_01_hero_3d）像旧形态留下的台词，不当现行设定。",
+  "wiki 说大和夸他发型，但官方英文字幕只写“Speaks Japanese”，无法核对。"
+ ],
+ "open_questions": [
+  "“代价”（The Price）的内容官方没说，只知道入会要付、由米拉经手，卡厉可也清楚这回事。",
+  "米拉是不是协会成员、什么职位，没有明说。从她经手“代价”看应该是协会里的人。",
+  "他说是协会派来的，可婆婆问“米拉知道你在干这个吗”，他自己也说过这事不好跟协会交代，协会是否真的批准存疑。",
+  "格瑞墓说他拿了不属于自己的东西（V:necro_kill_shiv_05_hero_3d），没说是什么，也没说是不是那只血匣。",
+  "“清理自家门户”指协会内部什么麻烦，没有下文。",
+  "他对口袋说“有点尴尬”，原因不明。",
+  "和西尔芙、开尔文、蝰邪对话里他自己的台词没有字幕，只能看到对方的话。"
+ ]
+}
