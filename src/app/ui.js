@@ -6,9 +6,9 @@ const $ = (s, r = document) => r.querySelector(s); export const esc = s => Strin
 const has = Object.hasOwn, hash = () => { try { return decodeURIComponent(location.hash.slice(1)); } catch { return ''; } }; // 网址里写坏了就当没写
 const el = (h) => { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content.firstElementChild; };
 const HERO = Object.keys(NAMES), byPy = (a, b) => (PY[a] || a).localeCompare(PY[b] || b); const NPCS = ids.filter(isNpc).sort(byPy); HERO.sort(byPy);
-export // “人物”“故事”两栏的英雄用官方小图标；其他地方和幕后人物仍用 face
-const icon = (id, s = 44) => isNpc(id) ? face(id, s) : `<span class="face ico" style="--s:${s}px"><img src="assets/heroes/${id}/i.webp" width="128" height="128" alt="" loading="lazy" draggable="false"></span>`;
-const face = (id, s = 44) => isNpc(id) ? `<span class="face npc" style="--s:${s}px">${esc(zh(id).replace(/^约翰·|^奈杰尔·/, '')[0])}</span>` : `<span class="face" style="--s:${s}px;--c:${STRIP[id]}"><img src="assets/heroes/${id}/p.webp" alt="" loading="lazy" draggable="false"></span>`;
+// 小头像：英雄和有官方图标的三个幕后人物用图标，其余幕后人物官方没做过图标，写一个字
+const ICO = { 'npc:hidden_king': 'npc/i_hidden_king', 'npc:archmother': 'npc/i_archmother', 'npc:urn': 'npc/i_urn' };
+export const face = (id, s = 44) => { const f = isNpc(id) ? ICO[id] : `heroes/${id}/i`; return f ? `<span class="face" style="--s:${s}px"><img src="assets/${f}.webp" width="128" height="128" alt="" loading="lazy" draggable="false"></span>` : `<span class="face npc" style="--s:${s}px">${esc(zh(id).replace(/^约翰·|^奈杰尔·/, '')[0])}</span>`; };
 const emblem = (o, s = 36) => ORGS[o] ? `<svg class="emb" viewBox="0 0 120 120" width="${s}" height="${s}" aria-hidden="true">${ORGS[o].emblem}</svg>` : '';
 const chip = (k, t) => `<span class="chip" style="--c:${COL[TI[k]]}"${['kill', 'enemy'].includes(k) ? ' data-dark' : ''}>${esc(t || TN[k])}</span>`;
 const src = a => a?.length ? `<span class="src">${a.map(esc).join('，')}</span>` : ''; const para = (x) => `<li>${esc(x.zh)}${x.im ? '<b class="im">推断</b>' : ''}${src(x.src)}</li>`;
@@ -29,7 +29,7 @@ export class UI {
   // 人物索引
   panel_people() {
     const box = el(`<div class="people"><label class="find">${ICON.search}<input type="search" placeholder="名字、拼音或英文" aria-label="找人" autocomplete="off" spellcheck="false"></label><div class="list"></div></div>`), list = $('.list', box), inp = $('input', box);
-    const row = id => `<button type="button" class="who" data-id="${id}">${icon(id)}<span><b>${esc(zh(id))}</b><small>${esc(G.people[id]?.id || '')}</small></span></button>`; const draw = () => { const q = inp.value.trim().toLowerCase().replace(/\s+/g, ''); const ok = id => !q || zh(id).includes(q) || en(id).toLowerCase().replace(/\s+/g, '').includes(q) || (PY[id] || '').split(' ').some(p => p.startsWith(q) || (q.length > 2 && p.includes(q))) || (q.length > 1 && (G.people[id]?.id || '').toLowerCase().includes(q)); const a = HERO.filter(ok), b = NPCS.filter(ok); const rat = q.length > 1 ? RATS.filter(r => r.n.toLowerCase().includes(q)).slice(0, 6) : [];
+    const row = id => `<button type="button" class="who" data-id="${id}">${face(id)}<span><b>${esc(zh(id))}</b><small>${esc(G.people[id]?.id || '')}</small></span></button>`; const draw = () => { const q = inp.value.trim().toLowerCase().replace(/\s+/g, ''); const ok = id => !q || zh(id).includes(q) || en(id).toLowerCase().replace(/\s+/g, '').includes(q) || (PY[id] || '').split(' ').some(p => p.startsWith(q) || (q.length > 2 && p.includes(q))) || (q.length > 1 && (G.people[id]?.id || '').toLowerCase().includes(q)); const a = HERO.filter(ok), b = NPCS.filter(ok); const rat = q.length > 1 ? RATS.filter(r => r.n.toLowerCase().includes(q)).slice(0, 6) : [];
       list.innerHTML = (a.length ? `<h3>英雄<em>${a.length}</em></h3>${a.map(row).join('')}` : '') + (b.length ? `<h3>幕后人物<em>${b.length}</em></h3>${b.map(row).join('')}` : '') + (rat.length ? `<h3>鼠王的老鼠</h3>${rat.map(r => `<button type="button" class="who" data-id="ratking"><span class="face npc" style="--s:44px">鼠</span><span><b>${esc(r.n)}</b><small>${esc(r.zh)}</small></span></button>`).join('')}` : '') || '<p class="none">没有这个人</p>'; };
     inp.oninput = draw; inp.onkeydown = e => { if (e.key === 'Enter') { const f = $('.who', list); f && this.pick(f.dataset.id); } }; draw(); this.rows(list); setTimeout(() => !this.phone && inp.focus({ preventScroll: true }), 60); return this.shell('人物', box);
   }
@@ -50,7 +50,7 @@ export class UI {
     box.addEventListener('pointerover', e => { const b = e.target.closest('.org'); if (b && !S.lock) { clearTimeout(S.lv); S.lv = 0; S.setFocus(null); S.setLine(null); S.setOrg(b.dataset.o); } }); box.addEventListener('pointerleave', () => { if (!S.lock && !this.orgPin) S.out(); }); box.addEventListener('click', e => { const b = e.target.closest('.org'); if (b) this.go('o/' + b.dataset.o); }); return this.shell('势力', box);
   }
   // 剧情线
-  panel_stories() { const box = el(`<div class="tales">${STORIES.map((s, i) => `<button type="button" class="tale" data-i="${i}"><b>${esc(s.title_zh)}</b><small>${esc(s.hook_zh)}</small><span class="cast">${s.cast.filter(c => !isNpc(c)).slice(0, 7).map(c => icon(c, 40)).join('')}</span></button>`).join('')}</div>`); box.addEventListener('click', e => { const b = e.target.closest('.tale'); if (b) this.go('s/' + STORIES[+b.dataset.i].id + '/1'); }); return this.shell('故事', box); }
+  panel_stories() { const box = el(`<div class="tales">${STORIES.map((s, i) => `<button type="button" class="tale" data-i="${i}"><b>${esc(s.title_zh)}</b><small>${esc(s.hook_zh)}</small><span class="cast">${s.cast.filter(c => !isNpc(c)).slice(0, 7).map(c => face(c, 40)).join('')}</span></button>`).join('')}</div>`); box.addEventListener('click', e => { const b = e.target.closest('.tale'); if (b) this.go('s/' + STORIES[+b.dataset.i].id + '/1'); }); return this.shell('故事', box); }
   // ── 地址：#p/haze #e/a|b #o/osic #s/fairfax/1 ──
   go(h) { if (hash() === h) this.route(); else location.hash = h; }
   pick(id) { this.go('p/' + id); }

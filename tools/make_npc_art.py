@@ -10,3 +10,5 @@ for k,(b,w,l) in J.items():
 # 守誓者：发光的绿雾，按亮度转透明
 im=Image.open(f'{R}/references/npc-art/oathkeeper_visual.png').convert('RGB'); r,g,b=im.split(); a=g.point(lambda v:max(0,min(255,int((v-46)*2.1)))); im=im.convert('RGBA'); im.putalpha(a); im=im.crop((60,60,500,760)).resize((264,420),Image.LANCZOS); im.save(f'{O}/oathkeeper.webp',quality=90,method=6)
 im=Image.open(f'{R}/references/npc-art/urn_render.png').convert('RGBA'); im.thumbnail((240,480)); im.save(f'{O}/urn.webp',quality=90,method=6)
+# 列表里用的官方小图标
+for n in ('hidden_king','archmother','urn'): Image.open(f'{R}/references/npc-art/{n}_icon.png').convert('RGBA').resize((128,128),Image.LANCZOS).save(f'{O}/i_{n}.webp',quality=92,method=6)
