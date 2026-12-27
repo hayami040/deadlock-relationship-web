@@ -1,5 +1,6 @@
 // 卡厉可：边框被艾娃整整齐齐抓了四道，一枚弹壳卡在爪痕里，压着她那枚紫骷髅胸针。指到她：艾娃化成影子踱过名牌顶，停下看你一眼，影子拉成一道利刃横划过去；远处口袋胸口浮出瞄准圈，晃一下，放过了
 import { sprite, poly, hash, noise, ease, seg, clamp, lerp, TAU, INK } from '../kit/draw.js';
+import { later } from '../images.js';
 const F = 'fx/nano/', CW = 152, GY = .855; // 猫贴图：0-7 走路，8 回头看，9 伏低，10 跃起，11 落下
 const cat = (g, im, f, x, y, dir, o = {}) => sprite(g, im, 12, f, x - dir * CW * .16, y, CW, { flip: dir < 0, anchor: GY, ...o });
 let dk; const dark = im => { if (dk || !im.width) return dk || im; dk = document.createElement('canvas'); dk.width = im.width; dk.height = im.height; const c = dk.getContext('2d'); c.drawImage(im, 0, 0); c.globalCompositeOperation = 'source-in'; c.fillStyle = '#0a0612'; c.fillRect(0, 0, dk.width, dk.height); return dk; }; // 影子用的纯黑剪影
@@ -20,7 +21,7 @@ const aim = (api, s) => { // 瞄准圈直接挂在自己的名牌上，坐标对
   if (s.on && !s.reduced && u > 1.6 && u < 2.05) { api.world.nudge('synth', { x: Math.sin(s.t * 70) * 1.6, y: 2, r: -.8 }); S.n = 1; } else if (S.n) { S.n = 0; api.world.nudge('synth', { x: 0, y: 0, r: 0 }); }
   el.style.opacity = (a * s.k).toFixed(2); el.style.transform = `translate(${(px + dx * k1).toFixed(1)}px,${(py + dy * k1).toFixed(1)}px) rotate(${r.toFixed(1)}deg) scale(${(sc * k1).toFixed(3)})`; el.style.setProperty('--say', say); el.dataset.lock = u > 1.5 && u < 2.05 ? 1 : 0;
 };
-if (typeof Image !== 'undefined') new Image().src = (window.__ASSETS || 'assets/') + F + 'cat.webp'; // 先热好，第一次指上去猫就在
+later(F + 'cat.webp'); // 先热好，第一次指上去猫就在
 export default {
   id: 'nano', tilt: -1.3,
   cut: [[6, 8], [195, 4], ...GY0.flatMap((y, i) => [[197, y - 5], [187, y + 2 + i % 2], [197, y + 6]]), [196, 254], [4, 257]], box: [[6, 8], [195, 4], [196, 254], [4, 257]],

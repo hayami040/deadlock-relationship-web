@@ -1,5 +1,6 @@
 // 米娜：时装布标当边框，红线明缝，下摆是她自己的毛边实验；别针上挂着官方模型里那只獠牙扣手包，身后撑着红里子黑伞，唇印上两点牙印。指到她：名牌碎成一群蝙蝠绕一圈再聚拢，顺便派一只去给口袋挂差评
 import { hash, ease, seg, clamp, lerp, poly, TAU } from '../kit/draw.js'; 
+import { later } from '../images.js';
 const F = 'fx/vampirebat/', C = [100, 128], T0 = .07, T1 = 1.02; // 碎开和聚拢的时刻
 const CUT = [[2, 5], [198, 2], [199, 253], [1, 255]], Q = 1.7, BW = 74, BH = 74 * 179 / 420 * 1.18; let atlas = null;
 const N = 46, B = Array.from({ length: N }, (_, i) => { const row = Math.floor(i / 5), col = i % 5; return { x: 18 + col * 41 + (row % 2 ? 9 : -5) + (hash(i, 1) - .5) * 8, y: -2 + row * 28 + (hash(i, 2) - .5) * 8, d: hash(i, 3), w: .86 + .42 * hash(i, 4), R: 118 + 78 * hash(i, 5), e: hash(i, 6), sp: 1 }; });
@@ -28,7 +29,7 @@ const review = (api, s) => {
   el.style.opacity = (al * s.k).toFixed(2); el.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px) rotate(${r.toFixed(1)}deg) scale(${k1})`; el.firstChild.style.opacity = bt.toFixed(2); el.firstChild.style.scale = `${(.7 + .3 * Math.cos(s.t * 26)).toFixed(2)} 1`;
 }; const S = s => s.st;
 const thread = Array.from({ length: 34 }, (_, i) => { const x = 6 + i * 5.7 + hash(i, 11) * 2, L = 5 + 9 * hash(i, 12) + (i % 7 === 3 ? 8 : 0); return `M${x.toFixed(1)} 251q${((hash(i, 13) - .5) * 7).toFixed(1)} ${(L * .6).toFixed(1)} ${((hash(i, 14) - .5) * 8).toFixed(1)} ${L.toFixed(1)}`; }).join('');
-if (typeof Image !== 'undefined') for (const f of [F + 'bat.webp', 'heroes/vampirebat/g.webp']) new Image().src = (window.__ASSETS || 'assets/') + f;
+later(F + 'bat.webp', 'heroes/vampirebat/g.webp');
 export default {
   id: 'vampirebat', tilt: 1.2, rough: .5, cut: CUT, borderW: 9, border: '#EFE3CE', logo: { y: 207, maxW: 150 }, strip: { y: 250 },
   back: ({ A, svgEl }) => `<img class="mb-umb" src="${A}${F}umbrella.webp" alt="" style="left:-39px;top:-76px;width:278px">`,

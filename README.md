@@ -44,6 +44,7 @@ An interactive relationship map of *Deadlock* characters, drawn as a cut-paper M
 ```sh
 npm install
 npm run build    # 把 src/ 打包成 site/app.js 和 site/app.css
+node tools/make_thumbs.mjs   # 改了名牌上的图以后跑：重做缩略图 site/data/thumbs.js，打开页面时先用它
 npm test         # 用真的鼠标把故事里的播放键点一遍；要装 Chrome，路径写的是 Mac 上的
 ```
 
@@ -57,7 +58,7 @@ npm test         # 用真的鼠标把故事里的播放键点一遍；要装 Chr
 | `tools/` | 打包、烤底图、检查用的脚本，用法写在各文件开头 |
 | `site/` | 成品 |
 
-`npm test` 只查声音，其他检查也在 `tools/`：`test_pages.mjs`、`test_hover.mjs`、`test_ties.mjs`、`test_keys.mjs`、`test_robust.mjs`、`test_web.mjs`。`site/plate-lab.html`（单看名牌）和 `site/bg-render.html`（烤底图）是工具页，先 `npm run build` 才打得开。
+`npm test` 只查声音，其他检查也在 `tools/`：`test_pages.mjs`、`test_hover.mjs`、`test_ties.mjs`、`test_keys.mjs`、`test_robust.mjs`、`test_web.mjs`、`test_thumbs.mjs`（缩略图和原图换得对不对）。`site/plate-lab.html`（单看名牌）和 `site/bg-render.html`（烤底图）是工具页，先 `npm run build` 才打得开。
 
 **改了 `research/` 里的内容，自己跑不出新页面。** 合并数据的 `tools/build_data.py` 要逐句对照游戏原文，做素材的脚本（`art_*`、`make_*`、`tools/render/`）要读原始素材，这两样归 Valve，没有放进仓库，这些脚本只供参考。要改内容，直接在 Issues 里说，或者只改 `research/` 发 PR，合并以后由我重新生成。
 
