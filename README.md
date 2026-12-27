@@ -2,6 +2,8 @@
 
 An interactive relationship map of *Deadlock* characters, drawn as a cut-paper Manhattan. In Chinese; every quote keeps the original English line. Unofficial, non-commercial fan art.
 
+网页：<https://hayami040.github.io/deadlock-relationship-web/>
+
 ![全图](docs/images/home.webp)
 
 44 位英雄和 42 个幕后人物按街区站在一张图画地图上，470 条关系用 14 种线画出来：麻绳、锁链、血线，各有各的材质。
@@ -17,9 +19,11 @@ An interactive relationship map of *Deadlock* characters, drawn as a cut-paper M
 
 ## 打开
 
-点上面绿色的 Code 按钮，选 Download ZIP，解压后双击 `site/index.html`。不用装东西。
+[直接打开网页](https://hayami040.github.io/deadlock-relationship-web/)，第一次要下载约 12 MB。
 
-听原声要联网：录音在线读自 [deadlock.wiki](https://deadlock.wiki/)，打开档案或故事时会先连上它，点了播放键才下载。其余内容都离线。
+想离线看：点上面绿色的 Code 按钮，选 Download ZIP，解压后双击 `site/index.html`。不用装东西。
+
+听原声要联网：录音在线读自 [deadlock.wiki](https://deadlock.wiki/)，打开档案或故事时会先连上它，点了播放键才下载。其余内容下载以后都离线。
 
 只在 Chrome 内核里测过，Safari 和 Firefox 没测。
 
@@ -53,9 +57,11 @@ npm test         # 用真的鼠标把故事里的播放键点一遍；要装 Chr
 | `tools/` | 打包、烤底图、检查用的脚本，用法写在各文件开头 |
 | `site/` | 成品 |
 
-`npm test` 只查声音，其他检查也在 `tools/`：`test_pages.mjs`、`test_hover.mjs`、`test_ties.mjs`、`test_keys.mjs`、`test_robust.mjs`。`site/plate-lab.html`（单看名牌）和 `site/bg-render.html`（烤底图）是工具页，先 `npm run build` 才打得开。
+`npm test` 只查声音，其他检查也在 `tools/`：`test_pages.mjs`、`test_hover.mjs`、`test_ties.mjs`、`test_keys.mjs`、`test_robust.mjs`、`test_web.mjs`。`site/plate-lab.html`（单看名牌）和 `site/bg-render.html`（烤底图）是工具页，先 `npm run build` 才打得开。
 
 **改了 `research/` 里的内容，自己跑不出新页面。** 合并数据的 `tools/build_data.py` 要逐句对照游戏原文，做素材的脚本（`art_*`、`make_*`、`tools/render/`）要读原始素材，这两样归 Valve，没有放进仓库，这些脚本只供参考。要改内容，直接在 Issues 里说，或者只改 `research/` 发 PR，合并以后由我重新生成。
+
+`main` 分支一更新，GitHub 会自动把 `site/` 发布到网页上。它不重新打包，推送前先 `npm run build`。
 
 ## 授权
 
